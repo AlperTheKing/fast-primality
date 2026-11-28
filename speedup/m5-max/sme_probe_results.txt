@@ -1,0 +1,45 @@
+# sme_probe (sources in this folder) on an Apple M5 Max (Mac17,10), 27 Nov 2026, 23:44 local time. Other jobs were running on the machine.
+# Cycles are the process cycle counter (proc_pid_rusage); each figure is the minimum of nine repetitions.
+# load averages at the start: 3.82 6.22 7.08
+## ./sme_probe single   (user-interactive QoS: highest core tier)
+QoS: user-interactive (highest core tier)
+streaming vector length: 64 bytes
+scalar mul, 8 independent             0.335 cycles/op    0.0747 ns/op  (4.48 GHz implied)
+scalar mul, dependent chain           3.015 cycles/op    0.6700 ns/op  (4.50 GHz implied)
+UMOPA u16->u64, 8 tiles               1.004 cycles/op    0.2358 ns/op  (4.26 GHz implied)
+UMOPA u16->u64, one tile (chain)      4.012 cycles/op    0.9416 ns/op  (4.26 GHz implied)
+FMOPA f64, 8 tiles                    1.003 cycles/op    0.2352 ns/op  (4.27 GHz implied)
+streaming SVE add, 8 independent      1.004 cycles/op    0.2354 ns/op  (4.26 GHz implied)
+streaming SVE add, chain              3.009 cycles/op    0.7055 ns/op  (4.26 GHz implied)
+SMSTART+SMSTOP pair                  36.114 cycles/op    8.4893 ns/op  (4.25 GHz implied)
+
+## PROBE_QOS=bg ./sme_probe single   (background QoS: lowest core tier, reduced clock)
+QoS: background (lowest core tier)
+streaming vector length: 64 bytes
+scalar mul, 8 independent             0.504 cycles/op    0.2281 ns/op  (2.21 GHz implied)
+scalar mul, dependent chain           3.040 cycles/op    1.3161 ns/op  (2.31 GHz implied)
+UMOPA u16->u64, 8 tiles               4.026 cycles/op    1.7627 ns/op  (2.28 GHz implied)
+UMOPA u16->u64, one tile (chain)      4.025 cycles/op    2.1915 ns/op  (1.84 GHz implied)
+FMOPA f64, 8 tiles                    4.027 cycles/op    2.0916 ns/op  (1.93 GHz implied)
+streaming SVE add, 8 independent      1.006 cycles/op    0.4873 ns/op  (2.06 GHz implied)
+streaming SVE add, chain              3.020 cycles/op    1.3475 ns/op  (2.24 GHz implied)
+SMSTART+SMSTOP pair                  36.207 cycles/op   17.1476 ns/op  (2.11 GHz implied)
+
+## ./sme_probe load N 150000000   (N copies of the UMOPA loop at once, two runs each)
+ 1 processes: total 3.894 UMOPA/ns, per process 0.257 ns/UMOPA fastest, 0.257 slowest
+ 1 processes: total 3.861 UMOPA/ns, per process 0.259 ns/UMOPA fastest, 0.259 slowest
+ 2 processes: total 6.167 UMOPA/ns, per process 0.260 ns/UMOPA fastest, 0.430 slowest
+ 2 processes: total 6.202 UMOPA/ns, per process 0.258 ns/UMOPA fastest, 0.430 slowest
+ 3 processes: total 6.292 UMOPA/ns, per process 0.440 ns/UMOPA fastest, 0.514 slowest
+ 3 processes: total 7.693 UMOPA/ns, per process 0.266 ns/UMOPA fastest, 0.546 slowest
+ 4 processes: total 6.799 UMOPA/ns, per process 0.511 ns/UMOPA fastest, 0.685 slowest
+ 4 processes: total 7.269 UMOPA/ns, per process 0.477 ns/UMOPA fastest, 0.666 slowest
+ 6 processes: total 7.835 UMOPA/ns, per process 0.542 ns/UMOPA fastest, 0.994 slowest
+ 6 processes: total 8.473 UMOPA/ns, per process 0.497 ns/UMOPA fastest, 0.994 slowest
+ 8 processes: total 7.654 UMOPA/ns, per process 0.747 ns/UMOPA fastest, 1.318 slowest
+ 8 processes: total 8.455 UMOPA/ns, per process 0.722 ns/UMOPA fastest, 1.284 slowest
+12 processes: total 6.480 UMOPA/ns, per process 1.688 ns/UMOPA fastest, 1.925 slowest
+12 processes: total 6.267 UMOPA/ns, per process 1.870 ns/UMOPA fastest, 1.941 slowest
+18 processes: total 6.366 UMOPA/ns, per process 2.702 ns/UMOPA fastest, 2.881 slowest
+18 processes: total 6.355 UMOPA/ns, per process 2.748 ns/UMOPA fastest, 2.877 slowest
+# load averages at the end: 6.83 6.58 7.16

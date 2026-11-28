@@ -25,7 +25,7 @@ Result: short bases make one exponentiation only 1.12 to 1.14 times cheaper (fro
 |---|---|---|---|---|---|
 | times faster per exponentiation | 1.2 | 2.3 | 4.4 | 5.4 | 5.6 |
 
-The kernel passes 10568 test records with adversarial moduli against Python-integer results (`speedup/claude-check/`). All SME2 work of the chip together saturates at about 3.3 times one process (`speedup/micro/sme_load_results.txt`), so these gains do not multiply with the number of cores.
+The kernel passes 10568 test records with adversarial moduli against Python-integer results (`speedup/claude-check/`). All SME2 work of the chip together saturates at about 3.3 times one process (`speedup/micro/sme_load_results.txt`), so these gains do not multiply with the number of cores. On an Apple M5 Max the same programs run 6 to 9 percent faster for one process, and the whole chip saturates at about 2.5 times one process (`speedup/m5-max/`).
 
 ## Where it stands
 
@@ -51,6 +51,7 @@ The code of these tests and their results will be added here with the paper. Not
 | `speedup/neon-ilp/snapshots/p1/` | SME2 kernel, first frozen state (`speedup/neon-ilp/READY_P1` has its table) |
 | `speedup/micro/`, `speedup/neon-ilp/micro_bench/` | hardware probes and the first SME2 prototypes |
 | `speedup/claude-check/`, `speedup/notes/` | independent checks of the kernel and of two derivations |
+| `speedup/m5-max/` | the same measurements on an Apple M5 Max, with a comparison to the M4 Max |
 
 ## Building
 

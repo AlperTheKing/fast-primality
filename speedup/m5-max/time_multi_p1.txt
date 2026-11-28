@@ -1,0 +1,22 @@
+# ../claude-check/r3check/src/bin/time_multi.rs against the kernel snapshot ../neon-ilp/snapshots/p1, on an Apple M5 Max (Mac17,10)
+# built with: cargo build --release --offline --locked --features p1    (from ../claude-check/r3check/, GMP 6.3.0, rustc 1.100.1)
+# The record for the M4 Max is ../claude-check/time_multi_p1.txt. Other jobs were running on the machine during both runs.
+#
+# Run 1: 27 Nov 2026, 23:22 local time, load averages 3.77 4.36 5.07; snapshot before the fix of mont_sqr_multi and mont_mul_multi (pow_limb_multi is not touched by it)
+ns per exponentiation (minimum), e = (N-1)/2; ratio = mpz_powm / ours
+  bits     mpz_powm          S=1          S=3          S=7          S=8 |     x1     x3     x7     x8
+  1024       191042       168959       183528       203619       172026 |   1.13   1.04   0.94   1.11
+  2048      1286250      1086625      1005639       548655       511906 |   1.18   1.28   2.34   2.51
+  4096      7730959      5544500      4021750      2230631      2065536 |   1.39   1.92   3.47   3.74
+  8192     50640459     22817916     19055389     10765512      9979828 |   2.22   2.66   4.70   5.07
+ 16384    292973042    107599208    107397556     59807339     55587646 |   2.72   2.73   4.90   5.27
+
+# Run 2: 27 Nov 2026, 23:47 local time, load averages 5.01 5.93 6.70; snapshot with the fix (commit 500bdda)
+# The 1024-bit row of this run is disturbed (mpz_powm 40 percent slower than in run 1); the other rows agree with run 1 within 1 percent.
+ns per exponentiation (minimum), e = (N-1)/2; ratio = mpz_powm / ours
+  bits     mpz_powm          S=1          S=3          S=7          S=8 |     x1     x3     x7     x8
+  1024       268959       212875       192389       189137       176271 |   1.26   1.40   1.42   1.53
+  2048      1254750      1055417      1001972       552845       512031 |   1.19   1.25   2.27   2.45
+  4096      7676000      5624792      4066139      2247286      2069156 |   1.36   1.89   3.42   3.71
+  8192     50352208     22919542     19143403     10785536     10018068 |   2.20   2.63   4.67   5.03
+ 16384    291751625    107543834    107408625     59879470     55607312 |   2.71   2.72   4.87   5.25

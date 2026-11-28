@@ -1,0 +1,68 @@
+# sme_load 64 6000000, started N times at once; Apple M5 Max (Mac17,10), 27 Nov 2026 23:18 local time, load averages 2.72 4.06 5.13 at the start
+# (other jobs were running on the machine, so the figures are indicative). One line per process, as printed.
+# Built from ../micro/sme_load.c and ../neon-ilp/micro_bench/proto_sme_nobr.S with the commands in sme_load.c. The record for the M4 Max is ../micro/sme_load_results.txt.
+# columns: processes, process index, program output
+1	1	k=64 iters=6000000 cycles/mul=953.1 wall_ns/mul=227.4 wall=1.36s
+2	1	k=64 iters=6000000 cycles/mul=1325.1 wall_ns/mul=313.2 wall=1.88s
+2	2	k=64 iters=6000000 cycles/mul=1392.4 wall_ns/mul=324.4 wall=1.95s
+3	1	k=64 iters=6000000 cycles/mul=1683.9 wall_ns/mul=389.9 wall=2.34s
+3	2	k=64 iters=6000000 cycles/mul=1416.5 wall_ns/mul=329.3 wall=1.98s
+3	3	k=64 iters=6000000 cycles/mul=1625.7 wall_ns/mul=376.4 wall=2.26s
+4	1	k=64 iters=6000000 cycles/mul=2067.4 wall_ns/mul=476.6 wall=2.86s
+4	2	k=64 iters=6000000 cycles/mul=2103.1 wall_ns/mul=486.3 wall=2.92s
+4	3	k=64 iters=6000000 cycles/mul=1578.0 wall_ns/mul=378.1 wall=2.27s
+4	4	k=64 iters=6000000 cycles/mul=1578.8 wall_ns/mul=377.4 wall=2.26s
+6	1	k=64 iters=6000000 cycles/mul=1850.5 wall_ns/mul=441.3 wall=2.65s
+6	2	k=64 iters=6000000 cycles/mul=2802.4 wall_ns/mul=654.3 wall=3.93s
+6	3	k=64 iters=6000000 cycles/mul=2598.8 wall_ns/mul=612.8 wall=3.68s
+6	4	k=64 iters=6000000 cycles/mul=2898.4 wall_ns/mul=675.3 wall=4.05s
+6	5	k=64 iters=6000000 cycles/mul=2123.8 wall_ns/mul=504.2 wall=3.03s
+6	6	k=64 iters=6000000 cycles/mul=2697.1 wall_ns/mul=631.0 wall=3.79s
+8	1	k=64 iters=6000000 cycles/mul=3329.1 wall_ns/mul=781.8 wall=4.69s
+8	2	k=64 iters=6000000 cycles/mul=2919.1 wall_ns/mul=688.8 wall=4.13s
+8	3	k=64 iters=6000000 cycles/mul=3371.2 wall_ns/mul=791.3 wall=4.75s
+8	4	k=64 iters=6000000 cycles/mul=3288.9 wall_ns/mul=772.3 wall=4.63s
+8	5	k=64 iters=6000000 cycles/mul=3655.0 wall_ns/mul=852.3 wall=5.11s
+8	6	k=64 iters=6000000 cycles/mul=3140.4 wall_ns/mul=738.5 wall=4.43s
+8	7	k=64 iters=6000000 cycles/mul=3141.8 wall_ns/mul=738.0 wall=4.43s
+8	8	k=64 iters=6000000 cycles/mul=2956.6 wall_ns/mul=695.8 wall=4.18s
+12	1	k=64 iters=6000000 cycles/mul=4949.4 wall_ns/mul=1171.0 wall=7.03s
+12	2	k=64 iters=6000000 cycles/mul=4233.3 wall_ns/mul=1017.6 wall=6.11s
+12	3	k=64 iters=6000000 cycles/mul=4955.7 wall_ns/mul=1173.1 wall=7.04s
+12	4	k=64 iters=6000000 cycles/mul=4912.0 wall_ns/mul=1165.2 wall=6.99s
+12	5	k=64 iters=6000000 cycles/mul=4289.9 wall_ns/mul=1012.8 wall=6.08s
+12	6	k=64 iters=6000000 cycles/mul=4087.3 wall_ns/mul=971.1 wall=5.83s
+12	7	k=64 iters=6000000 cycles/mul=4390.0 wall_ns/mul=1054.0 wall=6.32s
+12	8	k=64 iters=6000000 cycles/mul=4896.6 wall_ns/mul=1160.1 wall=6.96s
+12	9	k=64 iters=6000000 cycles/mul=4781.9 wall_ns/mul=1134.5 wall=6.81s
+12	10	k=64 iters=6000000 cycles/mul=4838.5 wall_ns/mul=1146.4 wall=6.88s
+12	11	k=64 iters=6000000 cycles/mul=4828.4 wall_ns/mul=1144.7 wall=6.87s
+12	12	k=64 iters=6000000 cycles/mul=4909.0 wall_ns/mul=1163.3 wall=6.98s
+18	1	k=64 iters=6000000 cycles/mul=6994.2 wall_ns/mul=1705.0 wall=10.23s
+18	2	k=64 iters=6000000 cycles/mul=6971.0 wall_ns/mul=1698.3 wall=10.19s
+18	3	k=64 iters=6000000 cycles/mul=3583.7 wall_ns/mul=907.9 wall=5.45s
+18	4	k=64 iters=6000000 cycles/mul=7007.9 wall_ns/mul=1709.4 wall=10.26s
+18	5	k=64 iters=6000000 cycles/mul=6927.8 wall_ns/mul=1689.3 wall=10.14s
+18	6	k=64 iters=6000000 cycles/mul=6858.2 wall_ns/mul=1669.6 wall=10.02s
+18	7	k=64 iters=6000000 cycles/mul=6839.5 wall_ns/mul=1658.7 wall=9.95s
+18	8	k=64 iters=6000000 cycles/mul=6997.5 wall_ns/mul=1709.3 wall=10.26s
+18	9	k=64 iters=6000000 cycles/mul=6861.6 wall_ns/mul=1670.5 wall=10.02s
+18	10	k=64 iters=6000000 cycles/mul=6911.0 wall_ns/mul=1682.2 wall=10.09s
+18	11	k=64 iters=6000000 cycles/mul=6920.0 wall_ns/mul=1680.8 wall=10.09s
+18	12	k=64 iters=6000000 cycles/mul=7041.0 wall_ns/mul=1703.5 wall=10.22s
+18	13	k=64 iters=6000000 cycles/mul=6835.9 wall_ns/mul=1661.4 wall=9.97s
+18	14	k=64 iters=6000000 cycles/mul=6908.0 wall_ns/mul=1683.8 wall=10.10s
+18	15	k=64 iters=6000000 cycles/mul=6950.0 wall_ns/mul=1692.4 wall=10.15s
+18	16	k=64 iters=6000000 cycles/mul=6971.6 wall_ns/mul=1698.0 wall=10.19s
+18	17	k=64 iters=6000000 cycles/mul=7009.6 wall_ns/mul=1703.4 wall=10.22s
+18	18	k=64 iters=6000000 cycles/mul=6865.5 wall_ns/mul=1668.6 wall=10.01s
+
+# summary: processes, mean wall ns per product, total products per second relative to one process
+1	227.4	1.00
+2	318.8	1.43
+3	365.2	1.88
+4	429.6	2.15
+6	586.5	2.38
+8	757.3	2.41
+12	1109.5	2.47
+18	1644.0	2.54

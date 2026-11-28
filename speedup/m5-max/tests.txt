@@ -1,0 +1,35 @@
+# Test suites of the two kernel crates on an Apple M5 Max (Mac17,10), 27 Nov 2026, 23:45 local time.
+# Run with GMP_LIB_DIR pointing at Homebrew's GMP 6.3.0. grhprime/impl-r2 was not built on this machine (no FLINT, no pkg-config).
+# commit under test: 500bdda; rustc 1.100.1; GMP 6.3.0; load averages at the start: 5.67 6.33 7.06
+
+## speedup/neon-ilp/snapshots/p1: cargo test --release --offline -- --test-threads=2
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+running 5 tests
+test random_one_million_mont_lazy_quad_vs_mpz ... ok
+test random_one_million_pow_limb_vs_mpz_powm ... ok
+test edge_cases_all_regimes ... ok
+test send_sync_concurrent_stress ... ok
+test random_one_million_pow_wide_vs_mpz_powm ... ok
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 70.90s
+running 5 tests
+test test_r3_mont_multi_scratch_reuse_any_order ... ok
+test test_r3_mont_sqr_mul_multi_matrix ... ok
+test test_r3_pow_wide_multi_matrix ... ok
+test test_r3_sme2_detection ... ok
+test test_r3_pow_limb_multi_matrix ... ok
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.21s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+## grhprime/neon-kernel-r2: cargo test --release --offline
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+running 5 tests
+test send_sync_concurrent_stress ... ok
+test random_one_million_mont_lazy_quad_vs_mpz ... ok
+test random_one_million_pow_wide_vs_mpz_powm ... ok
+test random_one_million_pow_limb_vs_mpz_powm ... ok
+test edge_cases_all_regimes ... ok
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 41.31s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+## speedup/claude-check/r3check: cargo build --release --offline --locked --features p1
+    Finished `release` profile [optimized] target(s)

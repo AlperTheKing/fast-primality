@@ -1,0 +1,12 @@
+Phi4 (4 rounds)              N =    2701: accepted    132 of 400000; exact probability 3.545044e-04 -> expected     141.8, z = -0.82
+Phi4 (4 rounds)              N =      85: accepted      1 of 400000; exact probability 4.376597e-06 -> expected       1.8, z = -0.57
+Phi4 (4 rounds)              N =     325: accepted      1 of 400000; exact probability 1.496630e-06 -> expected       0.6, z = +0.52
+Phi4 with 2 rounds           N =   29341: accepted   3913 of 400000; exact probability 9.781427e-03 -> expected    3912.6, z = +0.01
+Phi8 (3 rounds)              N =   18721: accepted    374 of 400000; exact probability 8.904472e-04 -> expected     356.2, z = +0.94
+Phi8 (3 rounds)              N =   31417: accepted     42 of 400000; exact probability 1.122309e-04 -> expected      44.9, z = -0.43
+Phi8 (3 rounds)              N =    1649: accepted      8 of 400000; exact probability 2.404207e-05 -> expected       9.6, z = -0.52
+Phi8 with 2 rounds           N =  410041: accepted   1293 of 400000; exact probability 3.265306e-03 -> expected    1306.1, z = -0.36
+strong test, 3 rounds        N =    8911: accepted   3188 of 400000; exact probability 7.978466e-03 -> expected    3191.4, z = -0.06
+strong test, 3 rounds        N = 1024651: accepted   5253 of 400000; exact probability 1.294165e-02 -> expected    5176.7, z = +1.07
+strong test, 2 rounds        N =     451: accepted   4460 of 400000; exact probability 1.147959e-02 -> expected    4591.8, z = -1.96
+python3 -u simulate.py  10.61s user 0.07s system 15% cpu 1:10.29 total

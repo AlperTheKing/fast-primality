@@ -1,0 +1,1 @@
+{"calls": 10000000, "moduli": 308150, "routine": "redc2", "k": 2, "seed": 9102, "seconds": 10.0, "redc_cy": 4378625, "redc_min_gap_to_BkplusM": 0, "failures": 0}

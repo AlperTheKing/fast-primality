@@ -1,0 +1,89 @@
+{
+  "cells": [
+    {
+      "method": "flint",
+      "kind": "composite",
+      "planned": 756,
+      "completed": 756
+    },
+    {
+      "method": "flint",
+      "kind": "prime",
+      "planned": 10464,
+      "completed": 10464
+    },
+    {
+      "method": "gmp24",
+      "kind": "composite",
+      "planned": 756,
+      "completed": 756
+    },
+    {
+      "method": "gmp24",
+      "kind": "prime",
+      "planned": 10464,
+      "completed": 10464
+    },
+    {
+      "method": "gmp31",
+      "kind": "composite",
+      "planned": 756,
+      "completed": 756
+    },
+    {
+      "method": "gmp31",
+      "kind": "prime",
+      "planned": 10464,
+      "completed": 10464
+    },
+    {
+      "method": "miller",
+      "kind": "composite",
+      "planned": 756,
+      "completed": 756
+    },
+    {
+      "method": "miller",
+      "kind": "prime",
+      "planned": 10464,
+      "completed": 28
+    },
+    {
+      "method": "mr7",
+      "kind": "composite",
+      "planned": 756,
+      "completed": 756
+    },
+    {
+      "method": "mr7",
+      "kind": "prime",
+      "planned": 10464,
+      "completed": 10464
+    },
+    {
+      "method": "mr7-neon",
+      "kind": "composite",
+      "planned": 756,
+      "completed": 756
+    },
+    {
+      "method": "mr7-neon",
+      "kind": "prime",
+      "planned": 10464,
+      "completed": 10464
+    },
+    {
+      "method": "ours",
+      "kind": "composite",
+      "planned": 756,
+      "completed": 756
+    },
+    {
+      "method": "ours",
+      "kind": "prime",
+      "planned": 10464,
+      "completed": 10464
+    }
+  ],
+  "disagreements": []
+}

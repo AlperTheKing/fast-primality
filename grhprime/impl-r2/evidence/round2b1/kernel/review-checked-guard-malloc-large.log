@@ -1,0 +1,14 @@
+Sysctl (debug.toggle_address_reuse) error: Operation not permitted
+GuardMalloc[kfuzz-43055]: Allocations will be placed on 16 byte boundaries.
+GuardMalloc[kfuzz-43055]:  - Some buffer overruns may not be noticed.
+GuardMalloc[kfuzz-43055]:  - Applications using vector instructions (e.g., SSE) should work.
+GuardMalloc[kfuzz-43055]: version 064578.81.1
+diff start unix 1795800598 seed 8003 kmin 65 kmax 300 cases 1000 lenprof 2 full_permille 5 start_mod 0 debug_assertions false
+diff done unix 1795800640 seed 8003 kmin 65 kmax 300: cases 1000 moduli 112 (mod_index 0..112) mismatches 0 noncanonical 0 panics 0 wall 42s cpu 42s
+  exponent bits total 1466137 (mean 1466.1); cases with leading zero limbs 219; zero results 45
+  per k: {65: 5, 66: 8, 68: 7, 69: 11, 76: 4, 77: 13, 78: 13, 79: 9, 80: 3, 83: 15, 87: 12, 91: 7, 93: 11, 97: 2, 98: 15, 99: 15, 102: 15, 103: 8, 106: 12, 109: 22, 111: 9, 112: 13, 114: 11, 116: 16, 118: 8, 122: 3, 123: 2, 127: 4, 129: 10, 130: 11, 136: 6, 142: 9, 143: 14, 144: 26, 148: 1, 151: 4, 157: 26, 162: 14, 164: 9, 169: 15, 170: 9, 172: 7, 173: 15, 175: 4, 176: 1, 177: 7, 178: 12, 180: 1, 186: 16, 191: 19, 192: 1, 194: 11, 195: 7, 199: 8, 200: 25, 202: 11, 204: 42, 207: 20, 212: 3, 213: 24, 214: 10, 222: 26, 224: 6, 226: 10, 229: 22, 230: 9, 231: 3, 235: 20, 237: 10, 242: 16, 246: 10, 248: 9, 252: 7, 254: 6, 257: 8, 258: 2, 259: 5, 262: 14, 266: 9, 267: 16, 271: 16, 273: 14, 276: 11, 279: 3, 282: 15, 285: 12, 286: 16, 287: 4, 289: 9, 293: 11, 295: 10}
+  per regime (moduli): {"norm": 20, "scaled": 74, "shift1": 18}
+  per modulus shape (moduli): {"bk1_plus_c": 6, "bk_div_c": 9, "bk_minus_c": 6, "pattern_third": 10, "prime_power": 4, "random": 10, "random_toplen": 11, "runs": 27, "small_prime_product": 13, "special_top": 16}
+  per exponent shape: {"bit_runs": 149, "full_random": 6, "half_n_minus_1": 16, "limb_runs": 118, "n_itself": 21, "n_minus_1": 18, "n_minus_1_prefix": 16, "n_minus_1_shifted": 21, "n_minus_2": 16, "n_plus_1": 20, "pattern": 69, "pow2": 55, "pow2_minus1": 67, "pow2_plus1": 64, "random": 205, "small": 55, "tiny123": 84}
+  per base path: {"binary": 460, "trivial": 185, "window": 355}
+RESULT diff OK

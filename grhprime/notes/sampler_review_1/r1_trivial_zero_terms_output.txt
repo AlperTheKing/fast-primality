@@ -1,0 +1,17 @@
+r1_trivial_zero_terms.py
+   [PASS] T=2^16: H(1)/T^2 = 3.4941083 <= c_H0, |H'(1)|/T^2 = 3.0623377 <= c_H1, H''(1)/T^2 = 2.0216727 <= c_H2, |H'(1)| <= H(1)
+   T=2^16 a=1: sum_{m<600} U_m / T^2 = 0.95235954  (tail bound 0.00584);   V_a = 3.4942458
+   [PASS] T=2^16 a=1: the individual bounds of the note for U_m hold for all m < 600
+   [PASS] T=2^16 a=1: |sum U_m| <= V_a T^2  (0.95236 + 0.00584 <= 3.49425)
+   T=2^16 a=0: sum_{m<600} U_m / T^2 = 3.1687225  (tail bound 0.00584);   V_a = 5.1946154
+   [PASS] T=2^16 a=0: the individual bounds of the note for U_m hold for all m < 600
+   [PASS] T=2^16 a=0: |sum U_m| <= V_a T^2  (3.16872 + 0.00584 <= 5.19462)
+   [PASS] T=2^20: H(1)/T^2 = 3.4942372 <= c_H0, |H'(1)|/T^2 = 3.0624121 <= c_H1, H''(1)/T^2 = 2.0217289 <= c_H2, |H'(1)| <= H(1)
+   T=2^20 a=1: sum_{m<600} U_m / T^2 = 0.95247527  (tail bound 0.00584);   V_a = 3.4942458
+   [PASS] T=2^20 a=1: the individual bounds of the note for U_m hold for all m < 600
+   [PASS] T=2^20 a=1: |sum U_m| <= V_a T^2  (0.952475 + 0.00584 <= 3.49425)
+   T=2^20 a=0: sum_{m<600} U_m / T^2 = 3.4262894  (tail bound 0.00584);   V_a = 5.4177589
+   [PASS] T=2^20 a=0: the individual bounds of the note for U_m hold for all m < 600
+   [PASS] T=2^20 a=0: |sum U_m| <= V_a T^2  (3.42629 + 0.00584 <= 5.41776)
+
+RESULT: all checks passed

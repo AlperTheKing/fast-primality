@@ -1,0 +1,138 @@
+load_start=4.781,5.113,5.722
+verified_stack_deltas=[0, 1088, 2176, 3264, 4352, 5440, 6528, 7616, 8704, 9792, 10880, 11968, 13056, 14144, 15232, 16320]
+
+=== 0. Counter read overhead ===
+min_counter_pair_cycles=1852
+
+=== 1. 1536-bit unit-neon-wide heap-layout test (1536-s7-minus-0) ===
+  inst= 0 n_ptr_mod4096= 896 min_cycles=  2070154 insns=  11800165 ipc=5.70
+  inst= 1 n_ptr_mod4096=3648 min_cycles=  2067114 insns=  11800165 ipc=5.71
+  inst= 2 n_ptr_mod4096=1216 min_cycles=  2068979 insns=  11800165 ipc=5.70
+  inst= 3 n_ptr_mod4096=2048 min_cycles=  2066576 insns=  11800161 ipc=5.71
+  inst= 4 n_ptr_mod4096=2528 min_cycles=  2068538 insns=  11800165 ipc=5.70
+  inst= 5 n_ptr_mod4096=2560 min_cycles=  2071794 insns=  11800165 ipc=5.70
+  inst= 6 n_ptr_mod4096=2752 min_cycles=  2067386 insns=  11800165 ipc=5.71
+  inst= 7 n_ptr_mod4096= 512 min_cycles=  2069015 insns=  11800165 ipc=5.70
+  inst= 8 n_ptr_mod4096=2880 min_cycles=  2066272 insns=  11800165 ipc=5.71
+  inst= 9 n_ptr_mod4096= 832 min_cycles=  2068036 insns=  11800165 ipc=5.71
+  inst=10 n_ptr_mod4096=   0 min_cycles=  2069798 insns=  11800165 ipc=5.70
+  inst=11 n_ptr_mod4096= 192 min_cycles=  2067582 insns=  11800165 ipc=5.71
+  inst=12 n_ptr_mod4096= 384 min_cycles=  2069615 insns=  11800165 ipc=5.70
+  inst=13 n_ptr_mod4096= 576 min_cycles=  2069971 insns=  11800165 ipc=5.70
+  inst=14 n_ptr_mod4096= 768 min_cycles=  2069790 insns=  11800165 ipc=5.70
+  inst=15 n_ptr_mod4096= 960 min_cycles=  2067026 insns=  11800165 ipc=5.71
+  inst=16 n_ptr_mod4096=1152 min_cycles=  2069125 insns=  11800190 ipc=5.70
+  inst=17 n_ptr_mod4096=1344 min_cycles=  2069816 insns=  11800165 ipc=5.70
+  inst=18 n_ptr_mod4096=1536 min_cycles=  2070175 insns=  11800165 ipc=5.70
+  inst=19 n_ptr_mod4096=1728 min_cycles=  2069287 insns=  11800165 ipc=5.70
+  inst=20 n_ptr_mod4096=1920 min_cycles=  2069039 insns=  11800165 ipc=5.70
+  inst=21 n_ptr_mod4096=2112 min_cycles=  2066364 insns=  11800165 ipc=5.71
+  inst=22 n_ptr_mod4096=2304 min_cycles=  2068905 insns=  11800135 ipc=5.70
+  inst=23 n_ptr_mod4096=2496 min_cycles=  2069292 insns=  11800165 ipc=5.70
+  inst=24 n_ptr_mod4096=2688 min_cycles=  2066768 insns=  11800165 ipc=5.71
+  inst=25 n_ptr_mod4096=2880 min_cycles=  2063879 insns=  11800136 ipc=5.72
+  inst=26 n_ptr_mod4096=3072 min_cycles=  2068894 insns=  11800165 ipc=5.70
+  inst=27 n_ptr_mod4096=3264 min_cycles=  2066945 insns=  11800165 ipc=5.71
+  inst=28 n_ptr_mod4096=3456 min_cycles=  2065713 insns=  11800165 ipc=5.71
+  inst=29 n_ptr_mod4096=3648 min_cycles=  2067194 insns=  11800165 ipc=5.71
+  inst=30 n_ptr_mod4096=3840 min_cycles=  2070824 insns=  11800165 ipc=5.70
+  inst=31 n_ptr_mod4096=4032 min_cycles=  2065442 insns=  11800165 ipc=5.71
+  SUMMARY 1536b sweep: fast_min=2063879 slow_max=2071794 ratio=1.004x slow_count=0/32
+
+=== 2. Kernel integration parity: neon_kernel direct vs grhprime::Modulus vs PowerUnits ===
+bits,input,direct_wide_cyc,grh_wide_cyc,pu_wide_cyc,direct_short_cyc,grh_short_cyc,pu_short_cyc,pu_mpz_wide_cyc,pu_mpz_b2_cyc
+512,inputs/512-phi4-minus-0.txt,97588,96894,97037,90491,90520,90371,136359,116133
+512,inputs/512-phi4-plus-0.txt,96312,95995,96341,90256,90338,89929,134952,116998
+512,inputs/512-phi8-minus-0.txt,96421,96070,96380,90256,90327,89399,134130,117266
+512,inputs/512-phi8-plus-0.txt,96689,96317,96211,90353,90386,89958,132613,116493
+512,inputs/512-s7-minus-0.txt,95915,95645,96308,91324,91452,89883,128197,115750
+512,inputs/512-s7-plus-0.txt,96609,96286,96606,91211,91099,90880,135307,116645
+MEAN,512,dw=96589,gw=96201,pw=96480,ds=90648,gs=90687,ps=90070,mw=133593,m2=116548 | mpz/dw=1.3831 mpz/pw=1.3847 dw/ds=1.0655 pw/ps=1.0712
+768,inputs/768-phi4-minus-0.txt,299030,297794,299318,279673,279722,277711,387934,338542
+768,inputs/768-phi4-plus-0.txt,300503,299846,299802,280120,279535,279784,390070,336763
+768,inputs/768-phi8-minus-0.txt,301351,300338,303160,285618,285308,284178,390862,337108
+768,inputs/768-phi8-plus-0.txt,302144,300942,303187,282024,281660,281155,390459,341987
+768,inputs/768-s7-minus-0.txt,295548,294767,295539,272530,272249,270115,386008,331442
+768,inputs/768-s7-plus-0.txt,295392,294341,295266,272474,272357,271443,386152,332339
+MEAN,768,dw=298995,gw=298005,pw=299379,ds=278740,gs=278472,ps=277398,mw=388581,m2=336364 | mpz/dw=1.2996 mpz/pw=1.2980 dw/ds=1.0727 pw/ps=1.0792
+1024,inputs/1024-phi4-minus-0.txt,701656,698839,701681,614938,614541,617163,764475,654928
+1024,inputs/1024-phi4-minus-1.txt,696917,696972,696608,611610,610887,608509,764088,657121
+1024,inputs/1024-phi4-minus-2.txt,702255,701470,706129,613916,613192,617051,770291,656649
+1024,inputs/1024-phi4-plus-0.txt,698843,698203,700618,610307,609791,610885,768643,655521
+1024,inputs/1024-phi4-plus-1.txt,702062,700420,705059,614689,614886,618556,770869,656165
+1024,inputs/1024-phi4-plus-2.txt,701670,700716,704350,613061,613191,616364,771050,654212
+MEAN,1024,dw=700567,gw=699437,pw=702408,ds=613087,gs=612748,ps=614755,mw=768236,m2=655766 | mpz/dw=1.0966 mpz/pw=1.0937 dw/ds=1.1427 pw/ps=1.1426
+1536,inputs/1536-phi4-minus-0.txt,2042100,2036139,2039181,1846888,1844229,1839324,2212332,1933657
+1536,inputs/1536-phi4-plus-0.txt,2038107,2035914,2041095,1853810,1852325,1836802,2212494,1935939
+1536,inputs/1536-phi8-minus-0.txt,2114790,2113089,2113693,1872228,1870455,1873833,2285899,1953114
+1536,inputs/1536-phi8-plus-0.txt,2123788,2120457,2119143,1881145,1878134,1871466,2289338,1947934
+1536,inputs/1536-s7-minus-0.txt,2079106,2076610,2079385,1855409,1853694,1848963,2255595,1934854
+1536,inputs/1536-s7-plus-0.txt,2083604,2083379,2087612,1856265,1852867,1847416,2259187,1945619
+MEAN,1536,dw=2080249,gw=2077598,pw=2080018,ds=1860958,gs=1858617,ps=1852967,mw=2252474,m2=1941853 | mpz/dw=1.0828 mpz/pw=1.0829 dw/ds=1.1178 pw/ps=1.1225
+2048,inputs/2048-phi4-minus-0.txt,5147478,5125001,5142072,4497441,4495660,4486395,5140573,4357937
+2048,inputs/2048-phi4-minus-1.txt,5134498,5129339,5108241,4520084,4519846,4497349,5106599,4336624
+2048,inputs/2048-phi4-minus-2.txt,5117369,5122844,5128793,4470511,4481025,4435149,5111583,4328352
+2048,inputs/2048-phi4-plus-0.txt,5048334,5057656,5071686,4488947,4484725,4435936,5078194,4303647
+2048,inputs/2048-phi4-plus-1.txt,5117220,5122636,5132727,4493863,4494697,4455890,5116062,4321199
+2048,inputs/2048-phi4-plus-2.txt,5145404,5137766,5140437,4514493,4497287,4477000,5131016,4350295
+MEAN,2048,dw=5118384,gw=5115874,pw=5120659,ds=4497556,gs=4495540,ps=4464620,mw=5114004,m2=4333009 | mpz/dw=0.9991 mpz/pw=0.9987 dw/ds=1.1380 pw/ps=1.1469
+4096,inputs/4096-phi4-minus-0.txt,35934225,35922634,35907706,31691222,31688108,31742314,35964549,31328476
+4096,inputs/4096-phi4-minus-1.txt,35962013,35891874,35922928,31584732,31588014,31554295,35965943,31258985
+4096,inputs/4096-phi4-minus-2.txt,36135675,36147658,36147814,31843626,31806074,31787070,36106728,31404254
+4096,inputs/4096-phi4-plus-0.txt,35794450,35772300,35835878,31604374,31668662,31568898,35798885,31212701
+4096,inputs/4096-phi4-plus-1.txt,36019757,35998387,36018952,31711681,31701570,31664231,35992956,31332918
+4096,inputs/4096-phi4-plus-2.txt,35858616,35886765,35884610,31635665,31621864,31568365,35836716,31208398
+MEAN,4096,dw=35950789,gw=35936603,pw=35952981,ds=31678550,gs=31679049,ps=31647529,mw=35944296,m2=31290955 | mpz/dw=0.9998 mpz/pw=0.9998 dw/ds=1.1349 pw/ps=1.1360
+
+=== 3. Per-call overhead components (min cycles across 16 reps) ===
+bits=512:
+  Modulus::new          =     2975 cyc
+  screen997(no poly)    =    11444 cyc | screen997(+8N+1,+16N+9) =    11634 cyc (extra poly =    190 cyc)
+  flint preconv         =   375417 cyc | flint+conv =   374367 cyc | conv_only =   2005 cyc | BPSW =   360757 cyc | grh_flint =   376216 cyc
+  gmp24 raw             =   599814 cyc | grh_gmp24  =   600424 cyc
+  rqft prescreen gcd50k =    50418 cyc | chunked_ui =   681236 cyc | total rqft =    526248 cyc | total sqft3 =    473646 cyc
+  rqft pair (1 draw):   always_gcd =  16812 cyc | skip_gcd =  12050 cyc | two_sym =  13207 cyc (4x savings ~  14420 cyc)
+bits=768:
+  Modulus::new          =     2989 cyc
+  screen997(no poly)    =    12026 cyc | screen997(+8N+1,+16N+9) =    12136 cyc (extra poly =    110 cyc)
+  flint preconv         =  1095844 cyc | flint+conv =  1089885 cyc | conv_only =   1992 cyc | BPSW =  1060269 cyc | grh_flint =  1100308 cyc
+  gmp24 raw             =  1549894 cyc | grh_gmp24  =  1553585 cyc
+  rqft prescreen gcd50k =    59202 cyc | chunked_ui =   699730 cyc | total rqft =   1385229 cyc | total sqft3 =   1275667 cyc
+  rqft pair (1 draw):   always_gcd =  25197 cyc | skip_gcd =  17940 cyc | two_sym =  19170 cyc (4x savings ~  24108 cyc)
+bits=1024:
+  Modulus::new          =     3492 cyc
+  screen997(no poly)    =    11845 cyc | screen997(+8N+1,+16N+9) =    12064 cyc (extra poly =    219 cyc)
+  flint preconv         =  2240033 cyc | flint+conv =  2236584 cyc | conv_only =   2034 cyc | BPSW =  2177737 cyc | grh_flint =  2248976 cyc
+  gmp24 raw             =  3102724 cyc | grh_gmp24  =  3099206 cyc
+  rqft prescreen gcd50k =    68751 cyc | chunked_ui =   720362 cyc | total rqft =   3080268 cyc | total sqft3 =   2796910 cyc
+  rqft pair (1 draw):   always_gcd =  33665 cyc | skip_gcd =  33764 cyc | two_sym =  26150 cyc (4x savings ~  30060 cyc)
+bits=2048:
+  Modulus::new          =     5478 cyc
+  screen997(no poly)    =    13193 cyc | screen997(+8N+1,+16N+9) =    13438 cyc (extra poly =    245 cyc)
+  flint preconv         = 14513723 cyc | flint+conv = 14529316 cyc | conv_only =   1929 cyc | BPSW = 14234701 cyc | grh_flint = 14550955 cyc
+  gmp24 raw             = 20027578 cyc | grh_gmp24  = 18623105 cyc
+  rqft prescreen gcd50k =   108959 cyc | chunked_ui =   738361 cyc | total rqft =  20270313 cyc | total sqft3 =  17815169 cyc
+  rqft pair (1 draw):   always_gcd =  71546 cyc | skip_gcd =  49269 cyc | two_sym =  56142 cyc (4x savings ~  61616 cyc)
+bits=4096:
+  Modulus::new          =    13340 cyc
+  screen997(no poly)    =    15478 cyc | screen997(+8N+1,+16N+9) =    15831 cyc (extra poly =    353 cyc)
+  flint preconv         = 96698851 cyc | flint+conv = 96634229 cyc | conv_only =   1933 cyc | BPSW = 95221589 cyc | grh_flint = 93826290 cyc
+  gmp24 raw             = 119712975 cyc | grh_gmp24  = 117571092 cyc
+  rqft prescreen gcd50k =   174337 cyc | chunked_ui =   807583 cyc | total rqft = 138955045 cyc | total sqft3 = 114455829 cyc
+  rqft pair (1 draw):   always_gcd = 159065 cyc | skip_gcd = 109234 cyc | two_sym = 132037 cyc (4x savings ~ 108112 cyc)
+
+=== 4. Decision-level overhead vs N * unit ===
+bits= 512 phi8: ours-short=   314472 (3x unit=   268890, ovh=+16.95%) | ours-wide=   356474 (3x unit=   289353, ovh=+23.20%) | mr7-neon=   738225 (7x unit=   675157, ovh=+9.34%)
+bits= 512 phi4: ours-short=   418265 (4x unit=   362536, ovh=+15.37%) | ours-wide=   464999 (4x unit=   388480, ovh=+19.70%) | mr7-neon=   740836 (7x unit=   679840, ovh=+8.97%)
+bits= 512 s7  : ours-short=   702955 (7x unit=   629223, ovh=+11.72%) | ours-wide=   699755 (7x unit=   674128, ovh=+3.80%) | mr7-neon=   687702 (7x unit=   674128, ovh=+2.01%)
+bits=1024 phi8: ours-short=  1888086 (3x unit=  1827819, ovh=+3.30%) | ours-wide=  2180684 (3x unit=  2095476, ovh=+4.07%) | mr7-neon=  4938833 (7x unit=  4889444, ovh=+1.01%)
+bits=1024 phi4: ours-short=  2543897 (4x unit=  2469288, ovh=+3.02%) | ours-wide=  2932347 (4x unit=  2818028, ovh=+4.06%) | mr7-neon=  4942710 (7x unit=  4931549, ovh=+0.23%)
+bits=1024 s7  : ours-short=  4346178 (7x unit=  4285722, ovh=+1.41%) | ours-wide=  4871250 (7x unit=  4831176, ovh=+0.83%) | mr7-neon=  4854071 (7x unit=  4831176, ovh=+0.47%)
+bits=2048 phi8: ours-short= 13513804 (3x unit= 13440873, ovh=+0.54%) | ours-wide= 15565255 (3x unit= 15413937, ovh=+0.98%) | mr7-neon= 36146340 (7x unit= 35965853, ovh=+0.50%)
+bits=2048 phi4: ours-short= 18019748 (4x unit= 17929572, ovh=+0.50%) | ours-wide= 20682608 (4x unit= 20563872, ovh=+0.58%) | mr7-neon= 36011247 (7x unit= 35986776, ovh=+0.07%)
+bits=2048 s7  : ours-short= 31504885 (7x unit= 31368785, ovh=+0.43%) | ours-wide= 36091546 (7x unit= 35840413, ovh=+0.70%) | mr7-neon= 36092676 (7x unit= 35840413, ovh=+0.70%)
+bits=4096 phi8: ours-short= 95231521 (3x unit= 95158164, ovh=+0.08%) | ours-wide=108238117 (3x unit=107969316, ovh=+0.25%) | mr7-neon=252119744 (7x unit=251928404, ovh=+0.08%)
+bits=4096 phi4: ours-short=126953560 (4x unit=126873688, ovh=+0.06%) | ours-wide=144259342 (4x unit=143862228, ovh=+0.28%) | mr7-neon=252179627 (7x unit=251758899, ovh=+0.17%)
+bits=4096 s7  : ours-short=221808881 (7x unit=222051753, ovh=-0.11%) | ours-wide=251121809 (7x unit=251642314, ovh=-0.21%) | mr7-neon=251236233 (7x unit=251642314, ovh=-0.16%)
+
+load_end=5.383,5.236,5.755

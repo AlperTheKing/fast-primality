@@ -1,0 +1,10 @@
+diff start unix 1795798169 seed 1001 kmin 2 kmax 16 cases 2000000 lenprof 0 full_permille 150 start_mod 0 debug_assertions false
+progress cases 1751867 moduli 206444 next_mod 206444 mismatches 0 panics 0 wall 120s cpu 120s
+diff done unix 1795798305 seed 1001 kmin 2 kmax 16: cases 2000000 moduli 235596 (mod_index 0..235596) mismatches 0 noncanonical 0 panics 0 wall 137s cpu 136s
+  exponent bits total 641550052 (mean 320.8); cases with leading zero limbs 400008; zero results 77249
+  per k: {2: 133749, 3: 133553, 4: 131811, 5: 131897, 6: 134149, 7: 133801, 8: 136248, 9: 133383, 10: 132263, 11: 133210, 12: 133827, 13: 133243, 14: 132997, 15: 132903, 16: 132966}
+  per regime (moduli): {"norm": 56361, "scaled": 149437, "shift1": 29798}
+  per modulus shape (moduli): {"bk1_plus_c": 18976, "bk_div_c": 19047, "bk_minus_c": 18759, "pattern_third": 23591, "prime_power": 14058, "random": 18525, "random_toplen": 18915, "runs": 42401, "small_prime_product": 23622, "special_top": 37702}
+  per exponent shape: {"bit_runs": 238645, "full_random": 299106, "half_n_minus_1": 34087, "limb_runs": 203999, "n_itself": 34430, "n_minus_1": 33998, "n_minus_1_prefix": 33907, "n_minus_1_shifted": 33919, "n_minus_2": 33816, "n_plus_1": 33803, "pattern": 135769, "pow2": 101988, "pow2_minus1": 102490, "pow2_plus1": 101977, "random": 340516, "small": 102035, "tiny123": 135515}
+  per base path: {"binary": 1024770, "trivial": 201887, "window": 773343}
+RESULT diff OK

@@ -1,0 +1,97 @@
+== A1. GMP 6.3.0 mpz_probab_prime_p: primes really used for trial division (simulation of mpz/pprime_p.c)
+   bits  #tested largest tested   #skipped   primes below the bit length that are NOT tested (final batch)
+   1024      165            983          6   991 997 1009 1013 1019 1021
+   2048      305           2017          3   2027 2029 2039
+   4096      560           4073          3   4079 4091 4093
+   8192     1026           8179          1   8191
+  16384     1898          16369          1   16381
+
+== A2. GMP measurement at 1024 bits: instructions of mpz_probab_prime_p(q*P, 24), q odd prime < 1100
+primes q whose multiple was NOT found by trial division (cost of a full base-2 test): 991 997 1009 1013 1019 1021 1031 1033 1039 1049 1051 1061 1063 1069 1087 1091 1093 1097
+183 primes checked; instructions: at most 30875 when found by trial division, at least 3369748 otherwise; disagreements with the simulation: 0
+
+== B. FLINT 3.5.0 fmpz_is_probabprime: cut-off of trial division (instructions of fmpz_is_probabprime(q*P))
+n of 1024 bits (16 limbs): predicted: prime number j (p_1 = 2) is tried iff 2 <= j <= 1088
+   j=1086 q=8713 result=0 instructions=198264
+   j=1087 q=8719 result=0 instructions=187702
+   j=1088 q=8731 result=0 instructions=187851
+   j=1089 q=8737 result=0 instructions=3530510
+   j=1090 q=8741 result=0 instructions=3527983
+n of 1000 bits (16 limbs): predicted: prime number j (p_1 = 2) is tried iff 2 <= j <= 1064
+   j=1062 q=8521 result=0 instructions=183487
+   j=1063 q=8527 result=0 instructions=183689
+   j=1064 q=8537 result=0 instructions=183790
+   j=1065 q=8539 result=0 instructions=3430136
+   j=1066 q=8543 result=0 instructions=3431441
+n of 2048 bits (32 limbs): predicted: prime number j (p_1 = 2) is tried iff 2 <= j <= 2112
+   j=2110 q=18427 result=0 instructions=594759
+   j=2111 q=18433 result=0 instructions=595017
+   j=2112 q=18439 result=0 instructions=595240
+   j=2113 q=18443 result=0 instructions=24002968
+   j=2114 q=18451 result=0 instructions=24068580
+   reference: p_1088=8731 p_2112=18439 p_4160=39541 p_8256=84719 p_16448=181457
+   OpenSSL table: primes[127]=p_128=719 primes[383]=p_384=2657 primes[1023]=p_1024=8161 primes[2047]=p_2048=17863
+
+== C. benchmark inputs
+ bits id kind  mod8  mod5 (5/n)     D      Q   mod3 GMP Lucas path          v2(n-1)  v2(n+1)
+ 1024  0    P     1     3    -1     5     -1      1 mpn_strongfibo                7        1
+ 1024  1    P     1     1     1    -7      2      2 mpz_lucas_mod                 4        1
+ 1024  2    P     5     2    -1     5     -1      2 mpn_strongfibo                2        1
+ 1024  3    P     5     4     1    -7      2      1 mpz_lucas_mod                 2        1
+ 1024  4    P     3     3    -1     5     -1      2 mpn_strongfibo                1        2
+ 1024  5    P     7     1     1    -7      2      2 mpz_lucas_mod                 1        5
+ 1024  6    S     3     1     1    -7      2      2 mpz_lucas_mod                 1        2
+ 2048  0    P     1     2    -1     5     -1      2 mpn_strongfibo                3        1
+ 2048  1    P     1     4     1   -11      3      2 mpz_lucas_mod                 3        1
+ 2048  2    P     5     2    -1     5     -1      1 mpn_strongfibo                2        1
+ 2048  3    P     5     4     1    -7      2      1 mpz_lucas_mod                 2        1
+ 2048  4    P     7     2    -1     5     -1      1 mpn_strongfibo                1        4
+ 2048  5    P     7     1     1    41    -10      1 mpz_lucas_mod                 1        3
+ 2048  6    S     1     1     1   -19      5      1 mpz_lucas_mod                 3        1
+ 4096  0    P     1     2    -1     5     -1      1 mpn_strongfibo                4        1
+ 4096  1    P     1     4     1    -7      2      1 mpz_lucas_mod                 4        1
+ 4096  2    P     5     3    -1     5     -1      1 mpn_strongfibo                2        1
+ 4096  3    P     5     1     1   -11      3      1 mpz_lucas_mod                 2        1
+ 4096  4    P     7     2    -1     5     -1      2 mpn_strongfibo                1        3
+ 4096  5    P     7     1     1    -7      2      2 mpz_lucas_mod                 1        3
+ 4096  6    S     5     4     1   -15      4      2 mpz_lucas_mod                 2        1
+ 8192  0    P     1     3    -1     5     -1      1 mpn_strongfibo                3        1
+ 8192  1    P     1     1     1    -7      2      2 mpz_lucas_mod                 3        1
+ 8192  2    P     5     2    -1     5     -1      1 mpn_strongfibo                2        1
+ 8192  3    P     5     1     1    -7      2      1 mpz_lucas_mod                 2        1
+ 8192  4    P     3     3    -1     5     -1      2 mpn_strongfibo                1        2
+ 8192  5    P     3     1     1    -7      2      2 mpz_lucas_mod                 1        2
+ 8192  6    S     5     1     1    -7      2      1 mpz_lucas_mod                 2        1
+
+== D. bases of the extra Miller-Rabin rounds of mpz_probab_prime_p (reproduction with the public API)
+1024-bit input id 0, pass 0: top 64 bits of the first 4 bases: bc1775bc70409cc6(1023 bits) 96cee4f26eabce90(1023 bits) a7cc2c11068c69d5(1023 bits) 8fcfa0a14ca914ca(1022 bits)
+1024-bit input id 0, pass 1: top 64 bits of the first 4 bases: bc1775bc70409cc6(1023 bits) 96cee4f26eabce90(1023 bits) a7cc2c11068c69d5(1023 bits) 8fcfa0a14ca914ca(1022 bits)
+1024-bit input id 1, pass 0: top 64 bits of the first 4 bases: 96cee4f26eabce90(1023 bits) 8fcfa0a14ca914ca(1022 bits) e57de69a428bb3a7(1021 bits) db12753fabd55850(1021 bits)
+1024-bit input id 1, pass 1: top 64 bits of the first 4 bases: 96cee4f26eabce90(1023 bits) 8fcfa0a14ca914ca(1022 bits) e57de69a428bb3a7(1021 bits) db12753fabd55850(1021 bits)
+1024-bit input id 2, pass 0: top 64 bits of the first 4 bases: 8fcfa0a14ca914ca(1022 bits) e57de69a428bb3a7(1021 bits) db12753fabd55850(1021 bits) c19c952adb04cd26(1022 bits)
+1024-bit input id 2, pass 1: top 64 bits of the first 4 bases: 8fcfa0a14ca914ca(1022 bits) e57de69a428bb3a7(1021 bits) db12753fabd55850(1021 bits) c19c952adb04cd26(1022 bits)
+1024-bit input id 3, pass 0: top 64 bits of the first 4 bases: 8fcfa0a14ca914ca(1022 bits) e57de69a428bb3a7(1021 bits) db12753fabd55850(1021 bits) c19c952adb04cd26(1022 bits)
+1024-bit input id 3, pass 1: top 64 bits of the first 4 bases: 8fcfa0a14ca914ca(1022 bits) e57de69a428bb3a7(1021 bits) db12753fabd55850(1021 bits) c19c952adb04cd26(1022 bits)
+1024-bit input id 4, pass 0: top 64 bits of the first 4 bases: 96cee4f26eabce90(1023 bits) a7cc2c11068c69d5(1023 bits) 8fcfa0a14ca914ca(1022 bits) a2d65f123a41a1ef(1023 bits)
+1024-bit input id 4, pass 1: top 64 bits of the first 4 bases: 96cee4f26eabce90(1023 bits) a7cc2c11068c69d5(1023 bits) 8fcfa0a14ca914ca(1022 bits) a2d65f123a41a1ef(1023 bits)
+1024-bit input id 5, pass 0: top 64 bits of the first 4 bases: bc1775bc70409cc6(1023 bits) 96cee4f26eabce90(1023 bits) a7cc2c11068c69d5(1023 bits) 8fcfa0a14ca914ca(1022 bits)
+1024-bit input id 5, pass 1: top 64 bits of the first 4 bases: bc1775bc70409cc6(1023 bits) 96cee4f26eabce90(1023 bits) a7cc2c11068c69d5(1023 bits) 8fcfa0a14ca914ca(1022 bits)
+
+== E. instructions of one mpz_powm(r, base, (n-1)/2, n), minimum of five calls; n a random odd modulus with exactly k bits (seeded)
+  bits         base 2         base 3    64-bit base      wide base   ratios to wide base
+  1024        3393713        4082686        4082937        4082720   0.8312 1.0000 1.0001
+  2048       23573123       27877918       27883279       27891672   0.8452 0.9995 0.9997
+  4096      165439601      192479683      192517040      192485187   0.8595 1.0000 1.0002
+  8192     1040849414     1189732365     1189855247     1190518328   0.8743 0.9993 0.9994
+
+== F. reps
+35*2^46 = 2462906046218240; prime below 2462906046118411 -> mpz_probab_prime_p(.,31) = 2; prime above 2462906046218251 -> (.,24) = 1, (.,31) = 1
+1024-bit input id 0; unit (one wide mpz_powm) = 4092194 instructions
+   reps= -5 result=1 instructions=12326193 = 3.012 units
+   reps=  0 result=1 instructions=12326193 = 3.012 units
+   reps=  1 result=1 instructions=12326221 = 3.012 units
+   reps= 24 result=1 instructions=12332916 = 3.014 units
+   reps= 25 result=1 instructions=16440867 = 4.018 units   (minus reps=24: 1.004 units)
+   reps= 26 result=1 instructions=20497605 = 5.009 units   (minus reps=24: 1.995 units)
+   reps= 31 result=1 instructions=40918215 = 9.999 units   (minus reps=24: 6.985 units)
+   reps= 40 result=1 instructions=77725470 = 18.994 units   (minus reps=24: 15.980 units)

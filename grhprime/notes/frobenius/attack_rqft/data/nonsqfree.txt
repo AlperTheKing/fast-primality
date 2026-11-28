@@ -1,0 +1,1 @@
+non-squarefree non-square odd n <= 699: 53 numbers; M_alg > n^2/4 for all: checked; largest A p^2 = 0.0097 at n = 125 {5: 3} (A = 3.893e-04)

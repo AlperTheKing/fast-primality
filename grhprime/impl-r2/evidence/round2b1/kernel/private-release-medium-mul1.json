@@ -1,0 +1,94 @@
+{
+  "command": [
+    "/repo/grhprime/impl-r2/target/round2b1-private-release/target/release/private_medium",
+    "mul1",
+    "131",
+    "200000",
+    "/repo/grhprime/impl-r2/target/round2b1-private-release/mul1.txt"
+  ],
+  "fingerprint": {
+    "driver": "7fd05d204a7e1c148fccca9523d508078827d4393618c560beee6bd0c6b4f0e4",
+    "private_sources": "871e5a4b9ff14e7fe88df83e060549ccb3a126bb9ae8dc2e481c15ef8539167e",
+    "public_sources": "f16051b21643a2c904156a5aecf4591c86730b26739cebe5aa291825e0692763",
+    "vendor": "7b254029c6cfaa25306b1ad805a4bff96266fa256868492114d5c391830d5ee0",
+    "kernel": "096fd114318f55c1a7f07de32d8be620b643eb7f8349bf1477fdde2e4af879da",
+    "rustflags": "",
+    "release_profile": {
+      "opt-level": 3,
+      "lto": "thin",
+      "codegen-units": 1,
+      "overflow-checks": false
+    }
+  },
+  "other_known_project_jobs": "serial integrated census or public kernel review; D1 vectors on up to two other lanes; timing and vendor suites finished",
+  "start_unix": 1795797174.789548,
+  "start_load": [
+    11.7333984375,
+    11.68603515625,
+    13.0205078125
+  ],
+  "returncode": 0,
+  "end_unix": 1795797175.850862,
+  "end_load": [
+    11.7333984375,
+    11.68603515625,
+    13.0205078125
+  ],
+  "log_sha256": "b86bf401e45e113160977fa750c206bb260a9769cd30eb5601798568d5f5e651",
+  "locally_observed_overlapping_campaigns": [
+    "D1 serial regression prime",
+    "D1 vector configuration matrix",
+    "Integrated independent public-API review"
+  ],
+  "independent_project_jobs": [
+    "Independent decision logic review",
+    "Independent kernel review, queue A, diff_large_3005",
+    "Independent kernel review, queue B, corpus_pass2_8192"
+  ],
+  "sibling_activity_evidence": {
+    "ledger": "evidence/round2b1/kernel/sibling-activity/later/intervals.json",
+    "ledger_sha256": "aec4a4be1ba800971a2172c8e6782d78a5601056b2c14bb76b345c3dc125953b",
+    "snapshot_utc": "2026-11-27T17:45:13.353134+00:00",
+    "observations_utc": [
+      [
+        "2026-11-27T16:32:54.789548+00:00",
+        "2026-11-27T16:32:55.850862+00:00"
+      ]
+    ],
+    "intersections": [
+      {
+        "label": "Independent kernel review, queue A, diff_large_3005",
+        "source": "notes/kernel_review/fuzz/logs/runA.status",
+        "overlap_start_utc": "2026-11-27T16:32:54.789548+00:00",
+        "overlap_end_utc": "2026-11-27T16:32:55.850862+00:00",
+        "window_end_status": "end"
+      },
+      {
+        "label": "Independent kernel review, queue B, corpus_pass2_8192",
+        "source": "notes/kernel_review/fuzz/logs/runB.status",
+        "overlap_start_utc": "2026-11-27T16:32:54.789548+00:00",
+        "overlap_end_utc": "2026-11-27T16:32:55.850862+00:00",
+        "window_end_status": "end"
+      }
+    ],
+    "output_events": [
+      {
+        "label": "Independent decision logic review",
+        "time_utc": "2026-11-27T16:32:55.636008+00:00",
+        "source": "notes/code_review/logic/primes/vectors/prime_8192_m7_1.txt"
+      }
+    ],
+    "output_event_interpretation": "File writes are point evidence. Their producing jobs have unknown start and end times.",
+    "observations_extend_past_snapshot": false
+  },
+  "launcher_description_as_recorded": "serial integrated census or public kernel review; D1 vectors on up to two other lanes; timing and vendor suites finished",
+  "concurrent_project_jobs": [
+    "D1 serial regression prime",
+    "D1 vector configuration matrix",
+    "Independent decision logic review",
+    "Independent kernel review, queue A, diff_large_3005",
+    "Independent kernel review, queue B, corpus_pass2_8192",
+    "Integrated independent public-API review"
+  ],
+  "inventory_as_recorded": "bench/results-2b1/as-recorded/correctness-and-kernel/evidence/round2b1/kernel/private-release-medium-mul1.json"
+}

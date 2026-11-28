@@ -1,0 +1,20 @@
+  done k=512 shape=rand_norm b=0x2 ebits=32768 in 3.7s
+  done k=512 shape=rand_norm b=0xc827e53ae6a6a164 ebits=32768 in 3.8s
+  done k=512 shape=top1_rand b=0x2 ebits=32768 in 3.7s
+  done k=512 shape=top1_rand b=0xbaecc235e0c3ffda ebits=32768 in 3.8s
+  done k=512 shape=shift1_top_d1zero b=0x2 ebits=32768 in 3.7s
+  done k=512 shape=shift1_top_d1zero b=0xdd60922fc4179c40 ebits=32768 in 3.9s
+mode=full512 seed=14142 threads=1 cases=6 fails=0 noncanonical=0 exponent_bits_total=196477 wall=22.6s cpu_ours=11.0s cpu_ref=11.7s
+  A k=512                                  6
+  B shape  0 rand_norm                     2
+  B shape  4 top1_rand                     2
+  B shape 11 shift1_top_d1zero             2
+  C regime Normal                          2
+  C regime Scaled                          2
+  C regime Shift1 d1==0                    2
+  D base 2                                 3
+  D base random64                          3
+  E exp (N-1)/2                            3
+  E exp N-1                                3
+  F path sqr_redcn                         3
+  F path win_redcn                         3

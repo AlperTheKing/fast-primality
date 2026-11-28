@@ -1,0 +1,31 @@
+file,bits,expected,seed,block,position,method,k,bases,verdict,rounds,wall_ns,total_cpu_ns,worker_cpu_ns,serial_cpu_ns,critical_path_ns,load_1m_before,load_1m_after,branch
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,1,best-gated,7,quadratic,probable_prime,2,583625,758000,521791 161250,54167,575958,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,2,best-gated,3,quadratic,probable_prime,2,546084,717000,508083 158041,37167,545250,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,3,ours-eager,3,short,probable_prime,7,528833,1236000,503209 331708 334500,24250,527459,3.428711,3.428711,S7
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,4,best-eager,3,quadratic,probable_prime,2,534583,700000,506750 154542,27000,533750,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,5,mr7-neon,7,wide,probable_prime,7,313291,1572000,187833 193750 189792 187875 187208 221292 218000,56250,277542,3.428711,3.428711,mr7-neon
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,6,best-gated,1,quadratic,probable_prime,2,669458,669000,663292,4958,668250,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,7,best-gated,4,quadratic,probable_prime,2,533208,696000,502667 154000,26875,529542,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,8,ours-eager,7,short,probable_prime,7,282000,1388000,163875 166209 167416 165708 163833 186542 175208,62917,249459,3.428711,3.428711,S7
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,9,sqft3,7,quadratic,probable_prime,2,536042,702000,502125 155500,30042,532167,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,10,best-gated,2,quadratic,probable_prime,2,531416,697000,500959 155042,24333,525292,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,11,sqft3,3,quadratic,probable_prime,2,538833,706000,509791 153583,28209,538000,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,12,best-eager,2,quadratic,probable_prime,2,532417,697000,505125 154417,26375,531500,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,13,mr7-neon,4,wide,probable_prime,7,411125,1378000,375041 374667 374750 185833,31959,407000,3.428711,3.428711,mr7-neon
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,14,ours-eager,4,short,probable_prime,7,365834,1220000,326917 327875 327666 162250,34208,362083,3.428711,3.428711,S7
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,15,sqft3,4,quadratic,probable_prime,2,549916,713000,514875 154834,31541,546416,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,16,ours-eager,2,short,probable_prime,7,659292,1167000,643042 484334,15166,658208,3.428711,3.428711,S7
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,17,ours-gated,1,short,probable_prime,7,1110458,1111000,1105500,4333,1109833,3.428711,3.428711,S7
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,18,mr7-neon,1,wide,probable_prime,7,1257209,1256000,1255000,1417,1256417,3.428711,3.428711,mr7-neon
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,19,ours-gated,2,short,probable_prime,7,669959,1153000,483000 481291,177000,660000,3.428711,3.428711,S7
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,20,mr7-neon,3,wide,probable_prime,7,560083,1314000,546042 364917 365458,12875,558917,3.428711,3.428711,mr7-neon
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,21,best-eager,4,quadratic,probable_prime,2,533791,693000,502000 152792,28209,530209,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,22,ours-gated,7,short,probable_prime,7,428542,1314000,164500 165083 167750 164333 163958 187792,220125,407917,3.428711,3.428711,S7
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,23,sqft3,1,quadratic,probable_prime,2,693458,691000,683667,6041,689708,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,24,best-eager,1,quadratic,probable_prime,2,667666,667000,661917,4875,666792,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,25,ours-eager,1,short,probable_prime,7,1124208,1124000,1118625,4709,1123334,3.428711,3.428711,S7
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,26,sqft3,2,quadratic,probable_prime,2,527375,695000,501292 156333,25249,526541,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,27,mr7-neon,2,wide,probable_prime,7,745292,1302000,729417 544083,14833,744250,3.428711,3.428711,mr7-neon
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,28,best-eager,7,quadratic,probable_prime,2,551916,712000,517166 153542,28376,545542,3.428711,3.428711,sqft3
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,29,ours-gated,3,short,probable_prime,7,528125,1198000,324250 330459 327500,191042,521501,3.428711,3.428711,S7
+"bench/corpus/inputs/1024-s7-minus-1.txt",1024,prime,20261127,1,30,ours-gated,4,short,probable_prime,7,520875,1217000,326000 328125 164333 162666,193833,521958,3.428711,3.428711,S7

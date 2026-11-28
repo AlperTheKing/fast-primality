@@ -1,0 +1,6 @@
+euler start unix 1795800645 seed 5001 kmin 2 kmax 16 primes 20000 bases/prime 8 debug_assertions false
+euler done unix 1795800701 seed 5001 kmin 2 kmax 16: 20000 primes, 148085 bases (Euler and Fermat each), failures 0, wall 56s cpu 56s
+  per regime: {"norm": 4520, "scaled": 12977, "shift1": 2503}
+  per shape: {"bk1_plus_c": 1626, "bk_div_c": 1584, "bk_minus_c": 1365, "pattern_third": 1970, "prime_power": 1244, "random": 1607, "random_toplen": 1707, "runs": 3625, "small_prime_product": 2006, "special_top": 3266}
+  per k: {2: 1304, 3: 1310, 4: 1416, 5: 1335, 6: 1313, 7: 1331, 8: 1348, 9: 1403, 10: 1301, 11: 1359, 12: 1352, 13: 1298, 14: 1308, 15: 1310, 16: 1312}
+RESULT euler OK

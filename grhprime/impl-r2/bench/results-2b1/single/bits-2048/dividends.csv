@@ -1,0 +1,2 @@
+bits,primes,mpz_over_neon_wide,neon_wide_over_neon_short,ours_wide_over_ours_short
+2048,18,0.9995027656155374,1.1484243302489954,1.1522784957887446

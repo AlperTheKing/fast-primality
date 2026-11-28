@@ -1,0 +1,1 @@
+triples 199997 failures 0 largest k1 k2 k3 p_min^2 / n^2: 0.1153 (claimed < 1.5)

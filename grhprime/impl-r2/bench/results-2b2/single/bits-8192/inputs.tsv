@@ -1,0 +1,15 @@
+file	bits	class	symbol5	kind
+inputs/8192-phi4-minus-0.txt	8192	phi4	-1	prime
+inputs/8192-phi4-minus-1.txt	8192	phi4	-1	prime
+inputs/8192-phi4-plus-0.txt	8192	phi4	1	prime
+inputs/8192-phi4-plus-1.txt	8192	phi4	1	prime
+inputs/8192-phi8-minus-0.txt	8192	phi8	-1	prime
+inputs/8192-phi8-minus-1.txt	8192	phi8	-1	prime
+inputs/8192-phi8-plus-0.txt	8192	phi8	1	prime
+inputs/8192-phi8-plus-1.txt	8192	phi8	1	prime
+inputs/8192-s7-minus-0.txt	8192	s7	-1	prime
+inputs/8192-s7-minus-1.txt	8192	s7	-1	prime
+inputs/8192-s7-plus-0.txt	8192	s7	1	prime
+inputs/8192-s7-plus-1.txt	8192	s7	1	prime
+inputs/8192-composite-0.txt	8192	s7	-1	composite
+inputs/8192-composite-1.txt	8192	s7	1	composite

@@ -1,0 +1,103 @@
+{
+  "status": "complete",
+  "sha256": {
+    "target/decision-campaign-2b1": "d27e8411bd2ff9251d67f8fb38d9095f6ceb7d619ac4d1740d0ece2df6ab0575",
+    "bench/results-2b1/correctness/campaign.py": "910382eb9f388303ceb827af2110b2522e350c575273172030b69ebd69fbbf1d",
+    "examples/decision_campaign.rs": "cc11c860fb8648693dd328a3debe846310c9aa7381fabeb4020cb7e29a30fa21",
+    "../bench/vectors/carmichael.jsonl": "b7f8f8e31bb7d8d1b0a65e845502dc645fd23560f3d7383df496e3287c68aa76",
+    "../bench/vectors/families.jsonl": "8643b3e05bc8ae7bbdc0b1c942449dfcbcfa064660a376d38b800c10d0619a2d",
+    "../bench/vectors/kfamily.jsonl": "b75ecb92c0dece85b204531d8a7a17df86ac47ad989d4677046e38f4ba88d441",
+    "../bench/vectors/prime_powers.jsonl": "26f103266cb158d4f2bbf152bea6ff30dd9ec7d70d0f6596669041222e25a00d",
+    "../bench/vectors/primes.jsonl": "5640de62016cc65e67e7aab99270d04fcea5d882f2737f509782639a881a41f8",
+    "../bench/vectors/psi.jsonl": "b1f1d20990ba3aa03fe2f280a5fc85d8af9b3c38b1786a0cf22f503f7e0c1c3f",
+    "../bench/vectors/semiprimes.jsonl": "25ce60e654512e8d22ebaccc77b92c5eabf0501c959a5657a874b096a4c368e8"
+  },
+  "planned": 360,
+  "sessions": [
+    {
+      "started": "2026-11-27T15:04:49.895792+00:00",
+      "load": [
+        92.5498046875,
+        115.0732421875,
+        119.35546875
+      ],
+      "known_concurrent_project_jobs": [
+        "vector certificate verifier",
+        "kernel differential and independent review",
+        "release builds and focused tests",
+        "proof measurement or sampler measurement"
+      ],
+      "command": [
+        "python3",
+        "-B",
+        "bench/results-2b1/correctness/campaign.py",
+        "extremal",
+        "--concurrent",
+        "vector certificate verifier",
+        "kernel differential and independent review",
+        "release builds and focused tests",
+        "proof measurement or sampler measurement"
+      ],
+      "completed_before": 0,
+      "ended": "2026-11-27T15:08:30.771438+00:00",
+      "end_load": [
+        81.00439453125,
+        98.87060546875,
+        111.4033203125
+      ],
+      "completed_after": 170
+    },
+    {
+      "started": "2026-11-27T15:22:42.702625+00:00",
+      "load": [
+        33.43359375,
+        67.27685546875,
+        89.04345703125
+      ],
+      "known_concurrent_project_jobs": [
+        "integrated kernel differential checks or builds",
+        "release build and tests"
+      ],
+      "command": [
+        "python3",
+        "-B",
+        "bench/results-2b1/correctness/campaign.py",
+        "extremal",
+        "--concurrent",
+        "integrated kernel differential checks or builds",
+        "release build and tests"
+      ],
+      "completed_before": 170,
+      "ended": "2026-11-27T15:28:24.614435+00:00",
+      "end_load": [
+        87.72998046875,
+        76.10546875,
+        84.90185546875
+      ],
+      "completed_after": 360,
+      "additional_known_concurrent_project_jobs": [
+        "1024-bit serial proof timing"
+      ]
+    }
+  ],
+  "release_profile": {
+    "name": "release",
+    "opt_level": 3,
+    "lto": false,
+    "codegen_units": 1,
+    "codegen_units_source": "Recorded CARGO_PROFILE_RELEASE_CODEGEN_UNITS=1 reproduction setting",
+    "manifest_sha256": "d8039540dd75465af8107a74f4f7ae85c9a256215359c73849c963ca7c807f05",
+    "basis": "Original root Cargo.toml without a release override and archived run settings. Cargo ignores the dependency release profile."
+  },
+  "retention_basis": "Correctness counts only. The elapsed CPU totals in the legacy row schema are excluded from all timing analysis.",
+  "output_sha256": {
+    "extremal.tsv": "70a499db459a72cf5fe540eaffc2a15945931731eb1042d72816cc6f3b2aabd4",
+    "stages.csv": "fab31cb9bb9bb46be809943a56d840a1eb08256a804bbaf1e0664c628310b167",
+    "stage-table.md": "cfd17fafe0402843865b40d5b9fc0145f0c6fd4332f5927f6ddfbc36a2b45903"
+  },
+  "analysis_sha256": {
+    "reduce.py": "3ce282cc55101483fb37a1ef2084c69fb7f499d2aaa57f29948ca5d81f40c54a",
+    "verify_coverage.py": "aea5c22adc2f0ed93b8f65d37047e67a314851df4c22adefde9aa8ef7ed3d9e3",
+    "coverage.py": "16387be8be206ef16bbdc585c81ce0ed983464dd370c76c33f4a84edff743995"
+  }
+}

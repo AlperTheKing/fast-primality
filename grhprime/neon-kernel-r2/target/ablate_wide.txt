@@ -1,0 +1,177 @@
+   Compiling neon-kernel v0.1.0 (/repo/grhprime/neon-kernel-r2)
+warning: enum `MulMode` is never used
+   --> examples/ablate_wide.rs:700:6
+    |
+700 | enum MulMode {
+    |      ^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `neon-kernel` (example "ablate_wide") generated 1 warning
+    Finished `release` profile [optimized] target(s) in 3m 01s
+     Running `target/release/examples/ablate_wide`
+Stack offset deltas from idx 0: 0 1104 2192 3280 4368 5456 6544 7632 8720 9808 10896 11984 13072 14160 15248 16400 
+
+=== 256 bits (k=4) (reps=17, batch=16, offsets=false) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |        34131        34327 |       125648 |    0.0098 |   1.000x
+1w_noncan_w4             |        17163        17304 |        75290 |    0.0049 |   1.989x
+1w_noncan_w5             |        17027        17168 |        74399 |    0.0049 |   2.005x
+1w_noncan_w6             |        17647        17768 |        76518 |    0.0051 |   1.934x
+2w_noncan_w1             |        17034        17115 |        74399 |    0.0049 |   2.004x
+cios_w1                  |        17709        17799 |        72984 |    0.0051 |   1.927x
+kara_mul_w1              |        17696        17778 |        77284 |    0.0051 |   1.929x
+gmpmul_rredc_w1          |        19734        19816 |        82579 |    0.0057 |   1.730x
+1w_canon_w1              |        17082        17153 |        75068 |    0.0049 |   1.998x
+gmp_mul_redc2            |        33373        33738 |       140563 |    0.0096 |   1.023x
+pow_limb_ref             |        13983        14187 |        58469 |    0.0040 |   2.441x
+
+=== 384 bits (k=6) (reps=17, batch=8, offsets=false) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |        72985        73513 |       319070 |    0.0210 |   1.000x
+1w_noncan_w4             |        43636        43931 |       203774 |    0.0125 |   1.673x
+1w_noncan_w5             |        43199        43312 |       200986 |    0.0124 |   1.690x
+1w_noncan_w6             |        43783        43987 |       203938 |    0.0125 |   1.667x
+2w_noncan_w1             |        43260        43432 |       201612 |    0.0124 |   1.687x
+cios_w1                  |        43229        43364 |       202241 |    0.0124 |   1.688x
+kara_mul_w1              |        43863        44131 |       203726 |    0.0126 |   1.664x
+gmpmul_rredc_w1          |        46787        46974 |       215147 |    0.0134 |   1.560x
+1w_canon_w1              |        43472        43883 |       202393 |    0.0125 |   1.679x
+gmp_mul_redc2            |        71336        71863 |       344561 |    0.0205 |   1.023x
+pow_limb_ref             |        36360        36607 |       162076 |    0.0104 |   2.007x
+
+=== 512 bits (k=8) (reps=17, batch=4, offsets=false) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |       132221       134116 |       652555 |    0.0380 |   1.000x
+1w_noncan_w4             |       112157       114779 |       526383 |    0.0322 |   1.179x
+1w_noncan_w5             |       109728       111107 |       515675 |    0.0315 |   1.205x
+1w_noncan_w6             |       110045       110746 |       516369 |    0.0316 |   1.202x
+2w_noncan_w1             |       106390       107155 |       511697 |    0.0305 |   1.243x
+cios_w1                  |       101881       103089 |       501717 |    0.0293 |   1.298x
+kara_mul_w1              |       106066       109999 |       510307 |    0.0305 |   1.247x
+gmpmul_rredc_w1          |       110039       110631 |       528795 |    0.0316 |   1.202x
+1w_canon_w1              |       110370       111901 |       518055 |    0.0317 |   1.198x
+gmp_mul_redc2            |       131786       132979 |       690895 |    0.0379 |   1.003x
+pow_limb_ref             |        89136        90059 |       420700 |    0.0256 |   1.483x
+
+=== 768 bits (k=12) (reps=17, batch=2, offsets=false) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |       378636       380716 |      1851507 |    0.1089 |   1.000x
+1w_noncan_w5             |       313521       322314 |      1673962 |    0.0901 |   1.208x
+1w_noncan_w6             |       310490       315705 |      1663163 |    0.0892 |   1.219x
+1w_noncan_w7             |       318671       324201 |      1705953 |    0.0916 |   1.188x
+2w_noncan_w1             |       306325       316549 |      1650388 |    0.0880 |   1.236x
+cios_w1                  |       303895       310958 |      1630053 |    0.0873 |   1.246x
+kara_mul_w1              |       305375       314784 |      1637000 |    0.0877 |   1.240x
+gmpmul_rredc_w1          |       314499       317153 |      1684012 |    0.0904 |   1.204x
+1w_canon_w1              |       311023       316428 |      1667943 |    0.0894 |   1.217x
+gmp_mul_redc2            |       365639       369406 |      1920754 |    0.1051 |   1.036x
+pow_limb_ref             |       274826       289236 |      1391021 |    0.0793 |   1.378x
+
+=== 1024 bits (k=16) (reps=17, batch=2, offsets=false) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |       771193       775138 |      4102639 |    0.2220 |   1.000x
+1w_noncan_w5             |       738874       746495 |      4085772 |    0.2129 |   1.044x
+1w_noncan_w6             |       735422       739630 |      4076631 |    0.2117 |   1.049x
+1w_noncan_w7             |       740570       742401 |      4111619 |    0.2133 |   1.041x
+2w_noncan_w1             |       725885       736469 |      4048809 |    0.2090 |   1.062x
+cios_w1                  |       721867       731462 |      4022388 |    0.2078 |   1.068x
+kara_mul_w1              |       751288       765084 |      4075610 |    0.2163 |   1.026x
+gmpmul_rredc_w1          |       740241       750985 |      4125445 |    0.2131 |   1.042x
+1w_canon_w1              |       730286       739283 |      4055032 |    0.2103 |   1.056x
+gmp_mul_redc2            |       749900       754164 |      4185988 |    0.2160 |   1.028x
+pow_limb_ref             |       629555       647740 |      3435208 |    0.1812 |   1.225x
+
+=== 1152 bits (k=18) (reps=13, batch=1, offsets=false) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |      1077359      1088744 |      5959884 |    0.3101 |   1.000x
+kara_sqr+mul_w1          |      1014239      1025023 |      5437561 |    0.2918 |   1.062x
+kara_sqr_gmpmul_w1       |       986797       999166 |      5472282 |    0.2847 |   1.092x
+gmp_redc2_w5             |      1097598      1109082 |      6152429 |    0.3164 |   0.982x
+gmp_redc2_w6             |      1073193      1092663 |      6062842 |    0.3108 |   1.004x
+gmp_redc2_w7             |      1088329      1099414 |      6127442 |    0.3138 |   0.990x
+pow_limb_ref             |       845507       857737 |      4614439 |    0.2431 |   1.274x
+
+=== 1536 bits (k=24) (reps=13, batch=1, offsets=false) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |      2258494      2278241 |     12706979 |    0.6506 |   1.000x
+kara_sqr+mul_w1          |      2210515      2228327 |     12071537 |    0.6368 |   1.022x
+kara_sqr_gmpmul_w1       |      2167592      2182998 |     12052616 |    0.6242 |   1.042x
+gmp_redc2_w5             |      2328954      2354985 |     13110483 |    0.6709 |   0.970x
+gmp_redc2_w6             |      2282785      2299610 |     12884872 |    0.6575 |   0.989x
+gmp_redc2_w7             |      2285638      2297016 |     12936088 |    0.6584 |   0.988x
+pow_limb_ref             |      1881351      1909618 |     10238870 |    0.5418 |   1.200x
+
+=== 1792 bits (k=28) (reps=13, batch=1, offsets=false) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |      3562949      3585454 |     19512259 |    1.0267 |   1.000x
+kara_sqr+mul_w1          |      3441677      3464167 |     18613682 |    0.9918 |   1.035x
+kara_sqr_gmpmul_w1       |      3437058      3451791 |     18685336 |    0.9905 |   1.037x
+gmp_redc2_w6             |      3591522      3614977 |     19745929 |    1.0350 |   0.992x
+gmp_redc2_w7             |      3584929      3626456 |     19749237 |    1.0332 |   0.994x
+gmp_redc2_w8             |      3656843      3714391 |     20158920 |    1.0538 |   0.974x
+pow_limb_ref             |      2907515      2920947 |     15693905 |    0.8377 |   1.225x
+
+=== 2048 bits (k=32) (reps=13, batch=1, offsets=false) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |      5161547      5198072 |     27914390 |    1.4875 |   1.000x
+kara_sqr+mul_w1          |      5443743      5493186 |     28764411 |    1.5690 |   0.948x
+kara_sqr_gmpmul_w1       |      5169758      5188053 |     28719994 |    1.4902 |   0.998x
+gmp_redc2_w6             |      5181585      5205661 |     28336872 |    1.4935 |   0.996x
+gmp_redc2_w7             |      5160239      5184317 |     28216219 |    1.4872 |   1.000x
+gmp_redc2_w8             |      5222385      5279566 |     28667909 |    1.5051 |   0.988x
+pow_limb_ref             |      4494766      4518289 |     24255406 |    1.2953 |   1.148x
+
+=== 3072 bits (k=48) (reps=11, batch=1, offsets=false) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |     18284450     18607657 |     93185372 |    5.2845 |   1.000x
+redc2_w7                 |     17080163     17783105 |     88617121 |    4.9247 |   1.071x
+redcn_w6                 |     18390975     18516831 |     93940790 |    5.3024 |   0.994x
+redcn_w7                 |     18237807     19335928 |     93227241 |    5.2598 |   1.003x
+redcn_w8                 |     18383575     19112624 |     93888372 |    5.3710 |   0.995x
+pow_limb_ref             |     14963111     16113267 |     77015232 |    4.3138 |   1.222x
+
+=== 3712 bits (k=58) (reps=9, batch=1, offsets=false) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |     29558446     31137897 |    151649477 |    8.5588 |   1.000x
+redc2_w7                 |     30655513     32056350 |    150248930 |    8.8387 |   0.964x
+redcn_w6                 |     33112097     34923057 |    152899147 |    9.5470 |   0.893x
+redcn_w7                 |     32720227     35170314 |    151633921 |    9.4339 |   0.903x
+redcn_w8                 |     33002730     33284803 |    152092997 |    9.5155 |   0.896x
+pow_limb_ref             |     26270738     29081482 |    130602380 |    7.5745 |   1.125x
+
+=== 3840 bits (k=60) (reps=9, batch=1, offsets=true) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |     30597651     32958282 |    161439481 |    8.8221 |   1.000x
+redc2_w7                 |     32691804     34110866 |    164128297 |    9.4260 |   0.936x
+redcn_w6                 |     30895222     33393158 |    162996557 |    8.9080 |   0.990x
+redcn_w7                 |     30787189     33923353 |    161382589 |    8.9813 |   0.994x
+redcn_w8                 |     31151458     31843864 |    161513518 |    9.0558 |   0.982x
+pow_limb_ref             |     27023009     29364032 |    140425764 |    7.7910 |   1.132x
+
+=== 4096 bits (k=64) (reps=16, batch=1, offsets=true) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |     35921009     38957165 |    192473589 |   10.3687 |   1.000x
+redc2_w7                 |     39191123     43036069 |    196808303 |   11.3001 |   0.917x
+redcn_w6                 |     36471450     41397737 |    194179508 |   10.6959 |   0.985x
+redcn_w7                 |     35868444     39361992 |    192530918 |   10.3419 |   1.001x
+redcn_w8                 |     35864149     39811750 |    192634331 |   10.3405 |   1.002x
+pow_limb_ref             |     31771856     33947980 |    167446581 |    9.3795 |   1.131x
+
+=== 6144 bits (k=96) (reps=16, batch=1, offsets=true) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |    100865313    108866106 |    520162881 |   29.7369 |   1.000x
+redc2_w8                 |    126037129    138733417 |    614170931 |   36.3419 |   0.800x
+redcn_w7                 |     99753609    110108466 |    522339369 |   29.2227 |   1.011x
+redcn_w8                 |    100649163    107930941 |    519859226 |   29.6777 |   1.002x
+redcn_w9                 |    102771188    110161783 |    525553748 |   30.3857 |   0.981x
+pow_limb_ref             |     89372458     96797914 |    454616985 |   26.4163 |   1.129x
+
+=== 8192 bits (k=128) (reps=16, batch=1, offsets=true) ===
+variant                  |      min_cyc      med_cyc |      med_ins |    min_ms |  vs_base
+mpz_powm_wide            |    252562927    256641900 |   1194538412 |   74.9575 |   1.000x
+redc2_w8                 |    317868413    336152831 |   1416600037 |   97.5742 |   0.795x
+redcn_w7                 |    250707103    261656022 |   1202474225 |   76.5872 |   1.007x
+redcn_w8                 |    245543424    255610210 |   1194414489 |   72.7389 |   1.029x
+redcn_w9                 |    245790373    259438512 |   1199861640 |   74.0962 |   1.028x
+pow_limb_ref             |    212413622    223374877 |   1051321399 |   61.8444 |   1.189x

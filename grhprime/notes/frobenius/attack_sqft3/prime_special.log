@@ -1,0 +1,132 @@
+129 special primes generated in 1s
+fermat                       bits=    9 n%8=1 c=3 u=1 v2(n^2-1)=9 decisions=48 all-accepted=True 0.0s
+fermat                       bits=   17 n%8=1 c=3 u=2 v2(n^2-1)=17 decisions=48 all-accepted=True 0.0s
+mersenne 2^5-1               bits=    5 n%8=7 c=-1 u=1 v2(n^2-1)=6 decisions=16 all-accepted=True 0.0s
+mersenne 2^7-1               bits=    7 n%8=7 c=-1 u=2 v2(n^2-1)=8 decisions=16 all-accepted=True 0.0s
+mersenne 2^13-1              bits=   13 n%8=7 c=-1 u=2 v2(n^2-1)=14 decisions=48 all-accepted=True 0.0s
+mersenne 2^17-1              bits=   17 n%8=7 c=-1 u=1 v2(n^2-1)=18 decisions=48 all-accepted=True 0.0s
+mersenne 2^19-1              bits=   19 n%8=7 c=-1 u=3 v2(n^2-1)=20 decisions=48 all-accepted=True 0.0s
+mersenne 2^31-1              bits=   31 n%8=7 c=-1 u=2 v2(n^2-1)=32 decisions=48 all-accepted=True 0.0s
+mersenne 2^61-1              bits=   61 n%8=7 c=-1 u=2 v2(n^2-1)=62 decisions=48 all-accepted=True 0.0s
+mersenne 2^89-1              bits=   89 n%8=7 c=-1 u=1 v2(n^2-1)=90 decisions=48 all-accepted=True 0.0s
+mersenne 2^107-1             bits=  107 n%8=7 c=-1 u=1 v2(n^2-1)=108 decisions=48 all-accepted=True 0.1s
+mersenne 2^127-1             bits=  127 n%8=7 c=-1 u=3 v2(n^2-1)=128 decisions=48 all-accepted=True 0.1s
+mersenne 2^521-1             bits=  521 n%8=7 c=-1 u=1 v2(n^2-1)=522 decisions=48 all-accepted=True 1.4s
+mersenne 2^607-1             bits=  607 n%8=7 c=-1 u=2 v2(n^2-1)=608 decisions=48 all-accepted=True 2.3s
+mersenne 2^1279-1            bits= 1279 n%8=7 c=-1 u=3 v2(n^2-1)=1280 decisions=12 all-accepted=True 1.8s
+mersenne 2^2203-1            bits= 2203 n%8=7 c=-1 u=2 v2(n^2-1)=2204 decisions=12 all-accepted=True 7.1s
+mersenne 2^2281-1            bits= 2281 n%8=7 c=-1 u=2 v2(n^2-1)=2282 decisions=12 all-accepted=True 8.6s
+13*2^10+1                    bits=   14 n%8=1 c=3 u=1 v2(n^2-1)=11 decisions=48 all-accepted=True 0.0s
+5*2^10-1                     bits=   13 n%8=7 c=-1 u=1 v2(n^2-1)=11 decisions=48 all-accepted=True 0.0s
+1*2^16+1                     bits=   17 n%8=1 c=3 u=2 v2(n^2-1)=17 decisions=48 all-accepted=True 0.0s
+17*2^16-1                    bits=   21 n%8=7 c=-1 u=2 v2(n^2-1)=17 decisions=48 all-accepted=True 0.0s
+7*2^20+1                     bits=   23 n%8=1 c=3 u=1 v2(n^2-1)=21 decisions=48 all-accepted=True 0.0s
+17*2^20-1                    bits=   25 n%8=7 c=-1 u=1 v2(n^2-1)=21 decisions=48 all-accepted=True 0.0s
+43*2^32+1                    bits=   38 n%8=1 c=3 u=1 v2(n^2-1)=33 decisions=48 all-accepted=True 0.0s
+5*2^32-1                     bits=   35 n%8=7 c=-1 u=4 v2(n^2-1)=33 decisions=48 all-accepted=True 0.0s
+27*2^40+1                    bits=   45 n%8=1 c=5 u=3 v2(n^2-1)=41 decisions=48 all-accepted=True 0.0s
+107*2^40-1                   bits=   47 n%8=7 c=-1 u=2 v2(n^2-1)=41 decisions=48 all-accepted=True 0.0s
+9*2^63+1                     bits=   67 n%8=1 c=5 u=2 v2(n^2-1)=64 decisions=48 all-accepted=True 0.0s
+9*2^63-1                     bits=   67 n%8=7 c=-1 u=2 v2(n^2-1)=64 decisions=48 all-accepted=True 0.0s
+25*2^64+1                    bits=   69 n%8=1 c=3 u=1 v2(n^2-1)=65 decisions=48 all-accepted=True 0.0s
+3*2^64-1                     bits=   66 n%8=7 c=-1 u=1 v2(n^2-1)=65 decisions=48 all-accepted=True 0.0s
+9*2^65+1                     bits=   69 n%8=1 c=19 u=2 v2(n^2-1)=66 decisions=48 all-accepted=True 0.0s
+67*2^65-1                    bits=   72 n%8=7 c=-1 u=4 v2(n^2-1)=66 decisions=48 all-accepted=True 0.1s
+165*2^100+1                  bits=  108 n%8=1 c=13 u=1 v2(n^2-1)=101 decisions=48 all-accepted=True 0.0s
+77*2^100-1                   bits=  107 n%8=7 c=-1 u=1 v2(n^2-1)=101 decisions=48 all-accepted=True 0.1s
+21*2^128+1                   bits=  133 n%8=1 c=5 u=1 v2(n^2-1)=129 decisions=48 all-accepted=True 0.1s
+95*2^128-1                   bits=  135 n%8=7 c=-1 u=3 v2(n^2-1)=129 decisions=48 all-accepted=True 0.1s
+21*2^129+1                   bits=  134 n%8=1 c=5 u=1 v2(n^2-1)=130 decisions=48 all-accepted=True 0.1s
+115*2^129-1                  bits=  136 n%8=7 c=-1 u=4 v2(n^2-1)=130 decisions=48 all-accepted=True 0.1s
+45*2^200+1                   bits=  206 n%8=1 c=7 u=2 v2(n^2-1)=201 decisions=48 all-accepted=True 0.1s
+87*2^200-1                   bits=  207 n%8=7 c=-1 u=1 v2(n^2-1)=201 decisions=48 all-accepted=True 0.2s
+435*2^255+1                  bits=  264 n%8=1 c=11 u=1 v2(n^2-1)=256 decisions=48 all-accepted=True 0.2s
+333*2^255-1                  bits=  264 n%8=7 c=-1 u=2 v2(n^2-1)=256 decisions=48 all-accepted=True 0.4s
+207*2^256+1                  bits=  264 n%8=1 c=5 u=2 v2(n^2-1)=257 decisions=48 all-accepted=True 0.2s
+45*2^256-1                   bits=  262 n%8=7 c=-1 u=2 v2(n^2-1)=257 decisions=48 all-accepted=True 0.4s
+267*2^300+1                  bits=  309 n%8=1 c=5 u=1 v2(n^2-1)=301 decisions=48 all-accepted=True 0.3s
+483*2^300-1                  bits=  309 n%8=7 c=-1 u=1 v2(n^2-1)=301 decisions=48 all-accepted=True 0.5s
+97*2^400+1                   bits=  407 n%8=1 c=3 u=1 v2(n^2-1)=401 decisions=48 all-accepted=True 0.7s
+849*2^400-1                  bits=  410 n%8=7 c=-1 u=1 v2(n^2-1)=401 decisions=48 all-accepted=True 0.9s
+223*2^512+1                  bits=  520 n%8=1 c=3 u=1 v2(n^2-1)=513 decisions=48 all-accepted=True 1.4s
+243*2^512-1                  bits=  520 n%8=7 c=-1 u=5 v2(n^2-1)=513 decisions=48 all-accepted=True 3.1s
+2*3^5+1                      bits=    9 n%8=7 c=-1 u=5 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+4*3^5-1                      bits=   10 n%8=3 c=-1 u=5 v2(n^2-1)=3 decisions=48 all-accepted=True 0.0s
+8*3^10+1                     bits=   19 n%8=1 c=5 u=10 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+8*3^10-1                     bits=   19 n%8=7 c=-1 u=10 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+26*3^20+1                    bits=   37 n%8=3 c=-1 u=20 v2(n^2-1)=3 decisions=48 all-accepted=True 0.0s
+2*3^20-1                     bits=   33 n%8=1 c=3 u=20 v2(n^2-1)=6 decisions=48 all-accepted=True 0.0s
+62*3^40+1                    bits=   70 n%8=7 c=-1 u=40 v2(n^2-1)=12 decisions=48 all-accepted=True 0.2s
+40*3^40-1                    bits=   69 n%8=7 c=-1 u=40 v2(n^2-1)=4 decisions=48 all-accepted=True 0.2s
+6*3^64+1                     bits=  105 n%8=7 c=-1 u=65 v2(n^2-1)=4 decisions=48 all-accepted=True 0.5s
+28*3^64-1                    bits=  107 n%8=3 c=-1 u=64 v2(n^2-1)=3 decisions=48 all-accepted=True 0.5s
+90*3^100+1                   bits=  165 n%8=3 c=-1 u=102 v2(n^2-1)=3 decisions=48 all-accepted=True 1.5s
+90*3^100-1                   bits=  165 n%8=1 c=3 u=102 v2(n^2-1)=4 decisions=48 all-accepted=True 1.5s
+22*3^128+1                   bits=  208 n%8=7 c=-1 u=128 v2(n^2-1)=4 decisions=48 all-accepted=True 2.8s
+54*3^128-1                   bits=  209 n%8=5 c=2 u=131 v2(n^2-1)=3 decisions=48 all-accepted=True 2.9s
+12*3^200+1                   bits=  321 n%8=5 c=2 u=201 v2(n^2-1)=3 decisions=48 all-accepted=True 12.2s
+164*3^200-1                  bits=  325 n%8=3 c=-1 u=200 v2(n^2-1)=3 decisions=48 all-accepted=True 12.3s
+158*3^300+1                  bits=  483 n%8=7 c=-1 u=300 v2(n^2-1)=7 decisions=48 all-accepted=True 60.1s
+700*3^300-1                  bits=  485 n%8=3 c=-1 u=300 v2(n^2-1)=3 decisions=48 all-accepted=True 59.4s
+31*2^10*3^10+1               bits=   31 n%8=1 c=5 u=10 v2(n^2-1)=11 decisions=48 all-accepted=True 0.0s
+19*2^10*3^10-1               bits=   31 n%8=7 c=-1 u=10 v2(n^2-1)=11 decisions=48 all-accepted=True 0.0s
+7*2^30*3^20+1                bits=   65 n%8=1 c=11 u=20 v2(n^2-1)=31 decisions=48 all-accepted=True 0.1s
+17*2^30*3^20-1               bits=   66 n%8=7 c=-1 u=20 v2(n^2-1)=31 decisions=48 all-accepted=True 0.1s
+37*2^64*3^40+1               bits=  133 n%8=1 c=5 u=40 v2(n^2-1)=65 decisions=48 all-accepted=True 0.5s
+79*2^64*3^40-1               bits=  134 n%8=7 c=-1 u=40 v2(n^2-1)=65 decisions=48 all-accepted=True 0.5s
+127*2^100*3^60+1             bits=  203 n%8=1 c=5 u=60 v2(n^2-1)=101 decisions=48 all-accepted=True 1.4s
+5*2^100*3^60-1               bits=  198 n%8=7 c=-1 u=60 v2(n^2-1)=101 decisions=48 all-accepted=True 1.6s
+53*2^128*3^100+1             bits=  293 n%8=1 c=11 u=100 v2(n^2-1)=129 decisions=48 all-accepted=True 5.6s
+503*2^128*3^100-1            bits=  296 n%8=7 c=-1 u=100 v2(n^2-1)=129 decisions=48 all-accepted=True 5.9s
+79*2^5*3^150+1               bits=  250 n%8=1 c=5 u=150 v2(n^2-1)=6 decisions=48 all-accepted=True 5.8s
+73*2^5*3^150-1               bits=  249 n%8=7 c=-1 u=150 v2(n^2-1)=6 decisions=48 all-accepted=True 5.6s
+107*2^200*3^5+1              bits=  215 n%8=1 c=5 u=5 v2(n^2-1)=201 decisions=48 all-accepted=True 0.3s
+145*2^200*3^5-1              bits=  216 n%8=7 c=-1 u=5 v2(n^2-1)=201 decisions=48 all-accepted=True 0.4s
+large-lnr 23                 bits=    5 n%8=7 c=-1 u=1 v2(n^2-1)=4 decisions=16 all-accepted=True 0.0s
+large-lnr 71                 bits=    7 n%8=7 c=-1 u=2 v2(n^2-1)=4 decisions=16 all-accepted=True 0.0s
+large-lnr 311                bits=    9 n%8=7 c=-1 u=1 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+large-lnr 479                bits=    9 n%8=7 c=-1 u=1 v2(n^2-1)=6 decisions=48 all-accepted=True 0.0s
+large-lnr 1559               bits=   11 n%8=7 c=-1 u=1 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+large-lnr 5711               bits=   13 n%8=7 c=-1 u=1 v2(n^2-1)=5 decisions=48 all-accepted=True 0.0s
+large-lnr 10559              bits=   14 n%8=7 c=-1 u=1 v2(n^2-1)=7 decisions=48 all-accepted=True 0.0s
+large-lnr 18191              bits=   15 n%8=7 c=-1 u=1 v2(n^2-1)=5 decisions=48 all-accepted=True 0.0s
+large-lnr 31391              bits=   15 n%8=7 c=-1 u=2 v2(n^2-1)=6 decisions=48 all-accepted=True 0.0s
+large-lnr 422231             bits=   19 n%8=7 c=-1 u=1 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+large-lnr 701399             bits=   20 n%8=7 c=-1 u=1 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+large-lnr 366791             bits=   19 n%8=7 c=-1 u=1 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+large-lnr 3818929            bits=   22 n%8=1 c=47 u=1 v2(n^2-1)=5 decisions=48 all-accepted=True 0.0s
+large-lnr 9257329            bits=   24 n%8=1 c=53 u=5 v2(n^2-1)=5 decisions=48 all-accepted=True 0.0s
+large-lnr 22000801           bits=   25 n%8=1 c=59 u=1 v2(n^2-1)=6 decisions=48 all-accepted=True 0.0s
+large-lnr 36415991           bits=   26 n%8=7 c=-1 u=1 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+large-lnr 48473881           bits=   26 n%8=1 c=67 u=1 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+large-lnr 120293879          bits=   27 n%8=7 c=-1 u=1 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+large-lnr 131486759          bits=   27 n%8=7 c=-1 u=3 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+large-lnr 2929911599         bits=   32 n%8=7 c=-1 u=1 v2(n^2-1)=5 decisions=48 all-accepted=True 0.0s
+large-lnr 7979490791         bits=   33 n%8=7 c=-1 u=4 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+large-lnr 14000080319        bits=   34 n%8=7 c=-1 u=2 v2(n^2-1)=7 decisions=48 all-accepted=True 0.0s
+least-c 37                   bits=   21 n%8=1 c=37 u=1 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+least-c 37                   bits=   22 n%8=1 c=37 u=1 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+least-c 37                   bits=   22 n%8=1 c=37 u=1 v2(n^2-1)=5 decisions=48 all-accepted=True 0.0s
+least-c 37                   bits=   22 n%8=1 c=37 u=1 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+least-c 37                   bits=   22 n%8=1 c=37 u=2 v2(n^2-1)=7 decisions=48 all-accepted=True 0.0s
+least-c 37                   bits=   22 n%8=1 c=37 u=1 v2(n^2-1)=7 decisions=48 all-accepted=True 0.0s
+least-c 41                   bits=   21 n%8=1 c=41 u=1 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+least-c 41                   bits=   21 n%8=1 c=41 u=2 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+near-limit                   bits=    5 n%8=7 c=-1 u=1 v2(n^2-1)=4 decisions=16 all-accepted=True 0.0s
+near-limit                   bits=    5 n%8=5 c=2 u=1 v2(n^2-1)=3 decisions=16 all-accepted=True 0.0s
+near-limit                   bits=    5 n%8=7 c=-1 u=1 v2(n^2-1)=6 decisions=16 all-accepted=True 0.0s
+near-limit                   bits=    6 n%8=5 c=2 u=2 v2(n^2-1)=3 decisions=16 all-accepted=True 0.0s
+near-limit                   bits=    6 n%8=1 c=3 u=1 v2(n^2-1)=4 decisions=16 all-accepted=False 0.0s
+near-limit                   bits=    6 n%8=3 c=-1 u=1 v2(n^2-1)=3 decisions=16 all-accepted=True 0.0s
+near-limit                   bits=    8 n%8=3 c=-1 u=1 v2(n^2-1)=3 decisions=48 all-accepted=True 0.0s
+near-limit                   bits=    8 n%8=7 c=-1 u=1 v2(n^2-1)=6 decisions=48 all-accepted=True 0.0s
+near-limit                   bits=    8 n%8=3 c=-1 u=1 v2(n^2-1)=3 decisions=48 all-accepted=True 0.0s
+near-limit                   bits=    8 n%8=5 c=2 u=1 v2(n^2-1)=3 decisions=48 all-accepted=True 0.0s
+near-limit                   bits=    8 n%8=1 c=3 u=2 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+near-limit                   bits=    8 n%8=7 c=-1 u=1 v2(n^2-1)=5 decisions=48 all-accepted=True 0.0s
+near-limit                   bits=    8 n%8=1 c=7 u=1 v2(n^2-1)=5 decisions=48 all-accepted=True 0.0s
+near-limit                   bits=    8 n%8=3 c=-1 u=2 v2(n^2-1)=3 decisions=48 all-accepted=True 0.0s
+near-limit                   bits=    9 n%8=1 c=3 u=1 v2(n^2-1)=9 decisions=48 all-accepted=True 0.0s
+near-limit                   bits=    9 n%8=7 c=-1 u=1 v2(n^2-1)=4 decisions=48 all-accepted=True 0.0s
+REJECTED: 1
+   ('near-limit', 41, 'sqft/random', ('composite', 'cgcd'))

@@ -1,0 +1,22 @@
+md5 of the outputs of the differential test (ref = ../rqft_ref.py, c = bin/rqft_fast pair --check, built from ../rqft_fast.c, mine = atk_rqft.py --method all)
+exh = all pairs 1 <= b, c < n for odd n in [3, 151], one 'N B C' line each, in increasing n, b, c (core mode); file removed after the comparison, regenerate with the one-liner in atk_compare.py's docstring
+172ec92c880f70d151a3fc191789ce95  56165 lines  data/diff_full.txt
+724fa768224ce14140b2514950989cb4  41920 lines  data/diff_core.txt
+c04fa97dfaa39ef113da75313475622c  56592 lines  data2/diff_full.txt
+25ab72888b2efb4aaeddb4d254ccc3de  41319 lines  data2/diff_core.txt
+25558305210fc5411ada75e29c7e33c4  573800 lines  data/exh_core.txt
+a3160139ee005c2c8555980ef73133e5  56165 lines  data/ref_full.out
+a3160139ee005c2c8555980ef73133e5  56165 lines  data/c_full.out
+a3160139ee005c2c8555980ef73133e5  56165 lines  data/mine_full.out
+79ecb39e213b103334f322fc3c20640a  41920 lines  data/ref_core.out
+79ecb39e213b103334f322fc3c20640a  41920 lines  data/c_core.out
+79ecb39e213b103334f322fc3c20640a  41920 lines  data/mine_core.out
+500dbc2de988f1042f2a377373814bfb  56592 lines  data2/ref_full.out
+500dbc2de988f1042f2a377373814bfb  56592 lines  data2/c_full.out
+500dbc2de988f1042f2a377373814bfb  56592 lines  data2/mine_full.out
+1d95cdf72055f10d0a936be0f1c7d4b7  41319 lines  data2/ref_core.out
+1d95cdf72055f10d0a936be0f1c7d4b7  41319 lines  data2/c_core.out
+1d95cdf72055f10d0a936be0f1c7d4b7  41319 lines  data2/mine_core.out
+e8256025834dc783d436f8bd07d277f3  573800 lines  data/ref_exh.out
+e8256025834dc783d436f8bd07d277f3  573800 lines  data/c_exh.out
+e8256025834dc783d436f8bd07d277f3  573800 lines  data/mine_exh.out

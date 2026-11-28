@@ -1,0 +1,109 @@
+====================================================================================================
+PART 1. constants of derivation A
+   sigma_0 = 1.36602540378444   (note: 1.3660254038)
+   ell_0 = -zeta'/zeta(sigma_0) = 2.21720754048746  (2nd method 2.21720754048746; prime sum 2.21721)   (note: 2.2172075405)
+   ell   = -zeta'/zeta(2)       = 0.569960993094533  (2nd method 0.569960993094533; prime sum 0.5699610)   (note: 0.5699609931)
+      [ok] ell_0 two methods agree
+      [ok] ell_0 = 2.2172075405 (10 digits)
+      [ok] ell = 0.5699609931 (10 digits)
+   digamma(sigma_0/2) = -1.269116517 (note -1.2691165)   digamma((sigma_0+1)/2) = -0.3107851553 (note -0.3107852)   log pi = 1.144729886
+   c_0 = 1.16657587 (note 1.1665759)   c_1 = 1.71986874 (note 1.7198688; Lemma uses 1.7199)
+      [ok] c_0 <= 1.1665759 + 1e-7 and c_1 <= 1.7198688 + 1e-7 <= 1.7199
+   sup_gamma (3/4+g^2)/|rho(rho+1)| on a grid = 1.000000000000  (claimed <= 1, equality at 0)
+      [ok] kernel comparison of Prop. 7
+   (1/2pi) int dg/|rho(rho+1)| = 0.536591 (A: 0.5366 = 1/(2 AGM(1/2,3/2)) = 0.536591)   (1/2pi) int dg/|rho(rho+1)(rho+2)| = 0.17598828 (B: 0.17599)
+   boundary at u=2: coefficient of C T^2 = 36.0340864 (note 36.03409)   constant = 25.51663979 (note 25.51664)   -3 log log 2 = 1.099538762 (note 1.09954)
+      [ok] 36.03409 and 25.51664 are upper roundings
+   -g'(2) = 3T^2/(2 log^2 2) + (-6.9541) T + (-1.86742)   (note: -6.953 T - 1.867)
+   at T=2^16: (6/L)(T^1.5+2T)/T^2 = 0.00212983 (note <= 0.00213);  [T+(6/L)(TL+(1+ell)T+log2)]/T^2 = 0.000119772 (note <= 0.00013); both decrease in T
+      [ok] 36.04 >= 36.03409+0.00213 and 26.62 >= 25.51664+0.00013+1.09954
+====================================================================================================
+PART 2. derivation A at T = 2^64
+   L = 44.36141955584 (note 44.3614195558)
+   I(T):  quadrature 1.13595323022e+47   closed form (Ei) 1.13595323022e+47   rel.diff 6.95e-50   (note 1.135953230e47)
+   Z0(T): quadrature 1.44236167033e+56   closed form (Ei) 1.44236167033e+56   rel.diff 1.63e-49   (note 1.442361670e56)
+   I L/T^2.5 = 3.4479946211 (note 3.4479946211)    Z0 L/T^3 = 1.0193432241 (note 1.0193432241)
+      [ok] I and Z0 agree with the note to 9 digits
+      [ok] quadrature and closed forms agree to 1e-25
+   P(T) L/sqrt T = 1.26384435 (note 1.2638444)
+   M L/T^2.5 = 2.58599634 (note 2.5859963)    R L/T^2.5 = 3.79153349 (note 3.7915335)    L/sqrt T = 1.0329e-8 (note 1.0329e-8)
+   a = 1.46469381 (note 1.4646938)    c = 8.0828404 (note 8.0828404)
+      [ok] a <= 1.4646939 < 1.465 and c <= 8.0828405 < 8.1
+   composition of c: c_1 part 4.3633 (note 4.36), prime-power part 3.7196 (note 3.72)
+   3 omega L/(1.0193 T) at log q = 2.94e9: 1.894e-8 (note 1.9e-8);  (2^32-8.1)/1.465 = 2931718285.0 (note: bound > 1 for log q > 2.932e9)
+      [ok] Corollary A: (a log q + c)/(1-shrink) <= 1.465 log q + 8.1 for log q <= 2.94e9
+      [ok] Corollary A: for log q > 2.94e9 the right side exceeds 1
+   table (omega = floor(log q/log 3)):
+      log2 q     log q            delta Lemma A (mine)   (1.465 log q+8.1)/2^32 note: Lemma A / Corollary
+      1024       709.7827129      2.43936e-7             2.439906e-7            2.439360e-7 / 2.439906e-7
+      4096       2839.130852      9.700982e-7            9.703046e-7            9.700982e-7 / 9.703046e-7
+      16384      11356.52341      3.874747e-6            3.875561e-6            3.874747e-6 / 3.875561e-6
+      65536      45426.09363      1.549334e-5            1.549659e-5            1.549334e-5 / 1.549659e-5
+      131072     90852.18725      3.09848e-5             3.099128e-5            3.098480e-5 / 3.099128e-5
+      1048576    726817.498       0.0002478653           0.0002479171           2.478653e-4 / 2.479171e-4
+      16777216   11629079.97      0.003965816            0.003966645            3.965816e-3 / 3.966645e-3
+      [ok] table of note A reproduced (rel. 2e-6) and Lemma value <= Corollary value in every row
+   delta_A < 0.0004: Lemma A up to log q = 1172926.9451 (log2 q = 1692175.887) [note 1172926.9];  Corollary up to 1172681.7873 (log2 q = 1691822.1991) [note 1172681.8]
+      [ok] threshold 0.0004 of note A
+   delta_A < 0.005: Lemma A up to log q = 14661650.274 (log2 q = 21152290.142) [note 14661650.3];  Corollary up to 14658585.925 (log2 q = 21147869.22) [note 14658585.9]
+      [ok] threshold 0.005 of note A
+   on the domain log q < 131072 log 2 = 90852.18725: delta_A <= 3.0984804e-5; Corollary 3.0991285e-5; 4e-4/Corollary = 12.91
+====================================================================================================
+PART 3. constants of derivation B
+   cH2 = 2.021732599 (note 2.02173259)   cH1 = 3.062417089 (note 3.06241708)   cH0 = 3.494245831 (note 3.49424583)
+   |zeta'/zeta|(5/4) = 3.466654481 (note 3.46665448; prime sum 3.4667)   (3/2) = 1.505235356 (note 1.50523535; prime sum 1.50524)   (2) = 0.5699609931 (note 0.56996099)
+      [ok] zeta'/zeta values: two methods agree
+   parity a=1:  A3 = min{ log f/5 + 1.08001728, 4 log f/15 + 0.436876611, 2 log f/5 + 0.0126728297 }   A2 = min{ 2 log f/3 + 1.09219153, log f + 0.0316820743 }
+   parity a=0:  A3 = min{ log f/5 + 0.867174062, 4 log f/15 + 0.207967986, 2 log f/5 + -0.232809426 }   A2 = min{ 2 log f/3 + 0.519919964, log f + -0.582023565 }
+      note, a=1: 1.0800173, 0.4368767, 0.0126729 ; 1.0921916, 0.0316821     a=0: 0.8671741, 0.2079680, -0.2328094 ; 0.5199200, -0.5820235
+      [ok] the ten zero-sum constants of note B are upper roundings (7 digits) of mine
+   cBDY = 13.22322155 (note <= 13.2233)   c1 = 6.065197796 (<= 6.0652)   c2 = 30.15272625 (<= 30.1528)   c3 = 5.974751472 (<= 5.9748)
+      [ok] cBDY, c1, c2, c3 below the rounded values of the note
+   H(1)-|H'(1)| = U^2*(0.43183) - U*(2.0814) - 1.4427   (note 0.4318 U^2 - 2.0814 U - 1.4427)
+   sup_gamma (t^2+g^2)/(t |rho(rho+1)(rho+2)|), t=0.75: 0.400000000000   claimed kappa = 0.400000000000
+      [ok] kappa(t=0.75, order 3)
+   sup_gamma (t^2+g^2)/(t |rho(rho+1)(rho+2)|), t=1.00: 0.533333333333   claimed kappa = 0.533333333333
+      [ok] kappa(t=1.00, order 3)
+   sup_gamma (t^2+g^2)/(t |rho(rho+1)(rho+2)|), t=1.50: 0.800000000000   claimed kappa = 0.800000000000
+      [ok] kappa(t=1.50, order 3)
+   sup_gamma (t^2+g^2)/(t |rho(rho+1)|), t=1.00: 1.333333333333   claimed kappa = 1.333333333333
+      [ok] kappa(t=1.00, order 2)
+   sup_gamma (t^2+g^2)/(t |rho(rho+1)|), t=1.50: 2.000000000000   claimed kappa = 2.000000000000
+      [ok] kappa(t=1.50, order 2)
+   b_0, b_1, b_2 by quadrature: 1.066666667 3.271111111 14.94281481  (note 16/15, 736/225, 50432/3375 = 1.066666667 3.271111111 14.94281481)
+      [ok] b_j
+====================================================================================================
+PART 4. derivation B at T = 2^64
+   J/(T^2.5/lam): (15/16)-form 1.0774984557   definition 1.0774984557   (note 1.07749846)   J*/(T^2.5/lam) = 1.0851974706 (note 1.08519748)
+      [ok] two expressions for J agree (1e-25) and J <= J*
+   the four parts of J*/(T^2.5/lam): 1 + 0.069129137 + 0.014237142 + 0.0018310547 + 1.37e-7   (note 1 + 0.0691291 + 0.0142371 + 0.0018311 + 1.4e-7)
+   PP*/(T^2.5/lam) = 1.266228489 (note 1.26622849)    Den0/(T^3/lam) = 1 - 1.626e-19    V_0 = 6.5809097 (note <= 6.5810)
+   3(1+Lmax/log 3) lam/T = 1.527e-10 (note 1.53e-10);  total relative loss of the denominator <= 1.527e-10 (note 1.6e-10)
+   a_0 = 1.30223721333 (note 1.30223721331)    c_0 = 10.8308784333 (note 10.8308783203)
+      T^2-terms: contribution to a_0 2.48e-7 (note 2.5e-7), to c_0 7.12e-7 (note 7.2e-7)
+      [ok] a_0 <= 1.3023 and c_0 <= 10.9; agreement with the note: a_0 to 1e-9, c_0 to 2e-7
+   table:
+      log2 q     log q          delta_lin      delta*         delta_int      note: lin / * / int
+      1024       709.7827129    2.177549e-7    2.177284e-7    2.1619e-7      2.177549e-07 / 2.177284e-07 / 2.161900e-07
+      4096       2839.130852    8.634059e-7    8.633483e-7    8.572295e-7    8.634059e-07 / 8.633483e-07 / 8.572295e-07
+      16384      11356.52341    3.44601e-6     3.445828e-6    3.421388e-6    3.446010e-06 / 3.445828e-06 / 3.421388e-06
+      65536      45426.09363    1.377643e-5    1.377575e-5    1.367802e-5    1.377643e-05 / 1.377575e-05 / 1.367802e-05
+      131072     90852.18725    2.755032e-5    2.754897e-5    2.735353e-5    2.755032e-05 / 2.754897e-05 / 2.735353e-05
+      1048576    726817.498     0.0002203848   0.0002203741   0.0002188107   2.203848e-04 / 2.203741e-04 / 2.188107e-04
+      16777216   11629079.97    0.003526118    0.003525948    0.003500933    3.526118e-03 / 3.525948e-03 / 3.500933e-03
+      [ok] table of note B reproduced (rel. 2e-6), and delta_int <= delta* <= delta_lin in every row
+   Corollary B2 on a grid of 4001 values of log q in [log 3, 2^25 log 2]: max delta*/delta_lin = 0.99995179
+      [ok] Corollary B2 on the grid
+   delta_B < 0.0004: linear form up to log q = 1319186.07 (log2 q = 1903183.201) [note 1.319186e6]; delta* up to 1319249.727 [note 1.319250e6]; delta_int up to 1328676.156 (log2 q = 1916874.501) [note 1.328676e6]
+      [ok] thresholds 0.0004 of note B
+   delta_B < 0.005: linear form up to log q = 16489922.12 (log2 q = 23789928.87) [note 1.648992e7]; delta* up to 16490717.23 [note 1.649072e7]; delta_int up to 16608547.84 (log2 q = 23961069.6) [note 1.660855e7]
+      [ok] thresholds 0.005 of note B
+   on the domain: linear 2.7550315e-5, delta* 2.7548971e-5;  zero term 6 A3 J*/Den = 2.7548081e-5 (note 2.754808e-05), prime powers 8.8445e-10 (note 8.845e-10)
+      4e-4 / linear = 14.52 (note: factor 14.5)
+====================================================================================================
+PART 5. cross-comparison of the two derivations at T = 2^64 (leading constants)
+   I(T)/3 versus (16/15) J_int: I L/T^2.5 /3.2 = 1.077498319 ; J/(T^2.5/lam) = 1.077498456   (both ~ the factor from 1/log u; A's W differs from 3(T-u)^2 by O(T^-1))
+   A: a = (12/5)/sqrt3 * 1.0775 / 1.01934 = 1.464694      B: a = 6*(1/5) * 1.0852 / 1 = 1.302237
+   crossover: B's linear bound is below A's for log q > 17.21
+   time 88.5s
+RESULT: ALL CHECKS PASSED

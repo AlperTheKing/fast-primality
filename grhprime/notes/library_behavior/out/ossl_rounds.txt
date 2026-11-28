@@ -1,0 +1,18 @@
+OpenSSL 3.6.4 25 Aug 2026
+== 1. rounds of BN_check_prime on primes from BN_generate_prime_ex
+     256 bits: result=1 rounds=64 trial-division callback=1
+     512 bits: result=1 rounds=64 trial-division callback=1
+    1024 bits: result=1 rounds=64 trial-division callback=1
+    2047 bits: result=1 rounds=64 trial-division callback=1
+    2048 bits: result=1 rounds=64 trial-division callback=1
+    2049 bits: result=1 rounds=128 trial-division callback=1
+    3072 bits: result=1 rounds=128 trial-division callback=1
+== 2. benchmark inputs: rounds and thread CPU time
+   bits=1024 id=4 kind=P result=1 rounds=64 reps=9  mpz_powm min=0.2227 ms med=0.2332 ms | BN_check_prime min=9.415 ms med=10.839 ms | in units: min/min=42.28 med/med=46.48
+   bits=1024 id=6 kind=S result=0 rounds=0 reps=9  mpz_powm min=0.2217 ms med=0.2329 ms | BN_check_prime min=0.157 ms med=0.164 ms | in units: min/min=0.71 med/med=0.70
+   bits=2048 id=4 kind=P result=1 rounds=64 reps=7  mpz_powm min=1.5583 ms med=1.5670 ms | BN_check_prime min=76.381 ms med=84.936 ms | in units: min/min=49.01 med/med=54.20
+   bits=2048 id=6 kind=S result=0 rounds=0 reps=9  mpz_powm min=1.5486 ms med=1.5603 ms | BN_check_prime min=1.142 ms med=1.157 ms | in units: min/min=0.74 med/med=0.74
+   bits=4096 id=4 kind=P result=1 rounds=128 reps=3  mpz_powm min=10.9935 ms med=12.4448 ms | BN_check_prime min=1194.246 ms med=1196.872 ms | in units: min/min=108.63 med/med=96.17
+   bits=4096 id=6 kind=S result=0 rounds=0 reps=9  mpz_powm min=11.4595 ms med=12.5172 ms | BN_check_prime min=8.593 ms med=9.487 ms | in units: min/min=0.75 med/med=0.76
+   bits=8192 id=4 kind=P result=1 rounds=128 reps=1  mpz_powm min=83.8645 ms med=83.8645 ms | BN_check_prime min=9410.472 ms med=9410.472 ms | in units: min/min=112.21 med/med=112.21
+   bits=8192 id=6 kind=S result=0 rounds=0 reps=9  mpz_powm min=76.8083 ms med=83.0985 ms | BN_check_prime min=68.128 ms med=75.578 ms | in units: min/min=0.89 med/med=0.91

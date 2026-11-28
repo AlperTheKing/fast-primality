@@ -1,0 +1,19 @@
+{
+  "release_sha256": "91e4985be25521cbadbf0bb0f8b7013298904ae0930630ff9b050f0567079200",
+  "decision_example_sha256": "609e843d7cff750be732e669f4e5feb93d2385ff640da2a72d5a9616c08cd0c7",
+  "routine_tests": 31,
+  "ignored_tests": 13,
+  "random_comparisons": 900000,
+  "prime_decisions": 38760,
+  "rejected_primes": 0,
+  "certified_composite_decisions": 2700,
+  "accepted_certified_composites": 0,
+  "extremal_decisions": 18000000,
+  "extremal_accepted": 738,
+  "thread_visits": 1080,
+  "thread_load_range": [
+    3.25293,
+    3.662109
+  ],
+  "scalar_visits": 42720
+}

@@ -1,0 +1,7 @@
+{
+  "lanes": 4,
+  "other_project_jobs": [
+    "sibling project review kfuzz worker A",
+    "sibling project review kfuzz worker B"
+  ]
+}

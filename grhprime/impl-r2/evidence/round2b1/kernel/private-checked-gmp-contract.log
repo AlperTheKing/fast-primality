@@ -1,0 +1,123 @@
+gmp_version 6.3.0 bits_per_limb 64 sizeof(long) 8
+invert_limb done 0.1
+redc_1 done 12.5
+negative control redc_2 with +M^-1: wrong in 60 of 60
+redc_2 done 29.0
+redc_n done 90.7
+binvert done 147.9
+elapsed 149.6
+binvert                                  3210
+binvert+redc_n                           1080
+binvert_itch(1)                          7
+binvert_itch(100)                        264
+binvert_itch(101)                        264
+binvert_itch(102)                        264
+binvert_itch(1024)                       2564
+binvert_itch(103)                        264
+binvert_itch(104)                        264
+binvert_itch(105)                        284
+binvert_itch(106)                        284
+binvert_itch(107)                        284
+binvert_itch(108)                        284
+binvert_itch(109)                        284
+binvert_itch(110)                        284
+binvert_itch(111)                        284
+binvert_itch(112)                        284
+binvert_itch(113)                        304
+binvert_itch(114)                        304
+binvert_itch(115)                        304
+binvert_itch(116)                        304
+binvert_itch(117)                        304
+binvert_itch(118)                        304
+binvert_itch(119)                        304
+binvert_itch(120)                        304
+binvert_itch(121)                        324
+binvert_itch(122)                        324
+binvert_itch(123)                        324
+binvert_itch(124)                        324
+binvert_itch(125)                        324
+binvert_itch(126)                        324
+binvert_itch(127)                        324
+binvert_itch(128)                        324
+binvert_itch(129)                        344
+binvert_itch(130)                        344
+binvert_itch(131)                        344
+binvert_itch(17)                         49
+binvert_itch(2)                          9
+binvert_itch(200)                        504
+binvert_itch(2048)                       5124
+binvert_itch(255)                        644
+binvert_itch(256)                        644
+binvert_itch(257)                        664
+binvert_itch(3)                          13
+binvert_itch(300)                        764
+binvert_itch(4)                          14
+binvert_itch(400)                        1004
+binvert_itch(511)                        1284
+binvert_itch(512)                        1284
+binvert_itch(513)                        1304
+binvert_itch(59)                         154
+binvert_itch(60)                         154
+binvert_itch(600)                        1504
+binvert_itch(61)                         164
+binvert_itch(62)                         164
+binvert_itch(63)                         164
+binvert_itch(64)                         164
+binvert_itch(65)                         174
+binvert_itch(66)                         174
+binvert_itch(67)                         174
+binvert_itch(68)                         174
+binvert_itch(69)                         184
+binvert_itch(70)                         184
+binvert_itch(71)                         184
+binvert_itch(72)                         184
+binvert_itch(73)                         204
+binvert_itch(74)                         204
+binvert_itch(75)                         204
+binvert_itch(76)                         204
+binvert_itch(77)                         204
+binvert_itch(78)                         204
+binvert_itch(79)                         204
+binvert_itch(80)                         204
+binvert_itch(81)                         224
+binvert_itch(82)                         224
+binvert_itch(83)                         224
+binvert_itch(84)                         224
+binvert_itch(85)                         224
+binvert_itch(86)                         224
+binvert_itch(87)                         224
+binvert_itch(88)                         224
+binvert_itch(89)                         244
+binvert_itch(90)                         244
+binvert_itch(91)                         244
+binvert_itch(92)                         244
+binvert_itch(93)                         244
+binvert_itch(94)                         244
+binvert_itch(95)                         244
+binvert_itch(96)                         244
+binvert_itch(97)                         264
+binvert_itch(98)                         264
+binvert_itch(99)                         264
+cmp                                      8700
+copyi                                    8700
+invert_limb                              200140
+mul_1                                    8700
+redc_1                                   15420
+redc_1 U>=M*B^n                          5946
+redc_1 cy=1                              5832
+redc_1 up destroyed                      13446
+redc_2                                   32700
+redc_2 U>=M*B^n                          12410
+redc_2 cy=1                              12191
+redc_2 result>=M after sub               13055
+redc_2 up destroyed                      28448
+redc_n                                   10852
+redc_n U<M*B^n                           6729
+redc_n U>=M*B^n                          4123
+redc_n U>=M*B^n result>=M                2161
+sqr                                      5800
+sub_n                                    8700
+submul_1                                 8700
+tdiv_qr B^n mod M                        4000
+tdiv_qr x mod N                          4000
+FAILURES: 0

@@ -1,0 +1,20 @@
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 3 tests
+test send_sync_concurrent_stress ... ok
+test edge_cases_all_regimes has been running for over 60 seconds
+test random_one_million_vs_mpz_powm has been running for over 60 seconds
+test edge_cases_all_regimes ... ok
+test random_one_million_vs_mpz_powm ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 272.11s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

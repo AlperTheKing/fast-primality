@@ -1,0 +1,101 @@
+{
+  "fingerprint": {
+    "driver_sha256": "24b314228d4052a657cfbdf2065c8cd6764705a8c25d2e62af5840fac1a138d8",
+    "kernel_sha256": "096fd114318f55c1a7f07de32d8be620b643eb7f8349bf1477fdde2e4af879da",
+    "harness_sha256": "e87350c967c0ce2e1b2bfbc9d68c1d79a8f7c427351816fb2db0cd83be7eb1ed",
+    "vendored_hash_manifest_sha256": "7b254029c6cfaa25306b1ad805a4bff96266fa256868492114d5c391830d5ee0",
+    "gmp": "6.3.0",
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14) (Homebrew)",
+    "rustflags": "-C overflow-checks=on",
+    "profile": "checked",
+    "release_profile": {
+      "opt-level": 3,
+      "lto": "thin",
+      "codegen-units": 1,
+      "overflow-checks": true
+    },
+    "cargo_manifest_sha256": "05f5854e88c6404fd7fd593a4fc79e39b8baa9353e41fce392fdb74212b12aaf",
+    "executable_sha256": "3c3f52afc63da0be43620ba67e5002fdeac11d520b785f08a0bd5909b04ba789"
+  },
+  "executable_sha256": "3c3f52afc63da0be43620ba67e5002fdeac11d520b785f08a0bd5909b04ba789",
+  "command": [
+    "target/round2b1-checked/release/deps/kernel-3a8648906b508726",
+    "integrated_random_census",
+    "--ignored",
+    "--exact",
+    "--nocapture",
+    "--test-threads=1"
+  ],
+  "batch": 17,
+  "other_known_project_jobs": "serial private kernel review; D1 vectors on up to two other lanes; E, F, and vendor suites finished",
+  "start_unix": 1795796932.617644,
+  "start_load": [
+    11.73681640625,
+    10.9208984375,
+    13.21875
+  ],
+  "returncode": 0,
+  "end_unix": 1795796939.492915,
+  "end_load": [
+    11.91796875,
+    10.9716796875,
+    13.22314453125
+  ],
+  "output": "\nrunning 1 test\ntest integrated_random_census ... batch=17 kernels=neon,ref cases_per_kernel_per_api=50000 widths=2..512\nok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 6.87s\n\n",
+  "locally_observed_overlapping_campaigns": [
+    "D1 serial regression prime",
+    "D1 vector configuration matrix",
+    "Independent private arithmetic tests on the instrumented copy"
+  ],
+  "independent_project_jobs": [
+    "Independent kernel review, queue A, diff_large_3005",
+    "Independent kernel review, queue B, corpus_pass2_4096b",
+    "Independent mathematical reference checks"
+  ],
+  "sibling_activity_evidence": {
+    "ledger": "evidence/round2b1/kernel/sibling-activity/later/intervals.json",
+    "ledger_sha256": "aec4a4be1ba800971a2172c8e6782d78a5601056b2c14bb76b345c3dc125953b",
+    "snapshot_utc": "2026-11-27T17:45:13.353134+00:00",
+    "observations_utc": [
+      [
+        "2026-11-27T16:28:52.617644+00:00",
+        "2026-11-27T16:28:59.492915+00:00"
+      ]
+    ],
+    "intersections": [
+      {
+        "label": "Independent kernel review, queue B, corpus_pass2_4096b",
+        "source": "notes/kernel_review/fuzz/logs/runB.status",
+        "overlap_start_utc": "2026-11-27T16:28:52.617644+00:00",
+        "overlap_end_utc": "2026-11-27T16:28:59.492915+00:00",
+        "window_end_status": "end"
+      },
+      {
+        "label": "Independent kernel review, queue A, diff_large_3005",
+        "source": "notes/kernel_review/fuzz/logs/runA.status",
+        "overlap_start_utc": "2026-11-27T16:28:52.617644+00:00",
+        "overlap_end_utc": "2026-11-27T16:28:59.492915+00:00",
+        "window_end_status": "end"
+      }
+    ],
+    "output_events": [
+      {
+        "label": "Independent mathematical reference checks",
+        "time_utc": "2026-11-27T16:28:54.502958+00:00",
+        "source": "notes/frobenius/attack_rqft/data/exh_core.txt"
+      }
+    ],
+    "output_event_interpretation": "File writes are point evidence. Their producing jobs have unknown start and end times.",
+    "observations_extend_past_snapshot": false
+  },
+  "launcher_description_as_recorded": "serial private kernel review; D1 vectors on up to two other lanes; E, F, and vendor suites finished",
+  "concurrent_project_jobs": [
+    "D1 serial regression prime",
+    "D1 vector configuration matrix",
+    "Independent kernel review, queue A, diff_large_3005",
+    "Independent kernel review, queue B, corpus_pass2_4096b",
+    "Independent mathematical reference checks",
+    "Independent private arithmetic tests on the instrumented copy"
+  ],
+  "inventory_as_recorded": "bench/results-2b1/as-recorded/correctness-and-kernel/evidence/round2b1/kernel/checked-batch-17.json"
+}

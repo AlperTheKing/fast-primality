@@ -1,0 +1,7 @@
+=== Program own unit benchmark (results/prog_bench_1024_4096) ===
+bits=1024 (n=20): mpz-wide=0.7663M mpz-b2=0.6540M (0.8535x) neon-wide=0.7042M (mpz/nw=1.0881x) neon-short=0.6135M (mpz/ns=1.2491x, nw/ns=1.1479x) ref-short=0.7045M (ref/ns=1.1484x)
+bits=2048 (n=20): mpz-wide=5.1097M mpz-b2=4.3261M (0.8467x) neon-wide=5.1225M (mpz/nw=0.9975x) neon-short=4.4576M (mpz/ns=1.1463x, nw/ns=1.1492x) ref-short=4.4877M (ref/ns=1.0068x)
+bits=4096 (n=20): mpz-wide=35.9747M mpz-b2=31.3851M (0.8724x) neon-wide=35.9721M (mpz/nw=1.0001x) neon-short=31.7047M (mpz/ns=1.1347x, nw/ns=1.1346x) ref-short=31.8211M (ref/ns=1.0037x)
+
+=== thread-bench 2048-s7 prime & composite ===
+--- results/thread_bench_2048_s7.csv ---

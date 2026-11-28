@@ -1,0 +1,35 @@
+gmp-6.3.0 mpz/pprime_p.c d01396fb72f203907f5b5d404dab4961ff81866f427a7eb53591411a7fe2da8f same-as-debian
+gmp-6.3.0 mpz/millerrabin.c b06e31750fa168badecdbff38c7e0e2676a3d43697c418c4c205a2386acd540b same-as-debian
+gmp-6.3.0 mpz/stronglucas.c 6593722b389e44d4e693cadf1476474b828b1ee72e32598998ac4d80d7b8ba8e same-as-debian
+gmp-6.3.0 mpz/lucmod.c 0f5938af48af7cfd5c3ac9bc5ce500ae2fa708961df35f08277b40756bf0926c same-as-debian
+gmp-6.3.0 mpn/generic/strongfibo.c 872b14a472cc6e59007cae70b54dbcaec211ccb1953f3566f29802b58c1bbaf9 same-as-debian
+gmp-6.3.0 mpn/generic/fib2m.c 9e97b65da3e07ac60105a3850ecc5f8ddf91cd5457f9c5276984f48de26e596f same-as-debian
+gmp-6.3.0 mpz/powm.c 78f9a6940e32c13f0c6cf8e3d9ee8f7c0f1eaa1e67545fe654f40f6661a35203 same-as-debian
+gmp-6.3.0 mpn/generic/powm.c 00e94d31c7e9d086438c339577152a65c76d79859d09a3f5c6d874a749753db6 same-as-debian
+gmp-6.3.0 rand/randdef.c 793962087621f62f15b7952dbd3ae23a062bd139cb3f179577dc1e43c9ab5eea same-as-debian
+gmp-6.3.0 rand/randmt.c 0926c82fb043f0d465b703620f2ce63c5236d5ae2c6648e3e27d1b0972f23fc2 same-as-debian
+gmp-6.3.0 rand/randmts.c c44cfe21a5266671f57313f89e23f0bacac6803140e918cf47432596a762f291 same-as-debian
+gmp-6.3.0 mpz/urandomm.c 7240153161fd108a7cbd043ba6a9f6edd1996b2a2164a179ee9ada6f377a488e same-as-debian
+gmp-6.3.0 mpz/mul.c 743b070fb0edeb35581aec7d440e486b8d4dfebb4b5fc0f492df2fd494af44f9 same-as-debian
+gmp-6.3.0 gmp-impl.h 7e10f925e81176a7f5e2c7af5c86b050449f949b49f8c258f00dbbe52b6d18dc same-as-debian
+gmp-6.3.0 rand/randmt.h 6db0b838f0bbaeb9fdfbc8f2b3399b5fb6712ec42d3d02491d6fef7db03b7dac same-as-debian
+gmp-6.3.0 doc/gmp.texi affc59d578fe92a592b702336d782aa16fbb1a67edbf0f84b4c2e75d4ebe5e69 not-in-debian
+flint-3.5.0 src/fmpz/is_prime.c 56a893f1408917417b1edb33c9457ea5d542fc5e5b196cb7bf355f2f50c44266
+flint-3.5.0 src/fmpz/is_strong_probabprime.c 091ac12f114ae672bbeb77ca85637906b6e7b91fc6987b43a2efbf7cb530426a
+flint-3.5.0 src/fmpz/is_probabprime_lucas.c a2bb17fedd7584e33cc862e52be42388bb593d05f56e748774c63df45bef61b9
+flint-3.5.0 src/fmpz/is_probabprime_BPSW.c c6add7e938b5e70cb55fae3225265d7b470bc8220c13245ca99937e9f69a79a4
+flint-3.5.0 src/fmpz/lucas_chain.c 9f6822ba176a4e6b8086170fc902286979e772a74889ae702cdbc10056e57e4e
+flint-3.5.0 src/fmpz/powm.c a325ffdefa7a10b71ea501c55cd0a6de05008fed4bc831eb5ef24dee4b1a51df
+flint-3.5.0 src/mpn_extras/factor_trial.c 84b64302b66f120dd1553791402baa414eec29eeb235ddce965e944782e76fd5
+flint-3.5.0 src/fmpz_mod/ctx.c 73a8f5c7090304e997a0059f5b60fd249247d67860e78f1af2eb68f729d4670a
+flint-3.5.0 src/fmpz_mod/mul.c e60779d09013ab0796ce0545ea9e7fb047bffa584aa1ddaba79b59aced4227cc
+flint-3.5.0 src/mpn_mod/ctx.c d7992de2f176cb9cd73eebcfdecd9af5ee932e7f5e1f81b17be2b9397c9219ac
+flint-3.5.0 src/mpn_mod/ring.c 6997debd9dde45789306463943dc3d503cbe819cbccb01efdbfa7e9d14654615
+flint-3.5.0 src/mpn_mod.h 649bc09bfb18dc0a401ab3d97820d65346c8610ad75d0e13eea40196ca65229a
+flint-3.5.0 src/gr/fmpz_mod.c 9fb16ed8c22e56f1470ddc2f2db91f29f758c92a1dd57431f9cbad813e57858c
+flint-3.5.0 src/ulong_extras/ll_is_prime.c f2b904346af95b8d148d19a1458b647c056201de27790f57376720f300be3457
+flint-3.5.0 doc/source/fmpz.rst ad4e8d33e782d3a089f96a0e8803d401091a0ffab2244f986b79f4001ad75593
+openssl-3.6.4 crypto/bn/bn_prime.c a7ca55502493a31580ee26d2bb445a46b34d52b89105df7dbc01b700f93feb19
+openssl-3.6.4 crypto/bn/bn_prime.h 931ec406e0bb3a5abd0dd542d4e1691b8373ebb09cf6f4336f98a2a7880b1817
+openssl-3.6.4 crypto/bn/bn_rand.c cb28bd36f1c9ec65f97b62378b70bcca4008dacc4b79975d0897e31f36f0348c
+openssl-3.6.4 doc/man3/BN_generate_prime.pod 89d2ad5551fb8cbb33c450add33f6661381ab01243f69ee07e3fc2fc419bdc8b

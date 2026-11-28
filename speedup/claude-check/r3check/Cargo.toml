@@ -1,0 +1,21 @@
+[package]
+name = "r3check"
+version = "0.1.0"
+edition = "2024"
+
+# Independent check of the multi-stream kernel functions against vectors made with Python integers
+# (../gen_vectors.py). "kernel" is a symbolic link to the crate under test.
+[dependencies]
+neon-kernel = { path = "kernel" }
+
+[features]
+# Build the six functions from the r2 functions, sequentially (to validate the vectors and this harness).
+fallback = []
+# Kernel that has pow_limb_multi, pow_wide_multi, mont_sqr_multi, mont_mul_multi but not yet lucas_v_q1 and bpsw_core
+# (those two are then built from the kernel's single-stream Montgomery functions).
+p1 = []
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

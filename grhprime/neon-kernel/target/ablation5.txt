@@ -1,0 +1,31 @@
+
+=== 512 bits (8 limbs, reps=101) ===
+method                 min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm               0.0398     0.0402      1.000x      1.000x
+gmp_redc2+swap         0.0365     0.0370      1.093x      1.084x
+4wu_8                  0.0268     0.0270      1.484x      1.490x
+
+=== 768 bits (12 limbs, reps=41) ===
+method                 min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm               0.1152     0.1156      1.000x      1.000x
+gmp_redc2+swap         0.1005     0.1015      1.146x      1.139x
+4wu_12                 0.0818     0.0830      1.409x      1.392x
+
+=== 1024 bits (16 limbs, reps=41) ===
+method                 min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm               0.2303     0.2323      1.000x      1.000x
+gmp_redc2+swap         0.1993     0.2006      1.156x      1.158x
+4wu_16                 0.1991     0.2072      1.157x      1.121x
+kara_gredc2_16         0.1904     0.1928      1.210x      1.204x
+
+=== 1536 bits (24 limbs, reps=41) ===
+method                 min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm               0.6813     0.6965      1.000x      1.000x
+gmp_redc2+swap         0.6108     0.6515      1.115x      1.069x
+kara_gredc2_24         0.5673     0.5928      1.201x      1.175x
+
+=== 2048 bits (32 limbs, reps=19) ===
+method                 min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm               1.5499     1.5760      1.000x      1.000x
+gmp_redc2+swap         1.3627     1.5006      1.137x      1.050x
+kara2_gredc2_32        1.4077     1.5047      1.101x      1.047x

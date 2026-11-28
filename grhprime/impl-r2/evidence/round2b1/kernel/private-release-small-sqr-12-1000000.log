@@ -1,0 +1,1 @@
+{"calls": 1000000, "moduli": 30895, "routine": "sqr", "k": 12, "seed": 112, "seconds": 1.1, "failures": 0}

@@ -1,0 +1,9 @@
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running unittests src/lib.rs (target/release/deps/grhprime-406a18561608f323)
+
+running 1 test
+test sqft3::validation::reference_decisions ... complete_decisions=100000 reasons={"cgcd": 33, "conj": 8231, "mr2": 28295, "pass": 37628, "square": 10005, "trial": 15780, "zgcd": 28}
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.44s
+

@@ -1,0 +1,4 @@
+weighted numerator upper bound < 34371574770471
+weighted denominator lower bound > 136642548694013751
+exact upper ratio = 4809221015839579354252005/19118827729758357546208128448
+ratio < 0.000254

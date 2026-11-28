@@ -1,0 +1,37 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "bench/results-2b1/correctness/publish_vectors.py"
+  ],
+  "release_profile": {
+    "applies_to": "aggregation only",
+    "profiles_of_raw_decisions": "See the manifests beside each TSV for build settings."
+  },
+  "other_project_jobs": [
+    "sibling project review kfuzz workers A and B documented by the project inventory"
+  ],
+  "sha256": {
+    "campaign.py": "910382eb9f388303ceb827af2110b2522e350c575273172030b69ebd69fbbf1d",
+    "coverage.py": "16387be8be206ef16bbdc585c81ce0ed983464dd370c76c33f4a84edff743995",
+    "verify_coverage.py": "aea5c22adc2f0ed93b8f65d37047e67a314851df4c22adefde9aa8ef7ed3d9e3",
+    "check_proof_counts.py": "71a7334db5ae85b5496e9e7c2d7475ce6e97c006b6e52b318e2101453aa3bcd6",
+    "publish_vectors.py": "ad951f0a283dd7ade980b26c66dcb46e3d860f19f20973d50f4ba78155b16cba",
+    "native-lanes.sh": "80570075903f197297fb0cfa0c61e31ec58958d449409817b941956ce3cfb40e",
+    "native-lanes.log": "8c8656d09ab5274c273bd4edca5df08de1bc5c97ad43565c850a1c31197633e7",
+    "vector-table.md": "ad5fea58b16c152c97a03536f3021ed9029a6e7cdba052755441892052ce7a64",
+    "vector-index.csv": "2b8f4f6c8b1c50e96e9cda2f0ae3e14c8c980b5beb26eee31105aade8e2e4230",
+    "vector-summary.json": "e100ea1230f490c024b8befbbb04d509b836a4d2dc358741053b6b76afa36842",
+    "coverage.json": "27991f223357e52be912e9775cdd27991075e0d22be2dc5affe975cddd635728",
+    "proof-counts.csv": "f8b3386b1ab74b756602d6cc019067f67fb6b7d9fa7b20c12a6b2ec0f5c282fd",
+    "estimate_proofs.py": "8356f4f5db53fd51ae687e973758856f51a5baeca78f96c617358a0ca586a37e",
+    "deterministic-work.csv": "a316b024daf00c11c293c63d476fef640a99cd0e1d96d8d210e4cacd7665b8be",
+    "composites-k1.tsv": "eb575ade4d919f1b45a999e0f31accd4c7f0d8a7a949b6904c97ddb60af9201d",
+    "vectors-matrix.tsv": "05ad0c93f25475c8205fd36e74d27b6289ad1367c10e94cac9ee8d978e211c01",
+    "vectors-regression-k1.tsv": "89f3fd2a97830e3ec9d9577b3a9e07b92b10da97aa53ed71f5d2cdac0767da4f",
+    "vectors-selected-proofs.tsv": "386838396050d2acb21f1445254734f81b02a515f4e32c411a0153a6113891d3",
+    "resume-proofs.sh": "3b3ac2e1e10dcd23843eff7bf129daf80228f3b963f4843720d3eddcda89461c"
+  },
+  "total_completed_vector_decisions": 68104,
+  "unexecuted_deterministic_prime_decisions": 10436
+}

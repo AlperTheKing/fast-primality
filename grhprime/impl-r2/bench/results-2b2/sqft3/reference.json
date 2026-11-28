@@ -1,0 +1,18 @@
+{
+  "decisions": 100000,
+  "reference_reason": {
+    "pass": 37628,
+    "square": 10005,
+    "mr2": 28295,
+    "conj": 8231,
+    "trial": 15780,
+    "cgcd": 33,
+    "zgcd": 28
+  },
+  "reference_sha256": "63a8181342fe2300c30b4e4ead7b1cae31b5fc982352c528f1d953ecf16fed97",
+  "input_sizes": {
+    "word": 90000,
+    "multi": 10000
+  },
+  "replay_sha256": "f78d272a8250b6c0c6fce2517f921ce320729f327b4d2f322e3a203b1c60dafb"
+}

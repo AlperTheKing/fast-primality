@@ -1,0 +1,23 @@
+   Compiling grhprime v0.1.0 (/repo/grhprime/impl-r2)
+warning: fields `index` and `root` are never read
+   --> src/sqft3.rs:362:5
+    |
+360 | struct RoundEnd {
+    |        -------- fields in this struct
+361 |     code: &'static str,
+362 |     index: Option<usize>,
+    |     ^^^^^
+363 |     root: Option<Root>,
+    |     ^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `grhprime` (lib) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 4m 24s
+  Executable unittests src/lib.rs (target/release/deps/grhprime-406a18561608f323)
+  Executable unittests src/main.rs (target/release/deps/grhprime-081ac6c39e93b921)
+  Executable tests/cli.rs (target/release/deps/cli-1491aceee5e3a7ef)
+  Executable tests/flint_threads.rs (target/release/deps/flint_threads-08a5c47a507107f5)
+  Executable tests/kernel.rs (target/release/deps/kernel-70aae6d46932eff6)
+  Executable tests/scripted.rs (target/release/deps/scripted-d469cd213597b70c)
+  Executable tests/verdicts.rs (target/release/deps/verdicts-b828d5ee69461aca)

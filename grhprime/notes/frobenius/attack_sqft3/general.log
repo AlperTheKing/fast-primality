@@ -1,0 +1,6 @@
+738 n, 349s, mismatches (brute/dlog/formula/classes): 0
+  nonsqfree-small          worst SQFT one round 1.6000e-03 (SQFT3 1.6000e-03) at n=125 {5: 3} c=2
+  nonsqfree-sqft-domain    worst SQFT one round 3.5735e-06 (SQFT3 3.5735e-06) at n=12167 {23: 3} c=-1 SQFT ratio to 2^-12 0.0146
+  w4-small                 worst SQFT one round 0.0000e+00 (SQFT3 0.0000e+00) at n=5005 {5: 1, 7: 1, 11: 1, 13: 1} c=2
+  w4-dlog                  worst SQFT one round 1.3597e-08 (SQFT3 5.0361e-10) at n=2331629 {29: 1, 37: 1, 41: 1, 53: 1} c=2 SQFT ratio to 2^-12 0.0001
+  w5-dlog                  worst SQFT one round 0.0000e+00 (SQFT3 0.0000e+00) at n=31367009 {23: 1, 29: 1, 31: 1, 37: 1, 41: 1} c=3 SQFT ratio to 2^-12 0.0000

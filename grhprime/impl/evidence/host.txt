@@ -1,0 +1,8 @@
+Darwin 27.2.0 arm64
+rustc 1.95.0 (59807616e 2026-04-14) (Homebrew)
+cargo 1.95.0 (f2d3ce0bd 2026-03-21) (Homebrew)
+6.3.0
+3.5.0
+Apple clang version 21.0.0 (clang-2100.4.1.1)
+Chip: Apple M4 Max
+Model: Mac16,5

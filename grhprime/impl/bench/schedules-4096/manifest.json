@@ -1,0 +1,41 @@
+{
+  "bits": 4096,
+  "threads": 3,
+  "blocks": 9,
+  "methods": [
+    "ours-short"
+  ],
+  "schedules": [
+    "gated",
+    "eager"
+  ],
+  "seed": 20261127,
+  "order": "Python random.Random.shuffle per block",
+  "python": "3.11.16",
+  "witnesses": "fresh operating-system words",
+  "clock": "CLI monotonic elapsed_ns after parsing, including worker startup/join",
+  "executable_sha256": "5b5d353c1108ccd3f2e5c226765bebab39fa63241ea8c39d5e6d32d3e075f794",
+  "input_sha256": {
+    "4096-phi8": "cadc27692b3239d6b659f201e575d661ab99314357214966172ee06745e645b3",
+    "4096-phi4": "d1cc21f472fb2b95798d6a44dac57c6362303695ef701da3f712727e8ba96bb2",
+    "4096-s7": "2a7027b998981d706b67b9d235a7fda4287f05b9801bfa70776982e1c8f243cd",
+    "2048-phi8": "799e38c2b50526bc7ecec3d8a9d34d1b8af3227fcf7be2680e83f037cac5c175",
+    "2048-phi4": "4f7d45f9bdbc371f8791e1d7ec8c162fc5f5562c3e02ee9389c0062a0f7ea0de",
+    "4096-semiprime": "52801855d5b70f61e5a54a32daa57fb63a39116e13dadd61cd11c483d6e406ba"
+  },
+  "script_sha256": "d4fdad5a5ad0353840fad234314c78d4dd0c95c80e88f5395268181906471ee1",
+  "utc_end_unix": 1795777746.76503,
+  "start_load_1_5_15": [
+    184.64892578125,
+    184.443359375,
+    174.54931640625
+  ],
+  "end_load_1_5_15": [
+    185.3173828125,
+    184.5849609375,
+    174.6572265625
+  ],
+  "guarantee": "conditional on GRH, upper bound 0.000067759165",
+  "raw_sha256": "5f0c22ae780760a239deae03440e9cfebf2a4fb550190bc8e991fae52a24159e",
+  "summary_sha256": "5ed37a2e652663252f4c54cd169037cfdb0fc225d8468702307e1f9e656a6c6a"
+}

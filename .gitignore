@@ -1,0 +1,18 @@
+# build output; the kernel reports cite a few result tables that were written into target/, which are kept
+**/target/*
+!grhprime/neon-kernel/target/*.txt
+!grhprime/neon-kernel-r2/target/*.txt
+**/target-*/
+__pycache__/
+*.dSYM/
+*.o
+*.rlib
+*.rmeta
+.DS_Store
+# helper programs that are compiled from the C files next to them
+grhprime/bench/vectors/tools/gen
+grhprime/bench/vectors/tools/flint_prove
+grhprime/bench/vectors/tools/psi_search
+grhprime/bench/vectors/tools/factor_smooth
+# regenerated test vectors (speedup/claude-check/README.md)
+speedup/claude-check/vectors_*.txt

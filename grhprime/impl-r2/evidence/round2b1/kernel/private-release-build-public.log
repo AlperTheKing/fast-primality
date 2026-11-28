@@ -1,0 +1,4 @@
+   Compiling neon-kernel v0.1.0 (/repo/grhprime/impl-r2/vendor/neon-kernel-r2)
+   Compiling grhprime v0.1.0 (/repo/grhprime/impl-r2)
+   Compiling bbk v0.1.0 (/repo/grhprime/impl-r2/target/round2b1-private-release/blackbox)
+    Finished `release` profile [optimized] target(s) in 31.57s

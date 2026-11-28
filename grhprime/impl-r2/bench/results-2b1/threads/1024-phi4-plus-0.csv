@@ -1,0 +1,16 @@
+file,bits,expected,seed,block,position,method,k,bases,verdict,rounds,wall_ns,total_cpu_ns,worker_cpu_ns,serial_cpu_ns,critical_path_ns,load_1m_before,load_1m_after
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,1,ours-eager,3,short,probable_prime,4,429250,876000,377375 188833 186000,49375,426750,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,2,ours-gated,1,short,probable_prime,4,710958,709000,704375,5667,710042,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,3,ours-eager,4,short,probable_prime,4,369125,929000,173417 175458 176708 274000,46500,320500,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,4,ours-eager,1,short,probable_prime,4,723000,722000,714000,7834,721834,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,5,ours-eager,7,short,probable_prime,4,371333,943000,174000 188666 174542 266333,49291,315624,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,6,mr7-neon,3,wide,probable_prime,7,637541,1464000,600958 402041 395083,35167,636125,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,7,ours-eager,2,short,probable_prime,4,383958,747000,362583 349250,19792,382375,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,8,mr7-neon,7,wide,probable_prime,7,536875,1965000,198125 201166 196958 324958 214334 405125 196583,105667,510792,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,9,mr7-neon,2,wide,probable_prime,7,803667,1407000,786250 590250,15792,802042,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,10,ours-gated,3,short,probable_prime,4,432417,822000,175125 175459 182666,240541,423207,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,11,mr7-neon,4,wide,probable_prime,7,576250,1641000,393000 393042 396833 340042,43084,439917,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,12,mr7-neon,1,wide,probable_prime,7,1368333,1367000,1363458,3708,1367166,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,13,ours-gated,4,short,probable_prime,4,413500,784000,172708 183375 178375,209042,392417,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,14,ours-gated,7,short,probable_prime,4,408833,772000,175208 183959 175333,207875,391834,32.855957,32.855957
+"bench/corpus/inputs/1024-phi4-plus-0.txt",1024,prime,20261127,1,15,ours-gated,2,short,probable_prime,4,560292,754000,357833 178208,200875,558708,32.855957,32.855957

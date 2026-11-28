@@ -1,0 +1,7 @@
+file	bits	class	symbol5	kind
+inputs/512-phi4-minus-0.txt	512	phi4	-1	prime
+inputs/512-phi4-plus-0.txt	512	phi4	1	prime
+inputs/512-phi8-minus-0.txt	512	phi8	-1	prime
+inputs/512-phi8-plus-0.txt	512	phi8	1	prime
+inputs/512-s7-minus-0.txt	512	s7	-1	prime
+inputs/512-s7-plus-0.txt	512	s7	1	prime

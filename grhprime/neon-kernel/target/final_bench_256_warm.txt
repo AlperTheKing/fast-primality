@@ -1,0 +1,5 @@
+Load average at start: 120.01 120.99 131.96
+  bits reps |   powm_min   powm_med |    ref_min    ref_med |   ours_min   ours_med |  p/o_min  p/o_med  r/o_min  r/o_med
+  1024   45 |     0.2306     0.2320 |     0.2156     0.2194 |     0.1860     0.1897 |   1.240x   1.223x   1.159x   1.157x
+   256  105 |     0.0104     0.0108 |     0.0127     0.0130 |     0.0044     0.0046 |   2.349x   2.364x   2.868x   2.827x
+Load average at end: 120.01 120.99 131.96

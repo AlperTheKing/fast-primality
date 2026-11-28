@@ -1,0 +1,19 @@
+   Compiling neon-kernel v0.1.0 (/repo/grhprime/neon-kernel-r2)
+    Finished `release` profile [optimized] target(s) in 1m 25s
+     Running `target/release/examples/ablate_quad`
+
+=== Pure-Rust Fixed-Size Quadratic Ablation (c = -7) ===
+  bits |  S1_cios1  S1_cios2    S2_sos   S2_cios     S3_3S |     1_sqr |    M_kara   M_lazy4
+   256 |       143       132       136       132       158 |        14 |       154       145
+   384 |       280       266       265       270       299 |        23 |       340       333
+   512 |       447       423       458       412       462 |       159 |       698       717
+   768 |       915       878       956       899       952 |       333 |      1313      1420
+  1024 |      1581      1561      1585      1529      1675 |       599 |      2241      2307
+
+=== Pure-Rust Fixed-Size Quadratic Ablation (c = +5) ===
+  bits |  S1_cios1  S1_cios2    S2_sos   S2_cios     S3_3S |     1_sqr |    M_kara   M_lazy4
+   256 |       141       133       117       114       130 |        12 |       140       138
+   384 |       273       260       229       232       268 |        23 |       311       305
+   512 |       440       413       455       403       427 |       150 |       629       684
+   768 |       924       885       969       911       979 |       332 |      1313      1388
+  1024 |      1572      1543      1578      1522      1598 |       577 |      2103      2275

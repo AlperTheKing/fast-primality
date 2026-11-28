@@ -1,0 +1,12 @@
+=== REFEREE ADVERSARIAL CORRECTNESS AUDIT (PART 1: VECTORS + CORPUS + SPECIAL PRIMES) ===
+load_start=[4.63037109375, 4.82861328125, 5.0859375]
+
+=== 1. Vector corpus (127 records from ../bench/vectors/) ===
+vectors checked: total=127 (primes=64, composites=63), prime_tests=3866, prime_rejections=0
+
+=== 2. Benchmark corpus (114 records from crate/bench/corpus/) ===
+corpus checked: total=114 (primes=96, composites=18), prime_tests=5796, prime_rejections=0, comp_false_passes=0
+
+=== 3. Special primes, primes just above 2^64, Mersenne, high-v3, large-c ===
+special primes checked: 49 primes, 10780 tests, 0 rejections
+Total prime decisions in Part 1: 20,442 (0 rejections).

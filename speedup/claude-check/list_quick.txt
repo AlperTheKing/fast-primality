@@ -1,0 +1,3 @@
+../../grhprime/impl-r2/bench/corpus/inputs/1024-composite-0.txt
+../../grhprime/impl-r2/bench/corpus/inputs/1024-phi8-plus-0.txt
+../../grhprime/impl-r2/bench/corpus/inputs/1024-s7-minus-0.txt

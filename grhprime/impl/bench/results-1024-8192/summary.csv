@@ -1,0 +1,97 @@
+bits,class,method,count,minimum_cpu_ns,median_cpu_ns,guarantee
+1024,phi4,flint,9,679666,697375,no per-fixed-composite bound assigned to the native library policy
+1024,phi4,gmp24,9,899000,945875,no per-fixed-composite bound assigned to the native library policy
+1024,phi4,gmp31,9,2467791,2624208,no per-fixed-composite bound assigned to the native library policy
+1024,phi4,mr7,9,1632334,1644083,unconditional composite false-pass bound at most 1/16384
+1024,phi4,ours-short,9,853125,892583,pending discrete character-bias certificate; conditional target below 7e-5
+1024,phi4,ours-wide,9,950834,983042,unconditional composite false-pass bound at most 0.000064
+1024,phi8,flint,9,652667,686750,no per-fixed-composite bound assigned to the native library policy
+1024,phi8,gmp24,9,1009875,1059291,no per-fixed-composite bound assigned to the native library policy
+1024,phi8,gmp31,9,2677750,2737250,no per-fixed-composite bound assigned to the native library policy
+1024,phi8,mr7,9,1563417,1646417,unconditional composite false-pass bound at most 1/16384
+1024,phi8,ours-short,9,631750,666333,pending discrete character-bias certificate; conditional target below 7e-5
+1024,phi8,ours-wide,9,686875,728708,unconditional composite false-pass bound at most 0.000064
+1024,s7,flint,9,654500,684750,no per-fixed-composite bound assigned to the native library policy
+1024,s7,gmp24,9,1042000,1059750,no per-fixed-composite bound assigned to the native library policy
+1024,s7,gmp31,9,2692750,2856917,no per-fixed-composite bound assigned to the native library policy
+1024,s7,mr7,9,1558833,1641917,unconditional composite false-pass bound at most 1/16384
+1024,s7,ours-short,9,1454792,1536125,pending discrete character-bias certificate; conditional target below 7e-5
+1024,s7,ours-wide,9,1636542,1961208,unconditional composite false-pass bound at most 0.000064
+1024,semiprime,flint,9,206708,220875,no per-fixed-composite bound assigned to the native library policy
+1024,semiprime,gmp24,9,196250,206291,no per-fixed-composite bound assigned to the native library policy
+1024,semiprime,gmp31,9,197292,205625,no per-fixed-composite bound assigned to the native library policy
+1024,semiprime,mr7,9,224083,235875,unconditional composite false-pass bound at most 1/16384
+1024,semiprime,ours-short,9,214208,232417,pending discrete character-bias certificate; conditional target below 7e-5
+1024,semiprime,ours-wide,9,244834,262709,unconditional composite false-pass bound at most 0.000064
+2048,phi4,flint,9,4242625,4453958,no per-fixed-composite bound assigned to the native library policy
+2048,phi4,gmp24,9,5474959,7383791,no per-fixed-composite bound assigned to the native library policy
+2048,phi4,gmp31,9,16566334,23750166,no per-fixed-composite bound assigned to the native library policy
+2048,phi4,mr7,9,11043375,13794167,unconditional composite false-pass bound at most 1/16384
+2048,phi4,ours-short,9,5441500,5825375,pending discrete character-bias certificate; conditional target below 7e-5
+2048,phi4,ours-wide,9,6311625,6379500,unconditional composite false-pass bound at most 0.000064
+2048,phi8,flint,9,4327083,4461208,no per-fixed-composite bound assigned to the native library policy
+2048,phi8,gmp24,9,5425083,5653542,no per-fixed-composite bound assigned to the native library policy
+2048,phi8,gmp31,9,16711334,19377500,no per-fixed-composite bound assigned to the native library policy
+2048,phi8,mr7,9,11160791,13186334,unconditional composite false-pass bound at most 1/16384
+2048,phi8,ours-short,9,3940250,4196209,pending discrete character-bias certificate; conditional target below 7e-5
+2048,phi8,ours-wide,9,4524375,5117459,unconditional composite false-pass bound at most 0.000064
+2048,s7,flint,9,4428125,4647458,no per-fixed-composite bound assigned to the native library policy
+2048,s7,gmp24,9,5611208,5678416,no per-fixed-composite bound assigned to the native library policy
+2048,s7,gmp31,9,16634084,19356291,no per-fixed-composite bound assigned to the native library policy
+2048,s7,mr7,9,10913708,12598708,unconditional composite false-pass bound at most 1/16384
+2048,s7,ours-short,9,9420792,9792542,pending discrete character-bias certificate; conditional target below 7e-5
+2048,s7,ours-wide,9,10603584,12144167,unconditional composite false-pass bound at most 0.000064
+2048,semiprime,flint,9,1340625,1418792,no per-fixed-composite bound assigned to the native library policy
+2048,semiprime,gmp24,9,1265459,1336458,no per-fixed-composite bound assigned to the native library policy
+2048,semiprime,gmp31,9,1271292,1337750,no per-fixed-composite bound assigned to the native library policy
+2048,semiprime,mr7,9,1469125,1555792,unconditional composite false-pass bound at most 1/16384
+2048,semiprime,ours-short,9,1305750,1375708,pending discrete character-bias certificate; conditional target below 7e-5
+2048,semiprime,ours-wide,9,1493834,1572041,unconditional composite false-pass bound at most 0.000064
+4096,phi4,flint,9,29258917,30973750,no per-fixed-composite bound assigned to the native library policy
+4096,phi4,gmp24,9,36959000,40612334,no per-fixed-composite bound assigned to the native library policy
+4096,phi4,gmp31,9,122409542,133438750,no per-fixed-composite bound assigned to the native library policy
+4096,phi4,mr7,9,86276875,91166417,unconditional composite false-pass bound at most 1/16384
+4096,phi4,ours-short,9,40551625,44726250,pending discrete character-bias certificate; conditional target below 7e-5
+4096,phi4,ours-wide,9,46919416,51192250,unconditional composite false-pass bound at most 0.000064
+4096,phi8,flint,9,30499791,33666125,no per-fixed-composite bound assigned to the native library policy
+4096,phi8,gmp24,9,36000084,41612292,no per-fixed-composite bound assigned to the native library policy
+4096,phi8,gmp31,9,121608208,129410375,no per-fixed-composite bound assigned to the native library policy
+4096,phi8,mr7,9,84240000,88057958,unconditional composite false-pass bound at most 1/16384
+4096,phi8,ours-short,9,30341458,32750333,pending discrete character-bias certificate; conditional target below 7e-5
+4096,phi8,ours-wide,9,35635583,40018333,unconditional composite false-pass bound at most 0.000064
+4096,s7,flint,9,30664125,34007042,no per-fixed-composite bound assigned to the native library policy
+4096,s7,gmp24,9,43574833,48022250,no per-fixed-composite bound assigned to the native library policy
+4096,s7,gmp31,9,127851792,132955292,no per-fixed-composite bound assigned to the native library policy
+4096,s7,mr7,9,85513375,95371750,unconditional composite false-pass bound at most 1/16384
+4096,s7,ours-short,9,70771833,77136875,pending discrete character-bias certificate; conditional target below 7e-5
+4096,s7,ours-wide,9,87146125,94168542,unconditional composite false-pass bound at most 0.000064
+4096,semiprime,flint,9,9575250,10886584,no per-fixed-composite bound assigned to the native library policy
+4096,semiprime,gmp24,9,9504625,10905375,no per-fixed-composite bound assigned to the native library policy
+4096,semiprime,gmp31,9,9781417,10717916,no per-fixed-composite bound assigned to the native library policy
+4096,semiprime,mr7,9,11668417,11829750,unconditional composite false-pass bound at most 1/16384
+4096,semiprime,ours-short,9,9810208,12205334,pending discrete character-bias certificate; conditional target below 7e-5
+4096,semiprime,ours-wide,9,11402792,12908041,unconditional composite false-pass bound at most 0.000064
+8192,phi4,flint,9,193587250,206912125,no per-fixed-composite bound assigned to the native library policy
+8192,phi4,gmp24,9,238718833,249925333,no per-fixed-composite bound assigned to the native library policy
+8192,phi4,gmp31,9,827129750,848650833,no per-fixed-composite bound assigned to the native library policy
+8192,phi4,mr7,9,546499958,574828792,unconditional composite false-pass bound at most 1/16384
+8192,phi4,ours-short,9,275663584,301051959,pending discrete character-bias certificate; conditional target below 7e-5
+8192,phi4,ours-wide,9,325043250,334420500,unconditional composite false-pass bound at most 0.000064
+8192,phi8,flint,9,188866458,212843750,no per-fixed-composite bound assigned to the native library policy
+8192,phi8,gmp24,9,273660917,287276041,no per-fixed-composite bound assigned to the native library policy
+8192,phi8,gmp31,9,821266209,861894959,no per-fixed-composite bound assigned to the native library policy
+8192,phi8,mr7,9,524545083,578859208,unconditional composite false-pass bound at most 1/16384
+8192,phi8,ours-short,9,202370542,227808500,pending discrete character-bias certificate; conditional target below 7e-5
+8192,phi8,ours-wide,9,219038125,251714583,unconditional composite false-pass bound at most 0.000064
+8192,s7,flint,9,197772333,214471750,no per-fixed-composite bound assigned to the native library policy
+8192,s7,gmp24,9,261610250,276681750,no per-fixed-composite bound assigned to the native library policy
+8192,s7,gmp31,9,822186250,875771959,no per-fixed-composite bound assigned to the native library policy
+8192,s7,mr7,9,550625750,576268416,unconditional composite false-pass bound at most 1/16384
+8192,s7,ours-short,9,486776625,515575834,pending discrete character-bias certificate; conditional target below 7e-5
+8192,s7,ours-wide,9,532333292,570061041,unconditional composite false-pass bound at most 0.000064
+8192,semiprime,flint,9,67788708,71883375,no per-fixed-composite bound assigned to the native library policy
+8192,semiprime,gmp24,9,65345709,69458459,no per-fixed-composite bound assigned to the native library policy
+8192,semiprime,gmp31,9,63461542,73533875,no per-fixed-composite bound assigned to the native library policy
+8192,semiprime,mr7,9,74287583,80958583,unconditional composite false-pass bound at most 1/16384
+8192,semiprime,ours-short,9,70976416,73762791,pending discrete character-bias certificate; conditional target below 7e-5
+8192,semiprime,ours-wide,9,71785334,85687917,unconditional composite false-pass bound at most 0.000064

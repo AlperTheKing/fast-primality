@@ -1,0 +1,55 @@
+mode=large seed=27182 threads=1 cases=1002 fails=0 noncanonical=0 exponent_bits_total=133142 wall=9.6s cpu_ours=4.2s cpu_ref=5.3s
+  A k=131..254                             285
+  A k=255                                  9
+  A k=256                                  21
+  A k=257                                  36
+  A k=258..510                             402
+  A k=511                                  21
+  A k=512                                  30
+  A k=513                                  24
+  A k=514..600                             174
+  B shape  0 rand_norm                     33
+  B shape  1 top_ones                      45
+  B shape  2 all_ones                      60
+  B shape  3 min_norm                      42
+  B shape  4 top1_rand                     60
+  B shape  5 B^(k-1)+1                     51
+  B shape  6 2B^(k-1)-1                    48
+  B shape  7 rand_unnorm                   72
+  B shape  8 scale3_edge                   42
+  B shape  9 shift1_low_edge               42
+  B shape 10 shift1_band                   57
+  B shape 11 shift1_top_d1zero             45
+  B shape 12 shift1_d1zero_rand            33
+  B shape 13 (B^k-1-t)/s                   51
+  B shape 14 c_est_boundary                48
+  B shape 15 small_factors                 72
+  B shape 16 prime_power                   45
+  B shape 17 sparse                        30
+  B shape 18 threshold_exact               66
+  B shape 19 top_2^62                      60
+  C regime Normal                          84
+  C regime Normal d1==0                    114
+  C regime Scaled                          402
+  C regime Scaled d1==0                    168
+  C regime Shift1                          150
+  C regime Shift1 d1==0                    84
+  D base 1                                 44
+  D base 2                                 83
+  D base 2^32                              40
+  D base 2^63                              39
+  D base 2^64-1                            93
+  D base 3                                 80
+  D base other                             408
+  D base random64                          215
+  E exp all_ones                           93
+  E exp alternating                        85
+  E exp lead_zero                          90
+  E exp limb_edges                         78
+  E exp one                                15
+  E exp rand_1to4                          451
+  E exp small                              97
+  E exp sparse                             93
+  F path sqr_redcn                         528
+  F path trivial                           69
+  F path win_redcn                         405

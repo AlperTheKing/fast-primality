@@ -1,0 +1,42 @@
+{
+  "command": [
+    "/opt/homebrew/opt/python@3.11/bin/python3.11",
+    "-B",
+    "/repo/grhprime/impl-r2/evidence/round2b1/kernel/review/private/py/check_batch.py",
+    "mul1n",
+    "6",
+    "1000000",
+    "106",
+    "10000"
+  ],
+  "fingerprint": {
+    "driver": "e746d4be66b9b88efb2d8b95e0593b4ce31e6a4b84e6d9af3770b38c26cfb7bd",
+    "private_sources": "871e5a4b9ff14e7fe88df83e060549ccb3a126bb9ae8dc2e481c15ef8539167e",
+    "public_sources": "f16051b21643a2c904156a5aecf4591c86730b26739cebe5aa291825e0692763",
+    "vendor": "7b254029c6cfaa25306b1ad805a4bff96266fa256868492114d5c391830d5ee0",
+    "kernel": "096fd114318f55c1a7f07de32d8be620b643eb7f8349bf1477fdde2e4af879da",
+    "rustflags": "",
+    "release_profile": {
+      "opt-level": 3,
+      "lto": "thin",
+      "codegen-units": 1,
+      "overflow-checks": false
+    }
+  },
+  "other_known_project_jobs": "serial public kernel review; D1 vectors on up to two other lanes; timing and vendor suites finished",
+  "start_unix": 1795797605.249606,
+  "start_load": [
+    12.17138671875,
+    12.1396484375,
+    12.69873046875
+  ],
+  "returncode": 0,
+  "passed": true,
+  "end_unix": 1795797607.016756,
+  "end_load": [
+    12.17138671875,
+    12.1396484375,
+    12.69873046875
+  ],
+  "log_sha256": "8da4097748ffcbfe4939f8924643f52dd9dfdea0fcd61e7309343cdd78350a0d"
+}

@@ -1,0 +1,9 @@
+{
+  "bits": 1024,
+  "class": "phi4",
+  "root_exponent": 521,
+  "power": 1,
+  "offset": 108,
+  "witness": 2,
+  "k_hex": "6ddf4325a847cbafaeb7acb1a0fda30e059fc210133975ed125d7cbd9b7b5c139c7bd408bce4a9e503d502f406a3cec39da75de1eab24e219c11135d03bf74"
+}

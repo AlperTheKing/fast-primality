@@ -1,0 +1,300 @@
+{
+  "mode": "calibration",
+  "status": "complete",
+  "start_utc": "2026-11-27T17:58:51.313217+00:00",
+  "start_load_average": [
+    6.765625,
+    7.443359375,
+    11.06005859375
+  ],
+  "launcher": [
+    "bench/campaign_2b2.py",
+    "calibration"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "bench/results-2b2/calibration/grhprime",
+        "bench",
+        "--series",
+        "calibration",
+        "--bits",
+        "512",
+        "--out",
+        "bench/results-2b2/calibration/bits-512",
+        "--seed",
+        "20261127"
+      ],
+      "stdout": null
+    },
+    {
+      "argv": [
+        "bench/results-2b2/calibration/grhprime",
+        "bench",
+        "--series",
+        "calibration",
+        "--bits",
+        "768",
+        "--out",
+        "bench/results-2b2/calibration/bits-768",
+        "--seed",
+        "20261127"
+      ],
+      "stdout": null
+    },
+    {
+      "argv": [
+        "bench/results-2b2/calibration/grhprime",
+        "bench",
+        "--series",
+        "calibration",
+        "--bits",
+        "1024",
+        "--out",
+        "bench/results-2b2/calibration/bits-1024",
+        "--seed",
+        "20261127"
+      ],
+      "stdout": null
+    },
+    {
+      "argv": [
+        "bench/results-2b2/calibration/grhprime",
+        "bench",
+        "--series",
+        "calibration",
+        "--bits",
+        "1536",
+        "--out",
+        "bench/results-2b2/calibration/bits-1536",
+        "--seed",
+        "20261127"
+      ],
+      "stdout": null
+    },
+    {
+      "argv": [
+        "bench/results-2b2/calibration/grhprime",
+        "bench",
+        "--series",
+        "calibration",
+        "--bits",
+        "2048",
+        "--out",
+        "bench/results-2b2/calibration/bits-2048",
+        "--seed",
+        "20261127"
+      ],
+      "stdout": null
+    },
+    {
+      "argv": [
+        "bench/results-2b2/calibration/grhprime",
+        "bench",
+        "--series",
+        "calibration",
+        "--bits",
+        "3072",
+        "--out",
+        "bench/results-2b2/calibration/bits-3072",
+        "--seed",
+        "20261127"
+      ],
+      "stdout": null
+    },
+    {
+      "argv": [
+        "bench/results-2b2/calibration/grhprime",
+        "bench",
+        "--series",
+        "calibration",
+        "--bits",
+        "4096",
+        "--out",
+        "bench/results-2b2/calibration/bits-4096",
+        "--seed",
+        "20261127"
+      ],
+      "stdout": null
+    },
+    {
+      "argv": [
+        "bench/results-2b2/calibration/grhprime",
+        "bench",
+        "--series",
+        "calibration",
+        "--bits",
+        "8192",
+        "--out",
+        "bench/results-2b2/calibration/bits-8192",
+        "--seed",
+        "20261127"
+      ],
+      "stdout": null
+    },
+    {
+      "argv": [
+        "bench/results-2b2/calibration/grhprime",
+        "bench",
+        "--series",
+        "calibration",
+        "--bits",
+        "16384",
+        "--out",
+        "bench/results-2b2/calibration/bits-16384",
+        "--seed",
+        "20261127"
+      ],
+      "stdout": null
+    }
+  ],
+  "executable_sha256": "3b7d8fc18473ed7c8b0fb9462478b3e06f66d5cac4f42f40dfc49e8bafa4e99b",
+  "release_profile": {
+    "opt-level": 3,
+    "lto": "thin",
+    "codegen-units": 1
+  },
+  "build_manifest_sha256": "e5976564bfb79aeb4ec4c8262f8abcc97ca9e7a90de4adb1340f6d52eaa55fa3",
+  "launcher_concurrent_project_jobs": [],
+  "independent_project_jobs": [
+    "Independent arithmetic checks observed before launch: diff_large.py, kfuzz and run_oracle. A process snapshot is recorded in host_preflight."
+  ],
+  "concurrent_project_jobs": [
+    "Independent arithmetic checks observed before launch: diff_large.py, kfuzz and run_oracle. A process snapshot is recorded in host_preflight."
+  ],
+  "suspended_project_jobs": [],
+  "inventory_source": "Launcher declaration. A null inventory was not supplied.",
+  "corpus_manifest_sha256": "c8f81eb6d952d03ac158a295cb9510a788e198a1c8293152c2feca13d6f651ef",
+  "source_sha256": {
+    ".cargo/config.toml": "a0b1542053f9d522092181748676cd3248ef5bc61d7856d863d2478c6d640f0a",
+    "Cargo.lock": "782bc7043dc4c1322efbb29450e9badb13cbfc2e6bf5fde1cc91de00fcc6bcb1",
+    "Cargo.toml": "05f5854e88c6404fd7fd593a4fc79e39b8baa9353e41fce392fdb74212b12aaf",
+    "bench/archive_v2.py": "e548400e3f8c7a5b936df645573c115e50b7b0a6e9534e0c057d2be7762d6281",
+    "bench/campaign_2b1.py": "610a95dd0caf74588ea4900ee91611db1c0a9b220189c4a6a293b2f8e5d527a3",
+    "bench/campaign_2b2.py": "45ed63829768be164db7ca82c180268bf75cb6bc87a00030ae58ae67cc240360",
+    "bench/campaign_files.py": "8f552116ef058fab0c4937fb95bfd8c2844f7a76b64644ea9249981767bc5010",
+    "bench/corpus/proof.c": "c46c6063a8e4c910211baca578ea91028acfb6b9889a151f504c88454ddcf80a",
+    "bench/corpus/verify.py": "8bbd785d55017b8225bd38a3216c978334cb4a0a8c86dfe0323871c55a6bc51f",
+    "bench/process_snapshot.py": "dfc974c8f807db273b133ce994bcb0a3d3a86e48361601cfe9337c4c32e7f71f",
+    "bench/results-2b2/build/calibration.json": "e5976564bfb79aeb4ec4c8262f8abcc97ca9e7a90de4adb1340f6d52eaa55fa3",
+    "bench/results-2b2/single/dispatch.csv": "d8f60f560c7fc892f8f8fa3873ae33d43d681138ed5df9181c59c6785e51bc33",
+    "build.rs": "8954ca7812f9cde509e46815937fadd2b8ffb6aec7d2b57a718c8c6638d0ca03",
+    "examples/sampling_cost.rs": "b42aa7b99a91baa2d556583fee847f5569c53c7ad209c5cfe56e09b0c098ef38",
+    "grh_bound.c": "a2ea8d108656b5afc7cb44c841c07b9321a79d82c8395bc6cd3e2abef11e062b",
+    "native.c": "a295b950c66e0fc998245428c89f84abbac7c19addeb44137d2c0ed15586ba8c",
+    "src/bench.rs": "1b11c70a7b1e3894637b90f0d63e07952ab68e487b5594df4de42a50ae969f16",
+    "src/bench_units.rs": "329ff311172b319cb1b3338ba74ef8f135cae694cb6bef7117c959b4a95bf4d6",
+    "src/best.rs": "8b1a0874a3327e611ab23abbe0458655caacd836aa48fe24b3ce4e7f2846a5dc",
+    "src/constants.rs": "eb887e94ddc26be4dcb23b4bbb0870d28c11f75c02eeeda71f10b2f1f051952a",
+    "src/deterministic.rs": "b4d2864275f2be49bd160c79b9fc7bc7c49b7f043a82540db1a5e4818930b059",
+    "src/integer.rs": "ab2d8e835fbcb9a7495ea385ea674fe539143d821b4d5cf6544f5e543045b8c3",
+    "src/kernel.rs": "4fea45ea93e9d7bd34cc45e9b542ed2075fa8880cc3cafcb2ca4aa3190f67081",
+    "src/lib.rs": "61fffa534678192c94a08b6ed66c7f0247b6200218d6a094955039fa5cc678a8",
+    "src/main.rs": "7d446b929e112ca05bf035d845bd23d7fdc2c69bc65a2331ab0cb42981d4bede",
+    "src/rqft/verification.rs": "f1e6ea92e5b3807a4b8edc7e1722edbeaa262fc4fa26a6ab3499f9b6b5690917",
+    "src/rqft.rs": "d072d37ef2ef732cf6320c2d07aa7f416bc7c881a47b3cd29b68047b8895822a",
+    "src/sampler.rs": "2a4020669452359a66dcb56124d23a7bbed3d544a8a5ecff7690caa583d64e62",
+    "src/sqft3/validation.rs": "6a50f7c19e14c335ed245e7ccad215b78de5baf06c41db495d43ab103f0929d9",
+    "src/sqft3.rs": "9c397339c349cd3315f0fc77bf64d2049e70f6edbba1f0d1367be051366fb586",
+    "src/thread_bench.rs": "79007833cf2552b0f71638999794af4b33e3ac79c9741799bd088778b1512a26",
+    "vendor/neon-kernel-r2/Cargo.toml": "d5bf14abd1b3cbd3b596b63c916b692c522f1481fc32aaf94a708b8efff952d2",
+    "vendor/neon-kernel-r2/build.rs": "dfe9fbfbaed6349bf7928d0e622ea695e8f1f3cf940a400994876b40f55a1b24",
+    "vendor/neon-kernel-r2/src/gmp.rs": "6767da6dea297aa6a312efd9aa86c25c6818e900fd2ff1a0038ac7c5b6cd3389",
+    "vendor/neon-kernel-r2/src/lib.rs": "004233178305e59756f6843b8ec9a651c80b803274450e03b37ff2e4795fead0",
+    "vendor/neon-kernel-r2/src/medium.rs": "60a7ee48f59b9c667719379a752ed6b43681dcdc5c5f867f4fcb0d50fdd6ee7d",
+    "vendor/neon-kernel-r2/src/mont.rs": "dd276760ab253c17368c4b863019143e86e35103bd1622c38f83b180e01a0304",
+    "vendor/neon-kernel-r2/src/quad.rs": "0d1081a2f6f7a021042a641abe580132ca7f06aa5bf1405238ecace57392ba49",
+    "vendor/neon-kernel-r2/src/small.rs": "783ab2f6e2bdd0849e7217dd985069966d18b97a4c590bb79f2fd5b140842b86",
+    "vendor/neon-kernel-r2/src/wide.rs": "848639c72ab74e38f56f946540e8ba5b95d739da4d36990d07d4935350152033"
+  },
+  "host_preflight": [
+    {
+      "utc": "2026-11-27T17:58:52.340780+00:00",
+      "command": "ps -axo pid,pcpu,comm | sort -k2 -nr | head -20",
+      "returncode": 127,
+      "stdout": "",
+      "stderr": "zsh:1: operation not permitted: ps\n",
+      "fallback": {
+        "method": "One-second difference of libproc process CPU counters",
+        "listed_at_start": 827,
+        "listed_at_end": 841,
+        "readable_at_start": 588,
+        "readable_at_end": 602,
+        "matched": 581,
+        "over_50_percent": [
+          {
+            "pid": 54181,
+            "pcpu": 100.289,
+            "command": "kfuzz"
+          },
+          {
+            "pid": 2946,
+            "pcpu": 100.211,
+            "command": "Python"
+          },
+          {
+            "pid": 77827,
+            "pcpu": 100.044,
+            "command": "run_oracle"
+          }
+        ]
+      },
+      "load_average_1_5_15": [
+        6.765625,
+        7.443359375,
+        11.06005859375
+      ]
+    }
+  ],
+  "next_bits": 16384,
+  "shards": {
+    "512": {
+      "rows": 384,
+      "manifest_sha256": "f3da2087b2eed6b93a7028ee57fa76fef542c31ee4b14bcd7463d9334581153e"
+    },
+    "768": {
+      "rows": 384,
+      "manifest_sha256": "c7020e287de9c85804192c5b9edd311fd837a42a491e7c7ad260e5e649457258"
+    },
+    "1024": {
+      "rows": 1152,
+      "manifest_sha256": "4065dcdd1a204cdd5e5d5abce02fa0fb5d45b8ee6db0ebc5ee1971240aff5b1a"
+    },
+    "1536": {
+      "rows": 384,
+      "manifest_sha256": "a493c01553826a620e7a9ce808c3babda2b946676ddc3344dff2d4d810cdb437"
+    },
+    "2048": {
+      "rows": 1152,
+      "manifest_sha256": "b53f796e9c4bc491bdd186ce6d0af4f7787e262cdbd6b07a94aefa4590546a9c"
+    },
+    "3072": {
+      "rows": 192,
+      "manifest_sha256": "f611a1f2eabdd29d87da04afc87dae9cea7f7b2fdf8b94ee0e35884e0bda839e"
+    },
+    "4096": {
+      "rows": 576,
+      "manifest_sha256": "6bd23a3c4d7f863e64bf25d28ee87909167267eb24c1ea7b201b9c65f26d3fa0"
+    },
+    "8192": {
+      "rows": 384,
+      "manifest_sha256": "07c1ef6ace9774ec55f80b7e92e71dcd2ee19889cca69aa4cb7e33befc5116e1"
+    },
+    "16384": {
+      "rows": 192,
+      "manifest_sha256": "cd80f7be4747952ca95a9f30202885a8b02a225121158cbc0f55bffa6445e604"
+    }
+  },
+  "dispatch_sha256": "a6a3ed025a5625c6b3b3acb7e5bf1f9f74f3957a9787d53b416f1c94f8a8a4b2",
+  "end_utc": "2026-11-27T18:04:54.537194+00:00",
+  "end_load_average": [
+    4.63671875,
+    6.611328125,
+    9.48095703125
+  ],
+  "output_sha256": {
+    "summary.csv": "03b09a849b29ea7bd2e7d8b0b562bc2ad87126f90c5a3dc60f6c54a09385444b",
+    "grhprime": "3b7d8fc18473ed7c8b0fb9462478b3e06f66d5cac4f42f40dfc49e8bafa4e99b",
+    "candidate_means.csv": "f6ed1458a9e9e3f7be776ef984f2f8e2f9d2b4adfbab53ffaff8ee40c4f145a3"
+  }
+}

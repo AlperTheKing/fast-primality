@@ -1,0 +1,38 @@
+# SHA-256 of the uncompressed files; brute.c output and 'structsweep dump' output are byte-identical
+14ebf63703033bebc347e3fb263b62b7b69b64022bd2fdc8db2152b435a93a3e  brute_lt200000.txt
+14ebf63703033bebc347e3fb263b62b7b69b64022bd2fdc8db2152b435a93a3e  struct_lt200000.txt
+02e44bc2b48a514b09fd04d90c2df859a9eee3eaf00f97e8e0e6cbcabfb7ac2e  brute_200000_500000.txt
+02e44bc2b48a514b09fd04d90c2df859a9eee3eaf00f97e8e0e6cbcabfb7ac2e  struct_200000_500000.txt
+c59b372172d53971dc7d49217b6994abb7ebf2e3eb175d3d38ab63c35425c2d7  brute_selected.txt
+c59b372172d53971dc7d49217b6994abb7ebf2e3eb175d3d38ab63c35425c2d7  struct_selected.txt
+55e5f42c7743e15ca8276a886b31af03341e774e4dcfb6c75adc8ea172ef9c3e  carm3_1009_20000.txt
+
+# line counts
+   82016 brute_lt200000.txt
+  126446 brute_200000_500000.txt
+       7 brute_selected.txt
+   15220 carm3_1009_20000.txt
+  223689 total
+
+# naive_check.py --lines 1 3000 versus brute.c 1 3000:
+identical (1070 lines)
+# brute timing (4 processes, heavily loaded machine)
+real 215.64
+user 115.06
+sys 0.82
+real 916.51
+user 631.94
+sys 4.29
+# structsweep sum timing, four ranges of 2.5e8
+real 412.28
+user 73.85
+sys 0.46
+real 448.18
+user 79.44
+sys 0.50
+real 467.52
+user 82.10
+sys 0.52
+real 476.33
+user 83.34
+sys 0.53

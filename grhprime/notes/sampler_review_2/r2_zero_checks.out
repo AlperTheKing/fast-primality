@@ -1,0 +1,206 @@
+r2_zero_checks.py: direct sums over prime powers up to U = 2^24 (1078555 prime powers)
+closed form of the trivial-zero sum of B's (4.1) against direct quadrature: ok
+==============================================================================================================
+chi mod 3, Conrey number 2, order 2, parity a=1 (real): 890 zeros with |gamma| <= 600 (main term of N: 889.5), lowest |gamma| = 8.039737
+   [ZS] sigma=1.2500: zeros 0.0821136 + tail 0.0026490 = 0.0847626   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.0847622   rel.diff 5.0e-06   (Re L'/L = +0.302067, majorant 3.4667)
+   [ZS] sigma=1.3660: zeros 0.0947062 + tail 0.0030588 = 0.0977650   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.0977646   rel.diff 5.0e-06   (Re L'/L = +0.276216, majorant 2.2172)
+   [ZS] sigma=1.5000: zeros 0.1091883 + tail 0.0035320 = 0.1127203   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1127198   rel.diff 5.0e-06   (Re L'/L = +0.249505, majorant 1.5052)
+   [ZS] sigma=2.0000: zeros 0.1625378 + tail 0.0052980 = 0.1678358   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1678350   rel.diff 5.0e-06   (Re L'/L = +0.172649, majorant 0.5700)
+   [Z]  C_chi = Z_2 = 0.112556  <=  sharp (4.6) 0.112889  <=  C(f,a) 2.354153 ;   B: Z_2 <= sharp 0.150293 <= A_2 1.130294
+        Z_3 = 0.0069252  <=  sharp 0.0339049  <=  A_3 0.452118     (Z_3/A_3 = 0.0153, Z_3/sharp = 0.2043; first zero pair gives 52% of Z_3)
+   [L5] a=1: L'/L(0) = 0.9481988+0.0000000i vs l2+1-2 S1 = 0.9481977-0.0000000i (diff 1.1e-06);  b_1 = 0.1438316+0.0000000i vs l2+1-log2-3 S2 (diff 1.7e-06)   |L(-1)| = 6.3e-40
+        sum 1/(rho(rho+1)): zeros+tail -0.1112206+0.0000000i  vs  2 S1 - 3 S2 from L-values -0.1112200+0.0000000i
+   [EF1] A Prop. 4 (zero sum truncated at H; worst-case truncation 3.5e-03 u^1.5):  u=97.3: |psi_1|/u^1.5=0.0810 diff/u^1.5=8.2e-05;  u=1.23e+03: |psi_1|/u^1.5=0.0032 diff/u^1.5=2.7e-05;  u=3e+04: |psi_1|/u^1.5=0.0238 diff/u^1.5=1.1e-05;  u=4e+05: |psi_1|/u^1.5=0.0233 diff/u^1.5=7.2e-05;  u=3.3e+06: |psi_1|/u^1.5=0.0057 diff/u^1.5=6.5e-05;  u=1.6e+07: |psi_1|/u^1.5=0.0113 diff/u^1.5=1.5e-05
+   [EF2] B Prop. 4.1 (worst-case truncation 5.4e-06 x^2.5):  x=97.3: |Psi_2|/x^2.5=0.08576 diff/x^2.5=1.2e-07;  x=1.23e+03: |Psi_2|/x^2.5=0.02303 diff/x^2.5=7.9e-08;  x=3e+04: |Psi_2|/x^2.5=0.00000 diff/x^2.5=2.9e-07;  x=4e+05: |Psi_2|/x^2.5=0.00208 diff/x^2.5=8.7e-08;  x=3.3e+06: |Psi_2|/x^2.5=0.00422 diff/x^2.5=1.0e-07;  x=1.6e+07: |Psi_2|/x^2.5=0.00479 diff/x^2.5=1.9e-07
+   [PW] A Cor. 8 with C = C_chi (true): max |psi_1(n)|/Phi(n) = 0.4005 at n = 828547;   B Cor. 4.2 with true Z_3, Z_2: max LHS/RHS = 0.8953 at n = 57;
+        zero part of Psi_2 against its main bound alone: max |.|/(2 Z_3 n^2.5) over n >= 10^4 = 0.7509 at n = 1395097
+   [INT] 1601 integers T in [2^16,2^24]:  A Prop. 9 with C = C_chi: max |N_Lambda|/bound = 0.0839 at T = 200744;   B Prop. 6.1 with true Z_3, Z_2: max |S_Lambda|/bound = 0.2548 at T = 9975792
+==============================================================================================================
+chi mod 4, Conrey number 3, order 2, parity a=1 (real): 946 zeros with |gamma| <= 600 (main term of N: 944.5), lowest |gamma| = 6.020949
+   [ZS] sigma=1.2500: zeros 0.1134880 + tail 0.0027635 = 0.1162515   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1162489   rel.diff 2.3e-05   (Re L'/L = +0.189713, majorant 3.4667)
+   [ZS] sigma=1.3660: zeros 0.1307523 + tail 0.0031910 = 0.1339432   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1339402   rel.diff 2.3e-05   (Re L'/L = +0.168551, majorant 2.2172)
+   [ZS] sigma=1.5000: zeros 0.1505340 + tail 0.0036846 = 0.1542186   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1542152   rel.diff 2.3e-05   (Re L'/L = +0.147160, majorant 1.5052)
+   [ZS] sigma=2.0000: zeros 0.2225708 + tail 0.0055269 = 0.2280977   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.2280925   rel.diff 2.3e-05   (Re L'/L = +0.089065, majorant 0.5700)
+   [Z]  C_chi = Z_2 = 0.153798  <=  sharp (4.6) 0.154661  <=  C(f,a) 2.520246 ;   B: Z_2 <= sharp 0.205620 <= A_2 1.417976
+        Z_3 = 0.0128385  <=  sharp 0.0464996  <=  A_3 0.567191     (Z_3/A_3 = 0.0226, Z_3/sharp = 0.2761; first zero pair gives 64% of Z_3)
+   [L5] a=1: L'/L(0) = 0.7831888+0.0000000i vs l2+1-2 S1 = 0.7831818-0.0000000i (diff 7.0e-06);  b_1 = -0.0602669+0.0000000i vs l2+1-log2-3 S2 (diff 1.0e-05)   |L(-1)| = 5.3e-40
+        sum 1/(rho(rho+1)): zeros+tail -0.1503120+0.0000000i  vs  2 S1 - 3 S2 from L-values -0.1503085+0.0000000i
+   [EF1] A Prop. 4 (zero sum truncated at H; worst-case truncation 3.7e-03 u^1.5):  u=97.3: |psi_1|/u^1.5=0.1553 diff/u^1.5=7.0e-05;  u=1.23e+03: |psi_1|/u^1.5=0.0106 diff/u^1.5=5.7e-05;  u=3e+04: |psi_1|/u^1.5=0.0541 diff/u^1.5=2.6e-05;  u=4e+05: |psi_1|/u^1.5=0.0328 diff/u^1.5=5.2e-06;  u=3.3e+06: |psi_1|/u^1.5=0.0527 diff/u^1.5=6.9e-05;  u=1.6e+07: |psi_1|/u^1.5=0.0550 diff/u^1.5=7.6e-05
+   [EF2] B Prop. 4.1 (worst-case truncation 5.7e-06 x^2.5):  x=97.3: |Psi_2|/x^2.5=0.07165 diff/x^2.5=1.1e-07;  x=1.23e+03: |Psi_2|/x^2.5=0.03382 diff/x^2.5=4.2e-07;  x=3e+04: |Psi_2|/x^2.5=0.00582 diff/x^2.5=9.7e-08;  x=4e+05: |Psi_2|/x^2.5=0.00064 diff/x^2.5=1.3e-07;  x=3.3e+06: |Psi_2|/x^2.5=0.00057 diff/x^2.5=1.7e-08;  x=1.6e+07: |Psi_2|/x^2.5=0.00592 diff/x^2.5=1.5e-07
+   [PW] A Cor. 8 with C = C_chi (true): max |psi_1(n)|/Phi(n) = 0.5429 at n = 721267;   B Cor. 4.2 with true Z_3, Z_2: max LHS/RHS = 0.8763 at n = 80;
+        zero part of Psi_2 against its main bound alone: max |.|/(2 Z_3 n^2.5) over n >= 10^4 = 0.7969 at n = 119457
+   [INT] 1601 integers T in [2^16,2^24]:  A Prop. 9 with C = C_chi: max |N_Lambda|/bound = 0.1177 at T = 12453086;   B Prop. 6.1 with true Z_3, Z_2: max |S_Lambda|/bound = 0.3862 at T = 12453086
+==============================================================================================================
+chi mod 5, Conrey number 2, order 4, parity a=1 (complex): 988 zeros with |gamma| <= 600 (main term of N: 987.1), lowest |gamma| = 4.132904
+   [ZS] sigma=1.2500: zeros 0.1485155 + tail 0.0028523 = 0.1513677   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1513664   rel.diff 8.8e-06   (Re L'/L = +0.113259, majorant 3.4667)
+   [ZS] sigma=1.3660: zeros 0.1707803 + tail 0.0032935 = 0.1740738   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1740723   rel.diff 8.9e-06   (Re L'/L = +0.097111, majorant 2.2172)
+   [ZS] sigma=1.5000: zeros 0.1961278 + tail 0.0038030 = 0.1999308   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1999291   rel.diff 8.9e-06   (Re L'/L = +0.081302, majorant 1.5052)
+   [ZS] sigma=2.0000: zeros 0.2866602 + tail 0.0057045 = 0.2923647   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.2923620   rel.diff 9.1e-06   (Re L'/L = +0.041763, majorant 0.5700)
+   [Z]  C_chi = Z_2 = 0.198974  <=  sharp (4.6) 0.201001  <=  C(f,a) 2.649078 ;   B: Z_2 <= sharp 0.266572 <= A_2 1.641120
+        Z_3 = 0.0214935  <=  sharp 0.0605466  <=  A_3 0.656448     (Z_3/A_3 = 0.0327, Z_3/sharp = 0.3550; first zero pair gives 70% of Z_3)
+   [L5] a=1: L'/L(0) = 0.6477903-0.0883361i vs l2+1-2 S1 = 0.6477867-0.0883361i (diff 3.6e-06);  b_1 = -0.2361082-0.0719326i vs l2+1-log2-3 S2 (diff 5.4e-06)   |L(-1)| = 3.9e-40
+        sum 1/(rho(rho+1)): zeros+tail -0.1907531+0.0164035i  vs  2 S1 - 3 S2 from L-values -0.1907513+0.0164035i
+   [EF1] A Prop. 4 (zero sum truncated at H; worst-case truncation 3.8e-03 u^1.5):  u=97.3: |psi_1|/u^1.5=0.0470 diff/u^1.5=7.4e-05;  u=1.23e+03: |psi_1|/u^1.5=0.0629 diff/u^1.5=5.6e-05;  u=3e+04: |psi_1|/u^1.5=0.0755 diff/u^1.5=8.3e-05;  u=4e+05: |psi_1|/u^1.5=0.0634 diff/u^1.5=3.0e-05;  u=3.3e+06: |psi_1|/u^1.5=0.0618 diff/u^1.5=6.6e-05;  u=1.6e+07: |psi_1|/u^1.5=0.0623 diff/u^1.5=7.2e-05
+   [EF2] B Prop. 4.1 (worst-case truncation 5.9e-06 x^2.5):  x=97.3: |Psi_2|/x^2.5=0.04505 diff/x^2.5=1.0e-07;  x=1.23e+03: |Psi_2|/x^2.5=0.04040 diff/x^2.5=2.4e-07;  x=3e+04: |Psi_2|/x^2.5=0.01709 diff/x^2.5=9.8e-08;  x=4e+05: |Psi_2|/x^2.5=0.02696 diff/x^2.5=1.4e-07;  x=3.3e+06: |Psi_2|/x^2.5=0.01853 diff/x^2.5=7.3e-08;  x=1.6e+07: |Psi_2|/x^2.5=0.03708 diff/x^2.5=1.1e-07
+   [PW] A Cor. 8 with C = C_chi (true): max |psi_1(n)|/Phi(n) = 0.4991 at n = 605779;   B Cor. 4.2 with true Z_3, Z_2: max LHS/RHS = 0.8358 at n = 481;
+        zero part of Psi_2 against its main bound alone: max |.|/(2 Z_3 n^2.5) over n >= 10^4 = 0.8114 at n = 40499
+   [INT] 1601 integers T in [2^16,2^24]:  A Prop. 9 with C = C_chi: max |N_Lambda|/bound = 0.1463 at T = 16261985;   B Prop. 6.1 with true Z_3, Z_2: max |S_Lambda|/bound = 0.4332 at T = 16318442
+==============================================================================================================
+chi mod 5, Conrey number 4, order 2, parity a=0 (real): 986 zeros with |gamma| <= 600 (main term of N: 987.1), lowest |gamma| = 6.648453
+   [ZS] sigma=1.2500: zeros 0.1142321 + tail 0.0028523 = 0.1170844   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1170862   rel.diff 1.5e-05   (Re L'/L = +0.611087, majorant 3.4667)
+   [ZS] sigma=1.3660: zeros 0.1316763 + tail 0.0032935 = 0.1349698   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1349719   rel.diff 1.5e-05   (Re L'/L = +0.537176, majorant 2.2172)
+   [ZS] sigma=1.5000: zeros 0.1516990 + tail 0.0038030 = 0.1555020   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1555044   rel.diff 1.5e-05   (Re L'/L = +0.466081, majorant 1.5052)
+   [ZS] sigma=2.0000: zeros 0.2250090 + tail 0.0057045 = 0.2307135   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.2307171   rel.diff 1.6e-05   (Re L'/L = +0.286971, majorant 0.5700)
+   [Z]  C_chi = Z_2 = 0.155170  <=  sharp (4.6) 0.155852  <=  C(f,a) 2.095785 ;   B: Z_2 <= sharp 0.207339 <= A_2 1.027414
+        Z_3 = 0.0116238  <=  sharp 0.0468345  <=  A_3 0.410966     (Z_3/A_3 = 0.0283, Z_3/sharp = 0.2482; first zero pair gives 53% of Z_3)
+   [L5] a=0: b_0 = -0.0220247+0.0000000i vs l2-2 S1 = -0.0220199-0.0000000i (diff 4.8e-06);  L'/L(-1) = -0.4813161-0.0000000i vs l2-1+log2-3 S2 (diff 7.2e-06)   |L(0)| = 4.6e-40
+        sum 1/(rho(rho+1)): zeros+tail -0.1524362+0.0000000i  vs  2 S1 - 3 S2 from L-values -0.1524386+0.0000000i
+   [EF1] A Prop. 4 (zero sum truncated at H; worst-case truncation 3.8e-03 u^1.5):  u=97.3: |psi_1|/u^1.5=0.3149 diff/u^1.5=1.0e-04;  u=1.23e+03: |psi_1|/u^1.5=0.2049 diff/u^1.5=6.5e-05;  u=3e+04: |psi_1|/u^1.5=0.0083 diff/u^1.5=2.3e-06;  u=4e+05: |psi_1|/u^1.5=0.0294 diff/u^1.5=3.9e-05;  u=3.3e+06: |psi_1|/u^1.5=0.0121 diff/u^1.5=1.2e-05;  u=1.6e+07: |psi_1|/u^1.5=0.0448 diff/u^1.5=4.1e-05
+   [EF2] B Prop. 4.1 (worst-case truncation 5.9e-06 x^2.5):  x=97.3: |Psi_2|/x^2.5=0.31392 diff/x^2.5=1.4e-07;  x=1.23e+03: |Psi_2|/x^2.5=0.16460 diff/x^2.5=1.3e-07;  x=3e+04: |Psi_2|/x^2.5=0.04750 diff/x^2.5=5.2e-09;  x=4e+05: |Psi_2|/x^2.5=0.02737 diff/x^2.5=6.2e-08;  x=3.3e+06: |Psi_2|/x^2.5=0.01136 diff/x^2.5=1.1e-07;  x=1.6e+07: |Psi_2|/x^2.5=0.01500 diff/x^2.5=3.3e-07
+   [PW] A Cor. 8 with C = C_chi (true): max |psi_1(n)|/Phi(n) = 0.6273 at n = 3089;   B Cor. 4.2 with true Z_3, Z_2: max LHS/RHS = 0.8684 at n = 348;
+        zero part of Psi_2 against its main bound alone: max |.|/(2 Z_3 n^2.5) over n >= 10^4 = 0.7819 at n = 15062
+   [INT] 1601 integers T in [2^16,2^24]:  A Prop. 9 with C = C_chi: max |N_Lambda|/bound = 0.2207 at T = 156956;   B Prop. 6.1 with true Z_3, Z_2: max |S_Lambda|/bound = 0.4589 at T = 6581568
+==============================================================================================================
+chi mod 7, Conrey number 2, order 3, parity a=0 (complex): 1051 zeros with |gamma| <= 600 (main term of N: 1051.4), lowest |gamma| = 4.356402
+   [ZS] sigma=1.2500: zeros 0.1592717 + tail 0.0029861 = 0.1622579   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1622581   rel.diff 1.6e-06   (Re L'/L = +0.488022, majorant 3.4667)
+   [ZS] sigma=1.3660: zeros 0.1832658 + tail 0.0034481 = 0.1867139   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1867142   rel.diff 1.6e-06   (Re L'/L = +0.420682, majorant 2.2172)
+   [ZS] sigma=1.5000: zeros 0.2106405 + tail 0.0039815 = 0.2146220   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.2146223   rel.diff 1.6e-06   (Re L'/L = +0.356963, majorant 1.5052)
+   [ZS] sigma=2.0000: zeros 0.3090382 + tail 0.0059722 = 0.3150104   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.3150109   rel.diff 1.6e-06   (Re L'/L = +0.203029, majorant 0.5700)
+   [Z]  C_chi = Z_2 = 0.213736  <=  sharp (4.6) 0.215599  <=  C(f,a) 2.290048 ;   B: Z_2 <= sharp 0.286163 <= A_2 1.363887
+        Z_3 = 0.0216798  <=  sharp 0.0649032  <=  A_3 0.545555     (Z_3/A_3 = 0.0397, Z_3/sharp = 0.3340; first zero pair gives 63% of Z_3)
+   [L5] a=0: b_0 = -0.2207878+0.0722534i vs l2-2 S1 = -0.2207872+0.0722534i (diff 6.6e-07);  L'/L(-1) = -0.7338461+0.0593621i vs l2-1+log2-3 S2 (diff 9.9e-07)   |L(0)| = 2.2e-40
+        sum 1/(rho(rho+1)): zeros+tail -0.2062051-0.0128914i  vs  2 S1 - 3 S2 from L-values -0.2062054-0.0128913i
+   [EF1] A Prop. 4 (zero sum truncated at H; worst-case truncation 4.0e-03 u^1.5):  u=97.3: |psi_1|/u^1.5=0.3621 diff/u^1.5=9.5e-05;  u=1.23e+03: |psi_1|/u^1.5=0.0708 diff/u^1.5=4.4e-05;  u=3e+04: |psi_1|/u^1.5=0.0326 diff/u^1.5=4.9e-05;  u=4e+05: |psi_1|/u^1.5=0.0468 diff/u^1.5=5.6e-05;  u=3.3e+06: |psi_1|/u^1.5=0.0051 diff/u^1.5=1.9e-05;  u=1.6e+07: |psi_1|/u^1.5=0.0540 diff/u^1.5=5.1e-05
+   [EF2] B Prop. 4.1 (worst-case truncation 6.2e-06 x^2.5):  x=97.3: |Psi_2|/x^2.5=0.28206 diff/x^2.5=1.3e-07;  x=1.23e+03: |Psi_2|/x^2.5=0.13395 diff/x^2.5=9.8e-08;  x=3e+04: |Psi_2|/x^2.5=0.02463 diff/x^2.5=1.6e-07;  x=4e+05: |Psi_2|/x^2.5=0.02104 diff/x^2.5=7.2e-08;  x=3.3e+06: |Psi_2|/x^2.5=0.02861 diff/x^2.5=5.2e-08;  x=1.6e+07: |Psi_2|/x^2.5=0.01545 diff/x^2.5=2.8e-07
+   [PW] A Cor. 8 with C = C_chi (true): max |psi_1(n)|/Phi(n) = 0.5294 at n = 2591819;   B Cor. 4.2 with true Z_3, Z_2: max LHS/RHS = 0.8180 at n = 23;
+        zero part of Psi_2 against its main bound alone: max |.|/(2 Z_3 n^2.5) over n >= 10^4 = 0.7539 at n = 95221
+   [INT] 1601 integers T in [2^16,2^24]:  A Prop. 9 with C = C_chi: max |N_Lambda|/bound = 0.1808 at T = 1112212;   B Prop. 6.1 with true Z_3, Z_2: max |S_Lambda|/bound = 0.3919 at T = 1119948
+==============================================================================================================
+chi mod 7, Conrey number 3, order 6, parity a=1 (complex): 1052 zeros with |gamma| <= 600 (main term of N: 1051.4), lowest |gamma| = 2.509375
+   [ZS] sigma=1.2500: zeros 0.2453465 + tail 0.0029861 = 0.2483326   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.2483318   rel.diff 3.2e-06   (Re L'/L = +0.041988, majorant 3.4667)
+   [ZS] sigma=1.3660: zeros 0.2795842 + tail 0.0034481 = 0.2830323   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.2830313   rel.diff 3.2e-06   (Re L'/L = +0.037834, majorant 2.2172)
+   [ZS] sigma=1.5000: zeros 0.3174288 + tail 0.0039815 = 0.3214103   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.3214093   rel.diff 3.3e-06   (Re L'/L = +0.034546, majorant 1.5052)
+   [ZS] sigma=2.0000: zeros 0.4421425 + tail 0.0059722 = 0.4481147   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.4481131   rel.diff 3.5e-06   (Re L'/L = +0.029278, majorant 0.5700)
+   [Z]  C_chi = Z_2 = 0.317539  <=  sharp (4.6) 0.326816  <=  C(f,a) 2.843340 ;   B: Z_2 <= sharp 0.428546 <= A_2 1.977592
+        Z_3 = 0.0531529  <=  sharp 0.0993327  <=  A_3 0.791037     (Z_3/A_3 = 0.0672, Z_3/sharp = 0.5351; first zero pair gives 83% of Z_3)
+   [L5] a=1: L'/L(0) = 0.4117816-0.2444352i vs l2+1-2 S1 = 0.4117795-0.2444352i (diff 2.1e-06);  b_1 = -0.5600954-0.1657771i vs l2+1-log2-3 S2 (diff 3.2e-06)   |L(-1)| = 1.0e-39
+        sum 1/(rho(rho+1)): zeros+tail -0.2787309+0.0786581i  vs  2 S1 - 3 S2 from L-values -0.2787299+0.0786581i
+   [EF1] A Prop. 4 (zero sum truncated at H; worst-case truncation 4.0e-03 u^1.5):  u=97.3: |psi_1|/u^1.5=0.1168 diff/u^1.5=8.7e-05;  u=1.23e+03: |psi_1|/u^1.5=0.1297 diff/u^1.5=2.7e-05;  u=3e+04: |psi_1|/u^1.5=0.1955 diff/u^1.5=3.4e-05;  u=4e+05: |psi_1|/u^1.5=0.1895 diff/u^1.5=9.9e-05;  u=3.3e+06: |psi_1|/u^1.5=0.1252 diff/u^1.5=7.6e-05;  u=1.6e+07: |psi_1|/u^1.5=0.1193 diff/u^1.5=8.8e-06
+   [EF2] B Prop. 4.1 (worst-case truncation 6.2e-06 x^2.5):  x=97.3: |Psi_2|/x^2.5=0.07937 diff/x^2.5=1.1e-07;  x=1.23e+03: |Psi_2|/x^2.5=0.06693 diff/x^2.5=1.4e-07;  x=3e+04: |Psi_2|/x^2.5=0.06670 diff/x^2.5=4.7e-08;  x=4e+05: |Psi_2|/x^2.5=0.07480 diff/x^2.5=4.5e-08;  x=3.3e+06: |Psi_2|/x^2.5=0.07423 diff/x^2.5=9.7e-08;  x=1.6e+07: |Psi_2|/x^2.5=0.08047 diff/x^2.5=2.9e-07
+   [PW] A Cor. 8 with C = C_chi (true): max |psi_1(n)|/Phi(n) = 0.6002 at n = 900817;   B Cor. 4.2 with true Z_3, Z_2: max LHS/RHS = 0.8782 at n = 162;
+        zero part of Psi_2 against its main bound alone: max |.|/(2 Z_3 n^2.5) over n >= 10^4 = 0.8739 at n = 106221
+   [INT] 1601 integers T in [2^16,2^24]:  A Prop. 9 with C = C_chi: max |N_Lambda|/bound = 0.2341 at T = 12410002;   B Prop. 6.1 with true Z_3, Z_2: max |S_Lambda|/bound = 0.5070 at T = 12496320
+==============================================================================================================
+chi mod 8, Conrey number 3, order 2, parity a=1 (real): 1076 zeros with |gamma| <= 600 (main term of N: 1076.9), lowest |gamma| = 3.576155
+   [ZS] sigma=1.2500: zeros 0.2310594 + tail 0.0030393 = 0.2340987   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.2341010   rel.diff 1.0e-05   (Re L'/L = -0.039008, majorant 3.4667)
+   [ZS] sigma=1.3660: zeros 0.2648281 + tail 0.0035094 = 0.2683375   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.2683402   rel.diff 1.0e-05   (Re L'/L = -0.043623, majorant 2.2172)
+   [ZS] sigma=1.5000: zeros 0.3028438 + tail 0.0040523 = 0.3068961   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.3068992   rel.diff 1.0e-05   (Re L'/L = -0.046730, majorant 1.5052)
+   [ZS] sigma=2.0000: zeros 0.4341598 + tail 0.0060785 = 0.4402383   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.4402430   rel.diff 1.1e-05   (Re L'/L = -0.045358, majorant 0.5700)
+   [Z]  C_chi = Z_2 = 0.304410  <=  sharp (4.6) 0.309853  <=  C(f,a) 2.920435 ;   B: Z_2 <= sharp 0.409199 <= A_2 2.111124
+        Z_3 = 0.0434485  <=  sharp 0.0936404  <=  A_3 0.844449     (Z_3/A_3 = 0.0515, Z_3/sharp = 0.4640; first zero pair gives 75% of Z_3)
+   [L5] a=1: L'/L(0) = 0.3563626+0.0000000i vs l2+1-2 S1 = 0.3563688-0.0000000i (diff 6.2e-06);  b_1 = -0.6189910+0.0000000i vs l2+1-log2-3 S2 (diff 9.3e-06)   |L(-1)| = 7.8e-40
+        sum 1/(rho(rho+1)): zeros+tail -0.2822033+0.0000000i  vs  2 S1 - 3 S2 from L-values -0.2822064+0.0000000i
+   [EF1] A Prop. 4 (zero sum truncated at H; worst-case truncation 4.1e-03 u^1.5):  u=97.3: |psi_1|/u^1.5=0.0892 diff/u^1.5=9.6e-05;  u=1.23e+03: |psi_1|/u^1.5=0.0557 diff/u^1.5=5.4e-05;  u=3e+04: |psi_1|/u^1.5=0.1192 diff/u^1.5=7.8e-05;  u=4e+05: |psi_1|/u^1.5=0.1644 diff/u^1.5=7.3e-05;  u=3.3e+06: |psi_1|/u^1.5=0.1260 diff/u^1.5=5.9e-05;  u=1.6e+07: |psi_1|/u^1.5=0.1504 diff/u^1.5=8.7e-05
+   [EF2] B Prop. 4.1 (worst-case truncation 6.3e-06 x^2.5):  x=97.3: |Psi_2|/x^2.5=0.09393 diff/x^2.5=3.8e-08;  x=1.23e+03: |Psi_2|/x^2.5=0.05100 diff/x^2.5=6.1e-08;  x=3e+04: |Psi_2|/x^2.5=0.02386 diff/x^2.5=5.5e-10;  x=4e+05: |Psi_2|/x^2.5=0.00344 diff/x^2.5=1.7e-08;  x=3.3e+06: |Psi_2|/x^2.5=0.07903 diff/x^2.5=1.9e-07;  x=1.6e+07: |Psi_2|/x^2.5=0.05222 diff/x^2.5=2.6e-08
+   [PW] A Cor. 8 with C = C_chi (true): max |psi_1(n)|/Phi(n) = 0.6015 at n = 430601;   B Cor. 4.2 with true Z_3, Z_2: max LHS/RHS = 0.9065 at n = 3365219;
+        zero part of Psi_2 against its main bound alone: max |.|/(2 Z_3 n^2.5) over n >= 10^4 = 0.9100 at n = 3365052
+   [INT] 1601 integers T in [2^16,2^24]:  A Prop. 9 with C = C_chi: max |N_Lambda|/bound = 0.1827 at T = 9053223;   B Prop. 6.1 with true Z_3, Z_2: max |S_Lambda|/bound = 0.4404 at T = 9084653
+==============================================================================================================
+chi mod 8, Conrey number 5, order 2, parity a=0 (real): 1076 zeros with |gamma| <= 600 (main term of N: 1076.9), lowest |gamma| = 4.899974
+   [ZS] sigma=1.2500: zeros 0.1725268 + tail 0.0030393 = 0.1755661   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.1755674   rel.diff 7.4e-06   (Re L'/L = +0.434566, majorant 3.4667)
+   [ZS] sigma=1.3660: zeros 0.1985316 + tail 0.0035094 = 0.2020410   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.2020425   rel.diff 7.4e-06   (Re L'/L = +0.369245, majorant 2.2172)
+   [ZS] sigma=1.5000: zeros 0.2282053 + tail 0.0040523 = 0.2322576   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.2322593   rel.diff 7.5e-06   (Re L'/L = +0.307834, majorant 1.5052)
+   [ZS] sigma=2.0000: zeros 0.3348919 + tail 0.0060785 = 0.3409704   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.3409730   rel.diff 7.6e-06   (Re L'/L = +0.162225, majorant 0.5700)
+   [Z]  C_chi = Z_2 = 0.231304  <=  sharp (4.6) 0.233299  <=  C(f,a) 2.367142 ;   B: Z_2 <= sharp 0.309679 <= A_2 1.497418
+        Z_3 = 0.0238933  <=  sharp 0.0702269  <=  A_3 0.598967     (Z_3/A_3 = 0.0399, Z_3/sharp = 0.3402; first zero pair gives 60% of Z_3)
+   [L5] a=0: b_0 = -0.2964638+0.0000000i vs l2-2 S1 = -0.2964603+0.0000000i (diff 3.5e-06);  L'/L(-1) = -0.8265739-0.0000000i vs l2-1+log2-3 S2 (diff 5.2e-06)   |L(0)| = 3.7e-40
+        sum 1/(rho(rho+1)): zeros+tail -0.2232555-0.0000000i  vs  2 S1 - 3 S2 from L-values -0.2232573+0.0000000i
+   [EF1] A Prop. 4 (zero sum truncated at H; worst-case truncation 4.1e-03 u^1.5):  u=97.3: |psi_1|/u^1.5=0.3960 diff/u^1.5=9.3e-05;  u=1.23e+03: |psi_1|/u^1.5=0.2288 diff/u^1.5=1.8e-05;  u=3e+04: |psi_1|/u^1.5=0.0071 diff/u^1.5=1.8e-04;  u=4e+05: |psi_1|/u^1.5=0.0244 diff/u^1.5=1.5e-05;  u=3.3e+06: |psi_1|/u^1.5=0.0081 diff/u^1.5=2.3e-05;  u=1.6e+07: |psi_1|/u^1.5=0.0803 diff/u^1.5=2.0e-05
+   [EF2] B Prop. 4.1 (worst-case truncation 6.3e-06 x^2.5):  x=97.3: |Psi_2|/x^2.5=0.31924 diff/x^2.5=1.1e-07;  x=1.23e+03: |Psi_2|/x^2.5=0.18142 diff/x^2.5=2.1e-07;  x=3e+04: |Psi_2|/x^2.5=0.03041 diff/x^2.5=5.9e-08;  x=4e+05: |Psi_2|/x^2.5=0.00675 diff/x^2.5=1.5e-07;  x=3.3e+06: |Psi_2|/x^2.5=0.02507 diff/x^2.5=1.5e-07;  x=1.6e+07: |Psi_2|/x^2.5=0.01552 diff/x^2.5=1.3e-07
+   [PW] A Cor. 8 with C = C_chi (true): max |psi_1(n)|/Phi(n) = 0.5960 at n = 12713;   B Cor. 4.2 with true Z_3, Z_2: max LHS/RHS = 0.8509 at n = 122046;
+        zero part of Psi_2 against its main bound alone: max |.|/(2 Z_3 n^2.5) over n >= 10^4 = 0.8745 at n = 122014
+   [INT] 1601 integers T in [2^16,2^24]:  A Prop. 9 with C = C_chi: max |N_Lambda|/bound = 0.1838 at T = 845825;   B Prop. 6.1 with true Z_3, Z_2: max |S_Lambda|/bound = 0.4979 at T = 10728909
+==============================================================================================================
+chi mod 11, Conrey number 2, order 10, parity a=1 (complex): 707 zeros with |gamma| <= 400 (main term of N: 706.8), lowest |gamma| = 3.414922
+   [ZS] sigma=1.2500: zeros 0.2708753 + tail 0.0045070 = 0.2753823   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.2753827   rel.diff 1.4e-06   (Re L'/L = -0.156954, majorant 3.4667)
+   [ZS] sigma=1.3660: zeros 0.3103813 + tail 0.0052042 = 0.3155855   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.3155859   rel.diff 1.4e-06   (Re L'/L = -0.155604, majorant 2.2172)
+   [ZS] sigma=1.5000: zeros 0.3548143 + tail 0.0060093 = 0.3608235   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.3608240   rel.diff 1.5e-06   (Re L'/L = -0.152032, majorant 1.5052)
+   [ZS] sigma=2.0000: zeros 0.5078463 + tail 0.0090139 = 0.5168602   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.5168609   rel.diff 1.5e-06   (Re L'/L = -0.127967, majorant 0.5700)
+   [Z]  C_chi = Z_2 = 0.357812  <=  sharp (4.6) 0.364407  <=  C(f,a) 3.104294 ;   B: Z_2 <= sharp 0.481099 <= A_2 2.429577
+        Z_3 = 0.0525509  <=  sharp 0.1101531  <=  A_3 0.971831     (Z_3/A_3 = 0.0541, Z_3/sharp = 0.4771; first zero pair gives 67% of Z_3)
+   [L5] a=1: L'/L(0) = 0.1691929-0.0466346i vs l2+1-2 S1 = 0.1691939-0.0466347i (diff 1.0e-06);  b_1 = -0.8548358-0.0375342i vs l2+1-log2-3 S2 (diff 1.5e-06)   |L(-1)| = 8.2e-40
+        sum 1/(rho(rho+1)): zeros+tail -0.3308811+0.0091004i  vs  2 S1 - 3 S2 from L-values -0.3308816+0.0091004i
+   [EF1] A Prop. 4 (zero sum truncated at H; worst-case truncation 6.0e-03 u^1.5):  u=97.3: |psi_1|/u^1.5=0.0779 diff/u^1.5=7.4e-05;  u=1.23e+03: |psi_1|/u^1.5=0.1676 diff/u^1.5=1.1e-04;  u=3e+04: |psi_1|/u^1.5=0.0955 diff/u^1.5=1.7e-04;  u=4e+05: |psi_1|/u^1.5=0.0395 diff/u^1.5=9.7e-05;  u=3.3e+06: |psi_1|/u^1.5=0.1521 diff/u^1.5=6.3e-05;  u=1.6e+07: |psi_1|/u^1.5=0.0310 diff/u^1.5=7.7e-05
+   [EF2] B Prop. 4.1 (worst-case truncation 1.4e-05 x^2.5):  x=97.3: |Psi_2|/x^2.5=0.08566 diff/x^2.5=5.4e-07;  x=1.23e+03: |Psi_2|/x^2.5=0.05874 diff/x^2.5=5.2e-07;  x=3e+04: |Psi_2|/x^2.5=0.05855 diff/x^2.5=6.0e-07;  x=4e+05: |Psi_2|/x^2.5=0.06521 diff/x^2.5=2.4e-07;  x=3.3e+06: |Psi_2|/x^2.5=0.02364 diff/x^2.5=5.9e-07;  x=1.6e+07: |Psi_2|/x^2.5=0.05813 diff/x^2.5=6.8e-07
+   [PW] A Cor. 8 with C = C_chi (true): max |psi_1(n)|/Phi(n) = 0.5449 at n = 1503247;   B Cor. 4.2 with true Z_3, Z_2: max LHS/RHS = 0.8401 at n = 44;
+        zero part of Psi_2 against its main bound alone: max |.|/(2 Z_3 n^2.5) over n >= 10^4 = 0.8448 at n = 24643
+   [INT] 1601 integers T in [2^16,2^24]:  A Prop. 9 with C = C_chi: max |N_Lambda|/bound = 0.1911 at T = 13300711;   B Prop. 6.1 with true Z_3, Z_2: max |S_Lambda|/bound = 0.4600 at T = 13346887
+==============================================================================================================
+chi mod 13, Conrey number 2, order 12, parity a=1 (complex): 728 zeros with |gamma| <= 400 (main term of N: 728.1), lowest |gamma| = 2.345469
+   [ZS] sigma=1.2500: zeros 0.3339666 + tail 0.0046067 = 0.3385733   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.3385750   rel.diff 4.9e-06   (Re L'/L = -0.177288, majorant 3.4667)
+   [ZS] sigma=1.3660: zeros 0.3803787 + tail 0.0053193 = 0.3856980   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.3856999   rel.diff 5.0e-06   (Re L'/L = -0.169017, majorant 2.2172)
+   [ZS] sigma=1.5000: zeros 0.4316054 + tail 0.0061422 = 0.4377476   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.4377498   rel.diff 5.1e-06   (Re L'/L = -0.158633, majorant 1.5052)
+   [ZS] sigma=2.0000: zeros 0.5998073 + tail 0.0092133 = 0.6090206   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.6090239   rel.diff 5.5e-06   (Re L'/L = -0.119331, majorant 0.5700)
+   [Z]  C_chi = Z_2 = 0.432374  <=  sharp (4.6) 0.445368  <=  C(f,a) 3.200743 ;   B: Z_2 <= sharp 0.583666 <= A_2 2.596631
+        Z_3 = 0.0749938  <=  sharp 0.1354300  <=  A_3 1.038653     (Z_3/A_3 = 0.0722, Z_3/sharp = 0.5537; first zero pair gives 72% of Z_3)
+   [L5] a=1: L'/L(0) = 0.0404970-0.2320102i vs l2+1-2 S1 = 0.0405014-0.2320102i (diff 4.4e-06);  b_1 = -1.0305258-0.1462658i vs l2+1-log2-3 S2 (diff 6.6e-06)   |L(-1)| = 1.8e-39
+        sum 1/(rho(rho+1)): zeros+tail -0.3778734+0.0857444i  vs  2 S1 - 3 S2 from L-values -0.3778756+0.0857444i
+   [EF1] A Prop. 4 (zero sum truncated at H; worst-case truncation 6.1e-03 u^1.5):  u=97.3: |psi_1|/u^1.5=0.2832 diff/u^1.5=5.9e-05;  u=1.23e+03: |psi_1|/u^1.5=0.1041 diff/u^1.5=1.0e-04;  u=3e+04: |psi_1|/u^1.5=0.2577 diff/u^1.5=1.5e-04;  u=4e+05: |psi_1|/u^1.5=0.1782 diff/u^1.5=7.4e-05;  u=3.3e+06: |psi_1|/u^1.5=0.2448 diff/u^1.5=6.3e-05;  u=1.6e+07: |psi_1|/u^1.5=0.1925 diff/u^1.5=1.9e-04
+   [EF2] B Prop. 4.1 (worst-case truncation 1.4e-05 x^2.5):  x=97.3: |Psi_2|/x^2.5=0.11307 diff/x^2.5=5.9e-07;  x=1.23e+03: |Psi_2|/x^2.5=0.08243 diff/x^2.5=4.2e-07;  x=3e+04: |Psi_2|/x^2.5=0.09595 diff/x^2.5=3.4e-07;  x=4e+05: |Psi_2|/x^2.5=0.08833 diff/x^2.5=2.6e-07;  x=3.3e+06: |Psi_2|/x^2.5=0.08735 diff/x^2.5=2.7e-07;  x=1.6e+07: |Psi_2|/x^2.5=0.09499 diff/x^2.5=2.6e-07
+   [PW] A Cor. 8 with C = C_chi (true): max |psi_1(n)|/Phi(n) = 0.6439 at n = 1448191;   B Cor. 4.2 with true Z_3, Z_2: max LHS/RHS = 0.8799 at n = 37536;
+        zero part of Psi_2 against its main bound alone: max |.|/(2 Z_3 n^2.5) over n >= 10^4 = 0.9061 at n = 37489
+   [INT] 1601 integers T in [2^16,2^24]:  A Prop. 9 with C = C_chi: max |N_Lambda|/bound = 0.2056 at T = 4179793;   B Prop. 6.1 with true Z_3, Z_2: max |S_Lambda|/bound = 0.4165 at T = 4179793
+==============================================================================================================
+chi mod 13, Conrey number 4, order 6, parity a=0 (complex): 728 zeros with |gamma| <= 400 (main term of N: 728.1), lowest |gamma| = 3.660975
+   [ZS] sigma=1.2500: zeros 0.2443506 + tail 0.0046067 = 0.2489573   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.2489566   rel.diff 2.7e-06   (Re L'/L = +0.265201, majorant 3.4667)
+   [ZS] sigma=1.3660: zeros 0.2805708 + tail 0.0053193 = 0.2858901   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.2858893   rel.diff 2.7e-06   (Re L'/L = +0.210338, majorant 2.2172)
+   [ZS] sigma=1.5000: zeros 0.3215977 + tail 0.0061422 = 0.3277399   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.3277390   rel.diff 2.8e-06   (Re L'/L = +0.160560, majorant 1.5052)
+   [ZS] sigma=2.0000: zeros 0.4658865 + tail 0.0092133 = 0.4750998   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 0.4750985   rel.diff 2.9e-06   (Re L'/L = +0.053597, majorant 0.5700)
+   [Z]  C_chi = Z_2 = 0.325663  <=  sharp (4.6) 0.330116  <=  C(f,a) 2.647450 ;   B: Z_2 <= sharp 0.436985 <= A_2 1.982926
+        Z_3 = 0.0417436  <=  sharp 0.0995827  <=  A_3 0.793170     (Z_3/A_3 = 0.0526, Z_3/sharp = 0.4192; first zero pair gives 59% of Z_3)
+   [L5] a=0: b_0 = -0.5890368-0.0902005i vs l2-2 S1 = -0.5890387-0.0902005i (diff 1.9e-06);  L'/L(-1) = -1.2034532-0.0710991i vs l2-1+log2-3 S2 (diff 2.8e-06)   |L(0)| = 2.9e-40
+        sum 1/(rho(rho+1)): zeros+tail -0.3075645+0.0191014i  vs  2 S1 - 3 S2 from L-values -0.3075635+0.0191014i
+   [EF1] A Prop. 4 (zero sum truncated at H; worst-case truncation 6.1e-03 u^1.5):  u=97.3: |psi_1|/u^1.5=0.3151 diff/u^1.5=9.8e-05;  u=1.23e+03: |psi_1|/u^1.5=0.1355 diff/u^1.5=2.7e-05;  u=3e+04: |psi_1|/u^1.5=0.0521 diff/u^1.5=7.9e-05;  u=4e+05: |psi_1|/u^1.5=0.1007 diff/u^1.5=7.9e-05;  u=3.3e+06: |psi_1|/u^1.5=0.0700 diff/u^1.5=4.3e-05;  u=1.6e+07: |psi_1|/u^1.5=0.0297 diff/u^1.5=1.3e-04
+   [EF2] B Prop. 4.1 (worst-case truncation 1.4e-05 x^2.5):  x=97.3: |Psi_2|/x^2.5=0.27022 diff/x^2.5=6.5e-07;  x=1.23e+03: |Psi_2|/x^2.5=0.09493 diff/x^2.5=3.2e-07;  x=3e+04: |Psi_2|/x^2.5=0.04369 diff/x^2.5=3.3e-07;  x=4e+05: |Psi_2|/x^2.5=0.02141 diff/x^2.5=2.6e-07;  x=3.3e+06: |Psi_2|/x^2.5=0.04665 diff/x^2.5=4.2e-07;  x=1.6e+07: |Psi_2|/x^2.5=0.03188 diff/x^2.5=4.5e-07
+   [PW] A Cor. 8 with C = C_chi (true): max |psi_1(n)|/Phi(n) = 0.5743 at n = 44927;   B Cor. 4.2 with true Z_3, Z_2: max LHS/RHS = 0.8049 at n = 55899;
+        zero part of Psi_2 against its main bound alone: max |.|/(2 Z_3 n^2.5) over n >= 10^4 = 0.8315 at n = 55869
+   [INT] 1601 integers T in [2^16,2^24]:  A Prop. 9 with C = C_chi: max |N_Lambda|/bound = 0.1520 at T = 2375830;   B Prop. 6.1 with true Z_3, Z_2: max |S_Lambda|/bound = 0.3711 at T = 12803190
+==============================================================================================================
+chi mod 101, Conrey number 2, order 100, parity a=1 (complex): 250 zeros with |gamma| <= 120 (main term of N: 250.8), lowest |gamma| = 1.263333
+   [ZS] sigma=1.2500: zeros 0.9943356 + tail 0.0170388 = 1.0113744   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 1.0114269   rel.diff 5.2e-05   (Re L'/L = -0.529522, majorant 3.4667)
+   [ZS] sigma=1.3660: zeros 1.1004541 + tail 0.0196746 = 1.1201287   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 1.1201893   rel.diff 5.4e-05   (Re L'/L = -0.459613, majorant 2.2172)
+   [ZS] sigma=1.5000: zeros 1.2076568 + tail 0.0227182 = 1.2303750   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 1.2304449   rel.diff 5.7e-05   (Re L'/L = -0.391024, majorant 1.5052)
+   [ZS] sigma=2.0000: zeros 1.4966172 + tail 0.0340764 = 1.5306936   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 1.5307985   rel.diff 6.9e-05   (Re L'/L = -0.222642, majorant 0.5700)
+   [Z]  C_chi = Z_2 = 1.207663  <=  sharp (4.6) 1.293483  <=  C(f,a) 4.384410 ;   B: Z_2 <= sharp 1.640593 <= A_2 4.168939
+        Z_3 = 0.2998053  <=  sharp 0.4045707  <=  A_3 1.667575     (Z_3/A_3 = 0.1798, Z_3/sharp = 0.7410; first zero pair gives 70% of Z_3)
+   [L5] a=1: L'/L(0) = -1.4837888-0.1430275i vs l2+1-2 S1 = -1.4836505-0.1430274i (diff 1.4e-04);  b_1 = -2.9773860-0.0004185i vs l2+1-log2-3 S2 (diff 2.1e-04)   |L(-1)| = 3.9e-38
+        sum 1/(rho(rho+1)): zeros+tail -0.8003817+0.1426089i  vs  2 S1 - 3 S2 from L-values -0.8004501+0.1426090i
+   [EF1] A Prop. 4 (zero sum truncated at H; worst-case truncation 2.3e-02 u^1.5):  u=97.3: |psi_1|/u^1.5=0.1249 diff/u^1.5=6.8e-04;  u=1.23e+03: |psi_1|/u^1.5=0.5176 diff/u^1.5=2.8e-04;  u=3e+04: |psi_1|/u^1.5=0.3806 diff/u^1.5=1.9e-04;  u=4e+05: |psi_1|/u^1.5=0.2828 diff/u^1.5=9.1e-05;  u=3.3e+06: |psi_1|/u^1.5=0.2913 diff/u^1.5=4.6e-04;  u=1.6e+07: |psi_1|/u^1.5=0.4702 diff/u^1.5=8.8e-04
+   [EF2] B Prop. 4.1 (worst-case truncation 1.8e-04 x^2.5):  x=97.3: |Psi_2|/x^2.5=0.33836 diff/x^2.5=8.5e-06;  x=1.23e+03: |Psi_2|/x^2.5=0.23407 diff/x^2.5=1.2e-05;  x=3e+04: |Psi_2|/x^2.5=0.39737 diff/x^2.5=4.7e-06;  x=4e+05: |Psi_2|/x^2.5=0.11727 diff/x^2.5=1.1e-05;  x=3.3e+06: |Psi_2|/x^2.5=0.21820 diff/x^2.5=1.3e-05;  x=1.6e+07: |Psi_2|/x^2.5=0.41686 diff/x^2.5=4.4e-06
+   [PW] A Cor. 8 with C = C_chi (true): max |psi_1(n)|/Phi(n) = 0.5983 at n = 121937;   B Cor. 4.2 with true Z_3, Z_2: max LHS/RHS = 0.7914 at n = 163351;
+        zero part of Psi_2 against its main bound alone: max |.|/(2 Z_3 n^2.5) over n >= 10^4 = 0.7993 at n = 162745
+   [INT] 1601 integers T in [2^16,2^24]:  A Prop. 9 with C = C_chi: max |N_Lambda|/bound = 0.3358 at T = 13722120;   B Prop. 6.1 with true Z_3, Z_2: max |S_Lambda|/bound = 0.5141 at T = 13769759
+==============================================================================================================
+chi mod 163, Conrey number 162, order 2, parity a=1 (real): 218 zeros with |gamma| <= 100 (main term of N: 218.4), lowest |gamma| = 0.202901
+   [ZS] sigma=1.2500: zeros 3.0776755 + tail 0.0211538 = 3.0988294   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 3.0988778   rel.diff 1.6e-05   (Re L'/L = +1.318614, majorant 3.4667)
+   [ZS] sigma=1.3660: zeros 2.8637396 + tail 0.0244262 = 2.8881657   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 2.8882217   rel.diff 1.9e-05   (Re L'/L = +1.069104, majorant 2.2172)
+   [ZS] sigma=1.5000: zeros 2.6851546 + tail 0.0282047 = 2.7133594   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 2.7134240   rel.diff 2.4e-05   (Re L'/L = +0.852641, majorant 1.5052)
+   [ZS] sigma=2.0000: zeros 2.3643546 + tail 0.0423054 = 2.4066600   vs   (1/2)log(q/pi)+(1/2)psi+Re L'/L = 2.4067570   rel.diff 4.0e-05   (Re L'/L = +0.414002, majorant 0.5700)
+   [Z]  C_chi = Z_2 = 3.230783  <=  sharp (4.6) 3.335031  <=  C(f,a) 4.660747 ;   B: Z_2 <= sharp 3.617899 <= A_2 4.488025
+        Z_3 = 1.1177697  <=  sharp 1.2395511  <=  A_3 1.795210     (Z_3/A_3 = 0.6226, Z_3/sharp = 0.9018; first zero pair gives 87% of Z_3)
+   [L5] a=1: L'/L(0) = -4.8469846+0.0000000i vs l2+1-2 S1 = -4.8468583+0.0000000i (diff 1.3e-04);  b_1 = -4.0926593+0.0000000i vs l2+1-log2-3 S2 (diff 1.9e-04)   |L(-1)| = 2.6e-38
+        sum 1/(rho(rho+1)): zeros+tail 1.4475343-0.0000000i  vs  2 S1 - 3 S2 from L-values 1.4474724+0.0000000i
+   [EF1] A Prop. 4 (zero sum truncated at H; worst-case truncation 2.8e-02 u^1.5):  u=97.3: |psi_1|/u^1.5=1.4533 diff/u^1.5=5.8e-04;  u=1.23e+03: |psi_1|/u^1.5=1.3408 diff/u^1.5=1.4e-03;  u=3e+04: |psi_1|/u^1.5=0.3061 diff/u^1.5=1.2e-03;  u=4e+05: |psi_1|/u^1.5=1.4238 diff/u^1.5=1.4e-03;  u=3.3e+06: |psi_1|/u^1.5=1.9777 diff/u^1.5=6.3e-04;  u=1.6e+07: |psi_1|/u^1.5=2.2692 diff/u^1.5=1.2e-03
+   [EF2] B Prop. 4.1 (worst-case truncation 2.7e-04 x^2.5):  x=97.3: |Psi_2|/x^2.5=1.33313 diff/x^2.5=1.5e-06;  x=1.23e+03: |Psi_2|/x^2.5=1.29703 diff/x^2.5=1.1e-06;  x=3e+04: |Psi_2|/x^2.5=0.03021 diff/x^2.5=1.6e-05;  x=4e+05: |Psi_2|/x^2.5=0.94744 diff/x^2.5=1.6e-05;  x=3.3e+06: |Psi_2|/x^2.5=1.34817 diff/x^2.5=7.8e-06;  x=1.6e+07: |Psi_2|/x^2.5=1.81481 diff/x^2.5=2.6e-05
+   [PW] A Cor. 8 with C = C_chi (true): max |psi_1(n)|/Phi(n) = 0.7444 at n = 4194304;   B Cor. 4.2 with true Z_3, Z_2: max LHS/RHS = 0.6868 at n = 4194304;
+        zero part of Psi_2 against its main bound alone: max |.|/(2 Z_3 n^2.5) over n >= 10^4 = 0.6877 at n = 4194304
+   [INT] 1601 integers T in [2^16,2^24]:  A Prop. 9 with C = C_chi: max |N_Lambda|/bound = 0.6074 at T = 16777216;   B Prop. 6.1 with true Z_3, Z_2: max |S_Lambda|/bound = 0.6785 at T = 16777216
+==============================================================================================================
+SUMMARY over all characters:
+   identity [ZS]: largest relative difference 6.9e-05
+   Lemma 5 of A [L5]: largest absolute difference 2.1e-04
+   explicit formulas: largest |difference| / (worst-case truncation allowance):  psi_1 (A) 0.050,  Psi_2 (B) 0.097   (must be < 1)
+   pointwise bounds with true zero sums: A Cor. 8 max ratio 0.7444;  B Cor. 4.2 max ratio 0.9065   (must be <= 1)
+   integrated bounds with true zero sums: A Prop. 9 max ratio 0.6074;  B Prop. 6.1 max ratio 0.6785   (must be <= 1)
+   zero sums: max Z_3/(sharp A_3) = 0.9018, max C_chi/(sharp C) = 0.9971; all orderings Z <= sharp <= uniform hold: True
+RESULT: ALL CHECKS PASSED   (44s)

@@ -1,0 +1,142 @@
+
+=== 256 bits (4 limbs, reps=101) ===
+method                     min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm                   0.0101     0.0103      1.000x      1.000x
+ref_lad_redc1              0.0120     0.0122      0.844x      0.846x
+noncanon_div128            0.0118     0.0119      0.862x      0.867x
+noncanon_recip_gmp         0.0104     0.0105      0.976x      0.976x
+noncanon_1pass             0.0101     0.0103      1.000x      0.996x
+sqr_bc+redc1+1pass         0.0100     0.0102      1.008x      1.012x
+redc2_gmp+1pass            0.0098     0.0101      1.030x      1.021x
+gmp_sqr+rust_redc4         0.0087     0.0089      1.163x      1.154x
+gmp_sqr+redc4_fold         0.0083     0.0084      1.221x      1.223x
+rust_comba_4               0.0056     0.0057      1.800x      1.816x
+rust_comba_4_bl            0.0063     0.0064      1.599x      1.604x
+win2_b3_big64              0.0111     0.0113      0.914x      0.908x
+win2_b3_small              0.0091     0.0092      1.115x      1.117x
+
+=== 384 bits (6 limbs, reps=101) ===
+method                     min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm                   0.0205     0.0217      1.000x      1.000x
+ref_lad_redc1              0.0231     0.0245      0.888x      0.889x
+noncanon_div128            0.0224     0.0237      0.915x      0.919x
+noncanon_recip_gmp         0.0198     0.0209      1.036x      1.042x
+noncanon_1pass             0.0196     0.0208      1.045x      1.048x
+sqr_bc+redc1+1pass         0.0196     0.0207      1.045x      1.050x
+redc2_gmp+1pass            0.0194     0.0208      1.058x      1.048x
+gmp_sqr+rust_redc4         0.0219     0.0232      0.937x      0.939x
+gmp_sqr+redc4_fold         0.0211     0.0223      0.970x      0.976x
+rust_comba_6               0.0178     0.0189      1.152x      1.152x
+rust_comba_6_bl            0.0192     0.0204      1.065x      1.067x
+win2_b3_big64              0.0214     0.0227      0.959x      0.960x
+win2_b3_small              0.0184     0.0195      1.116x      1.118x
+
+=== 512 bits (8 limbs, reps=101) ===
+method                     min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm                   0.0373     0.0400      1.000x      1.000x
+ref_lad_redc1              0.0392     0.0419      0.951x      0.954x
+noncanon_div128            0.0381     0.0406      0.979x      0.986x
+noncanon_recip_gmp         0.0363     0.0387      1.028x      1.032x
+noncanon_1pass             0.0368     0.0395      1.012x      1.012x
+sqr_bc+redc1+1pass         0.0367     0.0392      1.017x      1.020x
+redc2_gmp+1pass            0.0366     0.0394      1.019x      1.016x
+gmp_sqr+rust_redc4         0.0386     0.0412      0.967x      0.972x
+gmp_sqr+redc4_fold         0.0378     0.0401      0.987x      0.998x
+rust_comba_8               0.0434     0.0462      0.860x      0.866x
+rust_comba_8_bl            0.0453     0.0480      0.823x      0.833x
+win2_b3_big64              0.0386     0.0418      0.966x      0.958x
+win2_b3_small              0.0338     0.0357      1.105x      1.119x
+
+=== 768 bits (12 limbs, reps=41) ===
+method                     min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm                   0.1156     0.1164      1.000x      1.000x
+ref_lad_redc1              0.1127     0.1135      1.026x      1.025x
+noncanon_div128            0.1125     0.1132      1.027x      1.028x
+noncanon_recip_gmp         0.1059     0.1065      1.091x      1.093x
+noncanon_1pass             0.1069     0.1077      1.081x      1.080x
+sqr_bc+redc1+1pass         0.1067     0.1074      1.084x      1.083x
+redc2_gmp+1pass            0.1032     0.1039      1.119x      1.120x
+redc_n+1pass               0.1577     0.1603      0.733x      0.726x
+redc_n+recip_gmp           0.1552     0.1587      0.745x      0.733x
+gmp_sqr+rust_redc4         0.1097     0.1112      1.054x      1.047x
+gmp_sqr+redc4_fold         0.1078     0.1085      1.072x      1.072x
+rust_comba_12              0.1293     0.1317      0.894x      0.884x
+win2_b3_big64              0.1092     0.1102      1.059x      1.056x
+win2_b3_small              0.1020     0.1030      1.134x      1.130x
+
+=== 1024 bits (16 limbs, reps=41) ===
+method                     min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm                   0.2206     0.2308      1.000x      1.000x
+ref_lad_redc1              0.2079     0.2172      1.061x      1.063x
+noncanon_div128            0.2065     0.2170      1.068x      1.064x
+noncanon_recip_gmp         0.1984     0.2089      1.112x      1.105x
+noncanon_1pass             0.2056     0.2159      1.073x      1.069x
+sqr_bc+redc1+1pass         0.2045     0.2155      1.079x      1.071x
+redc2_gmp+1pass            0.1994     0.2098      1.107x      1.100x
+redc_n+1pass               0.2806     0.2930      0.786x      0.788x
+redc_n+recip_gmp           0.2732     0.2889      0.807x      0.799x
+gmp_sqr+rust_redc4         0.2181     0.2288      1.012x      1.009x
+gmp_sqr+redc4_fold         0.2175     0.2275      1.015x      1.014x
+rust_comba_16              0.2658     0.2745      0.830x      0.841x
+win2_b3_big64              0.2067     0.2165      1.068x      1.066x
+win2_b3_small              0.1913     0.2012      1.154x      1.147x
+
+=== 1536 bits (24 limbs, reps=41) ===
+method                     min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm                   0.6865     0.6914      1.000x      1.000x
+ref_lad_redc1              0.5940     0.6247      1.156x      1.107x
+noncanon_div128            0.5918     0.6225      1.160x      1.111x
+noncanon_recip_gmp         0.5813     0.6115      1.181x      1.131x
+noncanon_1pass             0.5890     0.6196      1.166x      1.116x
+redc2_gmp+1pass            0.5906     0.6238      1.162x      1.108x
+redc_n+1pass               0.7702     0.8135      0.891x      0.850x
+redc_n+recip_gmp           0.7621     0.8034      0.901x      0.861x
+gmp_sqr+rust_redc4         0.6581     0.6963      1.043x      0.993x
+gmp_sqr+redc4_fold         0.6535     0.6920      1.051x      0.999x
+win2_b3_big64              0.6235     0.6266      1.101x      1.103x
+win2_b3_small              0.6011     0.6062      1.142x      1.141x
+
+=== 2048 bits (32 limbs, reps=15) ===
+method                     min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm                   1.5478     1.5638      1.000x      1.000x
+ref_lad_redc1              1.3578     1.3709      1.140x      1.141x
+noncanon_div128            1.3575     1.3700      1.140x      1.141x
+noncanon_recip_gmp         1.3484     1.3718      1.148x      1.140x
+noncanon_1pass             1.3653     1.3830      1.134x      1.131x
+redc2_gmp+1pass            1.3784     1.3902      1.123x      1.125x
+redc_n+1pass               1.5848     1.5916      0.977x      0.983x
+redc_n+recip_gmp           1.5717     1.6315      0.985x      0.958x
+gmp_sqr+rust_redc4         1.4748     1.4935      1.050x      1.047x
+gmp_sqr+redc4_fold         1.4698     1.4963      1.053x      1.045x
+win2_b3_big64              1.3749     1.3867      1.126x      1.128x
+win2_b3_small              1.3419     1.3494      1.153x      1.159x
+
+=== 3072 bits (48 limbs, reps=15) ===
+method                     min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm                   5.5704     5.9803      1.000x      1.000x
+ref_lad_redc1              4.6550     4.7663      1.197x      1.255x
+noncanon_div128            4.6467     5.0276      1.199x      1.189x
+noncanon_recip_gmp         4.6263     4.8000      1.204x      1.246x
+noncanon_1pass             4.6722     4.9899      1.192x      1.198x
+redc2_gmp+1pass            4.6016     4.9073      1.211x      1.219x
+redc_n+1pass               4.9512     5.8525      1.125x      1.022x
+redc_n+recip_gmp           4.9038     5.2444      1.136x      1.140x
+gmp_sqr+rust_redc4         4.6445     5.3598      1.199x      1.116x
+gmp_sqr+redc4_fold         4.6352     5.0835      1.202x      1.176x
+win2_b3_big64              4.6749     5.2627      1.192x      1.136x
+win2_b3_small              4.7971     5.1147      1.161x      1.169x
+
+=== 4096 bits (64 limbs, reps=15) ===
+method                     min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm                  10.9030    13.1998      1.000x      1.000x
+ref_lad_redc1             10.6602    12.5917      1.023x      1.048x
+noncanon_div128           10.9443    11.8605      0.996x      1.113x
+noncanon_recip_gmp        10.8420    12.2305      1.006x      1.079x
+noncanon_1pass            10.7878    12.3469      1.011x      1.069x
+redc2_gmp+1pass           11.1162    12.7443      0.981x      1.036x
+redc_n+1pass              10.7298    11.6023      1.016x      1.138x
+redc_n+recip_gmp          11.0408    12.0173      0.988x      1.098x
+gmp_sqr+rust_redc4        10.4229    11.3687      1.046x      1.161x
+gmp_sqr+redc4_fold        10.1575    12.3893      1.073x      1.065x
+win2_b3_big64             11.0440    12.0242      0.987x      1.098x
+win2_b3_small             10.7222    11.9210      1.017x      1.107x

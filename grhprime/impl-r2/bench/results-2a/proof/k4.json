@@ -1,0 +1,1 @@
+{"verdict":"prime","branch":"miller","rounds_run":42504,"bases":"all_primes","false_pass_bound":0,"elapsed_ns":17402533625,"cpu_ns":10111572208,"prime_base_limit":512873,"bound_basis":"GRH"}

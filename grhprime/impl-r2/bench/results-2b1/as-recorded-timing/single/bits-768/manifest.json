@@ -1,0 +1,259 @@
+{
+  "protocol_version": 2,
+  "concurrent_project_jobs": [],
+  "suspended_project_jobs": [
+    "Serial D1 regression proof stopped by SIGSTOP, launcher blocked on FIFO. Kernel differential stopped between checkpoints."
+  ],
+  "inventory_source": "campaign launcher",
+  "status": "complete",
+  "start_utc": "2026-11-27T15:33:29.638942+00:00",
+  "start_load_average": [
+    19.8525390625,
+    47.54931640625,
+    69.615234375
+  ],
+  "bits": [
+    768
+  ],
+  "blocks_per_size": {
+    "768": 32
+  },
+  "shuffle_seed": 20261127,
+  "methods": [
+    "ours-short",
+    "ours-wide",
+    "ours-short-ref",
+    "mr7",
+    "mr7-neon",
+    "gmp24",
+    "gmp31",
+    "flint",
+    "unit-mpz-wide",
+    "unit-mpz-base2",
+    "unit-neon-wide",
+    "unit-neon-short",
+    "unit-ref-short"
+  ],
+  "order": "One visit per applicable (input,method) in each shuffled block. Offsets are shuffled in groups of 16 blocks.",
+  "clocks": "thread CPU nanoseconds and process cycles/instructions, one thread",
+  "witnesses": "Fresh OS randomness. The order seed controls scheduling only.",
+  "inputs": [
+    {
+      "file": "inputs/768-phi4-minus-0.txt",
+      "bits": "768",
+      "class": "phi4",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "b41547d009814f02aad421530c6b588a76f1bdfab0042663b663ce1784f7ba60",
+      "seed": "corpus-v2/768/5mod8/minus/0",
+      "certificate": "certs/generated-768-phi4--1-0.json",
+      "certificate_sha256": "3646c4df0d015554a72228ceb92cbf98c07714d832fd6e572c69514ab7484710"
+    },
+    {
+      "file": "inputs/768-phi4-plus-0.txt",
+      "bits": "768",
+      "class": "phi4",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "ee74225451141d8d296b93f1e600dd5a5900b602cba743b237e9b871d5b1fc9f",
+      "seed": "corpus-v2/768/5mod8/plus/0",
+      "certificate": "certs/generated-768-phi4-1-0.json",
+      "certificate_sha256": "e62e86a6f1c6589fc32480843eff367dd53dbf4bb653b9027abdcab851108367"
+    },
+    {
+      "file": "inputs/768-phi8-minus-0.txt",
+      "bits": "768",
+      "class": "phi8",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "d357dc34497dafe145811c6cee941e3462892fef6ae328aa699b795523e50c7c",
+      "seed": "corpus-v2/768/1mod8/minus/0",
+      "certificate": "certs/generated-768-phi8--1-0.json",
+      "certificate_sha256": "8a0e1017925c91b24ea23dcc00da91c1997a9a8d7183a16b183d901616b6e544"
+    },
+    {
+      "file": "inputs/768-phi8-plus-0.txt",
+      "bits": "768",
+      "class": "phi8",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "89d2b4a81952d47f5301498d8ea7b721532ac16c76749d6cbc14b9251d950a91",
+      "seed": "corpus-v2/768/1mod8/plus/0",
+      "certificate": "certs/generated-768-phi8-1-0.json",
+      "certificate_sha256": "b550db70f776139002040964721de52c1257421135597f133fcbd2a3d0e77ba3"
+    },
+    {
+      "file": "inputs/768-s7-minus-0.txt",
+      "bits": "768",
+      "class": "s7",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "ea6cd1f8d5e568f46cae11a60738b4e13f20a0a691cf64a07101e23ca6ecb333",
+      "seed": "corpus-v2/768/3mod4/minus/0",
+      "certificate": "certs/generated-768-s7--1-0.json",
+      "certificate_sha256": "2bcc314dbcd63396d7264f4c895601c82d3c4138f380634819523ac6730c557a"
+    },
+    {
+      "file": "inputs/768-s7-plus-0.txt",
+      "bits": "768",
+      "class": "s7",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "d19d508250d3ae99d6b5441514499150be04cdc44092deae61874c0ca5171164",
+      "seed": "corpus-v2/768/3mod4/plus/0",
+      "certificate": "certs/generated-768-s7-1-0.json",
+      "certificate_sha256": "a8c5a2db57891b33b5d05de70ee601943d826d0803dc5736adb238efa9acc697"
+    },
+    {
+      "file": "inputs/768-composite-0.txt",
+      "bits": "768",
+      "class": "s7",
+      "jacobi5": "-1",
+      "kind": "composite",
+      "sha256": "41a249d7438ea74c7432fbdc2d5a70811b47c38560c365820c0ccaaa69277a06",
+      "seed": "corpus-v2/384/1mod8/plus/20+corpus-v2/384/3mod4/minus/21",
+      "certificate": "certs/proof-6c2453fcf0767cf9.json",
+      "certificate_sha256": "7bad951166144018443d7b099b459f63437e6b3bb7c0a13ca06daaa032d6c2fd"
+    },
+    {
+      "file": "inputs/768-composite-1.txt",
+      "bits": "768",
+      "class": "s7",
+      "jacobi5": "-1",
+      "kind": "composite",
+      "sha256": "4157a466d1a87298b07d4fa4e4f99c16f6a8d63dd08d1aa750b5bfbce38b2a3a",
+      "seed": "corpus-v2/384/3mod4/minus/21+corpus-v2/384/5mod8/plus/22",
+      "certificate": "certs/proof-9dd77f1517075ca1.json",
+      "certificate_sha256": "2861e3771fcf002c56aec390167cdc7d4317a018e1a3007978ef145085f5012e"
+    }
+  ],
+  "certificate_sha256": {
+    "certs/generated-768-phi4--1-0.json": "3646c4df0d015554a72228ceb92cbf98c07714d832fd6e572c69514ab7484710",
+    "certs/generated-768-phi4-1-0.json": "e62e86a6f1c6589fc32480843eff367dd53dbf4bb653b9027abdcab851108367",
+    "certs/generated-768-phi8--1-0.json": "8a0e1017925c91b24ea23dcc00da91c1997a9a8d7183a16b183d901616b6e544",
+    "certs/generated-768-phi8-1-0.json": "b550db70f776139002040964721de52c1257421135597f133fcbd2a3d0e77ba3",
+    "certs/generated-768-s7--1-0.json": "2bcc314dbcd63396d7264f4c895601c82d3c4138f380634819523ac6730c557a",
+    "certs/generated-768-s7-1-0.json": "a8c5a2db57891b33b5d05de70ee601943d826d0803dc5736adb238efa9acc697",
+    "certs/proof-6c2453fcf0767cf9.json": "7bad951166144018443d7b099b459f63437e6b3bb7c0a13ca06daaa032d6c2fd",
+    "certs/proof-9dd77f1517075ca1.json": "2861e3771fcf002c56aec390167cdc7d4317a018e1a3007978ef145085f5012e"
+  },
+  "build": {
+    "profile": "release",
+    "opt_level": "3",
+    "rustflags": "",
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14) (Homebrew)",
+    "debug": "false",
+    "cflags": "-O3 -std=c11 -Wall -Wextra -Werror -I/opt/homebrew/Cellar/flint/3.5.0/include -I/opt/homebrew/Cellar/gmp/6.3.0/include -I/opt/homebrew/Cellar/mpfr/4.2.2/include",
+    "gmp": "6.3.0",
+    "flint": "3.5.0"
+  },
+  "host": {
+    "system": "Darwin",
+    "release": "27.2.0",
+    "arch": "arm64",
+    "macos": "27.2.1"
+  },
+  "executable_sha256": "532a2564102e99cd470792d06a28fce9be4f3b1759f140bcbfd7494f7d53f134",
+  "source_sha256": {
+    ".cargo/config.toml": "a0b1542053f9d522092181748676cd3248ef5bc61d7856d863d2478c6d640f0a",
+    "Cargo.lock": "782bc7043dc4c1322efbb29450e9badb13cbfc2e6bf5fde1cc91de00fcc6bcb1",
+    "Cargo.toml": "05f5854e88c6404fd7fd593a4fc79e39b8baa9353e41fce392fdb74212b12aaf",
+    "bench/archive_v2.py": "f7b7f6c699731fc9cad60c44d3332b23524f3dd4b0e4cf0b2030c7a65f7d3199",
+    "bench/campaign_2b1.py": "ddb03973c5ff35d674b8b32f6c31409a863bb4dc6d559bdf8327b1742660739a",
+    "bench/campaign_files.py": "bfdf3cded5647bd35fd9b2ff0357636e3bf99ea46b85293e1659cc95bcdb0726",
+    "bench/corpus/proof.c": "c46c6063a8e4c910211baca578ea91028acfb6b9889a151f504c88454ddcf80a",
+    "bench/corpus/verify.py": "8bbd785d55017b8225bd38a3216c978334cb4a0a8c86dfe0323871c55a6bc51f",
+    "bench/results-2b1/build/build.log": "22c8d22c09e7fc88659006be8eda042d2c9c5f76b583b8ebb2daffb0c6aabcff",
+    "bench/results-2b1/build/manifest.json": "97b5c046e5f97dca621cfa8fdb7e5d76ebe41954756a38c53429dcafe459f88f",
+    "bench/results-2b1/build/record.py": "9498c1e16532aac3a4a78254050c298063db543fe8b3dd06d3ee4552cc7d08e3",
+    "bench/results-2b1/build/run.sh": "c013f7aa39868633b67e93da8d917d55996ee730cb489fa4bc0752e1f141abe4",
+    "bench/results-2b1/build/units.json": "c715ff48f6a9a01e6f2ebb83cf89ec70a5fc912a4dcba4564e1d96dc9defa1fe",
+    "build.rs": "8954ca7812f9cde509e46815937fadd2b8ffb6aec7d2b57a718c8c6638d0ca03",
+    "examples/sampling_cost.rs": "b42aa7b99a91baa2d556583fee847f5569c53c7ad209c5cfe56e09b0c098ef38",
+    "grh_bound.c": "a2ea8d108656b5afc7cb44c841c07b9321a79d82c8395bc6cd3e2abef11e062b",
+    "native.c": "a295b950c66e0fc998245428c89f84abbac7c19addeb44137d2c0ed15586ba8c",
+    "src/bench.rs": "b2d76de43b158684d6872c9896a406865fbb1bad5048c5e4f797a531f430200b",
+    "src/bench_units.rs": "329ff311172b319cb1b3338ba74ef8f135cae694cb6bef7117c959b4a95bf4d6",
+    "src/constants.rs": "eb887e94ddc26be4dcb23b4bbb0870d28c11f75c02eeeda71f10b2f1f051952a",
+    "src/deterministic.rs": "b4d2864275f2be49bd160c79b9fc7bc7c49b7f043a82540db1a5e4818930b059",
+    "src/integer.rs": "6402ee3f832d94366fe00a7858b846d7e7884dd60d39101ce9ae2e958c0989fa",
+    "src/kernel.rs": "096fd114318f55c1a7f07de32d8be620b643eb7f8349bf1477fdde2e4af879da",
+    "src/lib.rs": "b08671691876003e0fdd847c4949d7e04e953ba7e91a0af437ef800c4691134b",
+    "src/main.rs": "96549205c686453313a4b95f53ab70142ac68f2b07f63a24350e96efd6e2d680",
+    "src/sampler.rs": "c92729624a9d494706f6169eac6b69dc33797776fb993ae05eb9c6ac06b1feee",
+    "src/thread_bench.rs": "f777cf9dda7952281e4f55f9243d7126d1f2ed064f8d92bd7add491dca080960",
+    "vendor/neon-kernel-r2/Cargo.toml": "d5bf14abd1b3cbd3b596b63c916b692c522f1481fc32aaf94a708b8efff952d2",
+    "vendor/neon-kernel-r2/build.rs": "dfe9fbfbaed6349bf7928d0e622ea695e8f1f3cf940a400994876b40f55a1b24",
+    "vendor/neon-kernel-r2/src/gmp.rs": "6767da6dea297aa6a312efd9aa86c25c6818e900fd2ff1a0038ac7c5b6cd3389",
+    "vendor/neon-kernel-r2/src/lib.rs": "004233178305e59756f6843b8ec9a651c80b803274450e03b37ff2e4795fead0",
+    "vendor/neon-kernel-r2/src/medium.rs": "60a7ee48f59b9c667719379a752ed6b43681dcdc5c5f867f4fcb0d50fdd6ee7d",
+    "vendor/neon-kernel-r2/src/mont.rs": "dd276760ab253c17368c4b863019143e86e35103bd1622c38f83b180e01a0304",
+    "vendor/neon-kernel-r2/src/quad.rs": "0d1081a2f6f7a021042a641abe580132ca7f06aa5bf1405238ecace57392ba49",
+    "vendor/neon-kernel-r2/src/small.rs": "783ab2f6e2bdd0849e7217dd985069966d18b97a4c590bb79f2fd5b140842b86",
+    "vendor/neon-kernel-r2/src/wide.rs": "848639c72ab74e38f56f946540e8ba5b95d739da4d36990d07d4935350152033"
+  },
+  "guarantees": "Worst-case false-pass bounds on a fixed composite: ours-short and ours-short-ref use GRH and give 6.10749012242e-5 (S7), 6.12169926379e-5 (Phi4), or 6.15243506890e-5 (Phi8). Ours-wide, mr7 and mr7-neon give 1/16384 unconditionally. The GMP and FLINT columns have no proven numeric bound. The five unit columns measure arithmetic and have no verdict.",
+  "command": [
+    "bench/results-2b1/single/grhprime",
+    "bench",
+    "--bits",
+    "768",
+    "--out",
+    "bench/results-2b1/single/bits-768",
+    "--seed",
+    "20261127"
+  ],
+  "notes": {
+    "gmp31": "Its seven extra bases are fixed by N. No proven per-input bound.",
+    "gmp24": "No proven per-input bound.",
+    "flint": "No proven per-input bound.",
+    "mr7": "Seven independent uniform wide bases. False-pass bound 4^-7 in the random-bit model."
+  },
+  "release_profile": {
+    "opt-level": 3,
+    "lto": "thin",
+    "codegen-units": 1
+  },
+  "build_manifest_sha256": "97b5c046e5f97dca621cfa8fdb7e5d76ebe41954756a38c53429dcafe459f88f",
+  "setup_sha256": {
+    "inputs.tsv": "c40138b77a6c3b58011be2d023da5739f4bb69ccdecd546cd6e984849220ac40",
+    "verification.txt": "346838af5c0c7658b1c9466ab362bc006e2c2484e3b2c6039681a64308452aba"
+  },
+  "end_utc": "2026-11-27T15:33:30.841802+00:00",
+  "end_load_average": [
+    19.8525390625,
+    47.54931640625,
+    69.615234375
+  ],
+  "sample_rows": 3328,
+  "offsets_bytes": [
+    0,
+    1088,
+    2176,
+    3264,
+    4352,
+    5440,
+    6528,
+    7616,
+    8704,
+    9792,
+    10880,
+    11968,
+    13056,
+    14144,
+    15232,
+    16384
+  ],
+  "output_sha256": {
+    "class_means.csv": "8be7e2f13ffea58e9d3ca1cc1edbb7bde662a3b34f52d3fc8fb281a4daf6319c",
+    "dividends.csv": "e468319dbd5f85c083e33cdd513cede017973a630d9cf80c87fb26291eeb6943",
+    "inputs.tsv": "c40138b77a6c3b58011be2d023da5739f4bb69ccdecd546cd6e984849220ac40",
+    "offsets.csv": "e24eb4112e4788f1fc9c1fbe68362f584632fe4f1b48509887dcd3bb0394ac44",
+    "round_summary.csv": "9bceec411da73f2b005934556b5f7ee49eedb7828c2398c9c016e357eb776849",
+    "rounds.csv": "4f881cf04d3891d6788e62c7425a141ac347d884bb3cbad4f6f6a59559b9e09f",
+    "samples.csv": "1c79a2b724a8c4a0785ba304124c46a62b85d0ee8828448d3041af01bff02d11",
+    "summary.csv": "fcbc31322e108643189cb205af8f3c6a6227c466715699734065938b9ac484e0",
+    "tables.md": "f348289bb0f7f68b921ad41b71b6e219b914839dafdeb6e5419c61c92a5cc5c9",
+    "verification.txt": "346838af5c0c7658b1c9466ab362bc006e2c2484e3b2c6039681a64308452aba"
+  }
+}

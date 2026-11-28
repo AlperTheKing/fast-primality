@@ -1,0 +1,37 @@
+lines 2500 FAILURES 0
+  I neg_modinv_4 len=1                                         88
+  I neg_modinv_4 len=2                                         79
+  I neg_modinv_4 len=3                                         76
+  I neg_modinv_4 len=4                                         80
+  I neg_modinv_4 len=5                                         87
+  I neg_modinv_4 len=6                                         90
+  M k=1024/2048 normal d1==0                                   1
+  M k=1024/2048 scaled                                         4
+  M k=1024/2048 shift1                                         2
+  M k=1024/2048 shift1 d1==0                                   1
+  M k=131..600 normal                                          52
+  M k=131..600 normal d1==0                                    45
+  M k=131..600 scaled                                          137
+  M k=131..600 scaled d1==0                                    72
+  M k=131..600 shift1                                          39
+  M k=131..600 shift1 d1==0                                    46
+  M k=17..59 normal                                            59
+  M k=17..59 normal d1==0                                      56
+  M k=17..59 scaled                                            144
+  M k=17..59 scaled d1==0                                      67
+  M k=17..59 shift1                                            58
+  M k=17..59 shift1 d1==0                                      38
+  M k=2..16 normal                                             54
+  M k=2..16 normal d1==0                                       43
+  M k=2..16 scaled                                             157
+  M k=2..16 scaled d1==0                                       69
+  M k=2..16 shift1                                             62
+  M k=2..16 shift1 d1==0                                       46
+  M k=60..130 normal                                           93
+  M k=60..130 normal d1==0                                     69
+  M k=60..130 scaled                                           268
+  M k=60..130 scaled d1==0                                     127
+  M k=60..130 shift1                                           113
+  M k=60..130 shift1 d1==0                                     78
+  scaled: s < largest odd s' (by 2)                            106
+  scaled: s == largest odd s' with s'N < B^k                   939

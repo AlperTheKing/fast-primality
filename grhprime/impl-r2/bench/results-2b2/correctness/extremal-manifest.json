@@ -1,0 +1,47 @@
+{
+  "sha256": {
+    "target/release/examples/decision_campaign": "609e843d7cff750be732e669f4e5feb93d2385ff640da2a72d5a9616c08cd0c7",
+    "bench/results-2b2/single/dispatch.csv": "a6a3ed025a5625c6b3b3acb7e5bf1f9f74f3957a9787d53b416f1c94f8a8a4b2",
+    "examples/decision_campaign.rs": "468e4fa423fd038ff5ef145ed9520db4e307de8513fe7da01649b6ada7d550cd",
+    "bench/results-2b2/correctness/campaign.py": "396b03013e70e6a6219bb5f8c32ac063261f0e344a466fb03ebdb90d2719288a",
+    "bench/results-2b1/correctness/campaign.py": "910382eb9f388303ceb827af2110b2522e350c575273172030b69ebd69fbbf1d",
+    "bench/corpus/manifest.csv": "c8f81eb6d952d03ac158a295cb9510a788e198a1c8293152c2feca13d6f651ef",
+    "../bench/vectors/carmichael.jsonl": "b7f8f8e31bb7d8d1b0a65e845502dc645fd23560f3d7383df496e3287c68aa76",
+    "../bench/vectors/families.jsonl": "8643b3e05bc8ae7bbdc0b1c942449dfcbcfa064660a376d38b800c10d0619a2d",
+    "../bench/vectors/kfamily.jsonl": "b75ecb92c0dece85b204531d8a7a17df86ac47ad989d4677046e38f4ba88d441",
+    "../bench/vectors/prime_powers.jsonl": "26f103266cb158d4f2bbf152bea6ff30dd9ec7d70d0f6596669041222e25a00d",
+    "../bench/vectors/primes.jsonl": "5640de62016cc65e67e7aab99270d04fcea5d882f2737f509782639a881a41f8",
+    "../bench/vectors/psi.jsonl": "b1f1d20990ba3aa03fe2f280a5fc85d8af9b3c38b1786a0cf22f503f7e0c1c3f",
+    "../bench/vectors/semiprimes.jsonl": "25ce60e654512e8d22ebaccc77b92c5eabf0501c959a5657a874b096a4c368e8"
+  },
+  "sessions": [
+    {
+      "command": [
+        "python3",
+        "-B",
+        "bench/results-2b2/correctness/campaign.py",
+        "extremal",
+        "--lanes",
+        "4"
+      ],
+      "start": "2026-11-27T19:19:37.964934+00:00",
+      "start_load": [
+        8.62451171875,
+        8.73291015625,
+        7.85107421875
+      ],
+      "lanes": 4,
+      "completed_before": 0,
+      "end": "2026-11-27T19:20:11.090019+00:00",
+      "end_load": [
+        8.79833984375,
+        8.77099609375,
+        7.89501953125
+      ],
+      "completed_after": 180
+    }
+  ],
+  "status": "complete",
+  "planned": 180,
+  "completed": 180
+}

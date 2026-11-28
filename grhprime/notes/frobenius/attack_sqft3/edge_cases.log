@@ -1,0 +1,6 @@
+primes n = 1 mod 8 with 20 < n <= max(64, bitlen(n)^2): [41]
+n = 41: C = 64, draws with symbol 0: 1, with symbol -1: 31; P(reject the prime 41) = 1/32 = 0.03125 per SQFT decision with rule 'random'
+  mine: 20000 decisions, outcomes {('probably prime', None): 19373, ('composite', 'cgcd'): 627}
+  ref: 20000 decisions, outcomes {('prime', 'pass'): 19373, ('composite', 'cgcd'): 627}
+odd n > 200 with C >= n: [] (none)
+fall-back to 'least' after 100 square draws: 75/75 decisions identical (same c = least c, same draws, same verdict)

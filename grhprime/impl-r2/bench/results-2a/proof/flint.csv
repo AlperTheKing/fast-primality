@@ -1,0 +1,2 @@
+file,bits,method,prime,workers,wall_ns,cpu_ns
+bench/corpus/inputs/1024-s7-minus-0.txt,1024,fmpz_is_prime,1,1,10486715000,1471986000

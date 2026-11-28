@@ -1,0 +1,71 @@
+per bit of n; S = squarings, M = other products, R = reductions
+bits 256 class 1  (bit length of k 254, of t 253, popcount(t) 106, r' 2)
+   ladder chain         S 0.992 M 0.988 R 1.980 (H 0, I 0)
+   power of Q, width 1  S 0.988 M 0.414 R 1.402 (H 0, I 0)   total S+M per bit 3.410  R per bit 3.410  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 4  S 0.984 M 0.211 R 1.195 (H 0, I 0)   total S+M per bit 3.203  R per bit 3.203  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 5  S 0.984 M 0.211 R 1.195 (H 0, I 0)   total S+M per bit 3.203  R per bit 3.203  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 6  S 0.973 M 0.258 R 1.230 (H 0, I 0)   total S+M per bit 3.238  R per bit 3.238  fixed (setup+final): S 2 M 5 R 7 I 1
+   triples (4.8), binary chain S 1.992 M 2.684 R 4.254 (H 216, I 0)   total S+M per bit 4.703  R per bit 4.281
+bits 256 class 3  (bit length of k 254, of t 252, popcount(t) 132, r' 3)
+   ladder chain         S 0.992 M 0.988 R 1.980 (H 0, I 0)
+   power of Q, width 1  S 0.988 M 0.516 R 1.504 (H 0, I 0)   total S+M per bit 3.512  R per bit 3.512  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 4  S 0.980 M 0.227 R 1.207 (H 0, I 0)   total S+M per bit 3.215  R per bit 3.215  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 5  S 0.977 M 0.223 R 1.199 (H 0, I 0)   total S+M per bit 3.207  R per bit 3.207  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 6  S 0.973 M 0.258 R 1.230 (H 0, I 0)   total S+M per bit 3.238  R per bit 3.238  fixed (setup+final): S 2 M 5 R 7 I 1
+   triples (4.8), binary chain S 1.992 M 3.074 R 4.547 (H 266, I 0)   total S+M per bit 5.094  R per bit 4.574
+bits 512 class 1  (bit length of k 510, of t 506, popcount(t) 245, r' 5)
+   ladder chain         S 0.996 M 0.994 R 1.990 (H 0, I 0)
+   power of Q, width 1  S 0.994 M 0.479 R 1.473 (H 0, I 0)   total S+M per bit 3.477  R per bit 3.477  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 4  S 0.996 M 0.215 R 1.211 (H 0, I 0)   total S+M per bit 3.215  R per bit 3.215  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 5  S 0.988 M 0.201 R 1.189 (H 0, I 0)   total S+M per bit 3.193  R per bit 3.193  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 6  S 0.988 M 0.201 R 1.189 (H 0, I 0)   total S+M per bit 3.193  R per bit 3.193  fixed (setup+final): S 2 M 5 R 7 I 1
+   triples (4.8), binary chain S 1.996 M 2.928 R 4.441 (H 494, I 0)   total S+M per bit 4.938  R per bit 4.455
+bits 512 class 3  (bit length of k 510, of t 509, popcount(t) 240, r' 2)
+   ladder chain         S 0.996 M 0.994 R 1.990 (H 0, I 0)
+   power of Q, width 1  S 0.994 M 0.469 R 1.463 (H 0, I 0)   total S+M per bit 3.467  R per bit 3.467  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 4  S 0.992 M 0.213 R 1.205 (H 0, I 0)   total S+M per bit 3.209  R per bit 3.209  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 5  S 0.992 M 0.193 R 1.186 (H 0, I 0)   total S+M per bit 3.189  R per bit 3.189  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 6  S 0.992 M 0.207 R 1.199 (H 0, I 0)   total S+M per bit 3.203  R per bit 3.203  fixed (setup+final): S 2 M 5 R 7 I 1
+   triples (4.8), binary chain S 1.996 M 2.881 R 4.406 (H 482, I 0)   total S+M per bit 4.891  R per bit 4.420
+bits 1024 class 1  (bit length of k 1022, of t 1021, popcount(t) 515, r' 2)
+   ladder chain         S 0.998 M 0.997 R 1.995 (H 0, I 0)
+   power of Q, width 1  S 0.997 M 0.503 R 1.500 (H 0, I 0)   total S+M per bit 3.502  R per bit 3.502  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 4  S 0.995 M 0.201 R 1.196 (H 0, I 0)   total S+M per bit 3.198  R per bit 3.198  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 5  S 0.995 M 0.183 R 1.178 (H 0, I 0)   total S+M per bit 3.180  R per bit 3.180  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 6  S 0.995 M 0.171 R 1.166 (H 0, I 0)   total S+M per bit 3.168  R per bit 3.168  fixed (setup+final): S 2 M 5 R 7 I 1
+   triples (4.8), binary chain S 1.998 M 3.019 R 4.512 (H 1034, I 0)   total S+M per bit 5.023  R per bit 4.519
+bits 1024 class 3  (bit length of k 1022, of t 1018, popcount(t) 514, r' 5)
+   ladder chain         S 0.998 M 0.997 R 1.995 (H 0, I 0)
+   power of Q, width 1  S 0.997 M 0.502 R 1.499 (H 0, I 0)   total S+M per bit 3.501  R per bit 3.501  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 4  S 0.995 M 0.211 R 1.206 (H 0, I 0)   total S+M per bit 3.208  R per bit 3.208  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 5  S 0.995 M 0.184 R 1.179 (H 0, I 0)   total S+M per bit 3.181  R per bit 3.181  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 6  S 0.995 M 0.175 R 1.170 (H 0, I 0)   total S+M per bit 3.172  R per bit 3.172  fixed (setup+final): S 2 M 5 R 7 I 1
+   triples (4.8), binary chain S 1.998 M 3.011 R 4.506 (H 1030, I 0)   total S+M per bit 5.016  R per bit 4.513
+bits 2048 class 1  (bit length of k 2046, of t 2044, popcount(t) 1018, r' 3)
+   ladder chain         S 0.999 M 0.999 R 1.998 (H 0, I 0)
+   power of Q, width 1  S 0.999 M 0.497 R 1.496 (H 0, I 0)   total S+M per bit 3.497  R per bit 3.497  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 4  S 0.999 M 0.202 R 1.201 (H 0, I 0)   total S+M per bit 3.202  R per bit 3.202  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 5  S 0.999 M 0.172 R 1.171 (H 0, I 0)   total S+M per bit 3.172  R per bit 3.172  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 6  S 0.999 M 0.155 R 1.154 (H 0, I 0)   total S+M per bit 3.155  R per bit 3.155  fixed (setup+final): S 2 M 5 R 7 I 1
+   triples (4.8), binary chain S 1.999 M 2.992 R 4.493 (H 2040, I 0)   total S+M per bit 4.994  R per bit 4.496
+bits 2048 class 3  (bit length of k 2046, of t 2045, popcount(t) 994, r' 2)
+   ladder chain         S 0.999 M 0.999 R 1.998 (H 0, I 0)
+   power of Q, width 1  S 0.999 M 0.485 R 1.484 (H 0, I 0)   total S+M per bit 3.485  R per bit 3.485  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 4  S 0.999 M 0.198 R 1.196 (H 0, I 0)   total S+M per bit 3.197  R per bit 3.197  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 5  S 0.997 M 0.172 R 1.169 (H 0, I 0)   total S+M per bit 3.170  R per bit 3.170  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 6  S 0.997 M 0.154 R 1.151 (H 0, I 0)   total S+M per bit 3.152  R per bit 3.152  fixed (setup+final): S 2 M 5 R 7 I 1
+   triples (4.8), binary chain S 1.999 M 2.943 R 4.456 (H 1990, I 0)   total S+M per bit 4.945  R per bit 4.459
+bits 4096 class 1  (bit length of k 4094, of t 4092, popcount(t) 2022, r' 3)
+   ladder chain         S 1.000 M 0.999 R 1.999 (H 0, I 0)
+   power of Q, width 1  S 0.999 M 0.494 R 1.493 (H 0, I 0)   total S+M per bit 3.493  R per bit 3.493  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 4  S 0.999 M 0.202 R 1.201 (H 0, I 0)   total S+M per bit 3.201  R per bit 3.201  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 5  S 0.999 M 0.172 R 1.171 (H 0, I 0)   total S+M per bit 3.171  R per bit 3.171  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 6  S 0.999 M 0.151 R 1.150 (H 0, I 0)   total S+M per bit 3.150  R per bit 3.150  fixed (setup+final): S 2 M 5 R 7 I 1
+   triples (4.8), binary chain S 2.000 M 2.976 R 4.482 (H 4048, I 0)   total S+M per bit 4.978  R per bit 4.483
+bits 4096 class 3  (bit length of k 4094, of t 4093, popcount(t) 2039, r' 2)
+   ladder chain         S 1.000 M 0.999 R 1.999 (H 0, I 0)
+   power of Q, width 1  S 0.999 M 0.498 R 1.497 (H 0, I 0)   total S+M per bit 3.498  R per bit 3.498  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 4  S 0.999 M 0.204 R 1.203 (H 0, I 0)   total S+M per bit 3.203  R per bit 3.203  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 5  S 0.999 M 0.169 R 1.168 (H 0, I 0)   total S+M per bit 3.169  R per bit 3.169  fixed (setup+final): S 2 M 5 R 7 I 1
+   power of Q, width 6  S 0.998 M 0.150 R 1.148 (H 0, I 0)   total S+M per bit 3.149  R per bit 3.149  fixed (setup+final): S 2 M 5 R 7 I 1
+   triples (4.8), binary chain S 2.000 M 2.992 R 4.493 (H 4080, I 0)   total S+M per bit 4.993  R per bit 4.495

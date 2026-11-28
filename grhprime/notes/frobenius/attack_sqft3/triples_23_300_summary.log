@@ -1,0 +1,37 @@
+43578 (n, c) records, 24804 distinct n
+all records: dlog formula agrees: True | compatible classes equal: True | incompatible anchors accept 0: True | max over anchors = compatible max: True
+MR2 (with this c) passes: 1 | MR2-anchor counts = compatible counts: True
+
+== SQFT domain: all factors >= 23: 43578 (n, c), 2491 with accepting elements
+ largest one-round SQFT acceptance (max over all anchors with eps^4 = -1):
+    n=1308761 = 41*137*233 c=3 pattern=[-1, -1, -1] mr2=fail P=1/725696 = 1.3780e-06 ratio to 2^-12: 0.0056
+    n=1162349 = 29*149*269 c=2 pattern=[-1, -1, -1] mr2=fail P=1/1110592 = 9.0042e-07 ratio to 2^-12: 0.0037
+    n=470989 = 29*109*149 c=2 pattern=[-1, -1, -1] mr2=fail P=1/1172160 = 8.5313e-07 ratio to 2^-12: 0.0035
+    n=200531 = 41*67*73 c=-1 pattern=[1, -1, 1] mr2=fail P=1/1658880 = 6.0282e-07 ratio to 2^-12: 0.0025
+    n=178669 = 29*61*101 c=2 pattern=[-1, -1, -1] mr2=fail P=1/2232000 = 4.4803e-07 ratio to 2^-12: 0.0018
+    n=1478959 = 79*97*193 c=-1 pattern=[-1, 1, 1] mr2=fail P=1/2359296 = 4.2386e-07 ratio to 2^-12: 0.0017
+ among (n, c) where MR2 passes (1): largest SQFT with MR2's anchor:
+    n=410041 = 41*73*137 c=13 pattern=[-1, -1, -1] mr2=pass P=1/3431232 = 2.9144e-07
+ n = 1 mod 8 where some c of this pattern in [3, max(64, L^2)] passes MR2 (13):
+    n=410041 = 41*73*137 c=13 pattern=[-1, -1, -1] mr2=pass P=1/3431232 = 2.9144e-07
+    n=266377 = 41*73*89 c=7 pattern=[-1, -1, -1] mr2=fail P=1/4795200 = 2.0854e-07
+    n=449401 = 41*97*113 c=11 pattern=[-1, 1, 1] mr2=fail P=1/28901376 = 3.4600e-08
+ exceeding 2^-12 (SQFT): 0
+
+== SQFT3 domain: all factors >= 211: 980 (n, c), 59 with accepting elements
+ largest one-round SQFT acceptance (max over all anchors with eps^4 = -1):
+    n=15508109 = 229*241*281 c=2 pattern=[-1, 1, 1] mr2=fail P=1/11276697600 = 8.8678e-11 ratio to 2^-12: 0.0000
+    n=18136021 = 233*277*281 c=2 pattern=[1, -1, 1] mr2=fail P=1/13291335680 = 7.5237e-11 ratio to 2^-12: 0.0000
+    n=18147541 = 241*257*293 c=2 pattern=[1, 1, -1] mr2=fail P=1/55113154560 = 1.8144e-11 ratio to 2^-12: 0.0000
+    n=14289131 = 211*241*281 c=-1 pattern=[-1, 1, 1] mr2=fail P=1/67015065600 = 1.4922e-11 ratio to 2^-12: 0.0000
+    n=15554381 = 233*241*277 c=2 pattern=[1, 1, -1] mr2=fail P=1/68355440640 = 1.4629e-11 ratio to 2^-12: 0.0000
+    n=16997971 = 241*251*281 c=-1 pattern=[1, -1, 1] mr2=fail P=1/94832640000 = 1.0545e-11 ratio to 2^-12: 0.0000
+ largest one-round SQFT3 acceptance (state 1, max over all anchors):
+    n=15508109 = 229*241*281 c=2 pattern=[-1, 1, 1] mr2=fail P=1/33830092800 = 2.9559e-11 ratio to 16/331776: 0.0000
+    n=18136021 = 233*277*281 c=2 pattern=[1, -1, 1] mr2=fail P=1/39874007040 = 2.5079e-11 ratio to 16/331776: 0.0000
+    n=18147541 = 241*257*293 c=2 pattern=[1, 1, -1] mr2=fail P=1/165339463680 = 6.0482e-12 ratio to 16/331776: 0.0000
+    n=14289131 = 211*241*281 c=-1 pattern=[-1, 1, 1] mr2=fail P=1/201045196800 = 4.9740e-12 ratio to 16/331776: 0.0000
+    n=15554381 = 233*241*277 c=2 pattern=[1, 1, -1] mr2=fail P=1/205066321920 = 4.8765e-12 ratio to 16/331776: 0.0000
+    n=16997971 = 241*251*281 c=-1 pattern=[1, -1, 1] mr2=fail P=1/284497920000 = 3.5150e-12 ratio to 16/331776: 0.0000
+ exceeding 2^-12 (SQFT): 0
+ exceeding 16/331776 (SQFT3): 0

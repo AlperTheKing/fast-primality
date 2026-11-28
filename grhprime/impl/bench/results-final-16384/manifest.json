@@ -1,0 +1,130 @@
+{
+  "protocol_version": 1,
+  "status": "complete",
+  "start_utc": "2026-11-27T10:59:37.029395+00:00",
+  "start_load_average_1_5_15_minutes": [
+    153.1982421875,
+    160.16552734375,
+    160.8203125
+  ],
+  "bits": [
+    16384
+  ],
+  "blocks_per_size": 9,
+  "methods": [
+    "ours-short",
+    "ours-wide",
+    "mr7",
+    "gmp24",
+    "gmp31",
+    "flint"
+  ],
+  "classes": [
+    "phi8",
+    "phi4",
+    "s7",
+    "semiprime"
+  ],
+  "schedule": "one single-thread call for each input/method pair per shuffled block; no warmups",
+  "thread_cpu_units": "nanoseconds, complete check after input parsing",
+  "witness_source": "production OS generator, independently buffered; no reproducible witness seed",
+  "shuffle_algorithm": "descending in-place shuffle, SplitMix64 indices with unsigned remainder",
+  "shuffle_seed": 20261127,
+  "fixture_seed": "grhprime-fixtures-v1",
+  "certificate_verification": "every input, both half-size semiprime factors, and each root checked before timing",
+  "fixture_sha256": {
+    "16384-phi8": "b388abc94f63b1bf2b73e85e2e693d29e875b75bde12bf183541896fe7c9455b",
+    "16384-phi4": "fdbcf6bffea409113addf2b82095ec0e5e3d074013742eab58f03747c74b2af7",
+    "16384-s7": "5efb837d9c4470b4e56dfe17da43892fe61b0446d0b59ad5db007eda482dbcbc",
+    "8192-phi8": "2e5471758d40d5bd6f1fe3fc0b67c79d2eb449151010e329d96eea6d3ad237f8",
+    "8192-phi4": "f2d1d8247dfd44ef1ec5a7f4e5e9347a79b4b08d286d6deebcd2f6e1f2fed940",
+    "16384-semiprime": "a856912aa76a9b2a759742284f9c93f1546c5869b496542779a0782f0242954c"
+  },
+  "certificate_sha256": {
+    "16384-phi8": "d1c2c379f944095edef8efdb9ad56d1555fe51b2602e72f0f230b2ae45228caa",
+    "16384-phi4": "f4e0f8d7e0a4c647bd8622fad4a3eee096bde3198178bfc43368944295fb4a16",
+    "16384-s7": "c3d754bc0275c0ad46dff08b66cde1f0b3fbca45fb7f4d765abb9aea39928325",
+    "8192-phi8": "7dd0581859a79ede4cacb325c108c3dca6c04c0cbbc792bbcd024e1d6a313894",
+    "8192-phi4": "48dbc2203fb7f6e1b4b26af1aca72449b87e046b72748be6401fc27c3e687fe1",
+    "16384-semiprime": "6ed54a09f478081eaf98a5a6db57b6d595b1524e3ab803a37d1138e824da010c"
+  },
+  "input_encoding": "input digest covers the entire .txt, including 0x prefix and final LF",
+  "binary_sha256": "5b5d353c1108ccd3f2e5c226765bebab39fa63241ea8c39d5e6d32d3e075f794",
+  "source_sha256": {
+    "Cargo.lock": "72e837b136666a34a1a0e979b8f6d073a534a39bdb248f34af96b1d0a367dfac",
+    "Cargo.toml": "c05299a1224fed1259f93fa86be22fcd6ba2bc11c02c4182bfb876c8dbc18072",
+    "REVIEW_bias.md": "e7ea1fb148b86375c47337d60ef7ce458938c4ccb7064e53f4bb4822051e160b",
+    "REVIEW_spec.md": "0ae9fc62d1c8f916cad085bda27751f9b26413bdb865613a473acb35494cd6e9",
+    "bench/archive.py": "cd7ebc1aff98b33dd5325ae8509f063d6637dd4b73c838cd267e95f46d72ad3c",
+    "bench/certify.c": "0bb3218fb899e33f2355fb4ea31a9adce8d61d9e0cadb0c567412b312ddc28b0",
+    "bench/fixtures.py": "cb66e22f5ee3651261a8b7c754c4a3a6a77df18ca9485403f791dac131b7edb8",
+    "build.rs": "acc22b25a37442c50b12c757afcf64f075f16d0361e5f4fa6243d17930a3603d",
+    "evidence/bias_arithmetic.py": "b5bb13676ec43a003a1cbf66acf78ea3a4538a7dabee40d915e1223296d66566",
+    "evidence/bias_review.md": "e632944309bd75c82bf569f9ec8fe063375e8f6dd681e198e176b2e83fa274ea",
+    "native.c": "5cf903d09d56822c4f489e9e53dd594d6ddba22086409a2818dc3b85e9b67e59",
+    "src/bench.rs": "698d5a01d1228c2d5b37b22d462ff672bcec119239fc8ed07d76895b67c0faae",
+    "src/constants.rs": "e52e60708894d9b263136bcac89c7b4e1a35ccddd3e85305a80ceadfc0c1ff33",
+    "src/integer.rs": "ad56ba0d228bf7238c1469481ee20f2eb2a09a4921fbce0add5ce5f548af90cb",
+    "src/kernel.rs": "c4cc72338040ec07fcc80db5c6a7e768ba0ca1ced0134af30033688fb81559b8",
+    "src/lib.rs": "9e06740df4780aa1d348564d33898921cbabbce4eb3b117cfa0ba68dec5c45bb",
+    "src/main.rs": "3721dbc75a3768ff1d9b73b7f09c86faa6eaa06b677b9f184fc22c3398fdb78a",
+    "src/sampler.rs": "f7088cd9dc9316b8eeee9a82119f6d4ef17786487f082b47628dceda0d6ccb1f"
+  },
+  "compiler": {
+    "profile": "release",
+    "opt_level": "3",
+    "debug": "false",
+    "rustflags": "",
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14) (Homebrew)",
+    "cflags": "-O3 -std=c11 -Wall -Wextra -Werror -I/opt/homebrew/Cellar/flint/3.5.0/include -I/opt/homebrew/Cellar/gmp/6.3.0/include -I/opt/homebrew/Cellar/mpfr/4.2.2/include",
+    "cc": "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+  },
+  "libraries": {
+    "gmp_build": "6.3.0",
+    "flint_build": "3.5.0",
+    "gmp_pkg_config": "6.3.0",
+    "flint_pkg_config": "3.5.0"
+  },
+  "host": {
+    "system": "Darwin",
+    "release": "27.2.0",
+    "macos": "27.2.1",
+    "arch": "arm64"
+  },
+  "guarantees": {
+    "ours-short": "GRH-conditional fixed-composite false-pass bound at most 0.000067759165; see REVIEW_bias.md and evidence/bias_review.md",
+    "ours-wide": "unconditional composite false-pass bound at most 0.000064",
+    "mr7": "unconditional composite false-pass bound at most 1/16384",
+    "gmp24": "no per-fixed-composite bound assigned to the native library policy",
+    "gmp31": "no per-fixed-composite bound assigned to the native library policy",
+    "flint": "no per-fixed-composite bound assigned to the native library policy"
+  },
+  "fixture_seed_overrides": {
+    "16384-phi4": 2772659042
+  },
+  "fixture_provenance_overrides": {
+    "16384-phi4": {
+      "source": "shared benchmark vector prime_16384_m5_0",
+      "raw_certificate": "bench/chain/prime_16384_m5_0.txt",
+      "raw_sha256": "7d6f3bda8387de8f1032a4e1905102ae7414da4afa7c3f410c7b4d0d7c868676",
+      "generator_sha256": "8b17b01ef786cd8ef9200e0d123bcd2d4b521e03ba374af67757fef456fc36e6",
+      "replay": "python3 -B bench/chain/replay.py"
+    }
+  },
+  "final_archiver_sha256": "cd7ebc1aff98b33dd5325ae8509f063d6637dd4b73c838cd267e95f46d72ad3c",
+  "end_utc": "2026-11-27T11:42:36.194830+00:00",
+  "end_load_average_1_5_15_minutes": [
+    111.8525390625,
+    126.201171875,
+    139.32373046875
+  ],
+  "sample_rows": 216,
+  "round_rows": 468,
+  "output_sha256": {
+    "samples.csv": "f2a559c5f4d9512347bf275d7ac5c0cdf23b9b8f649bb71b04f79c75a4e3e78d",
+    "rounds.csv": "4f10213851d4ae9d92b29b70fd610cf01b7aaf6d3dacd2846e4ede38cb78c8b3",
+    "summary.csv": "6259ed637f8699b590e09ee51296c3976dadf6d1e2d2307037a28a883cc01934",
+    "round_summary.csv": "28fc8b514bf46459f0f1c2f6031647071a9eb0592f888ade65e89a3f52c44a73",
+    "tables.md": "09803ec4d417efbe70db2a42555e4965f766500c8fc9b468e92c6a8533aa2e5d"
+  }
+}

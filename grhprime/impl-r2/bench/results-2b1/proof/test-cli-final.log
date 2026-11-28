@@ -1,0 +1,13 @@
+   Compiling grhprime v0.1.0 (/repo/grhprime/impl-r2)
+    Finished `release` profile [optimized] target(s) in 0.60s
+     Running tests/cli.rs (target/release/deps/cli-5bfa615297b0c13a)
+
+running 5 tests
+test byte_paths_and_invalid_text_arguments ... ok
+test decision_json_and_files ... ok
+test invalid_arguments_fail_without_a_verdict ... ok
+test short_bound_is_explicitly_conditional ... ok
+test unusable_stdout_is_an_error ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.47s
+

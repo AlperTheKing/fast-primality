@@ -1,0 +1,163 @@
+   Compiling neon-kernel v0.1.0 (/repo/grhprime/impl-r2/target/round2b1-private-release/instrumented)
+error[E0659]: `__gmpz_mul_ui` is ambiguous
+   --> src/bin/private_medium.rs:216:9
+    |
+216 |         __gmpz_mul_ui(p.p(), zx.c(), b);
+    |         ^^^^^^^^^^^^^ ambiguous name
+    |
+    = note: ambiguous because of multiple glob imports of a name in the same module
+note: `__gmpz_mul_ui` could refer to the function imported here
+   --> src/bin/private_medium.rs:13:5
+    |
+ 13 | use common::*;
+    |     ^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_mul_ui` to disambiguate
+note: `__gmpz_mul_ui` could also refer to the function imported here
+   --> src/bin/private_medium.rs:14:5
+    |
+ 14 | use neon_kernel::gmp::*;
+    |     ^^^^^^^^^^^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_mul_ui` to disambiguate
+
+error[E0659]: `__gmpz_sub` is ambiguous
+   --> src/bin/private_medium.rs:217:9
+    |
+217 |         __gmpz_sub(p.p(), p.c(), zr.c());
+    |         ^^^^^^^^^^ ambiguous name
+    |
+    = note: ambiguous because of multiple glob imports of a name in the same module
+note: `__gmpz_sub` could refer to the function imported here
+   --> src/bin/private_medium.rs:13:5
+    |
+ 13 | use common::*;
+    |     ^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_sub` to disambiguate
+note: `__gmpz_sub` could also refer to the function imported here
+   --> src/bin/private_medium.rs:14:5
+    |
+ 14 | use neon_kernel::gmp::*;
+    |     ^^^^^^^^^^^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_sub` to disambiguate
+
+error[E0659]: `__gmpz_mul_ui` is ambiguous
+   --> src/bin/private_medium.rs:260:34
+    |
+260 |                         unsafe { __gmpz_mul_ui(z.p(), zm.c(), j) };
+    |                                  ^^^^^^^^^^^^^ ambiguous name
+    |
+    = note: ambiguous because of multiple glob imports of a name in the same module
+note: `__gmpz_mul_ui` could refer to the function imported here
+   --> src/bin/private_medium.rs:13:5
+    |
+ 13 | use common::*;
+    |     ^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_mul_ui` to disambiguate
+note: `__gmpz_mul_ui` could also refer to the function imported here
+   --> src/bin/private_medium.rs:14:5
+    |
+ 14 | use neon_kernel::gmp::*;
+    |     ^^^^^^^^^^^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_mul_ui` to disambiguate
+
+error[E0659]: `__gmpz_add` is ambiguous
+   --> src/bin/private_medium.rs:266:33
+    |
+266 | ...                   __gmpz_add(z.p(), z.c(), one.c());
+    |                       ^^^^^^^^^^ ambiguous name
+    |
+    = note: ambiguous because of multiple glob imports of a name in the same module
+note: `__gmpz_add` could refer to the function imported here
+   --> src/bin/private_medium.rs:13:5
+    |
+ 13 | use common::*;
+    |     ^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_add` to disambiguate
+note: `__gmpz_add` could also refer to the function imported here
+   --> src/bin/private_medium.rs:14:5
+    |
+ 14 | use neon_kernel::gmp::*;
+    |     ^^^^^^^^^^^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_add` to disambiguate
+
+error[E0659]: `__gmpz_sub` is ambiguous
+   --> src/bin/private_medium.rs:268:33
+    |
+268 | ...                   __gmpz_sub(z.p(), z.c(), one.c());
+    |                       ^^^^^^^^^^ ambiguous name
+    |
+    = note: ambiguous because of multiple glob imports of a name in the same module
+note: `__gmpz_sub` could refer to the function imported here
+   --> src/bin/private_medium.rs:13:5
+    |
+ 13 | use common::*;
+    |     ^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_sub` to disambiguate
+note: `__gmpz_sub` could also refer to the function imported here
+   --> src/bin/private_medium.rs:14:5
+    |
+ 14 | use neon_kernel::gmp::*;
+    |     ^^^^^^^^^^^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_sub` to disambiguate
+
+error[E0659]: `__gmpz_sub` is ambiguous
+   --> src/bin/private_medium.rs:351:30
+    |
+351 |                     unsafe { __gmpz_sub(t.p(), zm.c(), one.c()) };
+    |                              ^^^^^^^^^^ ambiguous name
+    |
+    = note: ambiguous because of multiple glob imports of a name in the same module
+note: `__gmpz_sub` could refer to the function imported here
+   --> src/bin/private_medium.rs:13:5
+    |
+ 13 | use common::*;
+    |     ^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_sub` to disambiguate
+note: `__gmpz_sub` could also refer to the function imported here
+   --> src/bin/private_medium.rs:14:5
+    |
+ 14 | use neon_kernel::gmp::*;
+    |     ^^^^^^^^^^^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_sub` to disambiguate
+
+error[E0659]: `__gmpz_mul_2exp` is ambiguous
+   --> src/bin/private_medium.rs:410:14
+    |
+410 |     unsafe { __gmpz_mul_2exp(bk.p(), one.c(), (64 * k) as std::ffi::c_ulong) };
+    |              ^^^^^^^^^^^^^^^ ambiguous name
+    |
+    = note: ambiguous because of multiple glob imports of a name in the same module
+note: `__gmpz_mul_2exp` could refer to the function imported here
+   --> src/bin/private_medium.rs:13:5
+    |
+ 13 | use common::*;
+    |     ^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_mul_2exp` to disambiguate
+note: `__gmpz_mul_2exp` could also refer to the function imported here
+   --> src/bin/private_medium.rs:14:5
+    |
+ 14 | use neon_kernel::gmp::*;
+    |     ^^^^^^^^^^^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_mul_2exp` to disambiguate
+
+error[E0659]: `__gmpz_invert` is ambiguous
+   --> src/bin/private_medium.rs:412:23
+    |
+412 |     let ok = unsafe { __gmpz_invert(inv.p(), zm.c(), bk.c()) };
+    |                       ^^^^^^^^^^^^^ ambiguous name
+    |
+    = note: ambiguous because of multiple glob imports of a name in the same module
+note: `__gmpz_invert` could refer to the function imported here
+   --> src/bin/private_medium.rs:13:5
+    |
+ 13 | use common::*;
+    |     ^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_invert` to disambiguate
+note: `__gmpz_invert` could also refer to the function imported here
+   --> src/bin/private_medium.rs:14:5
+    |
+ 14 | use neon_kernel::gmp::*;
+    |     ^^^^^^^^^^^^^^^^^^^
+    = help: consider adding an explicit import of `__gmpz_invert` to disambiguate
+
+For more information about this error, try `rustc --explain E0659`.
+error: could not compile `neon-kernel` (bin "private_medium") due to 8 previous errors

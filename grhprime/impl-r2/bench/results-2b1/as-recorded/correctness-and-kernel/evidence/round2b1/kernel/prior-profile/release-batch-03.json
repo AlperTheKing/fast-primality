@@ -1,0 +1,43 @@
+{
+  "fingerprint": {
+    "driver_sha256": "88cb02b8bd6d157a040888dd3df06be85eaa33ea262207d28a6cd7e5e8b37e6b",
+    "kernel_sha256": "096fd114318f55c1a7f07de32d8be620b643eb7f8349bf1477fdde2e4af879da",
+    "harness_sha256": "e87350c967c0ce2e1b2bfbc9d68c1d79a8f7c427351816fb2db0cd83be7eb1ed",
+    "vendored_hash_manifest_sha256": "7b254029c6cfaa25306b1ad805a4bff96266fa256868492114d5c391830d5ee0",
+    "gmp": "6.3.0",
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14) (Homebrew)",
+    "rustflags": "",
+    "profile": "release"
+  },
+  "executable_sha256": "b7117d225f96db09b0a968ad00ceb8aac6e4ce964eddd03716e002e3e180f7e9",
+  "command": [
+    "target/release/deps/kernel-e56d2625c35defd4",
+    "integrated_random_census",
+    "--ignored",
+    "--exact",
+    "--nocapture",
+    "--test-threads=1"
+  ],
+  "batch": 3,
+  "other_known_project_jobs": "D2 serial acceptance, vector certificate verifier, proof and release build work; separate kernel campaigns excluded; process listing restricted",
+  "start_unix": 1795791973.5240362,
+  "start_load": [
+    87.72900390625,
+    108.47021484375,
+    116.447265625
+  ],
+  "returncode": 0,
+  "end_unix": 1795791987.170191,
+  "end_load": [
+    85.85498046875,
+    107.029296875,
+    115.79248046875
+  ],
+  "output": "\nrunning 1 test\ntest integrated_random_census ... batch=3 kernels=neon,ref cases_per_kernel_per_api=50000 widths=2..512\nok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 13.62s\n\n",
+  "release_profile": {
+    "opt-level": 3,
+    "lto": false,
+    "codegen-units": 1,
+    "overflow-checks": false
+  }
+}

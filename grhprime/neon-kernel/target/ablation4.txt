@@ -1,0 +1,67 @@
+
+=== 256 bits (4 limbs, reps=101) ===
+method                 min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm               0.0101     0.0103      1.000x      1.000x
+gmp_redc2+swap         0.0097     0.0098      1.043x      1.047x
+2w_4                   0.0046     0.0047      2.180x      2.185x
+2w_fold_4              0.0046     0.0047      2.200x      2.205x
+4w_4                   0.0041     0.0042      2.445x      2.470x
+4w_fold_4              0.0045     0.0045      2.261x      2.266x
+2w_zrun_4              0.0047     0.0048      2.161x      2.148x
+
+=== 384 bits (6 limbs, reps=101) ===
+method                 min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm               0.0223     0.0239      1.000x      1.000x
+gmp_redc2+swap         0.0209     0.0224      1.068x      1.069x
+2w_6                   0.0112     0.0118      2.000x      2.028x
+2w_fold_6              0.0119     0.0126      1.874x      1.894x
+4w_6                   0.0115     0.0121      1.935x      1.979x
+4w_fold_6              0.0122     0.0129      1.829x      1.858x
+2w_zrun_6              0.0113     0.0119      1.978x      2.007x
+
+=== 512 bits (8 limbs, reps=101) ===
+method                 min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm               0.0377     0.0380      1.000x      1.000x
+gmp_redc2+swap         0.0369     0.0373      1.023x      1.017x
+2w_8                   0.0296     0.0297      1.275x      1.278x
+2w_fold_8              0.0295     0.0299      1.276x      1.269x
+4w_8                   0.0261     0.0263      1.443x      1.444x
+4w_fold_8              0.0262     0.0264      1.436x      1.439x
+2w_zrun_8              0.0298     0.0301      1.264x      1.262x
+
+=== 768 bits (12 limbs, reps=41) ===
+method                 min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm               0.1155     0.1160      1.000x      1.000x
+gmp_redc2+swap         0.1017     0.1026      1.136x      1.131x
+2w_12                  0.0865     0.0869      1.335x      1.336x
+2w_fold_12             0.0829     0.0837      1.393x      1.386x
+4w_12                  0.1331     0.1342      0.868x      0.865x
+4w_fold_12             0.1367     0.1376      0.845x      0.843x
+2w_zrun_12             0.0847     0.0854      1.364x      1.359x
+
+=== 1024 bits (16 limbs, reps=41) ===
+method                 min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm               0.2318     0.2363      1.000x      1.000x
+gmp_redc2+swap         0.1982     0.1993      1.170x      1.186x
+2w_16                  0.1886     0.1940      1.229x      1.218x
+2w_fold_16             0.1928     0.2007      1.202x      1.177x
+4w_16                  0.2965     0.3009      0.782x      0.785x
+kara_2w_16             0.1935     0.2066      1.198x      1.144x
+kara_4w_16             0.2957     0.3093      0.784x      0.764x
+gsqrbc_4w_16           0.3240     0.3282      0.716x      0.720x
+
+=== 1536 bits (24 limbs, reps=41) ===
+method                 min_ms     med_ms vs_powm_min vs_powm_med
+mpz_powm               0.6825     0.6880      1.000x      1.000x
+gmp_redc2+swap         0.6094     0.6147      1.120x      1.119x
+kara_2w_24             0.6438     0.6565      1.060x      1.048x
+kara_gredc2_24         0.5882     0.5917      1.160x      1.163x
+
+=== Fine Threshold Sweep: redc_2 vs redc_n (limbs 52..64, reps=19) ===
+ limbs     r2_min     r2_med     rn_min     rn_med     winner
+    52     5.7068     5.8894     5.8085     6.0860     redc_2
+    56     7.1800     7.7760     7.2031     7.9482     redc_2
+    58     7.9774     8.4777     8.5250     9.0755     redc_2
+    60     8.7323    10.2568     8.7470     9.9589     redc_2
+    62     9.6158    11.2590     9.7188    11.3025     redc_2
+    64    10.3880    11.3882    10.1496    11.0373     redc_n

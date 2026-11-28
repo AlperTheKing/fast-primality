@@ -1,0 +1,18 @@
+{
+  "odd_moduli": [
+    3,
+    151
+  ],
+  "count_moduli": 75,
+  "pairs": 573800,
+  "stages": {
+    "symbols": 265466,
+    "pass": 57954,
+    "gcd": 226336,
+    "step4": 2572,
+    "step3": 21444,
+    "step5": 28
+  },
+  "fixture_sha256": "b3164c0da87ce6411fa26dda05d0dbe63feb397e63b008f1df2d05f113f94525",
+  "rqft_ref_sha256": "79525ee6ca421c995ff74c14517b6e724cef0a9a5a0df6d857f3b00b3909e80b"
+}

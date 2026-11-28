@@ -1,0 +1,24 @@
+conc start unix 1795796686 threads 4 tasks/size 200
+conc bits 256 variant 0 regime norm: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 256 variant 1 regime scaled: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 256 variant 2 regime shift1: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 640 variant 0 regime norm: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 640 variant 1 regime scaled: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 640 variant 2 regime shift1: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 1024 variant 0 regime norm: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 1024 variant 1 regime scaled: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 1024 variant 2 regime shift1: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 1536 variant 0 regime norm: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 1536 variant 1 regime scaled: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 1536 variant 2 regime shift1: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 2048 variant 0 regime norm: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 2048 variant 1 regime scaled: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 2048 variant 2 regime shift1: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 3200 variant 0 regime norm: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 3200 variant 1 regime scaled: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 3200 variant 2 regime shift1: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 4096 variant 0 regime norm: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 4096 variant 1 regime scaled: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc bits 4096 variant 2 regime shift1: 2400 concurrent calls on one Modulus, 0 differ from single-thread
+conc done unix 1795796710: 50400 calls, 0 differences
+RESULT conc OK

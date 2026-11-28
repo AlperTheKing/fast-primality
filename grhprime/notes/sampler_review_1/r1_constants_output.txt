@@ -1,0 +1,99 @@
+[1] constants
+    sigma_0 = 1.36602540378444   -zeta'/zeta(sigma_0) = 2.21720754048746   -zeta'/zeta(2) = 0.569960993094533
+    prime-sum check of -zeta'/zeta(2.0): partial 0.5699559978 + tail estimate 5.0e-6 = 0.5699609978   library 0.5699609931
+   [PASS] -zeta'/zeta(2.0) agrees with the prime sum
+    prime-sum check of -zeta'/zeta(1.5): partial 1.500766233 + tail estimate 0.00447214 = 1.505238369   library 1.505235356
+   [PASS] -zeta'/zeta(1.5) agrees with the prime sum
+    note A: psi(sigma_0/2) = -1.269116517  psi((sigma_0+1)/2) = -0.3107851553
+    note A: c_0 = 1.16657587037 (claimed 1.1665759)   c_1 = 1.7198687399 (claimed 1.7198688; Lemma uses 1.7199)
+   [PASS] A: c_0, c_1 as claimed, c_0 < c_1 <= 1.7199
+   [PASS] A (E6): psi(1), psi(1/2), psi(3/2), psi(-1/2)
+    note A, lower end: coefficient of C*T^2 = 36.0340864 (claimed 36.03409)   constant*T^2 = 25.51663979 (claimed 25.51664)   -3 log log 2 = 1.099538762
+   [PASS] A: 36.03409, 25.51664, 1.09954 are upper bounds
+    note B: cH0 = 3.49424583081  cH1 = 3.06241708933  cH2 = 2.02173259883  cBDY = 13.2232215478
+   [PASS] B: c1 <= 6.0652, c2 <= 30.1528, c3 <= 5.9748, cBDY <= 13.2233
+    note B, parity a=1: A3 constants ['1.08001728', '0.436876611', '0.0126728297'] ; A2 constants ['1.09219153', '0.0316820743']
+    note B, parity a=0: A3 constants ['0.867174062', '0.207967986', '-0.232809426'] ; A2 constants ['0.519919964', '-0.582023565']
+   [PASS] B: the nine printed constants of A_3^(a), A_2^(a) agree to 1e-7
+    B: (2/5)F_1(5/4) constant = 1.0800172826689 (used: 1.0800173)   (4/3)F_1(3/2) constant = 1.0921915282339 (used: 1.0921916)
+   [PASS] B: 1.0800173 and 1.0921916 are upper bounds of the exact constants
+[2] rigorous enclosures of I(T), Z0(T) at T = 2^64 (interval arithmetic, own Ei series)
+    I(T)  in [1.135953230224143999516476e+47, 1.135953230224143999516476e+47]
+    Z0(T) in [1.442361670330645758527057e+56, 1.442361670330645758527057e+56]
+    I(T)*L/T^2.5 <= 3.4479946210537   (note A: 3.4479946211)      Z0(T)*L/T^3 >= 1.0193432240883   (note A: 1.0193432241)
+   [PASS] enclosures have relative width < 1e-30
+   [PASS] mpmath li agrees with the enclosures to 1e-30
+   [PASS] A: I and Z0 at T=2^64 as claimed
+    asymptotic series for 3*int (T-u)^2 u^-1/2 /log u (12 terms): 3.447994032  (I*L/T^2.5 = 3.447994621)
+[3] note A at T = 2^64: constants of Corollary A, table, thresholds
+    P(T)*L/sqrt(T) = 1.263844354 (note: 1.2638444)
+    a = 1.46469380957 (note: 1.4646938)    c = 8.08284039608 (note: 8.0828404)
+   [PASS] A: a, c as claimed
+    interval arithmetic: a <= 1.4646938095738   c <= 8.08284039607833   shrink <= 1.89404e-8
+   [PASS] A (rigorous, interval arithmetic): a/(1-shrink) < 1.465 and c/(1-shrink) < 8.1 for log q <= 2.94e9
+    log2 q      log q             delta_A (2.2), omega = floor(log q/log 3)    note A      (1.465 log q + 8.1)/2^32
+    1024        709.7827129       2.439360102e-7                            2.439360e-7  2.439906063e-7
+    4096        2839.130852       9.70098242e-7                             9.700982e-7  9.703046404e-7
+    16384       11356.52341       3.874747169e-6                            3.874747e-6  3.875560777e-6
+    65536       45426.09363       1.549334288e-5                            1.549334e-5  1.549658532e-5
+    131072      90852.18725       3.098480382e-5                            3.098480e-5  3.099128472e-5
+    1048576     726817.498        0.0002478652571                           2.478653e-4  0.0002479170762
+    16777216    11629079.97       0.003965815884                            3.965816e-3  0.003966644931
+   [PASS] A: table reproduced (relative 2e-6) and delta_A <= linear form at the seven points
+   [PASS] A: a/(1-shrink) <= 1.465, c/(1-shrink) <= 8.1 with shrink = 1.894e-8 (log q <= 2.94e9)
+   [PASS] A: linear form > 1 for log q > 2.932e9 (so Corollary A holds for every q)
+    delta_A < 4e-4  iff  log q < 1172926.94508  (log2 q < 1692175.887);   from Corollary A: log q < 1172681.7873 (log2 q < 1691822.19908)
+    delta_A < 5e-3  iff  log q < 14661650.2745  (log2 q < 21152290.1422);   from Corollary A: log q < 14658585.9249 (log2 q < 21147869.2203)
+    domain end log q = 131072 log 2 = 90852.1872504 :  delta_A = 3.098480382e-5 ;  Corollary A = 3.099128472e-5 ;  4e-4/that = 12.907
+   [PASS] 131072*log 2 = 90852.19 (the task text says 'about 90852.5')
+[4] note B at T = 2^64: closed forms J*, PP*, constants of Corollary B2, table, thresholds
+    J*/unit = 1.08519747063 (note: 1.08519748)   PP*/unit = 1.26622848873 (note: 1.26622849)
+   [PASS] B: J*, PP* at T=2^64 as claimed
+    J/unit via li closed form = 1.07749845566 (note B, quadrature: 1.07749846)   J <= J*: True
+   [PASS] B: J(2^64) <= J*(2^64); J as claimed
+    a0 = 1.302237213316 (note: 1.30223721331)   c0 = 10.83087843319 (note: 10.8308783203)   1 - den_rel = 1.527e-10
+    interval arithmetic: a0 <= 1.30223721331612   c0 <= 10.8308784331933
+   [PASS] B (rigorous, interval arithmetic, given the decimal constants of the note): a0 < 1.3023, c0 < 10.9
+   [PASS] B: a0, c0 as claimed (to 1e-9 and 2e-7) and below 1.3023, 10.9
+    log2 q      delta_lin        delta* (Cor. B1 with J*, PP*)    with J (li)      note B: lin / closed
+    1024        2.177549e-7      2.177284e-7                      2.1619e-7        2.1776e-7 / 2.1773e-7
+    4096        8.634059e-7      8.633483e-7                      8.572295e-7      8.6341e-7 / 8.6335e-7
+    16384       3.44601e-6       3.445828e-6                      3.421388e-6      3.4461e-6 / 3.4459e-6
+    65536       1.377643e-5      1.377575e-5                      1.367802e-5      1.3777e-5 / 1.3776e-5
+    131072      2.755032e-5      2.754897e-5                      2.735353e-5      2.7551e-5 / 2.7549e-5
+    1048576     0.0002203848     0.0002203741                     0.0002188107     2.2039e-4 / 2.2038e-4
+    16777216    0.003526118      0.003525948                      0.003500933      3.5262e-3 / 3.5260e-3
+   [PASS] B: table reproduced (to the printed digits) and delta* <= linear form at the seven points
+    max of delta*/delta_lin on a grid of 20001 points in [log 3, 2^25 log 2] plus small q: 0.99995179
+   [PASS] B: Corollary B2 (delta* <= (1.3023 log q + 10.9)/2^32 on the grid)
+    bound < 4e-4: linear form log q < 1319186.07 (log2 q < 1903183.2); delta* log q < 1319249.73; with J (li) log q < 1328676.16 (log2 q < 1916874.5)
+    bound < 5e-3: linear form log q < 16489922.1 (log2 q < 23789928.9); delta* log q < 16490717.2; with J (li) log q < 16608547.8 (log2 q < 23961069.6)
+    domain end: delta_lin = 2.7550315e-5 ; delta* = 2.7548971e-5 ; 4e-4/delta_lin = 14.519
+   [PASS] B: bound on the program domain < 2.7551e-5
+   [PASS] A: bound on the program domain < 3.0992e-5
+   [PASS] B: the 5e-3 threshold (log q = 1.649e7) lies inside the range log q <= 2^25 log 2 = 23258160.0 of Corollary B2
+[5] kernel inequalities, exact rational arithmetic (polynomials in u = gamma^2 >= 0)
+   [PASS] A: (1/4+u)(9/4+u) - (3/4+u)^2 = u >= 0, i.e. 1/|rho(rho+1)| <= 1/(3/4+gamma^2)
+   [PASS] A: (9/4+u)^2 - |rho(rho+1)|^2 = 2(9/4+u) >= 0, i.e. |Sigma_2| <= C_chi
+   [PASS] B: kappa_3(t=3/4) = 2/5 : kappa^2 t^2 |..|^2 - (t^2+u)^2 = 9*u**3/100 - 17*u**2/80 + 531*u/1600  (zero at u=0, >= 0 for u >= 0)
+   [PASS] B: kappa_3(t=1) = 8/15 : kappa^2 t^2 |..|^2 - (t^2+u)^2 = 64*u**3/225 + 67*u**2/45 + 586*u/225  (zero at u=0, >= 0 for u >= 0)
+   [PASS] B: kappa_3(t=3/2) = 4/5 : kappa^2 t^2 |..|^2 - (t^2+u)^2 = 36*u**3/25 + 58*u**2/5 + 1881*u/100  (zero at u=0, >= 0 for u >= 0)
+   [PASS] B: kappa_2(t=1) = 4/3 : kappa^2 t^2 |..|^2 - (t^2+u)^2 = 7*u**2/9 + 22*u/9  (zero at u=0, >= 0 for u >= 0)
+   [PASS] B: kappa_2(t=3/2) = 2 : kappa^2 t^2 |..|^2 - (t^2+u)^2 = 8*u**2 + 18*u  (zero at u=0, >= 0 for u >= 0)
+[6] note A, simplified constants for all T >= 2^16 (they are monotone in T; evaluated at T = 2^16 and larger)
+    T=2^16: coefficient of C beyond (3/4)I: 36.0362162 T^2 (<= 36.04);  rest beyond 3 log L: 26.6162983 T^2 (<= 26.62)
+    T=2^17: coefficient of C beyond (3/4)I: 36.0355006 T^2 (<= 36.04);  rest beyond 3 log L: 26.6162381 T^2 (<= 26.62)
+    T=2^20: coefficient of C beyond (3/4)I: 36.0345099 T^2 (<= 36.04);  rest beyond 3 log L: 26.6161859 T^2 (<= 26.62)
+    T=2^32: coefficient of C beyond (3/4)I: 36.0340905 T^2 (<= 36.04);  rest beyond 3 log L: 26.6161786 T^2 (<= 26.62)
+    T=2^64: coefficient of C beyond (3/4)I: 36.0340864 T^2 (<= 36.04);  rest beyond 3 log L: 26.6161786 T^2 (<= 26.62)
+    T=2^128: coefficient of C beyond (3/4)I: 36.0340864 T^2 (<= 36.04);  rest beyond 3 log L: 26.6161786 T^2 (<= 26.62)
+   [PASS] A: (4.11) constants 36.04 and 26.62 (hence 36.05 and 29.7 in M, R)
+[7] referee's remark: the numerator bound of note B over the denominator bound of note A (T = 2^64)
+    J(2^64) in [3.5498542944133626594e+46, 3.5498542944133626594e+46]   J/unit <= 1.07749845566
+   [PASS] interval enclosure of J agrees with the mpmath-li value
+    hybrid: 2^32 * b(chi) <= (a_H log q + c_H)/(1 - 1.5e-10),  a_H = 1.268462246,  c_H = 10.56938954   (log q <= 2^25 log 2)
+   [PASS] hybrid bound (1.2685 log q + 10.6)/2^32
+    hybrid at the end of the program domain: 2.6835268e-5   (A: 3.0991285e-5, B: 2.7550315e-5)
+    Corollary B2 is smaller than Corollary A iff log q > 17.2096
+
+RESULT: all checks passed

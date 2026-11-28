@@ -1,0 +1,47 @@
+Output of atk_compare.py (run at 11:31 on 27 Nov 2026, before the duplicate outputs were removed; see checksums.txt)
+cases 769796 differences 0 internal disagreements 0
+(False, 'composite', 'gcd') 28053
+(False, 'composite', 'square') 2400
+(False, 'composite', 'step3') 37870
+(False, 'composite', 'step4') 7293
+(False, 'composite', 'step5') 6590
+(False, 'composite', 'trial') 5432
+(False, 'probable_prime', 'pass') 44378
+(False, 'skip', 'symbols') 63980
+(True, 'composite', 'gcd') 226336
+(True, 'composite', 'step3') 21444
+(True, 'composite', 'step4') 2572
+(True, 'composite', 'step5') 28
+(True, 'probable_prime', 'pass') 57954
+(True, 'skip', 'symbols') 265466
+(first field True = exhaustive set, all pairs for odd n <= 151, S1/S2 omitted)
+--- outcomes by kind (random cases) ---
+built-fail4 {'step4': 3209}
+built-fail5 {'step5': 3155}
+built-pass {'pass': 3209}
+built-small-fail4 {'step4': 3528}
+built-small-fail5 {'step5': 3435}
+built-small-pass {'pass': 3528}
+chernick {'symbols': 912, 'step3': 1488}
+comp2 {'symbols': 2131, 'step3': 3483, 'gcd': 2}
+comp3 {'symbols': 1336, 'step3': 2184}
+comp4 {'symbols': 652, 'step3': 1107, 'gcd': 1}
+comp5 {'symbols': 717, 'step3': 1187}
+edge-odd {'symbols': 11290, 'gcd': 3644, 'step3': 2238, 'pass': 496, 'step4': 548}
+edge-prime {'symbols': 13748, 'pass': 4036}
+gcd-D {'gcd': 1400}
+gcd-b {'gcd': 1400}
+gcd-c {'gcd': 1400}
+p2 {'square': 2400}
+p2q {'symbols': 908, 'step3': 1492}
+p3 {'symbols': 878, 'step3': 1522}
+prime {'pass': 31039, 'symbols': 18561}
+randodd {'trial': 5432, 'symbols': 206, 'step3': 307, 'pass': 55}
+smallodd {'symbols': 5729, 'gcd': 18334, 'step3': 6467, 'step4': 2}
+smallsqfree2 {'step3': 5740, 'symbols': 1999, 'gcd': 433, 'step4': 6}
+smallsqfree3 {'step3': 5500, 'symbols': 1902, 'gcd': 608}
+smallsqfree4 {'symbols': 901, 'step3': 2592, 'gcd': 356}
+smallsqfree5 {'step3': 2563, 'gcd': 475, 'symbols': 925}
+special {'symbols': 1185, 'pass': 2015}
+Accepted composites outside the constructed kinds: only edge-odd, all with (b, c) = (1, n-1) or (n-1, n-1), n = 5 mod 6 (x a root of unity of order 6 or 3); randodd and edge-prime passes are all prime n.
+Large cases (data/big.*, 33 cases of 2893..4164 bits): mine = ref = C (md5 88fe28db1280be6e4748da59ee920717).

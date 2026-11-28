@@ -1,0 +1,25 @@
+{
+  "seed": "0x52514654326232",
+  "vectors": 318,
+  "complete_decisions": 100000,
+  "pair_draws": 302119,
+  "rqft_stages": {
+    "pass": 52932,
+    "step3": 24994,
+    "square": 8333,
+    "trial": 9814,
+    "step4": 1526,
+    "step5": 1615,
+    "gcd": 786
+  },
+  "combined_verdicts": {
+    "probable_prime": 48618,
+    "composite": 51382
+  },
+  "complete_decisions_with_multilimb_ladder": 74215,
+  "fixture_sha256": "61af3b9564a9fb771cef76409affb7e9fce9aaf7226654153d0cb2e53e3b5163",
+  "inputs_sha256": {
+    "rqft_ref.py": "79525ee6ca421c995ff74c14517b6e724cef0a9a5a0df6d857f3b00b3909e80b",
+    "rqft_vectors.jsonl": "7fa70d34cb59feb133f4f732846243fc1e56f5a1d0519b2c978bda6cb723bad0"
+  }
+}

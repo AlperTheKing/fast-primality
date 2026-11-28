@@ -1,0 +1,36 @@
+three-prime Carmichael numbers read: 72028 (smallest prime from 3 to 99991)
+
+count of three-prime Carmichael numbers below 10^e (complete for 10^e <= (largest p)^3):
+  10^3: 1, 10^4: 7, 10^5: 12, 10^6: 23, 10^7: 47, 10^8: 84, 10^9: 172, 10^10: 335, 10^11: 590, 10^12: 1000, 10^13: 1858, 10^14: 3284, 10^15: 6083, 10^16: 10678, 10^17: 17426, 10^18: 25459
+
+by branch (acceptance = exact value for uniform bases, closed formula):
+  all p              Phi4  {'total': 10761, 'pass polygonal screens': 10307, 'pass and acceptance = 0': 7464, 'rejected by 8N+1 or 16N+9': 454, 'pass and acceptance = 2^-14': 2843}
+  all p              Phi8  {'total': 55191, 'rejected by 8N+1 or 16N+9': 1819, 'pass polygonal screens': 53372, 'pass and acceptance = 0': 50886, 'pass and acceptance = 2^-14': 2486}
+  all p              S7    {'total': 6076, 'rejected by 8N+1 or 16N+9': 571, 'pass polygonal screens': 5505, 'pass and acceptance = 2^-14': 5505}
+  p > 997            Phi4  {'total': 10601, 'pass polygonal screens': 10153, 'pass and acceptance = 2^-14': 2807, 'pass and acceptance = 0': 7346, 'rejected by 8N+1 or 16N+9': 448}
+  p > 997            Phi8  {'total': 54398, 'pass polygonal screens': 52640, 'pass and acceptance = 0': 50182, 'pass and acceptance = 2^-14': 2458, 'rejected by 8N+1 or 16N+9': 1758}
+  p > 997            S7    {'total': 5991, 'pass polygonal screens': 5439, 'pass and acceptance = 2^-14': 5439, 'rejected by 8N+1 or 16N+9': 552}
+  p in [1009,19997]  Phi4  {'total': 2300, 'pass polygonal screens': 2180, 'pass and acceptance = 2^-14': 587, 'pass and acceptance = 0': 1593, 'rejected by 8N+1 or 16N+9': 120}
+  p in [1009,19997]  Phi8  {'total': 11606, 'pass polygonal screens': 11135, 'pass and acceptance = 0': 10650, 'pass and acceptance = 2^-14': 485, 'rejected by 8N+1 or 16N+9': 471}
+  p in [1009,19997]  S7    {'total': 1314, 'pass polygonal screens': 1169, 'pass and acceptance = 2^-14': 1169, 'rejected by 8N+1 or 16N+9': 145}
+  values other than 2^-14 and 0 among screened survivors: none
+
+checked: S7 branch -> liar density exactly 1/4 for every member; anchored branches -> 2^-14 iff v2(p-1) = v2(q-1) = v2(r-1) = v2(N-1), else 0
+
+smallest members with p > 997 that pass all SPEC pre-screens and attain 2^-14 (4^-7):
+  S7    count 5439; smallest: ['13946829751 = 1531*2551*3571 (s=1)', '16157879263 = 1667*2143*4523 (s=1)', '18500666251 = 1447*2411*5303 (s=1)']
+        smallest above 2^64 in this list (list complete only for p <= 99991): ['18482222789491348291 = 18671*728131*1359493391 (s=1)', '18615464349840115759 = 89119*980299*213081139 (s=1)']
+  Phi4  count 2807; smallest: ['23224518901 = 1901*3301*3701 (s=2)', '72725349421 = 1693*5077*8461 (s=2)', '268628041501 = 1021*2381*110501 (s=2)']
+        smallest above 2^64 in this list (list complete only for p <= 99991): ['18473200051539750301 = 33301*752581*737108821 (s=2)', '18545653312514070157 = 7573*2127733*1150951573 (s=2)']
+  Phi8  count 2458; smallest: ['149992092361 = 1657*4969*18217 (s=3)', '220448273401 = 1433*4297*35801 (s=3)', '259469024761 = 1321*2377*82633 (s=3)']
+        smallest above 2^64 in this list (list complete only for p <= 99991): ['18572076182116041841 = 53617*4664593*74258161 (s=4)', '18740760078590035201 = 49921*12430081*30201601 (s=8)']
+
+audit's examples present in the list and attaining:
+  18482222789491348291 = 18671*728131*1359493391 branch S7 (audit: S7) value 1/16384 screens tri=False s16=False prescreen=('branch', 'S7')
+  18545653312514070157 = 7573*2127733*1150951573 branch Phi4 (audit: Phi4) value 1/16384 screens tri=False s16=False prescreen=('branch', 'Phi4')
+  20174599212058811521 = 18049*703873*1588025473 branch Phi8 (audit: Phi8) value 1/16384 screens tri=False s16=False prescreen=('branch', 'Phi8')
+  13946829751 = 1531*2551*3571 branch S7 (audit: S7) value 1/16384 screens tri=False s16=False prescreen=('branch', 'S7')
+  23224518901 = 1901*3301*3701 branch Phi4 (audit: Phi4) value 1/16384 screens tri=False s16=False prescreen=('branch', 'Phi4')
+  149992092361 = 1657*4969*18217 branch Phi8 (audit: Phi8) value 1/16384 screens tri=False s16=False prescreen=('branch', 'Phi8')
+
+CRT calculator (T2) on 300 random members with largest prime <= 2000000: 0 disagreements with the closed formulas

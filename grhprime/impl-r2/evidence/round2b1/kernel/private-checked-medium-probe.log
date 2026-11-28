@@ -1,0 +1,2 @@
+probe 1 (debug_assert in kernel): no panic -> debug assertions OFF
+probe 2 skipped (release build: the invalid input would wrap and loop ~2^64 times)

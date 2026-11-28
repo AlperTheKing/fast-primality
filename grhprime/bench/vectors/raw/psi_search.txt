@@ -1,0 +1,7 @@
+# combined from raw/psi_part0..2.txt; part 0 [3,1071677250) and part 1 [1071677251,2143354500) completed;
+# part 2 [2143354500,3215031752) was stopped after 30 more minutes; its output is complete through n = 2941343633.
+# covered: every odd n < 2941343634
+FIRST 1 2047 2941343634
+FIRST 2 1373653 2941343634
+FIRST 3 25326001 2941343634
+NONE 4 - 2941343634

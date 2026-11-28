@@ -1,0 +1,96 @@
+{
+  "command": [
+    "/opt/homebrew/opt/python@3.11/bin/python3.11",
+    "-B",
+    "/repo/grhprime/impl-r2/evidence/round2b1/kernel/review/private/py/check_batch.py",
+    "mul1s",
+    "4",
+    "10000000",
+    "9104",
+    "10000"
+  ],
+  "fingerprint": {
+    "driver": "e746d4be66b9b88efb2d8b95e0593b4ce31e6a4b84e6d9af3770b38c26cfb7bd",
+    "private_sources": "871e5a4b9ff14e7fe88df83e060549ccb3a126bb9ae8dc2e481c15ef8539167e",
+    "public_sources": "f16051b21643a2c904156a5aecf4591c86730b26739cebe5aa291825e0692763",
+    "vendor": "7b254029c6cfaa25306b1ad805a4bff96266fa256868492114d5c391830d5ee0",
+    "kernel": "096fd114318f55c1a7f07de32d8be620b643eb7f8349bf1477fdde2e4af879da",
+    "rustflags": "-C overflow-checks=on",
+    "release_profile": {
+      "opt-level": 3,
+      "lto": "thin",
+      "codegen-units": 1,
+      "overflow-checks": true
+    }
+  },
+  "other_known_project_jobs": "one serial public kernel review, D1 vectors in remaining compute lanes; sibling review workers listed in frozen inventory",
+  "start_unix": 1795798584.767585,
+  "start_load": [
+    14.5380859375,
+    15.9140625,
+    14.673828125
+  ],
+  "returncode": 0,
+  "passed": true,
+  "end_unix": 1795798601.479106,
+  "end_load": [
+    13.9072265625,
+    15.705078125,
+    14.62060546875
+  ],
+  "log_sha256": "e25818b1f9391f0cdf02157d350810a9a7b1db9573f139ed7b5f234e534de77c",
+  "locally_observed_overlapping_campaigns": [
+    "D1 vector configuration matrix",
+    "Integrated independent public-API review"
+  ],
+  "independent_project_jobs": [
+    "Independent kernel review, queue A, diff_large_3007",
+    "Independent kernel review, queue B, corpus_pass2_16384",
+    "Independent mathematical reference checks"
+  ],
+  "sibling_activity_evidence": {
+    "ledger": "evidence/round2b1/kernel/sibling-activity/later/intervals.json",
+    "ledger_sha256": "aec4a4be1ba800971a2172c8e6782d78a5601056b2c14bb76b345c3dc125953b",
+    "snapshot_utc": "2026-11-27T17:45:13.353134+00:00",
+    "observations_utc": [
+      [
+        "2026-11-27T16:56:24.767585+00:00",
+        "2026-11-27T16:56:41.479106+00:00"
+      ]
+    ],
+    "intersections": [
+      {
+        "label": "Independent kernel review, queue A, diff_large_3007",
+        "source": "notes/kernel_review/fuzz/logs/runA.status",
+        "overlap_start_utc": "2026-11-27T16:56:24.767585+00:00",
+        "overlap_end_utc": "2026-11-27T16:56:41.479106+00:00",
+        "window_end_status": "end"
+      },
+      {
+        "label": "Independent kernel review, queue B, corpus_pass2_16384",
+        "source": "notes/kernel_review/fuzz/logs/runB.status",
+        "overlap_start_utc": "2026-11-27T16:56:24.767585+00:00",
+        "overlap_end_utc": "2026-11-27T16:56:41.479106+00:00",
+        "window_end_status": "end"
+      }
+    ],
+    "output_events": [
+      {
+        "label": "Independent mathematical reference checks",
+        "time_utc": "2026-11-27T16:56:35.946427+00:00",
+        "source": "notes/frobenius/attack_sqft3/chernick_list.txt"
+      }
+    ],
+    "output_event_interpretation": "File writes are point evidence. Their producing jobs have unknown start and end times.",
+    "observations_extend_past_snapshot": false
+  },
+  "launcher_description_as_recorded": "one serial public kernel review, D1 vectors in remaining compute lanes; sibling review workers listed in frozen inventory",
+  "concurrent_project_jobs": [
+    "D1 vector configuration matrix",
+    "Independent kernel review, queue A, diff_large_3007",
+    "Independent kernel review, queue B, corpus_pass2_16384",
+    "Independent mathematical reference checks",
+    "Integrated independent public-API review"
+  ],
+  "inventory_as_recorded": "bench/results-2b1/as-recorded/correctness-and-kernel/evidence/round2b1/kernel/private-checked-small-mul1s-4-10000000.json"
+}

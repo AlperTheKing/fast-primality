@@ -1,0 +1,12 @@
+   Compiling grhprime v0.1.0 (/repo/grhprime/impl)
+    Finished `release` profile [optimized] target(s) in 2.54s
+     Running tests/kernel.rs (target/release/deps/kernel-4423e714e3808780)
+
+running 4 tests
+test edge_cases_against_powm ... ok
+test full_length_exponents_against_powm ... ok
+test random_cases_against_powm ... ok
+test sparse_and_nonunit_cases_against_powm ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.72s
+

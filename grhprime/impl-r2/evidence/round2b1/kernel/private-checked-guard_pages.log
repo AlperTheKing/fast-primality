@@ -1,0 +1,5 @@
+page size 16384, gmp 6.3.0
+mode end-guard: no fault, 8616 calls so far
+mode start-guard: no fault, 17232 calls so far
+self-test: reading one limb past an end-guarded buffer must fault next
+FAULT signal 10 in SELFTEST (expected fault) n=2048 mode=end-guard

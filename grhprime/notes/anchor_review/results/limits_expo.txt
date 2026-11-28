@@ -1,0 +1,8 @@
+limit.md: for a prime p = 1 (mod 4) and an exponent t, the nonresidues a give |{a^t}| = H = h/gcd(2,h),
+h = (p-1)/gcd(t,p-1); so 'at most m admissible values' forces h <= 2m, i.e. gcd(t,p-1) >= (p-1)/(2m).
+   pairs (p, t) checked: 27560 (all primes p = 1 mod 4 below 600, 1 <= t <= 2(p-1))
+   image size != h/gcd(2,h): 0;  image <= m but h > 2m (m in 1,2,4,6): 0
+   (p-1)/2 <= 2g holds but more than two values occur, e.g. (p, t, h, values): [(13, 4, 3, 3), (13, 8, 3, 3), (13, 16, 3, 3)]
+   constants: 2(1/5 + delta) = 0.401614, (1-delta)/2 = 0.4995965 at delta = 0.000807
+   delta = 0.000807: delta < 1/(2m+1)^2 for m <= 17;  m*eta < 1 for m <= 619 (eta = 0.0016153)
+   delta = 0.0004: delta < 1/(2m+1)^2 for m <= 24;  m*eta < 1 for m <= 1249 (eta = 0.0008003)

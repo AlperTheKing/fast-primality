@@ -1,0 +1,54 @@
+SNAPSHOT_PATH: snapshots/p1
+
+STATUS:
+pow_limb_multi<S>: READY (S = 1..8, all sizes 2..256+ limbs, SME2 Engine A/B + r2 scalar fallback, verified vs GMP release + overflow-checks=on, Defect #8 fixed)
+pow_wide_multi<S>: READY (S = 1..8, all sizes 2..256+ limbs, SME2 Engine A/B + r2 scalar fallback, verified vs GMP release + overflow-checks=on, Defect #8 fixed)
+mont_sqr_multi<S>: READY (S = 1..8, zero allocation per call via MontScratch, SME2 Engine A for k%4==0 above threshold + r2 scalar fallback, verified vs single-stream/GMP)
+mont_mul_multi<S>: READY (S = 1..8, zero allocation per call via MontScratch, SME2 Engine A for k%4==0 above threshold + r2 scalar fallback, verified vs single-stream/GMP)
+new_scratch(): READY (embeds reusable aligned SME2 workspace valid for all S <= 8 and any Modulus <= scratch.limbs())
+
+VERIFICATION IN snapshots/p1:
+- cargo build --release --offline: PASS (0 warnings)
+- cargo test --release --offline --test correctness_r3 -- --test-threads=2: PASS (4/4 tests, 0 mismatches, sme2_available() = true)
+- RUSTFLAGS="-C overflow-checks=on" cargo test --release --offline --test correctness_r3: PASS (0 overflows, 0 mismatches)
+
+END-TO-END MEASURED TABLE (bench_r3 --quick --mode all, single-threaded, Apple M4 Max P-core, SME2 active, load avg 8.15-9.03, cycles per stream = total/S, full call incl. smstart/smstop, transforms, Montgomery conversion, canonicalization):
+
+pow_limb_multi (cycles per stream, e = (N-1)/2, bases = [2,3,5,7,11,13,17,19]):
+ bits    k |   mpz_powm    r2_powL |    pL_S1/s    pL_S2/s    pL_S3/s    pL_S4/s    pL_S7/s    pL_S8/s |    S1x    S3x    S8x | S8_ms/s
+  512    8 |     130743      79895 |      79712      79820      80066      80192      80410      80548 |  1.64x  1.63x  1.62x |   0.020
+  768   12 |     374517     249070 |     248623     247307     247559     247318     247880     248073 |  1.51x  1.51x  1.51x |   0.063
+ 1024   16 |     768291     594342 |     593436     594974     595819     597713     580240     536586 |  1.29x  1.29x  1.43x |   0.139
+ 1536   24 |    2267646    1965485 |    1963384    1960575    1963730    1640812    1173092    1095740 |  1.15x  1.15x  2.07x |   0.283
+ 2048   32 |    5131258    4408820 |    4407756    4410647    3479038    2834754    2001825    1866158 |  1.16x  1.47x  2.75x |   0.481
+ 3072   48 |   18813747   14827633 |   10297732   10129171    7721302    6314590    4500890    4197352 |  1.83x  2.44x  4.48x |   1.097
+ 4096   64 |   35897562   31282917 |   18002267   17737818   14261269   11611704    8272736    7695373 |  1.99x  2.52x  4.66x |   1.982
+ 6144   96 |  100218792   85000502 |   41428922   42044854   35448980   29035485   20750199   19364425 |  2.42x  2.83x  5.18x |   4.987
+ 8192  128 |  232883509  204235130 |   78946098   79610905   71063889   57736623   41146199   38432440 |  2.95x  3.28x  6.06x |   9.908
+16384  256 | 1337560402 1190489967 |  388169833  392649323  400521110  330515771  236307853  220476357 |  3.45x  3.34x  6.07x |  56.821
+
+pow_wide_multi (cycles per stream, e = (N-1)/2, random canonical full-width bases):
+ bits    k |   mpz_powm    r2_powW |    pW_S1/s    pW_S2/s    pW_S3/s    pW_S4/s    pW_S7/s    pW_S8/s |    S1x    S3x    S8x
+  512    8 |     130743      94337 |      94364      94170      94219      94366      94472      94540 |  1.39x  1.39x  1.38x
+  768   12 |     374517     293094 |     293676     292203     292597     293035     293575     293768 |  1.28x  1.28x  1.27x
+ 1024   16 |     768291     703210 |     703391     701731     702614     702519     601278     559923 |  1.09x  1.09x  1.37x
+ 1536   24 |    2267646    2090983 |    2090716    2090087    1958089    1629646    1207728    1136855 |  1.08x  1.16x  1.99x
+ 2048   32 |    5131258    5133022 |    5065124    4629732    3417918    2825433    2056319    1931021 |  1.01x  1.50x  2.66x
+ 3072   48 |   18813747   17045622 |   10280176    9815185    7599958    6295297    4618053    4340547 |  1.83x  2.48x  4.33x
+ 4096   64 |   35897562   36249968 |   18078673   17389590   14117349   11636745    8522584    7974370 |  1.99x  2.54x  4.50x
+ 6144   96 |  100218792   99823241 |   41789252   41673808   35422263   29325993   21470479   20150838 |  2.40x  2.83x  4.97x
+ 8192  128 |  232883509  236994384 |   79529603   79602406   71819354   59613959   43599391   40532918 |  2.93x  3.24x  5.75x
+16384  256 | 1337560402 1350712862 |  402184788  402659786  401474796  345210275  250468264  235072916 |  3.33x  3.33x  5.69x
+
+mont_sqr_multi & mont_mul_multi (cycles per stream per single call, incl. smstart/smstop):
+ bits    k |    sqr_r2  sqr_S2/s  sqr_S3/s  sqr_S4/s  sqr_S8/s |    mul_r2  mul_S2/s  mul_S3/s  mul_S4/s  mul_S8/s
+  512    8 |     173.5     169.7     169.7     169.5     178.3 |     177.3     179.7     176.9     177.0     177.1
+  768   12 |     355.4     345.2     342.6     342.7     352.4 |     379.8     377.9     374.6     373.9     376.6
+ 1024   16 |     624.4     601.6     604.2     602.9     618.3 |     682.5     678.2     677.6     677.3     676.2
+ 1536   24 |    1155.8    1155.1    1155.6    1155.2     769.4 |    1310.7    1312.5    1311.7    1306.3     866.7
+ 2048   32 |    2264.0    2255.9    2020.8    1609.9     947.8 |    2431.3    2437.4    2032.8    1623.3    1005.6
+ 3072   48 |    5270.5    3884.3    2748.1    2193.2    1409.5 |    5110.9    4013.3    2844.8    2258.6    1438.0
+ 4096   64 |    8701.5    5137.1    3668.3    2950.5    1879.1 |   10543.7    5370.6    3824.9    3038.1    1950.9
+ 6144   96 |   13808.9    8182.4    5944.4    4811.1    3157.3 |   16532.1    8635.0    6178.1    5033.8    3247.0
+ 8192  128 |   24879.5   12408.7    8999.6    7242.1    4770.4 |   26958.1   12966.2    9304.2    7572.3    4922.0
+16384  256 |   73184.0   36375.4   26237.6   21159.8   13701.9 |   78818.2   37263.5   27055.5   21862.2   14031.5

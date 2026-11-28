@@ -1,0 +1,6 @@
+page size 16384, gmp 6.3.0
+mode end-guard: no fault, 5358 calls so far, value failures 0
+mode start-guard: no fault, 10716 calls so far, value failures 0
+mulmod_bnm1_next_size: n = 9..200000, violations of n <= rn < 2n: 0, max rn/n = 1.1239 at n = 1025
+self-test: reading one limb past an end-guarded buffer must fault next
+FAULT signal 10 in SELFTEST (expected fault) n=2048 mode=end-guard

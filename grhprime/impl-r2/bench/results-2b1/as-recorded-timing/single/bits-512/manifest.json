@@ -1,0 +1,259 @@
+{
+  "protocol_version": 2,
+  "concurrent_project_jobs": [],
+  "suspended_project_jobs": [
+    "Serial D1 regression proof stopped by SIGSTOP, launcher blocked on FIFO. Kernel differential stopped between checkpoints."
+  ],
+  "inventory_source": "campaign launcher",
+  "status": "complete",
+  "start_utc": "2026-11-27T15:33:28.876562+00:00",
+  "start_load_average": [
+    19.8525390625,
+    47.54931640625,
+    69.615234375
+  ],
+  "bits": [
+    512
+  ],
+  "blocks_per_size": {
+    "512": 32
+  },
+  "shuffle_seed": 20261127,
+  "methods": [
+    "ours-short",
+    "ours-wide",
+    "ours-short-ref",
+    "mr7",
+    "mr7-neon",
+    "gmp24",
+    "gmp31",
+    "flint",
+    "unit-mpz-wide",
+    "unit-mpz-base2",
+    "unit-neon-wide",
+    "unit-neon-short",
+    "unit-ref-short"
+  ],
+  "order": "One visit per applicable (input,method) in each shuffled block. Offsets are shuffled in groups of 16 blocks.",
+  "clocks": "thread CPU nanoseconds and process cycles/instructions, one thread",
+  "witnesses": "Fresh OS randomness. The order seed controls scheduling only.",
+  "inputs": [
+    {
+      "file": "inputs/512-phi4-minus-0.txt",
+      "bits": "512",
+      "class": "phi4",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "e5a1098d8d78421acde7439a2d160941cef5b62af23146c3e68cf57b2c4665a6",
+      "seed": "grhprime-fixtures-v1",
+      "certificate": "certs/proof-1579db8adcb23f4d.json",
+      "certificate_sha256": "c54b5c97997ee9dd17ad4e21ef824945afbe00cd0daed13314033bae67dfa294"
+    },
+    {
+      "file": "inputs/512-phi4-plus-0.txt",
+      "bits": "512",
+      "class": "phi4",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "5521ed92e7a498c25047877c126b303b052e9ec338e627d912cea389b512724a",
+      "seed": "corpus-v2/512/5mod8/plus/0",
+      "certificate": "certs/generated-512-phi4-1-0.json",
+      "certificate_sha256": "e87aa80c1eb2895d403c9a0fac48ad22fe6f3b0d95010d76a1ebd1e355379ec4"
+    },
+    {
+      "file": "inputs/512-phi8-minus-0.txt",
+      "bits": "512",
+      "class": "phi8",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "8f81ee09f56510e03da0ad6dcbdd23d7fdc4912b5411ad2fcdbe2e0f8682935c",
+      "seed": "corpus-v2/512/1mod8/minus/0",
+      "certificate": "certs/generated-512-phi8--1-0.json",
+      "certificate_sha256": "f44fec220950f799422e962ed1cdf654e6388dc3aefcdc615d08f774a52ad9f2"
+    },
+    {
+      "file": "inputs/512-phi8-plus-0.txt",
+      "bits": "512",
+      "class": "phi8",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "9be08cc5104c38e327dc918362016870ea89b8e03ae819f9b1e5daac97a6c5d6",
+      "seed": "grhprime-fixtures-v1",
+      "certificate": "certs/proof-a8a78cbca38f06a9.json",
+      "certificate_sha256": "a4727775cbe9602f5eb733f4ab47eceb28df04130e41478890d16b1897650467"
+    },
+    {
+      "file": "inputs/512-s7-minus-0.txt",
+      "bits": "512",
+      "class": "s7",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "1e00c4a9f12372409b38f9fbf66ed9a2a7a0eb3ce748752708446f5beff9bee6",
+      "seed": "3386586347",
+      "certificate": "certs/proof-8761e2600bbfaf66.json",
+      "certificate_sha256": "35edd70315d00aa2ea6ad42790782921f1bd3f152210ec9dfc62f97b92cf0d94"
+    },
+    {
+      "file": "inputs/512-s7-plus-0.txt",
+      "bits": "512",
+      "class": "s7",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "bea013f2b3016bfe18d4990ad4547c3651e564cc646877840f67fb30261be09a",
+      "seed": "181401358",
+      "certificate": "certs/proof-32c89fbb65de1bc1.json",
+      "certificate_sha256": "f83b51549ae195ac0ef305336160d1209b090b34ed73af6888b65d2b90d6440f"
+    },
+    {
+      "file": "inputs/512-composite-0.txt",
+      "bits": "512",
+      "class": "s7",
+      "jacobi5": "-1",
+      "kind": "composite",
+      "sha256": "b09e9490d610fcefcab255bd3093f1d231d9426d280a86e4ef660d0295056112",
+      "seed": "corpus-v2/256/5mod8/plus/22+corpus-v2/256/3mod4/minus/27",
+      "certificate": "certs/proof-610380d71106dd75.json",
+      "certificate_sha256": "87b2936352a38843f7a9d77b5e1c91adb5482df9174ba3432f2e5fad14b53468"
+    },
+    {
+      "file": "inputs/512-composite-1.txt",
+      "bits": "512",
+      "class": "s7",
+      "jacobi5": "-1",
+      "kind": "composite",
+      "sha256": "d86ce88d5a5c3018f5a40151ac6e152cbd756723af1098df551898ccea7dba51",
+      "seed": "corpus-v2/256/1mod8/minus/24+corpus-v2/256/3mod4/plus/25",
+      "certificate": "certs/proof-1b2da904fa3ef83d.json",
+      "certificate_sha256": "87eeeb48afb39016fcee771cd543b65e40671dc4c6a5191ef5d730e6c0057415"
+    }
+  ],
+  "certificate_sha256": {
+    "certs/proof-1579db8adcb23f4d.json": "c54b5c97997ee9dd17ad4e21ef824945afbe00cd0daed13314033bae67dfa294",
+    "certs/generated-512-phi4-1-0.json": "e87aa80c1eb2895d403c9a0fac48ad22fe6f3b0d95010d76a1ebd1e355379ec4",
+    "certs/generated-512-phi8--1-0.json": "f44fec220950f799422e962ed1cdf654e6388dc3aefcdc615d08f774a52ad9f2",
+    "certs/proof-a8a78cbca38f06a9.json": "a4727775cbe9602f5eb733f4ab47eceb28df04130e41478890d16b1897650467",
+    "certs/proof-8761e2600bbfaf66.json": "35edd70315d00aa2ea6ad42790782921f1bd3f152210ec9dfc62f97b92cf0d94",
+    "certs/proof-32c89fbb65de1bc1.json": "f83b51549ae195ac0ef305336160d1209b090b34ed73af6888b65d2b90d6440f",
+    "certs/proof-610380d71106dd75.json": "87b2936352a38843f7a9d77b5e1c91adb5482df9174ba3432f2e5fad14b53468",
+    "certs/proof-1b2da904fa3ef83d.json": "87eeeb48afb39016fcee771cd543b65e40671dc4c6a5191ef5d730e6c0057415"
+  },
+  "build": {
+    "profile": "release",
+    "opt_level": "3",
+    "rustflags": "",
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14) (Homebrew)",
+    "debug": "false",
+    "cflags": "-O3 -std=c11 -Wall -Wextra -Werror -I/opt/homebrew/Cellar/flint/3.5.0/include -I/opt/homebrew/Cellar/gmp/6.3.0/include -I/opt/homebrew/Cellar/mpfr/4.2.2/include",
+    "gmp": "6.3.0",
+    "flint": "3.5.0"
+  },
+  "host": {
+    "system": "Darwin",
+    "release": "27.2.0",
+    "arch": "arm64",
+    "macos": "27.2.1"
+  },
+  "executable_sha256": "532a2564102e99cd470792d06a28fce9be4f3b1759f140bcbfd7494f7d53f134",
+  "source_sha256": {
+    ".cargo/config.toml": "a0b1542053f9d522092181748676cd3248ef5bc61d7856d863d2478c6d640f0a",
+    "Cargo.lock": "782bc7043dc4c1322efbb29450e9badb13cbfc2e6bf5fde1cc91de00fcc6bcb1",
+    "Cargo.toml": "05f5854e88c6404fd7fd593a4fc79e39b8baa9353e41fce392fdb74212b12aaf",
+    "bench/archive_v2.py": "f7b7f6c699731fc9cad60c44d3332b23524f3dd4b0e4cf0b2030c7a65f7d3199",
+    "bench/campaign_2b1.py": "ddb03973c5ff35d674b8b32f6c31409a863bb4dc6d559bdf8327b1742660739a",
+    "bench/campaign_files.py": "bfdf3cded5647bd35fd9b2ff0357636e3bf99ea46b85293e1659cc95bcdb0726",
+    "bench/corpus/proof.c": "c46c6063a8e4c910211baca578ea91028acfb6b9889a151f504c88454ddcf80a",
+    "bench/corpus/verify.py": "8bbd785d55017b8225bd38a3216c978334cb4a0a8c86dfe0323871c55a6bc51f",
+    "bench/results-2b1/build/build.log": "22c8d22c09e7fc88659006be8eda042d2c9c5f76b583b8ebb2daffb0c6aabcff",
+    "bench/results-2b1/build/manifest.json": "97b5c046e5f97dca621cfa8fdb7e5d76ebe41954756a38c53429dcafe459f88f",
+    "bench/results-2b1/build/record.py": "9498c1e16532aac3a4a78254050c298063db543fe8b3dd06d3ee4552cc7d08e3",
+    "bench/results-2b1/build/run.sh": "c013f7aa39868633b67e93da8d917d55996ee730cb489fa4bc0752e1f141abe4",
+    "bench/results-2b1/build/units.json": "c715ff48f6a9a01e6f2ebb83cf89ec70a5fc912a4dcba4564e1d96dc9defa1fe",
+    "build.rs": "8954ca7812f9cde509e46815937fadd2b8ffb6aec7d2b57a718c8c6638d0ca03",
+    "examples/sampling_cost.rs": "b42aa7b99a91baa2d556583fee847f5569c53c7ad209c5cfe56e09b0c098ef38",
+    "grh_bound.c": "a2ea8d108656b5afc7cb44c841c07b9321a79d82c8395bc6cd3e2abef11e062b",
+    "native.c": "a295b950c66e0fc998245428c89f84abbac7c19addeb44137d2c0ed15586ba8c",
+    "src/bench.rs": "b2d76de43b158684d6872c9896a406865fbb1bad5048c5e4f797a531f430200b",
+    "src/bench_units.rs": "329ff311172b319cb1b3338ba74ef8f135cae694cb6bef7117c959b4a95bf4d6",
+    "src/constants.rs": "eb887e94ddc26be4dcb23b4bbb0870d28c11f75c02eeeda71f10b2f1f051952a",
+    "src/deterministic.rs": "b4d2864275f2be49bd160c79b9fc7bc7c49b7f043a82540db1a5e4818930b059",
+    "src/integer.rs": "6402ee3f832d94366fe00a7858b846d7e7884dd60d39101ce9ae2e958c0989fa",
+    "src/kernel.rs": "096fd114318f55c1a7f07de32d8be620b643eb7f8349bf1477fdde2e4af879da",
+    "src/lib.rs": "b08671691876003e0fdd847c4949d7e04e953ba7e91a0af437ef800c4691134b",
+    "src/main.rs": "96549205c686453313a4b95f53ab70142ac68f2b07f63a24350e96efd6e2d680",
+    "src/sampler.rs": "c92729624a9d494706f6169eac6b69dc33797776fb993ae05eb9c6ac06b1feee",
+    "src/thread_bench.rs": "f777cf9dda7952281e4f55f9243d7126d1f2ed064f8d92bd7add491dca080960",
+    "vendor/neon-kernel-r2/Cargo.toml": "d5bf14abd1b3cbd3b596b63c916b692c522f1481fc32aaf94a708b8efff952d2",
+    "vendor/neon-kernel-r2/build.rs": "dfe9fbfbaed6349bf7928d0e622ea695e8f1f3cf940a400994876b40f55a1b24",
+    "vendor/neon-kernel-r2/src/gmp.rs": "6767da6dea297aa6a312efd9aa86c25c6818e900fd2ff1a0038ac7c5b6cd3389",
+    "vendor/neon-kernel-r2/src/lib.rs": "004233178305e59756f6843b8ec9a651c80b803274450e03b37ff2e4795fead0",
+    "vendor/neon-kernel-r2/src/medium.rs": "60a7ee48f59b9c667719379a752ed6b43681dcdc5c5f867f4fcb0d50fdd6ee7d",
+    "vendor/neon-kernel-r2/src/mont.rs": "dd276760ab253c17368c4b863019143e86e35103bd1622c38f83b180e01a0304",
+    "vendor/neon-kernel-r2/src/quad.rs": "0d1081a2f6f7a021042a641abe580132ca7f06aa5bf1405238ecace57392ba49",
+    "vendor/neon-kernel-r2/src/small.rs": "783ab2f6e2bdd0849e7217dd985069966d18b97a4c590bb79f2fd5b140842b86",
+    "vendor/neon-kernel-r2/src/wide.rs": "848639c72ab74e38f56f946540e8ba5b95d739da4d36990d07d4935350152033"
+  },
+  "guarantees": "Worst-case false-pass bounds on a fixed composite: ours-short and ours-short-ref use GRH and give 6.10749012242e-5 (S7), 6.12169926379e-5 (Phi4), or 6.15243506890e-5 (Phi8). Ours-wide, mr7 and mr7-neon give 1/16384 unconditionally. The GMP and FLINT columns have no proven numeric bound. The five unit columns measure arithmetic and have no verdict.",
+  "command": [
+    "bench/results-2b1/single/grhprime",
+    "bench",
+    "--bits",
+    "512",
+    "--out",
+    "bench/results-2b1/single/bits-512",
+    "--seed",
+    "20261127"
+  ],
+  "notes": {
+    "gmp31": "Its seven extra bases are fixed by N. No proven per-input bound.",
+    "gmp24": "No proven per-input bound.",
+    "flint": "No proven per-input bound.",
+    "mr7": "Seven independent uniform wide bases. False-pass bound 4^-7 in the random-bit model."
+  },
+  "release_profile": {
+    "opt-level": 3,
+    "lto": "thin",
+    "codegen-units": 1
+  },
+  "build_manifest_sha256": "97b5c046e5f97dca621cfa8fdb7e5d76ebe41954756a38c53429dcafe459f88f",
+  "setup_sha256": {
+    "inputs.tsv": "e377f8c323933b306a7f095dcb6eae16bba04905b1577ed203f45d811cdf8de7",
+    "verification.txt": "ae971ecafcd1e5a9edf883b71fb66b9c66728b14431d6e431d524d609bb7062e"
+  },
+  "end_utc": "2026-11-27T15:33:29.405932+00:00",
+  "end_load_average": [
+    19.8525390625,
+    47.54931640625,
+    69.615234375
+  ],
+  "sample_rows": 3328,
+  "offsets_bytes": [
+    0,
+    1088,
+    2176,
+    3264,
+    4352,
+    5440,
+    6528,
+    7616,
+    8704,
+    9792,
+    10880,
+    11968,
+    13056,
+    14144,
+    15232,
+    16384
+  ],
+  "output_sha256": {
+    "class_means.csv": "80393d863138c8d4156a9e707bc757750ea9ceb8450c5ae5dc40eceb05d488d6",
+    "dividends.csv": "47fd930ebfad6b1b1a986785b188237d8c840c73a376736e5e30df54d089a7d1",
+    "inputs.tsv": "e377f8c323933b306a7f095dcb6eae16bba04905b1577ed203f45d811cdf8de7",
+    "offsets.csv": "93b8a11fd00e84209e28cb2015b893f6e151cc3bfc5ac4146290865a309e48b2",
+    "round_summary.csv": "9ebc2731faf62572391c157ac532a6bf572ea23d818af6ad9562a4c1bfe6ee15",
+    "rounds.csv": "af4e4768058b435bf3acb93767a1d1be99638e2429783af607b369653cd2d33a",
+    "samples.csv": "87eb706843c8b98e2cffd8e2dd8016ba8a0fc494831cfdc361d49f4819e2edc8",
+    "summary.csv": "09b69179f3827da70d712b2b75562e50919bc2235321b73b75ef0abf1f891415",
+    "tables.md": "202af31ecd91509f4bac0f89286f9eba963c873f66af0e6c3b8ca5e3fbf285df",
+    "verification.txt": "ae971ecafcd1e5a9edf883b71fb66b9c66728b14431d6e431d524d609bb7062e"
+  }
+}

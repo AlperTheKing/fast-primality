@@ -1,0 +1,6 @@
+moduli 3 <= q < 100, all nonprincipal characters: largest true/bound
+  T'=2^16 (2905 characters): A (2.1) 0.1684 [q=59 f=59 a=0 b=1.7031e-02]; A (2.2) 0.1558 [q=59 max b=1.7367e-02]; B Lemma 0.1866 [q=55 f=5 a=0 b=7.9428e-03]; B Cor. B1 0.1674 [q=19 max b=1.5390e-02]
+  T'=2^18 (2905 characters): A (2.1) 0.1989 [q=67 f=67 a=1 b=9.4826e-03]; A (2.2) 0.1989 [q=67 max b=9.4826e-03]; B Lemma 0.2230 [q=55 f=5 a=0 b=3.7513e-03]; B Cor. B1 0.2099 [q=67 max b=9.4826e-03]
+  T'=2^20 (2905 characters): A (2.1) 0.2223 [q=67 f=67 a=1 b=4.6646e-03]; A (2.2) 0.2223 [q=67 max b=4.6646e-03]; B Lemma 0.2660 [q=55 f=5 a=0 b=1.8723e-03]; B Cor. B1 0.2487 [q=67 max b=4.6646e-03]
+  T'=2^22 (2905 characters): A (2.1) 0.2324 [q=97 f=97 a=1 b=2.2967e-03]; A (2.2) 0.2324 [q=97 max b=2.2967e-03]; B Lemma 0.2842 [q=55 f=5 a=0 b=8.7864e-04]; B Cor. B1 0.2768 [q=19 max b=1.8169e-03]
+  T'=2^24 (2905 characters): A (2.1) 0.2382 [q=59 f=59 a=0 b=9.5006e-04]; A (2.2) 0.2314 [q=73 max b=1.0389e-03]; B Lemma 0.3167 [q=55 f=5 a=0 b=4.4666e-04]; B Cor. B1 0.2883 [q=3 max b=4.2984e-04]

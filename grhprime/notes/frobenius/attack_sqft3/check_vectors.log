@@ -1,0 +1,3 @@
+vectors by (kind, outcome): {('prime', 'pass'): 88, ('composite', 'conj'): 44, ('composite', 'pass'): 59, ('composite', 'eps3'): 16, ('composite', 'eighth'): 44, ('composite', 'phi3'): 13}
+fields checked: 7888 over 34 field names
+mismatches: 0

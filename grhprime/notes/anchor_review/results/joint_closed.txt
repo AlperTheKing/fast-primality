@@ -1,0 +1,16 @@
+29341, Phi4 (k=2, m=4), r=3        delta=0.0004    uniform 6.103516e-05  single-tilt (feasible) 6.163480e-05  elementary 6.172397e-05  product 6.341168e-05
+29341, Phi4 (k=2, m=4), r=3        delta=0.000807  uniform 6.103516e-05  single-tilt (feasible) 6.227358e-05  elementary 6.263312e-05  product 6.589788e-05
+29341, Phi4 (k=2, m=4), r=3        delta=0.005     uniform 6.103516e-05  single-tilt (feasible) 7.072142e-05  elementary 8.331776e-05  product 9.581380e-05
+29341, Phi4 (k=2, m=4), r=3        delta=0.05      uniform 6.103516e-05  single-tilt (feasible) 7.043160e-04  elementary 1.349959e-03  product 1.377507e-03
+85, Phi4, r=2, D=4                 delta=0.0004    uniform 3.051758e-05  single-tilt (feasible) 3.121480e-05  elementary 3.121480e-05  product 3.180710e-05
+85, Phi4, r=2, D=4                 delta=0.000807  uniform 3.051758e-05  single-tilt (feasible) 3.195270e-05  elementary 3.195270e-05  product 3.316080e-05
+85, Phi4, r=2, D=4                 delta=0.005     uniform 3.051758e-05  single-tilt (feasible) 4.141231e-05  elementary 4.141231e-05  product 4.977644e-05
+85, Phi4, r=2, D=4                 delta=0.05      uniform 3.051758e-05  single-tilt (feasible) 6.847577e-04  elementary 6.847577e-04  product 9.091548e-04
+1649, Phi8 (k=3, m=3), r=2, D=6    delta=0.0004    uniform 3.616898e-05  single-tilt (feasible) 3.716314e-05  elementary 3.740006e-05  product 3.928397e-05
+1649, Phi8 (k=3, m=3), r=2, D=6    delta=0.000807  uniform 3.616898e-05  single-tilt (feasible) 3.825749e-05  elementary 3.920907e-05  product 4.261324e-05
+1649, Phi8 (k=3, m=3), r=2, D=6    delta=0.005     uniform 3.616898e-05  single-tilt (feasible) 5.517860e-05  elementary 8.658485e-05  product 8.707722e-05
+1649, Phi8 (k=3, m=3), r=2, D=6    delta=0.05      uniform 3.616898e-05  single-tilt (feasible) 1.921607e-03  elementary 2.077051e-03  product 2.760681e-03
+410041, Phi8, r=3                  delta=0.0004    uniform 6.103516e-05  single-tilt (feasible) 6.150448e-05  elementary 6.640504e-05  product 6.750682e-05
+410041, Phi8, r=3                  delta=0.000807  uniform 6.103516e-05  single-tilt (feasible) 6.204545e-05  elementary 7.248700e-05  product 7.444864e-05
+410041, Phi8, r=3                  delta=0.005     uniform 6.103516e-05  single-tilt (feasible) 7.212944e-05  elementary 1.661824e-04  product 1.677032e-04
+410041, Phi8, r=3                  delta=0.05      uniform 6.103516e-05  single-tilt (feasible) 1.736508e-03  elementary 4.131291e-03  product 4.677300e-03

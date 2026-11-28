@@ -1,0 +1,19 @@
+Fri Nov 27 09:39:20 EST 2026
+ 9:39  up 1 day, 13:36, 1 user, load averages: 93.72 84.65 96.06
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running tests/review_threshold.rs (target/release/deps/review_threshold-93609a243be8742b)
+
+running 1 test
+test threshold_ab_stack_scan ... REVIEW threshold_stack: limbs=43 bits=2752 32 depths (step 384 bytes) x 4 passes x 3 reps | min over depths: crate 3.6026 ms, redc_1 copy 3.2036 ms, crate/copy 1.125 | medians over depths 3.7855 / 3.3250 = 1.138 | same-depth ratio 1.077..1.285
+REVIEW threshold_stack: limbs=46 bits=2944 32 depths (step 384 bytes) x 4 passes x 3 reps | min over depths: crate 4.2407 ms, redc_1 copy 3.9140 ms, crate/copy 1.083 | medians over depths 4.2663 / 3.9260 = 1.087 | same-depth ratio 1.032..1.267
+REVIEW threshold_stack: limbs=48 bits=3072 32 depths (step 384 bytes) x 4 passes x 3 reps | min over depths: crate 4.8115 ms, redc_1 copy 4.4100 ms, crate/copy 1.091 | medians over depths 4.9988 / 4.5615 = 1.096 | same-depth ratio 1.027..1.319
+REVIEW threshold_stack: limbs=52 bits=3328 32 depths (step 384 bytes) x 4 passes x 3 reps | min over depths: crate 5.5740 ms, redc_1 copy 5.5229 ms, crate/copy 1.009 | medians over depths 5.8158 / 5.6955 = 1.021 | same-depth ratio 0.918..1.187
+REVIEW threshold_stack: limbs=56 bits=3584 32 depths (step 384 bytes) x 4 passes x 3 reps | min over depths: crate 6.8501 ms, redc_1 copy 6.8137 ms, crate/copy 1.005 | medians over depths 6.8822 / 6.8703 = 1.002 | same-depth ratio 0.960..1.156
+REVIEW threshold_stack: limbs=60 bits=3840 32 depths (step 384 bytes) x 4 passes x 3 reps | min over depths: crate 7.8121 ms, redc_1 copy 8.2704 ms, crate/copy 0.945 | medians over depths 7.8771 / 8.3346 = 0.945 | same-depth ratio 0.918..1.145
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 47.05s
+
+exit 0
+ 9:40  up 1 day, 13:37, 1 user, load averages: 89.86 85.19 95.69
+Fri Nov 27 09:40:07 EST 2026

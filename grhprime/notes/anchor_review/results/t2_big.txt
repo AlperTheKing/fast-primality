@@ -1,0 +1,82 @@
+audit S7 example > 2^64
+    N = 18482222789491348291 = 18671*728131*1359493391 (65 bits, s=1, S7) prescreen ('branch', 'S7')
+    T2 acceptance 1/16384 = 6.103516e-05; liars/phi = 1/4; modes [0, 0, 1]; T2 line == T3 line: True  [17 s]
+audit Phi4 example > 2^64
+    N = 18545653312514070157 = 7573*2127733*1150951573 (65 bits, s=2, Phi4) prescreen ('branch', 'Phi4')
+    T2 acceptance 1/16384 = 6.103516e-05; first round 1/4, later rounds 1/16 (same for all 4 anchor sets: True); modes [0, 0, 1]; T2 line == T3 line: True  [21 s]
+audit Phi8 example > 2^64
+    N = 20174599212058811521 = 18049*703873*1588025473 (65 bits, s=7, Phi8) prescreen ('branch', 'Phi8')
+    T2 acceptance 1/16384 = 6.103516e-05; first round 1/4, later rounds 1/64 (same for all 16 anchor sets: True); modes [0, 0, 1]; T2 line == T3 line: True  [121 s]
+referee: smaller Phi4 example > 2^64
+    N = 18473200051539750301 = 33301*752581*737108821 (65 bits, s=2, Phi4) prescreen ('branch', 'Phi4')
+    T2 acceptance 1/16384 = 6.103516e-05; first round 1/4, later rounds 1/16 (same for all 4 anchor sets: True); modes [0, 0, 1]; T2 line == T3 line: True  [16 s]
+referee: smaller Phi8 example > 2^64
+    N = 18572076182116041841 = 53617*4664593*74258161 (65 bits, s=4, Phi8) prescreen ('branch', 'Phi8')
+    T2 acceptance 1/16384 = 6.103516e-05; first round 1/4, later rounds 1/64 (same for all 16 anchor sets: True); modes [0, 1, 1]; T2 line == T3 line: True  [3 s]
+referee: second S7 example > 2^64
+    N = 18615464349840115759 = 89119*980299*213081139 (65 bits, s=1, S7) prescreen ('branch', 'S7')
+    T2 acceptance 1/16384 = 6.103516e-05; liars/phi = 1/4; modes [0, 0, 1]; T2 line == T3 line: True  [7 s]
+(x+1)(3x+1)(5x+1), x=1073262 (first S7 member > 2^64)
+    N = 18544244232165345091 = 1073263*3219787*5366311 (65 bits, s=1, S7) prescreen ('branch', 'S7')
+    T2 acceptance 1/16384 = 6.103516e-05; liars/phi = 1/4; modes [0, 1, 1]; T2 line == T3 line: True  [2 s]
+(x+1)(3x+1)(5x+1), x=1072212 (first Phi4 member > 2^64)
+    N = 18489870545298309541 = 1072213*3216637*5361061 (65 bits, s=2, Phi4) prescreen ('branch', 'Phi4')
+    T2 acceptance 1/16384 = 6.103516e-05; first round 1/4, later rounds 1/16 (same for all 4 anchor sets: True); modes [0, 1, 1]; T2 line == T3 line: True  [3 s]
+(x+1)(3x+1)(5x+1), x=1117032 (Phi8)
+    N = 20906854617133152361 = 1117033*3351097*5585161 (65 bits, s=3, Phi8) prescreen ('branch', 'Phi8')
+    T2 acceptance 1/16384 = 6.103516e-05; first round 1/4, later rounds 1/64 (same for all 16 anchor sets: True); modes [0, 1, 1]; T2 line == T3 line: True  [3 s]
+semiprime q=2p-1, Phi4, N > 10^12
+    N = 2003444481781 = 1000861*2001721 (41 bits, s=2, Phi4) prescreen ('composite', '8N+1')
+    T2 acceptance 1/2048 = 4.882812e-04; first round 1/4, later rounds 1/8 (same for all 2 anchor sets: True); modes [0, 0]; T2 line == T3 line: True  [6 s]
+semiprime q=2p-1, Phi8, N > 10^12
+    N = 2000995123753 = 1000249*2000497 (41 bits, s=3, Phi8) prescreen ('composite', '8N+1')
+    T2 acceptance 1/1024 = 9.765625e-04; first round 1/4, later rounds 1/16 (same for all 4 anchor sets: True); modes [0, 0]; T2 line == T3 line: True  [8 s]
+semiprime q=2p-1, S7, N > 10^12
+    N = 2003996995003 = 1000999*2001997 (41 bits, s=1, S7) prescreen ('composite', '8N+1')
+    T2 acceptance 1/16384 = 6.103516e-05; liars/phi = 1/4; modes [0, 0]; T2 line == T3 line: True  [5 s]
+semiprime q=4p-3, Phi4, N > 10^12
+    N = 4002021255277 = 1000253*4001009 (42 bits, s=2, Phi4) prescreen ('branch', 'Phi4')
+    T2 acceptance 1/32768 = 3.051758e-05; first round 1/8, later rounds 1/16 (same for all 2 anchor sets: True); modes [0, 1]; T2 line == T3 line: True  [2 s]
+semiprime q=4p-3, Phi8, N > 10^12
+    N = 4001989247257 = 1000249*4000993 (42 bits, s=3, Phi8) prescreen ('composite', '16N+9')
+    T2 acceptance 1/8192 = 1.220703e-04; first round 1/8, later rounds 1/32 (same for all 4 anchor sets: True); modes [0, 1]; T2 line == T3 line: True  [3 s]
+semiprime q=4p-3, S7, N > 10^12
+    N = 4000309005967 = 1000039*4000153 (42 bits, s=1, S7) prescreen ('branch', 'S7')
+    T2 acceptance 1/2097152 = 4.768372e-07; liars/phi = 1/8; modes [0, 1]; T2 line == T3 line: True  [3 s]
+semiprime q=6p-5, Phi4, N > 10^12
+    N = 6001591105469 = 1000133*6000793 (43 bits, s=2, Phi4) prescreen ('branch', 'Phi4')
+    T2 acceptance 1/165888 = 6.028164e-06; first round 1/12, later rounds 1/24 (same for all 2 anchor sets: True); modes [0, 1]; T2 line == T3 line: True  [3 s]
+semiprime q=6p-5, Phi8, N > 10^12
+    N = 6000967038961 = 1000081*6000481 (43 bits, s=4, Phi8) prescreen ('branch', 'Phi8')
+    T2 acceptance 1/27648 = 3.616898e-05; first round 1/12, later rounds 1/48 (same for all 4 anchor sets: True); modes [0, 1]; T2 line == T3 line: True  [3 s]
+semiprime q=6p-5, S7, N > 10^12
+    N = 6000463008931 = 1000039*6000229 (43 bits, s=1, S7) prescreen ('branch', 'S7')
+    T2 acceptance 1/35831808 = 2.790816e-08; liars/phi = 1/12; modes [0, 1]; T2 line == T3 line: True  [3 s]
+semiprime 3q=2p+1, Phi4, N > 10^12
+    N = 667111074037 = 1000333*666889 (40 bits, s=2, Phi4) prescreen ('branch', 'Phi4')
+    T2 acceptance 1/165888 = 6.028164e-06; first round 1/12, later rounds 1/24 (same for all 2 anchor sets: True); modes [0, 0]; T2 line == T3 line: True  [5 s]
+semiprime 3q=2p+1, Phi8, N > 10^12
+    N = 667191103097 = 1000393*666929 (40 bits, s=3, Phi8) prescreen ('branch', 'Phi8')
+    T2 acceptance 1/27648 = 3.616898e-05; first round 1/12, later rounds 1/48 (same for all 4 anchor sets: True); modes [0, 0]; T2 line == T3 line: True  [5 s]
+semiprime 3q=2p+1, S7, N > 10^12
+    N = 666799006567 = 1000099*666733 (40 bits, s=1, S7) prescreen ('branch', 'S7')
+    T2 acceptance 1/35831808 = 2.790816e-08; liars/phi = 1/12; modes [0, 0]; T2 line == T3 line: True  [3 s]
+semiprime q=8p-7, Phi4, N > 10^12
+    N = 8006090158621 = 1000381*8003041 (43 bits, s=2, Phi4) prescreen ('branch', 'Phi4')
+    T2 acceptance 1/524288 = 1.907349e-06; first round 1/16, later rounds 1/32 (same for all 2 anchor sets: True); modes [0, 1]; T2 line == T3 line: True  [2 s]
+semiprime q=8p-7, Phi8, N > 10^12
+    N = 8004361594321 = 1000273*8002177 (43 bits, s=4, Phi8) prescreen ('branch', 'Phi8')
+    T2 acceptance 1/65536 = 1.525879e-05; first round 1/16, later rounds 1/64 (same for all 4 anchor sets: True); modes [0, 1]; T2 line == T3 line: True  [2 s]
+semiprime q=8p-7, S7, N > 10^12
+    N = 8000041000051 = 1000003*8000017 (43 bits, s=1, S7) prescreen ('branch', 'S7')
+    T2 acceptance 1/268435456 = 3.725290e-09; liars/phi = 1/16; modes [0, 1]; T2 line == T3 line: True  [2 s]
+semiprime q=10p-9, Phi4, N > 10^12
+    N = 10004251451773 = 1000213*10002121 (44 bits, s=2, Phi4) prescreen ('branch', 'Phi4')
+    T2 acceptance 1/1280000 = 7.812500e-07; first round 1/20, later rounds 1/40 (same for all 2 anchor sets: True); modes [0, 1]; T2 line == T3 line: True  [2 s]
+semiprime q=10p-9, Phi8, N > 10^12
+    N = 10003851370753 = 1000193*10001921 (44 bits, s=8, Phi8) prescreen ('branch', 'Phi8')
+    T2 acceptance 1/128000 = 7.812500e-06; first round 1/20, later rounds 1/80 (same for all 4 anchor sets: True); modes [0, 1]; T2 line == T3 line: True  [3 s]
+semiprime q=10p-9, S7, N > 10^12
+    N = 10003011226651 = 1000151*10001501 (44 bits, s=1, S7) prescreen ('branch', 'S7')
+    T2 acceptance 1/1280000000 = 7.812500e-10; liars/phi = 1/20; modes [0, 1]; T2 line == T3 line: True  [2 s]
+disagreements T2 vs T3: 0

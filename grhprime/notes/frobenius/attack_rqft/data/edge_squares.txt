@@ -1,0 +1,5 @@
+n = 49999^2: literal source order accepted 1 of 20 (expected about exp(-3B/p) = 0.0498); spec order: composite
+n = 50021^2: literal source order accepted 2 of 20 (expected about exp(-3B/p) = 0.0498); spec order: composite
+n = 100003^2: literal source order accepted 4 of 20 (expected about exp(-3B/p) = 0.2231); spec order: composite
+n = 1000003^2: literal source order accepted 17 of 20 (expected about exp(-3B/p) = 0.8607); spec order: composite
+n = 2147483647^2: literal source order accepted 20 of 20 (expected about exp(-3B/p) = 0.9999); spec order: composite

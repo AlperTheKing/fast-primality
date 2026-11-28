@@ -1,0 +1,32 @@
+   Compiling neon-kernel v0.1.0 (/repo/grhprime/neon-kernel-r2)
+warning: fields `ns` and `insns` are never read
+  --> examples/ablate_quad.rs:81:5
+   |
+80 | struct Sample {
+   |        ------ fields in this struct
+81 |     ns: u64,
+   |     ^^
+82 |     cycles: u64,
+83 |     insns: u64,
+   |     ^^^^^
+   |
+   = note: `Sample` has a derived impl for the trait `Clone`, but this is intentionally ignored during dead code analysis
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `neon-kernel` (example "ablate_quad") generated 1 warning
+    Finished `release` profile [optimized] target(s) in 44.51s
+     Running `target/release/examples/ablate_quad`
+=== Quadratic Extension Ablation (cycles per single op, c = -7) ===
+  bits |      S1_2M    S2_2S1M      S3_3S      S3_nl |      1_sqr |     M_kara  M_kara_nl    M_lazy4
+   256 |        199        200        229        175 |         44 |        244        203        234
+   384 |        274        231        272        324 |         83 |        337        365        299
+   512 |        622        500        541        576 |        169 |        756        782        747
+   768 |       1080        995        995       1179 |        363 |       1390       1515       1470
+  1024 |       1765       1905       1950       2100 |        624 |       2477       2549       2604
+  1536 |       3023       3326       3507       3872 |       1250 |       3712       4093       3975
+  2048 |       5171       5569       5717       6510 |       2121 |       6812       7538       7429
+  3072 |      10557      12667      12970      14901 |       4790 |      13586      15409      14770
+  4096 |      16722      19321      19988      22893 |       8315 |      21648      24524      22829
+  6144 |      34459      34915      34829      43130 |      14214 |      41880      51492      48299
+  8192 |      55021      61987      62006      75485 |      24282 |      68476      82087      76653
+ 16384 |     162342     184970     180875     222607 |      72844 |     199917     240325     228996

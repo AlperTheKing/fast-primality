@@ -1,0 +1,8 @@
+section 0: primes up to 50000: 5133; bits of their product: 71749
+section 3.2: k=5 term 1.2970130703e-04, 1/7710 = 1.2970168612e-04, margin 3.791e-10, relative 2.923e-06
+            smallest B with 2^-13 + 2^-17 + 4/B^2 < 1/7710: 44957.0
+            k=3 term 2.200e-09; k=7 term 1.939e-06; (3/4)^B = 10^-6246.9
+section 3.5: 1/(4*7710) = 3.24254e-05, 7710^-2 = 1.6823e-08
+section 5.9: two-symbol search vs P2/P3 on 573800 pairs (odd n <= 151): 0 differences
+section 3.4 item 6: solutions of w^(n-1) = -1 mod n, odd n < 3001: 0
+section 4.6 item 1: corrected identities fail for 0 (n, e), odd n < 20001; the printed form "2^e s = n 2^e s' - 2^e s'" holds for 0 (n, e)

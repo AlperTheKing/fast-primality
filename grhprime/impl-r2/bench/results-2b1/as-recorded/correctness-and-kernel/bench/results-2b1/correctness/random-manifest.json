@@ -1,0 +1,56 @@
+{
+  "started": "2026-11-27T15:05:48.683610+00:00",
+  "command": [
+    "cargo",
+    "test",
+    "--release",
+    "--offline",
+    "--locked",
+    "--test",
+    "verdicts",
+    "random_odd_census",
+    "--",
+    "--exact",
+    "--ignored",
+    "--nocapture",
+    "--test-threads=1"
+  ],
+  "load_before": [
+    93.6826171875,
+    111.275390625,
+    117.642578125
+  ],
+  "other_project_jobs": [
+    "single-lane integrated kernel census",
+    "serial extremal decisions",
+    "focused release tests or serial vector checks"
+  ],
+  "environment": {
+    "RUST_TEST_THREADS": "1",
+    "CARGO_BUILD_JOBS": "1",
+    "CARGO_PROFILE_RELEASE_CODEGEN_UNITS": "1",
+    "GRH_AUDIT_BITS": "768,1024,2048"
+  },
+  "input_sha256": {
+    "Cargo.lock": "782bc7043dc4c1322efbb29450e9badb13cbfc2e6bf5fde1cc91de00fcc6bcb1",
+    "tests/verdicts.rs": "c407335d056b4673215baaf2568f79816abe6590d4c0f5bc02e3ffb17a9ebec1",
+    "src/lib.rs": "b08671691876003e0fdd847c4949d7e04e953ba7e91a0af437ef800c4691134b",
+    "src/kernel.rs": "096fd114318f55c1a7f07de32d8be620b643eb7f8349bf1477fdde2e4af879da"
+  },
+  "ended": "2026-11-27T15:07:37.485143+00:00",
+  "load_after": [
+    87.787109375,
+    103.35205078125,
+    113.7177734375
+  ],
+  "status": 0,
+  "release_profile": {
+    "name": "release",
+    "opt_level": 3,
+    "lto": false,
+    "codegen_units": 1,
+    "codegen_units_source": "Recorded CARGO_PROFILE_RELEASE_CODEGEN_UNITS=1 reproduction setting",
+    "manifest_sha256": "d8039540dd75465af8107a74f4f7ae85c9a256215359c73849c963ca7c807f05",
+    "basis": "Original root Cargo.toml without a release override and archived run settings. Cargo ignores the dependency release profile."
+  }
+}

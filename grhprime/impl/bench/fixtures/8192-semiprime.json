@@ -1,0 +1,8 @@
+{
+  "bits": 8192,
+  "class": "semiprime",
+  "factors": [
+    "4096-phi8",
+    "4096-phi4"
+  ]
+}

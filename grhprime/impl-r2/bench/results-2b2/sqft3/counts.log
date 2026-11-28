@@ -1,0 +1,7 @@
+
+running 1 test
+test sqft3::validation::counts ... replays=143432 weighted_counts={(59291, "conj"): 1745144800, (59291, "eighth"): 34300, (59291, "pass"): 4900, (104653, "conj"): 5451977952, (104653, "eighth"): 90972, (104653, "pass"): 7220, (104653, "phi3"): 5776, (626459, "conj"): 196084469728, (626459, "eighth"): 3853948, (626459, "pass"): 550564, (1272721, "conj"): 809574796800, (1272721, "eighth"): 12196800, (1272721, "pass"): 968000, (1272721, "phi3"): 774400}
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.61s
+

@@ -1,0 +1,7 @@
+done bits=4096 id=0 kind=P
+done bits=4096 id=1 kind=P
+done bits=4096 id=2 kind=P
+done bits=4096 id=3 kind=P
+done bits=4096 id=4 kind=P
+done bits=4096 id=5 kind=P
+done bits=4096 id=6 kind=S

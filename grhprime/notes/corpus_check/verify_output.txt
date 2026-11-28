@@ -1,0 +1,180 @@
+ok inputs/512-phi4-minus-0.txt  (0s)
+ok inputs/512-phi4-plus-0.txt  (0s)
+ok inputs/512-phi8-minus-0.txt  (0s)
+ok inputs/512-phi8-plus-0.txt  (0s)
+ok inputs/512-s7-minus-0.txt  (0s)
+ok inputs/512-s7-plus-0.txt  (0s)
+ok inputs/512-composite-0.txt  (0s)
+ok inputs/512-composite-1.txt  (0s)
+ok inputs/768-phi4-minus-0.txt  (0s)
+ok inputs/768-phi4-plus-0.txt  (0s)
+ok inputs/768-phi8-minus-0.txt  (0s)
+ok inputs/768-phi8-plus-0.txt  (0s)
+ok inputs/768-s7-minus-0.txt  (0s)
+ok inputs/768-s7-plus-0.txt  (0s)
+ok inputs/768-composite-0.txt  (0s)
+ok inputs/768-composite-1.txt  (0s)
+ok inputs/1024-phi4-minus-0.txt  (0s)
+ok inputs/1024-phi4-minus-1.txt  (0s)
+ok inputs/1024-phi4-minus-2.txt  (0s)
+ok inputs/1024-phi4-plus-0.txt  (0s)
+ok inputs/1024-phi4-plus-1.txt  (0s)
+ok inputs/1024-phi4-plus-2.txt  (0s)
+ok inputs/1024-phi8-minus-0.txt  (0s)
+ok inputs/1024-phi8-minus-1.txt  (0s)
+ok inputs/1024-phi8-minus-2.txt  (0s)
+ok inputs/1024-phi8-plus-0.txt  (0s)
+ok inputs/1024-phi8-plus-1.txt  (0s)
+ok inputs/1024-phi8-plus-2.txt  (0s)
+ok inputs/1024-s7-minus-0.txt  (0s)
+ok inputs/1024-s7-minus-1.txt  (0s)
+ok inputs/1024-s7-minus-2.txt  (0s)
+ok inputs/1024-s7-plus-0.txt  (0s)
+ok inputs/1024-s7-plus-1.txt  (0s)
+ok inputs/1024-s7-plus-2.txt  (0s)
+ok inputs/1024-composite-0.txt  (0s)
+ok inputs/1024-composite-1.txt  (0s)
+ok inputs/1536-phi4-minus-0.txt  (0s)
+ok inputs/1536-phi4-plus-0.txt  (0s)
+ok inputs/1536-phi8-minus-0.txt  (0s)
+ok inputs/1536-phi8-plus-0.txt  (0s)
+ok inputs/1536-s7-minus-0.txt  (0s)
+ok inputs/1536-s7-plus-0.txt  (0s)
+ok inputs/1536-composite-0.txt  (0s)
+ok inputs/1536-composite-1.txt  (0s)
+ok inputs/2048-phi4-minus-0.txt  (1s)
+ok inputs/2048-phi4-minus-1.txt  (1s)
+ok inputs/2048-phi4-minus-2.txt  (1s)
+ok inputs/2048-phi4-plus-0.txt  (1s)
+ok inputs/2048-phi4-plus-1.txt  (1s)
+ok inputs/2048-phi4-plus-2.txt  (2s)
+ok inputs/2048-phi8-minus-0.txt  (2s)
+ok inputs/2048-phi8-minus-1.txt  (2s)
+ok inputs/2048-phi8-minus-2.txt  (2s)
+ok inputs/2048-phi8-plus-0.txt  (2s)
+ok inputs/2048-phi8-plus-1.txt  (3s)
+ok inputs/2048-phi8-plus-2.txt  (3s)
+ok inputs/2048-s7-minus-0.txt  (3s)
+ok inputs/2048-s7-minus-1.txt  (3s)
+ok inputs/2048-s7-minus-2.txt  (3s)
+ok inputs/2048-s7-plus-0.txt  (3s)
+ok inputs/2048-s7-plus-1.txt  (4s)
+ok inputs/2048-s7-plus-2.txt  (4s)
+ok inputs/2048-composite-0.txt  (4s)
+ok inputs/2048-composite-1.txt  (4s)
+ok inputs/3072-phi4-minus-0.txt  (5s)
+ok inputs/3072-phi4-plus-0.txt  (5s)
+ok inputs/3072-phi8-minus-0.txt  (6s)
+ok inputs/3072-phi8-plus-0.txt  (6s)
+ok inputs/3072-s7-minus-0.txt  (7s)
+ok inputs/3072-s7-plus-0.txt  (7s)
+ok inputs/3072-composite-0.txt  (8s)
+ok inputs/3072-composite-1.txt  (8s)
+ok inputs/4096-phi4-minus-0.txt  (9s)
+ok inputs/4096-phi4-minus-1.txt  (10s)
+ok inputs/4096-phi4-minus-2.txt  (12s)
+ok inputs/4096-phi4-plus-0.txt  (13s)
+ok inputs/4096-phi4-plus-1.txt  (15s)
+ok inputs/4096-phi4-plus-2.txt  (16s)
+ok inputs/4096-phi8-minus-0.txt  (17s)
+ok inputs/4096-phi8-minus-1.txt  (18s)
+ok inputs/4096-phi8-minus-2.txt  (20s)
+ok inputs/4096-phi8-plus-0.txt  (21s)
+ok inputs/4096-phi8-plus-1.txt  (22s)
+ok inputs/4096-phi8-plus-2.txt  (24s)
+ok inputs/4096-s7-minus-0.txt  (25s)
+ok inputs/4096-s7-minus-1.txt  (26s)
+ok inputs/4096-s7-minus-2.txt  (28s)
+ok inputs/4096-s7-plus-0.txt  (29s)
+ok inputs/4096-s7-plus-1.txt  (30s)
+ok inputs/4096-s7-plus-2.txt  (31s)
+ok inputs/4096-composite-0.txt  (31s)
+ok inputs/4096-composite-1.txt  (32s)
+ok inputs/8192-phi4-minus-0.txt  (42s)
+ok inputs/8192-phi4-minus-1.txt  (52s)
+ok inputs/8192-phi4-plus-0.txt  (63s)
+ok inputs/8192-phi4-plus-1.txt  (74s)
+ok inputs/8192-phi8-minus-0.txt  (85s)
+ok inputs/8192-phi8-minus-1.txt  (96s)
+ok inputs/8192-phi8-plus-0.txt  (105s)
+ok inputs/8192-phi8-plus-1.txt  (114s)
+ok inputs/8192-s7-minus-0.txt  (126s)
+ok inputs/8192-s7-minus-1.txt  (137s)
+ok inputs/8192-s7-plus-0.txt  (147s)
+ok inputs/8192-s7-plus-1.txt  (158s)
+ok inputs/8192-composite-0.txt  (158s)
+ok inputs/8192-composite-1.txt  (158s)
+ok inputs/16384-phi4-minus-0.txt  (239s)
+ok inputs/16384-phi4-plus-0.txt  (325s)
+ok inputs/16384-phi8-minus-0.txt  (410s)
+ok inputs/16384-phi8-plus-0.txt  (482s)
+ok inputs/16384-s7-minus-0.txt  (566s)
+ok inputs/16384-s7-plus-0.txt  (646s)
+ok inputs/16384-composite-0.txt  (657s)
+ok inputs/16384-composite-1.txt  (657s)
+ALL OK
+(512, 'composite', 0) 2
+(512, 'phi4', -1) 1
+(512, 'phi4', 1) 1
+(512, 'phi8', -1) 1
+(512, 'phi8', 1) 1
+(512, 's7', -1) 1
+(512, 's7', 1) 1
+(768, 'composite', 0) 2
+(768, 'phi4', -1) 1
+(768, 'phi4', 1) 1
+(768, 'phi8', -1) 1
+(768, 'phi8', 1) 1
+(768, 's7', -1) 1
+(768, 's7', 1) 1
+(1024, 'composite', 0) 2
+(1024, 'phi4', -1) 3
+(1024, 'phi4', 1) 3
+(1024, 'phi8', -1) 3
+(1024, 'phi8', 1) 3
+(1024, 's7', -1) 3
+(1024, 's7', 1) 3
+(1536, 'composite', 0) 2
+(1536, 'phi4', -1) 1
+(1536, 'phi4', 1) 1
+(1536, 'phi8', -1) 1
+(1536, 'phi8', 1) 1
+(1536, 's7', -1) 1
+(1536, 's7', 1) 1
+(2048, 'composite', 0) 2
+(2048, 'phi4', -1) 3
+(2048, 'phi4', 1) 3
+(2048, 'phi8', -1) 3
+(2048, 'phi8', 1) 3
+(2048, 's7', -1) 3
+(2048, 's7', 1) 3
+(3072, 'composite', 0) 2
+(3072, 'phi4', -1) 1
+(3072, 'phi4', 1) 1
+(3072, 'phi8', -1) 1
+(3072, 'phi8', 1) 1
+(3072, 's7', -1) 1
+(3072, 's7', 1) 1
+(4096, 'composite', 0) 2
+(4096, 'phi4', -1) 3
+(4096, 'phi4', 1) 3
+(4096, 'phi8', -1) 3
+(4096, 'phi8', 1) 3
+(4096, 's7', -1) 3
+(4096, 's7', 1) 3
+(8192, 'composite', 0) 2
+(8192, 'phi4', -1) 2
+(8192, 'phi4', 1) 2
+(8192, 'phi8', -1) 2
+(8192, 'phi8', 1) 2
+(8192, 's7', -1) 2
+(8192, 's7', 1) 2
+(16384, 'composite', 0) 2
+(16384, 'phi4', -1) 1
+(16384, 'phi4', 1) 1
+(16384, 'phi8', -1) 1
+(16384, 'phi8', 1) 1
+(16384, 's7', -1) 1
+(16384, 's7', 1) 1
+primes: 96 composites: 18
+exit=0

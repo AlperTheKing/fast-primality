@@ -1,0 +1,7 @@
+file,bits,expected,seed,block,position,method,k,bases,verdict,rounds,wall_ns,total_cpu_ns,load_1m_before,load_1m_after
+"bench/corpus/inputs/1024-composite-0.txt",1024,composite,20261127,1,1,mr7,2,wide,composite,2,1295875,1040000,152.839355,152.839355
+"bench/corpus/inputs/1024-composite-0.txt",1024,composite,20261127,1,2,ours-eager,1,short,composite,1,720041,656000,152.839355,152.839355
+"bench/corpus/inputs/1024-composite-0.txt",1024,composite,20261127,1,3,ours-gated,2,short,composite,1,262000,263000,152.839355,152.839355
+"bench/corpus/inputs/1024-composite-0.txt",1024,composite,20261127,1,4,mr7,1,wide,composite,1,255959,256000,152.839355,152.839355
+"bench/corpus/inputs/1024-composite-0.txt",1024,composite,20261127,1,5,ours-eager,2,short,composite,7,1497625,1854000,152.839355,152.839355
+"bench/corpus/inputs/1024-composite-0.txt",1024,composite,20261127,1,6,ours-gated,1,short,composite,1,238792,239000,152.839355,152.839355

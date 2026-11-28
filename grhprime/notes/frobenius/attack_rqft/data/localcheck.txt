@@ -1,0 +1,13 @@
+q=p+2            p=311 q=313: inert passing 155, split passing 0, equal
+q=m(p+1)+1       p=311 q=31513: inert passing 155, split passing 0, equal
+q=m(p-1)-1       p=311 q=33479: inert passing 0, split passing 154, equal
+q=m(p^2-1)/8+1   p=311 q=84631: inert passing 5890, split passing 0, equal
+random           p=311 q=693827181407: inert passing 0, split passing 0, equal
+q=p+2            p=521 q=523: inert passing 260, split passing 1, equal
+q=m(p+1)+1       p=521 q=52201: inert passing 5200, split passing 0, equal
+q=m(p-1)-1       p=521 q=55639: inert passing 8, split passing 259, equal
+q=m(p^2-1)/8+1   p=521 q=135721: inert passing 67600, split passing 0, equal
+random           p=521 q=1072040673559: inert passing 2, split passing 19, equal
+q=p+2            p=1019 q=1021: inert passing 509, split passing 0, equal
+q=m(p^2-1)/8+1   p=1019 q=1817131: inert passing 129286, split passing 0, equal
+local tables checked: 12 mismatches: 0

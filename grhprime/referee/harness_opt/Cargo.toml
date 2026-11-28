@@ -1,0 +1,15 @@
+[package]
+name = "referee-harness-opt"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+build = "build.rs"
+
+[dependencies]
+grhprime = { path = "../crate_opt" }
+neon-kernel = { path = "../crate_opt/vendor/neon-kernel-r2" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

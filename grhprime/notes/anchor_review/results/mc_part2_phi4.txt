@@ -1,0 +1,8 @@
+Phi4 N=18473200051539750301  (64-bit prime bases, SPEC 2.2-2.4 unmodified) trials=5000000 draws=12667504 factor exits=0
+     accepted 289  -> 5.780e-05 +- 3.4e-06   (uniform 4^-7 = 6.1035e-05, transfer bound at delta=4e-4: 6.3412e-05; z against uniform -0.93)
+     round 1 pass rate 0.250067 +- 0.000194  (uniform 0.250000, bound 0.250600)
+     later rounds pass rate 0.062467 +- 0.000210 over 1333336 rounds  (uniform 0.062500, bound 0.063250)
+Phi4 N=18545653312514070157  (64-bit prime bases, SPEC 2.2-2.4 unmodified) trials=5000000 draws=12666433 factor exits=0
+     accepted 306  -> 6.120e-05 +- 3.5e-06   (uniform 4^-7 = 6.1035e-05, transfer bound at delta=4e-4: 6.3412e-05; z against uniform +0.05)
+     round 1 pass rate 0.250125 +- 0.000194  (uniform 0.250000, bound 0.250600)
+     later rounds pass rate 0.062426 +- 0.000210 over 1333570 rounds  (uniform 0.062500, bound 0.063250)

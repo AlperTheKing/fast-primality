@@ -1,0 +1,14 @@
+    Blocking waiting for file lock on artifact directory
+   Compiling grhprime v0.1.0 (/repo/grhprime/impl-r2)
+    Finished `release` profile [optimized] target(s) in 1m 03s
+     Running unittests src/lib.rs (target/release/deps/grhprime-406a18561608f323)
+
+running 5 tests
+test rqft::verification::class_one_tests_the_first_power ... ok
+test rqft::verification::class_one_zero_exponent_on_two_limb_input ... ok
+test rqft::verification::exhausted_iteration_still_requires_the_independent_round ... ok
+test rqft::verification::replay ... ignored, generate target/rqft-replay.tsv using the round-2b2 reference driver
+test rqft::verification::square_and_trial_precede_all_pair_draws ... ok
+
+test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 10 filtered out; finished in 0.02s
+

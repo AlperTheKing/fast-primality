@@ -1,0 +1,27 @@
+[0/60000] 0s mism=0
+[5000/60000] 0s mism=0
+[10000/60000] 1s mism=0
+[15000/60000] 3s mism=0
+[20000/60000] 4s mism=0
+[25000/60000] 6s mism=0
+[30000/60000] 7s mism=0
+[35000/60000] 9s mism=0
+[40000/60000] 11s mism=0
+[45000/60000] 12s mism=0
+[50000/60000] 14s mism=0
+[55000/60000] 15s mism=0
+DECISIONS 60000 mismatches 0
+   ('sqft', 'composite', 'cgcd') 1491
+   ('sqft', 'composite', 'conj') 4104
+   ('sqft', 'composite', 'mr2') 6258
+   ('sqft', 'composite', 'square') 2796
+   ('sqft', 'composite', 'trial') 9589
+   ('sqft', 'composite', 'zgcd') 50
+   ('sqft', 'prime', 'pass') 6876
+   ('sqft3', 'composite', 'cgcd') 490
+   ('sqft3', 'composite', 'conj') 756
+   ('sqft3', 'composite', 'mr2') 3392
+   ('sqft3', 'composite', 'square') 2238
+   ('sqft3', 'composite', 'trial') 15099
+   ('sqft3', 'composite', 'zgcd') 11
+   ('sqft3', 'prime', 'pass') 6850

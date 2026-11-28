@@ -1,0 +1,8 @@
+key	id	bits	kind	method	law	kernel	workers	schedule	decisions	branch	composite	prime	probable	min_rounds	max_rounds	cpu_ns	passed_stages
+primes-064.ours.short.neon.1.gated.0	primes-064	2924	prime	ours	short	neon	1	gated	20	Phi8	0	0	20	3	3	250448001	0,0,0,0,0,0,0
+primes-064.mr7.short.neon.1.gated.0	primes-064	2924	prime	mr7	short	neon	1	gated	20	mr7	0	0	20	7	7	783578999	0,0,0,0,0,0,0
+primes-064.mr7-neon.short.neon.1.gated.0	primes-064	2924	prime	mr7-neon	short	neon	1	gated	20	mr7-neon	0	0	20	7	7	774704587	0,0,0,0,0,0,0
+primes-064.gmp24.short.neon.1.gated.0	primes-064	2924	prime	gmp24	short	neon	1	gated	20	gmp24	0	0	20	0	0	373177749	0,0,0,0,0,0,0
+primes-064.gmp31.short.neon.1.gated.0	primes-064	2924	prime	gmp31	short	neon	1	gated	20	gmp31	0	0	20	0	0	1186890167	0,0,0,0,0,0,0
+primes-064.flint.short.neon.1.gated.0	primes-064	2924	prime	flint	short	neon	1	gated	20	flint	0	0	20	0	0	323851540	0,0,0,0,0,0,0
+primes-064.miller.short.neon.1.gated.0	primes-064	2924	prime	miller	short	neon	1	gated	1	miller	0	1	0	290269	290269	1275889590500	0,0,0,0,0,0,0

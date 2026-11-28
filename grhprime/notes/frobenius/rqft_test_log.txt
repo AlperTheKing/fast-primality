@@ -1,0 +1,1315 @@
+RQFT test log: raw output of the runs quoted in rqft_spec.md sections 7 and 8.
+Driver: rqft_test.py SUBCOMMAND ARGS (with RQFT_FAST pointing to a build of rqft_fast.c:
+  cc -O2 -o rqft_fast rqft_fast.c $(pkg-config --cflags --libs gmp), GMP 6.3.0).
+[2] = second session, files as they are now.  [1] = first session, same binary (identical machine code,
+compared with otool -tv) and the same code of the subcommand concerned.  [1, old driver] = first session,
+an earlier version of rqft_test.py; kept for comparison only.
+Machine: Apple M4 Max, heavy unrelated load (load average 80 to 175).  Date: 27 Nov 2026.
+
+
+################################################################################
+## [2] rqft_test.py primes 20000 2711
+################################################################################
+primes: 20000 random primes of 40..600 bits (seed 2711) + 26 special primes; n mod 8 histogram {1: 4977, 3: 4947, 5: 5104, 7: 4998}
+primes: fast: 2403120 pairs drawn, 600685 qualified, 600685 accepted, 0 primes with any rejection
+primes: fast == literal (inside the binary) on 10014 qualifying pairs of 5007 primes; not accepted: 0
+primes: reference: 20026 primes, one qualifying pair each, rejected 0; result lines equal to fast
+primes: histogram of the accepting index j (-1 means x^s = 1): {-1: 3338, 0: 3338, 1: 6686, 2: 3271, 3: 1674, 4: 842, 5: 409, 6: 234, 7: 98, 8: 51, 9: 33, 10: 14, 11: 7, 12: 1, 13: 3, 15: 1, 38: 2, 60: 2, 63: 1, 88: 1, 95: 2, 104: 1, 125: 1, 127: 2, 198: 1, 199: 1, 250: 1, 255: 1, 297: 1, 299: 1, 394: 1, 399: 1, 497: 1, 499: 1, 520: 1, 587: 2, 606: 1}
+primes: seconds 1289.1
+exit 0
+
+################################################################################
+## [2] rqft_test.py agree 52000 5101
+################################################################################
+agree: 52000 cases (seed 5101); kinds {'edge': 1541, 'family_pass': 2642, 'family_random': 1378, 'family_step4': 1357, 'family_step5': 1350, 'forced_gcd0': 774, 'forced_gcd1': 750, 'forced_gcd2': 779, 'forced_gcd3': 770, 'form_6_12_18': 2027, 'power': 2081, 'prime': 15620, 'product2': 7157, 'product3': 4780, 'product4': 2350, 'product5': 2459, 'random_odd': 2624, 'small_factor': 1561}
+agree: reference == fast on all 52000 cases (verdict, stage, j, x^((n+1)/2), x^(n+1))
+agree: outcomes {'composite/gcd': 2303, 'composite/square': 1265, 'composite/step3': 17142, 'composite/step4': 1361, 'composite/step5': 1350, 'composite/trial': 3894, 'probable_prime/pass': 13905, 'skip/symbols': 10780}
+agree: bits of n: min 22 max 674 mean 274; seconds fast 98.5 reference 586.0
+exit 0
+
+################################################################################
+## [2] rqft_test.py agree 52000 5202
+################################################################################
+agree: 52000 cases (seed 5202); kinds {'edge': 1481, 'family_pass': 2765, 'family_random': 1401, 'family_step4': 1399, 'family_step5': 1358, 'forced_gcd0': 786, 'forced_gcd1': 794, 'forced_gcd2': 788, 'forced_gcd3': 739, 'form_6_12_18': 2064, 'power': 2031, 'prime': 15586, 'product2': 7131, 'product3': 4785, 'product4': 2327, 'product5': 2367, 'random_odd': 2638, 'small_factor': 1560}
+agree: reference == fast on all 52000 cases (verdict, stage, j, x^((n+1)/2), x^(n+1))
+agree: outcomes {'composite/gcd': 2368, 'composite/square': 1160, 'composite/step3': 17250, 'composite/step4': 1403, 'composite/step5': 1358, 'composite/trial': 3919, 'probable_prime/pass': 14072, 'skip/symbols': 10470}
+agree: bits of n: min 27 max 685 mean 270; seconds fast 97.4 reference 551.1
+exit 0
+
+################################################################################
+## [2] rqft_test.py bigagree 60 6060
+################################################################################
+bigagree: 60 cases (seed 6060); kinds {'family_pass': 10, 'family_step4': 10, 'family_step5': 10, 'prime': 20, 'product2': 5, 'product3': 5}
+bigagree: reference == fast == literal on all cases (verdict, stage, j, x^((n+1)/2), x^(n+1))
+bigagree: outcomes {'composite/step3': 10, 'composite/step4': 10, 'composite/step5': 10, 'probable_prime/pass': 30}
+bigagree: bits of n: min 2826 max 4106 (limbs 45..65); seconds binary 467.6 reference 405.1
+exit 0
+
+################################################################################
+## [2] rqft_indep.py --cases 3000 8801 (inputs from the agree generator; independent evaluation against the reference)
+################################################################################
+generated cases: 3000 kinds {'edge': 85, 'family_pass': 156, 'family_random': 85, 'family_step4': 95, 'family_step5': 84, 'forced_gcd0': 44, 'forced_gcd1': 36, 'forced_gcd2': 50, 'forced_gcd3': 44, 'form_6_12_18': 113, 'power': 113, 'prime': 896, 'product2': 387, 'product3': 283, 'product4': 159, 'product5': 132, 'random_odd': 134, 'small_factor': 104}
+stages {'gcd': 130, 'pass': 846, 'square': 61, 'step3': 1003, 'step4': 96, 'step5': 84, 'symbols': 547, 'trial': 233} mismatches: 0
+exit 0
+
+################################################################################
+## [2] rqft_indep.py --random 20000 977
+################################################################################
+random cases: 20000 mismatches: 0
+exit 0
+
+################################################################################
+## [2] rqft_test.py vectors rqft_vectors.jsonl 2026
+################################################################################
+vectors: wrote 318 vectors to /repo/grhprime/notes/frobenius/rqft_vectors.jsonl; bits 64..2048; outcomes {'composite/gcd': 15, 'composite/square': 10, 'composite/step3': 53, 'composite/step4': 14, 'composite/step5': 14, 'composite/trial': 15, 'probable_prime/pass': 150, 'skip/symbols': 47}; each one computed by the reference and by the fast and literal evaluations of the binary, all equal; seconds 104.1
+exit 0
+
+################################################################################
+## [2] rqft_indep.py rqft_vectors.jsonl (twice: scratch copy and the copy in this folder)
+################################################################################
+vectors checked: 318 mismatches: 0
+exit 0
+vectors checked: 318 mismatches: 0
+exit 0
+
+################################################################################
+## [2] rqft_test.py lemmas 699
+################################################################################
+lemmas: odd n in [3, 699]; checks performed {'prime_all_pass': 124, 'M_alg': 213, 'L2.3': 160, 'L2.7': 53, 'L2.9': 121, 'L2.11': 5, 'L2.12': 5, 'local_tables': 160}; violations 0
+lemmas: not squarefree: 53 numbers; largest A p^2 = 0.0097 (n = 125), largest A p = 0.0019 (n = 125)
+lemmas: two primes: 134 numbers; largest A p^2 = 0.1949 (n = 559), largest A p = 0.0150 (n = 559)
+lemmas: largest ratios (passing pairs)/(n^2/4) among non-square composites (n, passing pairs mod n, passing pairs of the algorithm, M_alg, ratio, algorithm's ratio):
+   n=15 = 3*5  pass=1  alg_pass=0  M_alg=172  ratio=0.01778  alg_ratio=0.00000
+   n=35 = 5*7  pass=3  alg_pass=2  M_alg=868  ratio=0.00980  alg_ratio=0.00230
+   n=65 = 5*13  pass=6  alg_pass=6  M_alg=2848  ratio=0.00568  alg_ratio=0.00211
+   n=27 = 3^3  pass=1  alg_pass=0  M_alg=496  ratio=0.00549  alg_ratio=0.00000
+   n=91 = 7*13  pass=9  alg_pass=0  M_alg=5076  ratio=0.00435  alg_ratio=0.00000
+   n=39 = 3*13  pass=1  alg_pass=0  M_alg=1228  ratio=0.00263  alg_ratio=0.00000
+   n=671 = 11*61  pass=275  alg_pass=150  M_alg=209500  ratio=0.00244  alg_ratio=0.00072
+   n=559 = 13*43  pass=171  alg_pass=162  M_alg=140508  ratio=0.00219  alg_ratio=0.00115
+   n=143 = 11*13  pass=11  alg_pass=6  M_alg=11164  ratio=0.00215  alg_ratio=0.00054
+   n=119 = 7*17  pass=7  alg_pass=6  M_alg=8452  ratio=0.00198  alg_ratio=0.00071
+   n=341 = 11*31  pass=50  alg_pass=50  M_alg=56500  ratio=0.00172  alg_ratio=0.00088
+   n=377 = 13*29  pass=60  alg_pass=60  M_alg=66112  ratio=0.00169  alg_ratio=0.00091
+lemmas: seconds 242.0
+exit 0
+
+################################################################################
+## [2] rqft_fast exhaust 3 699 (all pairs 1 <= b, c < n, S1 and S2 omitted): largest exact acceptance probabilities
+################################################################################
+non-square odd composites n <= 699: 213
+  A = 0.00230  n = 35 = 5*7  pass_alg = 2  M_alg = 868
+  A = 0.00211  n = 65 = 5*13  pass_alg = 6  M_alg = 2848
+  A = 0.00115  n = 559 = 13*43  pass_alg = 162  M_alg = 140508
+  A = 0.00091  n = 377 = 13*29  pass_alg = 60  M_alg = 66112
+  A = 0.00088  n = 341 = 11*31  pass_alg = 50  M_alg = 56500
+  A = 0.00072  n = 671 = 11*61  pass_alg = 150  M_alg = 209500
+  A = 0.00071  n = 119 = 7*17  pass_alg = 6  M_alg = 8452
+  A = 0.00066  n = 323 = 17*19  pass_alg = 32  M_alg = 48388
+  A = 0.00058  n = 629 = 17*37  pass_alg = 96  M_alg = 166864
+  A = 0.00054  n = 77 = 7*11  pass_alg = 2  M_alg = 3676
+
+################################################################################
+## [2] rqft_test.py mccheck 2000000 7171
+################################################################################
+mccheck: exact acceptance probability A = pass_alg / M_alg (all pairs enumerated) against the sampled rate
+mccheck: n =    35 = 5*7        A =    2 /      868 = 2.3041e-03; sampled 3526 accepted of 1500864 ending pairs = 2.3493e-03; expected 3458.2; deviation +1.15 sd
+mccheck: n =    65 = 5*13       A =    6 /     2848 = 2.1067e-03; sampled 2858 accepted of 1390482 ending pairs = 2.0554e-03; expected 2929.4; deviation -1.32 sd
+mccheck: n =   119 = 7*17       A =    6 /     8452 = 7.0989e-04; sampled 908 accepted of 1214330 ending pairs = 7.4774e-04; expected 862.0; deviation +1.57 sd
+mccheck: n =   143 = 11*13      A =    6 /    11164 = 5.3744e-04; sampled 588 accepted of 1106521 ending pairs = 5.3140e-04; expected 594.7; deviation -0.27 sd
+mccheck: n =   341 = 11*31      A =   50 /    56500 = 8.8496e-04; sampled 871 accepted of 978217 ending pairs = 8.9040e-04; expected 865.7; deviation +0.18 sd
+mccheck: n =   377 = 13*29      A =   60 /    66112 = 9.0755e-04; sampled 882 accepted of 934978 ending pairs = 9.4334e-04; expected 848.5; deviation +1.15 sd
+mccheck: n =   559 = 13*43      A =  162 /   140508 = 1.1530e-03; sampled 1046 accepted of 903219 ending pairs = 1.1581e-03; expected 1041.4; deviation +0.14 sd
+mccheck: n =   671 = 11*61      A =  150 /   209500 = 7.1599e-04; sampled 663 accepted of 934870 ending pairs = 7.0919e-04; expected 669.4; deviation -0.25 sd
+mccheck: n =  2465 = 5*17*29    A =  280 /  4436992 = 6.3106e-05; sampled 77 accepted of 1461238 ending pairs = 5.2695e-05; expected 92.2; deviation -1.58 sd
+mccheck: n =  2911 = 41*71      A =  550 /  2814900 = 1.9539e-04; sampled 140 accepted of 664869 ending pairs = 2.1057e-04; expected 129.9; deviation +0.89 sd
+mccheck: largest deviation 1.58 sd; seconds 60.6
+exit 0
+
+################################################################################
+## [2] rqft_test.py scaled 3000000 41
+################################################################################
+scaled: composites with small prime factors, steps S1 and S2 omitted (outside the hypotheses of the
+scaled: theorem; shown to compare exact acceptance counts with the count bound of Lemma 2.12)
+scaled: smallest five odd primes
+        n = 3 * 5 * 7 * 11 * 13 = 15015
+        exact: passing pairs mod n 1 (of them all-inert 0, Lemma 2.12 count bound 1); 4 pass / n^2 = 1.774e-08
+        exact: algorithm: pass_alg 0, M_alg 218997796, acceptance probability 0.0000e+00  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 2914956 pairs ending the search, 0 accepted; expected 0.0 +- 1.0; deviation 0.00 sd
+scaled: smallest five primes = +-3 mod 8
+        n = 3 * 5 * 11 * 13 * 19 = 40755
+        exact: passing pairs mod n 1 (of them all-inert 0, Lemma 2.12 count bound 7); 4 pass / n^2 = 2.408e-09
+        exact: algorithm: pass_alg 0, M_alg 1595431876, acceptance probability 0.0000e+00  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 2881827 pairs ending the search, 0 accepted; expected 0.0 +- 1.0; deviation 0.00 sd
+scaled: five primes = +-3 mod 8 below 200, largest Lemma 2.12 bound
+        n = 11 * 13 * 29 * 67 * 101 = 28062749
+        exact: passing pairs mod n 53410 (of them all-inert 0, Lemma 2.12 count bound 2285120742); 4 pass / n^2 = 2.713e-10
+        exact: algorithm: pass_alg 53410, M_alg 501434851519504, acceptance probability 1.0651e-10  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 1910589 pairs ending the search, 0 accepted; expected 0.0 +- 1.0; deviation -0.00 sd
+scaled: five primes = +-3 mod 8 below 200, largest Lemma 2.12 bound
+        n = 13 * 19 * 43 * 53 * 197 = 110893861
+        exact: passing pairs mod n 0 (of them all-inert 0, Lemma 2.12 count bound 30378600728); 4 pass / n^2 = 0.000e+00
+        exact: algorithm: pass_alg 0, M_alg 7009904404983312, acceptance probability 0.0000e+00  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 1710490 pairs ending the search, 0 accepted; expected 0.0 +- 1.0; deviation 0.00 sd
+scaled: five primes = +-3 mod 8 below 200, largest Lemma 2.12 bound
+        n = 11 * 13 * 19 * 29 * 43 = 3388099
+        exact: passing pairs mod n 6615 (of them all-inert 0, Lemma 2.12 count bound 11069789); 4 pass / n^2 = 2.305e-09
+        exact: algorithm: pass_alg 0, M_alg 7929812007684, acceptance probability 0.0000e+00  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 2072770 pairs ending the search, 0 accepted; expected 0.0 +- 1.0; deviation 0.00 sd
+scaled: five primes = +-3 mod 8 below 200, largest Lemma 2.12 bound
+        n = 5 * 13 * 29 * 43 * 157 = 12725635
+        exact: passing pairs mod n 2079 (of them all-inert 0, Lemma 2.12 count bound 76957173); 4 pass / n^2 = 5.135e-11
+        exact: algorithm: pass_alg 0, M_alg 124545531955716, acceptance probability 0.0000e+00  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 2306719 pairs ending the search, 0 accepted; expected 0.0 +- 1.0; deviation 0.00 sd
+scaled: five primes = +-3 mod 8 below 200, largest Lemma 2.12 bound
+        n = 19 * 29 * 53 * 139 * 197 = 799665749
+        exact: passing pairs mod n 10350368 (of them all-inert 3281824, Lemma 2.12 count bound 268099221304); 4 pass / n^2 = 6.474e-11
+        exact: algorithm: pass_alg 10350368, M_alg 306983152536558736, acceptance probability 3.3716e-11  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 1439850 pairs ending the search, 0 accepted; expected 0.0 +- 1.0; deviation -0.00 sd
+scaled: five odd primes below 100, largest Lemma 2.12 bound
+        n = 13 * 29 * 41 * 43 * 71 = 47190221
+        exact: passing pairs mod n 68600 (of them all-inert 0, Lemma 2.12 count bound 17899848914); 4 pass / n^2 = 1.232e-10
+        exact: algorithm: pass_alg 68600, M_alg 1255821502406800, acceptance probability 5.4626e-11  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 1690825 pairs ending the search, 0 accepted; expected 0.0 +- 1.0; deviation -0.00 sd
+scaled: five odd primes below 100, largest Lemma 2.12 bound
+        n = 13 * 17 * 19 * 29 * 71 = 8645741
+        exact: passing pairs mod n 9280 (of them all-inert 0, Lemma 2.12 count bound 298884304); 4 pass / n^2 = 4.966e-10
+        exact: algorithm: pass_alg 9280, M_alg 48200510638480, acceptance probability 1.9253e-10  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 1934238 pairs ending the search, 0 accepted; expected 0.0 +- 1.0; deviation -0.00 sd
+scaled: five odd primes below 100, largest Lemma 2.12 bound
+        n = 13 * 19 * 29 * 67 * 71 = 34074391
+        exact: passing pairs mod n 112455 (of them all-inert 0, Lemma 2.12 count bound 2070050554); 4 pass / n^2 = 3.874e-10
+        exact: algorithm: pass_alg 0, M_alg 686513077280100, acceptance probability 0.0000e+00  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 1775096 pairs ending the search, 0 accepted; expected 0.0 +- 1.0; deviation 0.00 sd
+scaled: three odd primes below 200, largest Lemma 2.12 bound
+        n = 13 * 43 * 71 = 39689
+        exact: passing pairs mod n 1100 (of them all-inert 0, Lemma 2.12 count bound 1910081); 4 pass / n^2 = 2.793e-06
+        exact: algorithm: pass_alg 1100, M_alg 751702144, acceptance probability 1.4633e-06  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 1432059 pairs ending the search, 2 accepted; expected 2.1 +- 1.4; deviation -0.07 sd
+scaled: three odd primes below 200, largest Lemma 2.12 bound
+        n = 11 * 19 * 41 = 8569
+        exact: passing pairs mod n 144 (of them all-inert 0, Lemma 2.12 count bound 88593); 4 pass / n^2 = 7.844e-06
+        exact: algorithm: pass_alg 144, M_alg 41183424, acceptance probability 3.4966e-06  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 1682012 pairs ending the search, 5 accepted; expected 5.9 +- 2.4; deviation -0.36 sd
+scaled: three odd primes below 200, largest Lemma 2.12 bound
+        n = 11 * 19 * 29 = 6061
+        exact: passing pairs mod n 0 (of them all-inert 0, Lemma 2.12 count bound 29531); 4 pass / n^2 = 0.000e+00
+        exact: algorithm: pass_alg 0, M_alg 21104640, acceptance probability 0.0000e+00  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 1723070 pairs ending the search, 0 accepted; expected 0.0 +- 1.0; deviation 0.00 sd
+scaled: three odd primes below 200, largest Lemma 2.12 bound
+        n = 89 * 109 * 199 = 1930499
+        exact: passing pairs mod n 64499 (of them all-inert 14256, Lemma 2.12 count bound 2274138281); 4 pass / n^2 = 6.923e-08
+        exact: algorithm: pass_alg 63314, M_alg 1138594520452, acceptance probability 5.5607e-08  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 916217 pairs ending the search, 0 accepted; expected 0.1 +- 1.0; deviation -0.05 sd
+scaled: seven primes = +-3 mod 8 below 110, largest Lemma 2.12 bound
+        n = 11 * 13 * 19 * 29 * 59 * 67 * 101 = 31458341629
+        exact: passing pairs mod n 0 (of them all-inert 0, Lemma 2.12 count bound 294881389892); 4 pass / n^2 = 0.000e+00
+        exact: algorithm: pass_alg 0, M_alg 700215439517080122384, acceptance probability 0.0000e+00  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 2123050 pairs ending the search, 0 accepted; expected 0.0 +- 1.0; deviation 0.00 sd
+scaled: seven primes = +-3 mod 8 below 110, largest Lemma 2.12 bound
+        n = 11 * 13 * 19 * 29 * 59 * 61 * 83 = 23536808581
+        exact: passing pairs mod n 0 (of them all-inert 0, Lemma 2.12 count bound 97613562744); 4 pass / n^2 = 0.000e+00
+        exact: algorithm: pass_alg 0, M_alg 393757970973942186000, acceptance probability 0.0000e+00  (1/7710 = 1.2970e-04)
+        sampled with the fast program: 2131799 pairs ending the search, 0 accepted; expected 0.0 +- 1.0; deviation 0.00 sd
+scaled: 300 products p q of two odd primes p < q < 102: exact acceptance probability A of the algorithm;
+scaled: largest A p^2 (the proven bound of the source for this shape is A < 2/B, i.e. A p < 2):
+        n = 41 * 71: pass_alg 550, M_alg 2814900, A = 1.954e-04, A p = 0.0080, A p^2 = 0.3284
+        n = 41 * 43: pass_alg 200, M_alg 1088644, A = 1.837e-04, A p = 0.0075, A p^2 = 0.3088
+        n = 43 * 67: pass_alg 450, M_alg 2750400, A = 1.636e-04, A p = 0.0070, A p^2 = 0.3025
+        n = 29 * 31: pass_alg 98, M_alg 312484, A = 3.136e-04, A p = 0.0091, A p^2 = 0.2638
+        n = 71 * 73: pass_alg 420, M_alg 8331124, A = 5.041e-05, A p = 0.0036, A p^2 = 0.2541
+        n = 59 * 61: pass_alg 294, M_alg 4165564, A = 7.058e-05, A p = 0.0042, A p^2 = 0.2457
+scaled: seconds 179.1
+exit 0
+
+################################################################################
+## [2] rqft_test.py mc 1 4243
+################################################################################
+mc: 40 composites, all prime factors > 50000; generation seconds 14.8
+mc: columns: pairs drawn | proper gcd | not qualifying | qualifying | fail S3 | fail S4 | fail S5 | ACCEPTED
+mc: 2 primes just above 50000
+      n = 52489 * 52937 (32 bits)
+      1000000 | 120 | 750253 | 249627 | 249627 | 0 | 0 | 0
+mc: 2 primes just above 50000
+      n = 50051 * 50077 (32 bits)
+      1000000 | 121 | 750181 | 249698 | 249698 | 0 | 0 | 0
+mc: 2 primes just above 50000
+      n = 52027 * 52757 (32 bits)
+      1000000 | 122 | 748954 | 250924 | 250924 | 0 | 0 | 0
+mc: 2 primes just above 50000
+      n = 50543 * 51193 (32 bits)
+      1000000 | 123 | 749776 | 250101 | 250088 | 13 | 0 | 0
+mc: 2 primes just above 50000
+      n = 51749 * 53617 (32 bits)
+      1000000 | 91 | 749735 | 250174 | 250174 | 0 | 0 | 0
+mc: 2 primes just above 50000
+      n = 50513 * 51853 (32 bits)
+      1000000 | 117 | 749788 | 250095 | 250095 | 0 | 0 | 0
+mc: 3 primes just above 50000
+      n = 50221 * 51329 * 51341 (47 bits)  [Lemma 2.12 bound for this n, all-inert part: 4.422e-22]
+      1000000 | 170 | 749303 | 250527 | 250527 | 0 | 0 | 0
+mc: 3 primes just above 50000
+      n = 51859 * 52289 * 54011 (48 bits)  [Lemma 2.12 bound for this n, all-inert part: 7.867e-25]
+      1000000 | 175 | 749992 | 249833 | 249833 | 0 | 0 | 0
+mc: 3 primes just above 50000
+      n = 50767 * 51607 * 52223 (47 bits)  [Lemma 2.12 bound for this n, all-inert part: 1.601e-25]
+      1000000 | 164 | 749820 | 250016 | 250016 | 0 | 0 | 0
+mc: 3 primes just above 50000
+      n = 50627 * 52189 * 52369 (47 bits)  [Lemma 2.12 bound for this n, all-inert part: 7.051e-27]
+      1000000 | 158 | 749556 | 250286 | 250286 | 0 | 0 | 0
+mc: 3 primes just above 50000
+      n = 50273 * 50951 * 53783 (47 bits)  [Lemma 2.12 bound for this n, all-inert part: 2.895e-24]
+      1000000 | 171 | 750211 | 249618 | 249618 | 0 | 0 | 0
+mc: 3 primes just above 50000
+      n = 50599 * 51283 * 52783 (47 bits)  [Lemma 2.12 bound for this n, all-inert part: 3.598e-26]
+      1000000 | 178 | 749790 | 250032 | 250032 | 0 | 0 | 0
+mc: 2 primes of 40..64 bits
+      n = 1065995915731 * 1083773776760489 (90 bits)
+      500000 | 0 | 375074 | 124926 | 124926 | 0 | 0 | 0
+mc: 3 primes of 40..64 bits
+      n = 783285260011 * 29415773538227 * 6639731376946999717 (147 bits)  [Lemma 2.12 bound for this n, all-inert part: 3.839e-83]
+      500000 | 0 | 374965 | 125035 | 125035 | 0 | 0 | 0
+mc: 2 primes of 40..64 bits
+      n = 2255608015301 * 2019044021676420341 (102 bits)
+      500000 | 0 | 375321 | 124679 | 124679 | 0 | 0 | 0
+mc: 3 primes of 40..64 bits
+      n = 58494252849407 * 7649374099099111 * 670505418140717519 (158 bits)  [Lemma 2.12 bound for this n, all-inert part: 1.110e-92]
+      500000 | 0 | 374991 | 125009 | 125009 | 0 | 0 | 0
+mc: 2 primes of 40..64 bits
+      n = 17187038385973 * 392522402562977 (93 bits)
+      500000 | 0 | 374657 | 125343 | 125343 | 0 | 0 | 0
+mc: 3 primes of 40..64 bits
+      n = 2387985237010693 * 103122125785819531 * 8093031277417898771 (171 bits)  [Lemma 2.12 bound for this n, all-inert part: 3.399e-101]
+      500000 | 0 | 375074 | 124926 | 124926 | 0 | 0 | 0
+mc: 2 primes of 100..256 bits
+      n = 9122293712946314968509843561559933439 * 21237271642712103380015242525679485444137968001278101423 (307 bits)
+      100000 | 0 | 75021 | 24979 | 24979 | 0 | 0 | 0
+mc: 3 primes of 100..256 bits
+      n = 163372719281407536149169220606807384649 * 231147022419437959346667096481065186607150378624271246216426571300396395161 * 1326871465013767870829200250833476092848218019819096143434085967451658425801 (624 bits)  [Lemma 2.12 bound for this n, all-inert part: 0.000e+00]
+      100000 | 0 | 75169 | 24831 | 24831 | 0 | 0 | 0
+mc: 2 primes of 100..256 bits
+      n = 12209574358887728903628270349945013 * 1648226428080536146733205751251905536006510246466042075349484631252059 (344 bits)
+      100000 | 0 | 74856 | 25144 | 25144 | 0 | 0 | 0
+mc: 3 primes of 100..256 bits
+      n = 5611127535461478568789444973729503 * 3164818308411015633588493186759983833 * 223395859806850760448845504548179223863258395732254768063 (421 bits)  [Lemma 2.12 bound for this n, all-inert part: 1.333e-249]
+      100000 | 0 | 74920 | 25080 | 25080 | 0 | 0 | 0
+mc: L2.7: p^3
+      n = 50021 * 50021 * 50021 (47 bits)
+      1000000 | 53 | 749874 | 250073 | 250073 | 0 | 0 | 0
+mc: L2.7: p^2 q, q = 2p-1
+      n = 50077 * 50077 * 100153 (48 bits)
+      1000000 | 94 | 750699 | 249207 | 249207 | 0 | 0 | 0
+mc: L2.9: twin primes p (p+2)
+      n = 50021 * 50023 (32 bits)
+      1000000 | 136 | 750240 | 249624 | 125200 | 124424 | 0 | 0
+mc: L2.9: p (2p-1)
+      n = 50077 * 100153 (33 bits)
+      1000000 | 101 | 750036 | 249863 | 249863 | 0 | 0 | 0
+mc: L2.9: p (2p+1), (p+1) | (q+1)
+      n = 50021 * 100043 (33 bits)
+      1000000 | 86 | 749916 | 249998 | 249998 | 0 | 0 | 0
+mc: L2.9: p q, q = 2(p-1)-1, (p-1) | (q+1)
+      n = 50023 * 100043 (33 bits)
+      4000000 | 364 | 2999414 | 1000222 | 875453 | 124769 | 0 | 0
+mc: L2.9: p q, q = (p^2+1)/2, (q-1) | (p^2-1)
+      n = 50101 * 1255055101 (46 bits)
+      1000000 | 48 | 749557 | 250395 | 250392 | 3 | 0 | 0
+mc: L2.9: p q, p = 12 (q^2-1) + 1
+      n = 50021 * 30025205281 (51 bits)
+      1000000 | 71 | 749965 | 249964 | 249963 | 1 | 0 | 0
+mc: L2.11: (6m+1)(12m+1)(18m+1)
+      n = 50647 * 101293 * 151939 (50 bits)  [Lemma 2.12 bound for this n, all-inert part: 2.004e-15]
+      1000000 | 89 | 749901 | 250010 | 250010 | 0 | 0 | 0
+mc: L2.11: (6m+1)(12m+1)(18m+1)
+      n = 50821 * 101641 * 152461 (50 bits)  [Lemma 2.12 bound for this n, all-inert part: 4.960e-17]
+      1000000 | 97 | 749747 | 250156 | 250156 | 0 | 0 | 0
+mc: L2.11: 3 primes, largest prod gcd(n-p,p^2-1)/n^2 of 200000 random triples (8.12e-17)
+      n = 50543 * 52883 * 53819 (48 bits)  [Lemma 2.12 bound for this n, all-inert part: 3.965e-18]
+      1000000 | 179 | 749416 | 250405 | 250405 | 0 | 0 | 0
+mc: L2.12: 5 primes = +-3 mod 8 just above 50000
+      n = 51827 * 52267 * 52981 * 54083 * 54101 (79 bits)  [Lemma 2.12 bound for this n, all-inert part: 2.870e-43]
+      1000000 | 307 | 750661 | 249032 | 249032 | 0 | 0 | 0
+mc: L2.12: 5 primes = +-3 mod 8 just above 50000
+      n = 50093 * 50989 * 51059 * 51109 * 51899 (79 bits)  [Lemma 2.12 bound for this n, all-inert part: 4.919e-43]
+      1000000 | 317 | 749901 | 249782 | 249782 | 0 | 0 | 0
+mc: L2.12: 5 primes = +-3 mod 8 just above 50000
+      n = 50683 * 51637 * 52453 * 52973 * 53917 (79 bits)  [Lemma 2.12 bound for this n, all-inert part: 1.276e-43]
+      1000000 | 246 | 749506 | 250248 | 250248 | 0 | 0 | 0
+mc: L2.12: 5 primes = +-3 mod 8 just above 50000
+      n = 51853 * 51859 * 53197 * 53819 * 54293 (79 bits)  [Lemma 2.12 bound for this n, all-inert part: 9.990e-43]
+      1000000 | 309 | 749772 | 249919 | 249919 | 0 | 0 | 0
+mc: L2.12: 5 primes = +-3 mod 8, largest Lemma-2.12 count bound of 300000 random 5-sets
+      n = 50093 * 54347 * 57331 * 81971 * 88789 (80 bits)  [Lemma 2.12 bound for this n, all-inert part: 2.039e-31]
+      2000000 | 464 | 1499146 | 500390 | 500390 | 0 | 0 | 0
+mc: L2.12: 7 primes = +-3 mod 8 just above 50000
+      n = 50227 * 50893 * 51203 * 53051 * 53117 * 53299 * 54371 (110 bits)  [Lemma 2.12 bound for this n, all-inert part: 1.230e-55]
+      500000 | 204 | 375271 | 124525 | 124525 | 0 | 0 | 0
+mc: L2.12: 7 primes = +-3 mod 8 just above 50000
+      n = 51109 * 51419 * 52259 * 52709 * 52861 * 53149 * 54083 (110 bits)  [Lemma 2.12 bound for this n, all-inert part: 2.372e-60]
+      500000 | 195 | 375178 | 124627 | 124627 | 0 | 0 | 0
+mc: TOTAL  36400000 | 5070 | 27295607 | 9099323 | 8850113 | 249210 | 0 | 0
+mc: qualifying pairs 9099323, accepted 0; 1/7710 of the qualifying pairs would be 1180.2
+mc: seconds 428.2
+exit 0
+
+################################################################################
+## [2] rqft_fast bench BITS CLASS 25 SEED, seeds 21 22
+################################################################################
+=== bench 1024 1 25 21  (load: 132.60 137.20 133.10)
+n = 178057608137284141317768520559275740285811248002534370265933992462585548875055161696230847166065155654880984877770882453772424587272027899610630342363524178784931140608276112095678369310994747474086698734056147622904308506635169191564783099255133542194697725567055018255051287714521393489561350915145550496033
+bits 1024 class 1 limbs 16 reps 25 ok 1
+powm_ms 0.2305
+rqft_full_ms 0.7310
+rqft_core_ms 0.6701
+chain_ms 0.4330
+qpower_ms 0.2292
+prescreen_ms 0.0207
+four_pairs_ms 0.0387
+inverse_ms 0.0035
+sqr_us 0.0705
+mul_us 0.0921
+reduce_us 0.1106
+triple_doublings_ms 0.6310
+triple_add_one_us 0.9273
+literal_core_ms 5.6095
+ratio_full 3.171
+ratio_core 2.907
+ratio_chain 1.879
+ratio_qpower 0.994
+ratio_triple_doublings 2.738
+=== bench 1024 1 25 22  (load: 132.60 137.20 133.10)
+n = 107883154937362880242851235479630503812094070040505239337391944670554190010054568917509220983348153236657275392839381076085456097068104475037970225111665798853990580433772873761999279361658189560928649220670596603798156428122393852378439820617490845994906255253280431564393456192933657298211104802939609883453
+bits 1024 class 1 limbs 16 reps 25 ok 1
+powm_ms 0.2302
+rqft_full_ms 0.7333
+rqft_core_ms 0.6698
+chain_ms 0.4311
+qpower_ms 0.2305
+prescreen_ms 0.0208
+four_pairs_ms 0.0393
+inverse_ms 0.0035
+sqr_us 0.0740
+mul_us 0.0922
+reduce_us 0.1101
+triple_doublings_ms 0.6223
+triple_add_one_us 0.8879
+literal_core_ms 5.6841
+ratio_full 3.185
+ratio_core 2.910
+ratio_chain 1.873
+ratio_qpower 1.001
+ratio_triple_doublings 2.703
+=== bench 1024 3 25 21  (load: 132.60 137.20 133.10)
+n = 177773522877623347545795947946270510241323366302776938157389133489128667366421198702907068601647360127280227441281947033457579016076069903670610414220495618163061349520299083345415975899542585194222546692793229702274693750861348438805904390548082634080864337739863380175283123517229961564913777268194697203171
+bits 1024 class 3 limbs 16 reps 25 ok 1
+powm_ms 0.2328
+rqft_full_ms 0.7330
+rqft_core_ms 0.6725
+chain_ms 0.4317
+qpower_ms 0.2321
+prescreen_ms 0.0207
+four_pairs_ms 0.0385
+inverse_ms 0.0035
+sqr_us 0.0700
+mul_us 0.0920
+reduce_us 0.1120
+triple_doublings_ms 0.6295
+triple_add_one_us 0.9021
+literal_core_ms 6.0149
+ratio_full 3.149
+ratio_core 2.889
+ratio_chain 1.854
+ratio_qpower 0.997
+ratio_triple_doublings 2.704
+=== bench 1024 3 25 22  (load: 132.60 137.20 133.10)
+n = 178713952651461124769470908503479383728562340780268068597800169463369529680796895309773517823636985590268468160820889368978758489556194387615118191624502936616200182898508048373757550148567322527542393837467345696339861980152944624508652921933720404146048710838279498311526422172728102082266021305921583934807
+bits 1024 class 3 limbs 16 reps 25 ok 1
+powm_ms 0.2323
+rqft_full_ms 0.7358
+rqft_core_ms 0.6757
+chain_ms 0.4350
+qpower_ms 0.2325
+prescreen_ms 0.0207
+four_pairs_ms 0.0382
+inverse_ms 0.0034
+sqr_us 0.0737
+mul_us 0.0920
+reduce_us 0.1109
+triple_doublings_ms 0.6327
+triple_add_one_us 0.9030
+literal_core_ms 5.8142
+ratio_full 3.167
+ratio_core 2.909
+ratio_chain 1.872
+ratio_qpower 1.001
+ratio_triple_doublings 2.723
+=== bench 2048 1 25 21  (load: 132.60 137.20 133.10)
+n = 32009293975840013824304927432189498894360685636704300995180333311934298315300224083650808966481931060087954025485764554478642032955839203492116105079337241832832092880658659943476054075890551836871916127928142329262362378725622126433580281229895103889452923675077546926574802644160252967121404024342024629003921746283348639638297342061880480105756517438916972942073832266395104747353747096927134706934050241364225168700764354355377350789061270048958892667545824104970243813037116538750598540458236184386195495688155636873803871749958891604386949148870470182183235732950180064269072804528792059153373394364893013397453
+bits 2048 class 1 limbs 32 reps 25 ok 1
+powm_ms 1.5496
+rqft_full_ms 4.6472
+rqft_core_ms 4.5068
+chain_ms 2.9105
+qpower_ms 1.5401
+prescreen_ms 0.0355
+four_pairs_ms 0.1085
+inverse_ms 0.0085
+sqr_us 0.2478
+mul_us 0.3177
+reduce_us 0.3862
+triple_doublings_ms 4.2233
+triple_add_one_us 3.0175
+literal_core_ms 35.7519
+ratio_full 2.999
+ratio_core 2.908
+ratio_chain 1.878
+ratio_qpower 0.994
+ratio_triple_doublings 2.725
+=== bench 2048 1 25 22  (load: 133.68 137.35 133.18)
+n = 23220968450196596899585938042520533919717138342573027822135894184261528710205941371424556260960336151199918004335718698956537786759492517865265624340103946880673100943184371341814553078299528086578752258749567222023757635343510196122143061305165491580848941805661125324122491516474020135503470791180641672320301198735084656413424407738369220382238286769026067469117230903890243899088181296598054707811794703541482767314665856838056475742535861876750159346170617491330183967854576951415305684336283966557980796584984299225752297248045898064713096434380873570859718396023739660218791266060431189196702096327489399006741
+bits 2048 class 1 limbs 32 reps 25 ok 1
+powm_ms 1.5570
+rqft_full_ms 4.6515
+rqft_core_ms 4.4820
+chain_ms 2.9058
+qpower_ms 1.5509
+prescreen_ms 0.0358
+four_pairs_ms 0.1070
+inverse_ms 0.0082
+sqr_us 0.2494
+mul_us 0.3127
+reduce_us 0.3906
+triple_doublings_ms 4.2000
+triple_add_one_us 3.0208
+literal_core_ms 34.7795
+ratio_full 2.987
+ratio_core 2.879
+ratio_chain 1.866
+ratio_qpower 0.996
+ratio_triple_doublings 2.697
+=== bench 2048 3 25 21  (load: 138.51 138.29 133.53)
+n = 31311181476532038602648534479901161419338787377388133361004918294404576188692614072729263713416104706081416901908746531138963980529464788325809813935197940255348375267169783677256727477797236924227402425238899484215583297946809094941885563076083318208558935309209396575683449817862795030987711278795866522219435620867267188086682664245879439835031778101705135688376975301460546440241238099846074529608052729738976028643861397489363723494101814694729035008625766232446573282541139307433842255180682930696315390611833825191162735304630995274533651440884929130388262047453482856430645793550065134439184107332096684946683
+bits 2048 class 3 limbs 32 reps 25 ok 1
+powm_ms 1.5533
+rqft_full_ms 4.6535
+rqft_core_ms 4.4762
+chain_ms 2.8953
+qpower_ms 1.5475
+prescreen_ms 0.0354
+four_pairs_ms 0.1185
+inverse_ms 0.0098
+sqr_us 0.2499
+mul_us 0.3334
+reduce_us 0.3883
+triple_doublings_ms 4.2315
+triple_add_one_us 3.0464
+literal_core_ms 37.8243
+ratio_full 2.996
+ratio_core 2.882
+ratio_chain 1.864
+ratio_qpower 0.996
+ratio_triple_doublings 2.724
+=== bench 2048 3 25 22  (load: 138.15 138.22 133.54)
+n = 19394080699818481055755126376441094800943004470141386117630967708937952396018061961907983815789848870538920878645365607905426980388757925654448894457478999080417001357433272482143127408062516573772477077238140258902898259664431979323660034717369994959183899460809842635024624772953986916258483577056863604722309282975477695616239983141484128530050023526294592017918109078282858066333889043306154459597077943463019063683677630418459993360274355101512732878223616639400059795020245486911403579006690182675820859615219097611115428370340798749898023163041505954143799977499174032017593902531251249656174998397375272676139
+bits 2048 class 3 limbs 32 reps 25 ok 1
+powm_ms 1.5525
+rqft_full_ms 4.6087
+rqft_core_ms 4.4692
+chain_ms 2.8886
+qpower_ms 1.5425
+prescreen_ms 0.0359
+four_pairs_ms 0.1145
+inverse_ms 0.0093
+sqr_us 0.2486
+mul_us 0.3133
+reduce_us 0.4012
+triple_doublings_ms 4.1908
+triple_add_one_us 3.0322
+literal_core_ms 35.9419
+ratio_full 2.969
+ratio_core 2.879
+ratio_chain 1.861
+ratio_qpower 0.994
+ratio_triple_doublings 2.699
+=== bench 4096 1 25 21  (load: 138.15 138.22 133.54)
+n = 855194745455076196383983899034706197250238964907316871637917169213926755952031305482582048693888942757656773368026672168789317525405209188632425214120473158275998248019111502902649647512339255833723420472957833668321144480753615873600434153356172490498873626267305193122379167133070586420588524637283070469692024201605179549419996029675858582143158021630379141031443794838740601711534534995204118575093599580450909440614530551121363688629189942403395710457368219294341885294981520904851114717479113919166509210025059304477178355721690434357779724203160642273942376455741004959848302135121930654383294685547083816274878087576981194217210746296628972232808368731445524863389633961395624002774961095253474444888722510769205536783486513342992312606600525889818432394207789006801533887902129578894036773391217256358637616286929003449890169184102964289678341720623494467882404002152308865774108952026586509131403405254985184159229713162977355175793752826730702208692653576653716577984077402027930777221841615726204129475642811371613623787830863813928226588997088713571787498033351233721346578326493729812628177107725481856855930371281647711071418042515489235377602786864501582576704507443582633925678962239893838185578813895153527748124141
+bits 4096 class 1 limbs 64 reps 25 ok 1
+powm_ms 12.2876
+rqft_full_ms 34.4826
+rqft_core_ms 33.4090
+chain_ms 20.5523
+qpower_ms 11.8356
+prescreen_ms 0.0625
+four_pairs_ms 0.2768
+inverse_ms 0.0270
+sqr_us 0.8025
+mul_us 0.9540
+reduce_us 1.4575
+triple_doublings_ms 30.4454
+triple_add_one_us 10.1192
+ratio_full 2.806
+ratio_core 2.719
+ratio_chain 1.673
+ratio_qpower 0.963
+ratio_triple_doublings 2.478
+=== bench 4096 1 25 22  (load: 144.15 139.58 134.27)
+n = 750432178386724773865139494210680514011298713388138201083553393252642030434541805906195474243798649635459655536175361572214120095485793792653499021656548830271177036121041729191087024509826125201603587063864090672335752446364270288012204818217468734837638397159208137210517150153497823145659624315010346049919202761229492255096565790870596340321439368435745287627814766014468088145397820653546657604713775942240146406353326516796226743644352775845592753073345808756905124624190005079634397122631151217250859321508176323431570524946523951218230095846952134726815599578176674225427922406825743468238887866721532464021523719548406739826672417782772849643705468106332142387575081099643057690426234480381351974600686113337479790815627203421295960767169890277328518363398159108583903102534569241553708978308726632806293976379222018683167737007284551270960340213503483440304075691777537378639225590631785983489446319739145188277815647457083608027295341004304123924312901215103621072934968459030789706365572224554954433904719024711611370613273559732147918043018117859880925132877304864362655863918283872292365778129124705598485648126578519053722097919950019523269524560982780538242108924374413058855411787966952813572027577601263639948912597
+bits 4096 class 1 limbs 64 reps 25 ok 1
+powm_ms 12.3950
+rqft_full_ms 33.5830
+rqft_core_ms 33.6363
+chain_ms 20.9211
+qpower_ms 12.0684
+prescreen_ms 0.0626
+four_pairs_ms 0.2766
+inverse_ms 0.0269
+sqr_us 0.7998
+mul_us 0.9467
+reduce_us 1.4598
+triple_doublings_ms 30.4282
+triple_add_one_us 10.1008
+ratio_full 2.709
+ratio_core 2.714
+ratio_chain 1.688
+ratio_qpower 0.974
+ratio_triple_doublings 2.455
+=== bench 4096 3 25 21  (load: 144.62 139.90 134.47)
+n = 1011883641877006641581008921887811315522446777868082679288258169083149439608375812771543247514272096627140878721548457859231618573560545273719370879417178728028079967292099315654865780139270184395675036756152840121038708704567863495829237241306772183348735639062517465633978681107233812620096090005510812974164770380909721791494724708446380074571924410983407612399171405918739549469996362821721822848746177392145921440292959770182154001211642482406731210264659493034264275350172660880094834241288792672497388386580435303432221201556309056483646791969577359869948047802573261441694158731432703117623770061183770000432733696253716845636744920563960917063208767650029701343259042346259935744562718660285636414535618259981313235617993595702802999232622611683410044535957230605886588546333629158194607898687266937681570088669322942413175350543657005810917801086753256131716279041196428767955375634958133677725877995144254533796820839969491257121937632573735137604853299923475616331844092566047488164249753914019941982020906006217015189922326958073516087993653872302805167122162416021520052557792108927391233962857570680466722400136099828311814035222629459384780133707240385673483799367159232822916979551040908919541981577130582618889707903
+bits 4096 class 3 limbs 64 reps 25 ok 1
+powm_ms 12.2634
+rqft_full_ms 33.2148
+rqft_core_ms 33.4655
+chain_ms 21.2020
+qpower_ms 11.8955
+prescreen_ms 0.0596
+four_pairs_ms 0.2529
+inverse_ms 0.0247
+sqr_us 0.7983
+mul_us 0.9519
+reduce_us 1.4475
+triple_doublings_ms 30.2298
+triple_add_one_us 10.0733
+ratio_full 2.708
+ratio_core 2.729
+ratio_chain 1.729
+ratio_qpower 0.970
+ratio_triple_doublings 2.465
+=== bench 4096 3 25 22  (load: 137.51 138.68 134.17)
+n = 701856247772587242764349318841801854552354607057814576431864516021946951466432831018177330075142452568261106618403881343240546661802020317037434151021533511580151034002639469759976525035807997827763211403997804902628162053471971703571107328517990054144802396731481018925214260890772517705449851038243059353533169843176653429168100879054785312422970791305229302349358718531502259578558665850385519158883671561223097566993127440362783914530301486601324013856377833460317141177736106245532824773242660918107840183198710623988534587799218440728695362872644668256561841097940626839202920046915177809411388194969839807513678236765020940231047709195399766374132773868230159373990500965835926663476780477978621509383152719298790789300919010615235352647809531128747443870499283609187659512030573406281404960584691477024706622660413493210885296220866693207386491759005246993905040467539637810670589173441282814315229071987876677498357753639699514508130846750918048866589892583693246430058661593940335911332768499546858284932359501372076999498551602557438636796324710416788729281057596165091128961844850738951316694167323538994070110373261772206125757042476043814692237871266735189460761387362117687638095534174340177840677418154953871239870711
+bits 4096 class 3 limbs 64 reps 25 ok 1
+powm_ms 12.2630
+rqft_full_ms 33.0105
+rqft_core_ms 32.6045
+chain_ms 20.5431
+qpower_ms 11.6543
+prescreen_ms 0.0607
+four_pairs_ms 0.2648
+inverse_ms 0.0221
+sqr_us 0.7948
+mul_us 0.9423
+reduce_us 1.4654
+triple_doublings_ms 29.7787
+triple_add_one_us 10.0658
+ratio_full 2.692
+ratio_core 2.659
+ratio_chain 1.675
+ratio_qpower 0.950
+ratio_triple_doublings 2.428
+exit 0
+
+################################################################################
+## [2] rqft_fast bench 4096 CLASS 60 SEED, seeds 11 12 21 22
+################################################################################
+=== bench 4096 1 60 11  (load: 130.03 136.47 133.55)
+n = 525119975880239452321680033466233463623317485000554300392239731400247657996097805927013485219484206425699251553613235222896725866594583988029998536482413258203315736890913638409995324560591866678828110627498382694446812217276378493547560862418172043597830572845148389342727289774289331910087344186482343790816864998724010250129825640999145176134997944813492650284687054478924176047889173451083595946908885416206507597985403042926625418969660842102775164026983099995421563408626947569603797634516159637236975877457151908657597068767957007482775957329955605946622185834056353474920048272394594634224660208436251699162763214307229675867146648340994858710464633434810669270426776172841141826409358695445645195950437754715268438350741459110529097265297384252675252447117470128575019234106773534832047465298755836860423312515291968904552222804921564395577687220609758671046970501370009007470612558881163108916269896360551838792685949350486253387349173076419292427385601279861871218955235772430350472577017053040414763502955088482433947526954518948892705704035450748081377488699761191949595445766448430939317231063563515417968204981232811412813670031112863981264538125113754708664711957292727712783273949277487468548688592015833566650638069
+bits 4096 class 1 limbs 64 reps 60 ok 1
+powm_ms 11.0188
+rqft_full_ms 32.0203
+rqft_core_ms 32.5760
+chain_ms 20.4606
+qpower_ms 10.9556
+prescreen_ms 0.0597
+four_pairs_ms 0.2525
+inverse_ms 0.0245
+sqr_us 0.7979
+mul_us 0.9533
+reduce_us 1.4558
+triple_doublings_ms 29.8253
+triple_add_one_us 10.0525
+ratio_full 2.906
+ratio_core 2.956
+ratio_chain 1.857
+ratio_qpower 0.994
+ratio_triple_doublings 2.707
+=== bench 4096 1 60 12  (load: 129.51 135.88 133.43)
+n = 749568384945084993748256118179892681035441741456795235346622560398781341721052077407881861638529184837577738356707099873915266512381926548154895325571631360108442576869555993987688426798929289741397437077849442695179525194800477554328800873241559869184710453740814673552343844579823434530148849867998539391317161631464143314244027687257734452155453284446489558331817733446474827039602107752808933207492076872533565430532921473780882673352298413639140932598714878992085650740999765837715142562687808517958474564159829021541907562821540111652057886034290061698122564728775470360703299360664168466724280578480491012077907146335861881168609428452559115319008395059783002997322019887527125263341659488064452294043837110979514754480893100032098302629054220376977843228892776279382248788238184616943266143465679724548973815480731269946863988961018237119286303092510156015276764887142144109541224694938342816092260031234195420719523067655932513037832284744645670393202932411352951958909463105089221080312922700070042436094049818489925066069553405879081130415367698318712462410970782898971076313613464743098751835940529289294264612642298482670193051150674544249669508897174347338557211705630992995643897517808261025550777523643279172975265897
+bits 4096 class 1 limbs 64 reps 60 ok 1
+powm_ms 10.9333
+rqft_full_ms 31.9355
+rqft_core_ms 31.4355
+chain_ms 20.3580
+qpower_ms 10.9189
+prescreen_ms 0.0623
+four_pairs_ms 0.2755
+inverse_ms 0.0266
+sqr_us 0.7883
+mul_us 0.9433
+reduce_us 1.4787
+triple_doublings_ms 29.8760
+triple_add_one_us 10.0542
+ratio_full 2.921
+ratio_core 2.875
+ratio_chain 1.862
+ratio_qpower 0.999
+ratio_triple_doublings 2.733
+=== bench 4096 1 60 21  (load: 131.02 134.79 133.17)
+n = 855194745455076196383983899034706197250238964907316871637917169213926755952031305482582048693888942757656773368026672168789317525405209188632425214120473158275998248019111502902649647512339255833723420472957833668321144480753615873600434153356172490498873626267305193122379167133070586420588524637283070469692024201605179549419996029675858582143158021630379141031443794838740601711534534995204118575093599580450909440614530551121363688629189942403395710457368219294341885294981520904851114717479113919166509210025059304477178355721690434357779724203160642273942376455741004959848302135121930654383294685547083816274878087576981194217210746296628972232808368731445524863389633961395624002774961095253474444888722510769205536783486513342992312606600525889818432394207789006801533887902129578894036773391217256358637616286929003449890169184102964289678341720623494467882404002152308865774108952026586509131403405254985184159229713162977355175793752826730702208692653576653716577984077402027930777221841615726204129475642811371613623787830863813928226588997088713571787498033351233721346578326493729812628177107725481856855930371281647711071418042515489235377602786864501582576704507443582633925678962239893838185578813895153527748124141
+bits 4096 class 1 limbs 64 reps 60 ok 1
+powm_ms 10.9280
+rqft_full_ms 31.1824
+rqft_core_ms 30.8634
+chain_ms 19.8973
+qpower_ms 10.9103
+prescreen_ms 0.0607
+four_pairs_ms 0.2657
+inverse_ms 0.0251
+sqr_us 0.7906
+mul_us 0.9510
+reduce_us 1.4581
+triple_doublings_ms 29.4747
+triple_add_one_us 10.0675
+ratio_full 2.853
+ratio_core 2.824
+ratio_chain 1.821
+ratio_qpower 0.998
+ratio_triple_doublings 2.697
+=== bench 4096 1 60 22  (load: 124.59 132.50 132.42)
+n = 750432178386724773865139494210680514011298713388138201083553393252642030434541805906195474243798649635459655536175361572214120095485793792653499021656548830271177036121041729191087024509826125201603587063864090672335752446364270288012204818217468734837638397159208137210517150153497823145659624315010346049919202761229492255096565790870596340321439368435745287627814766014468088145397820653546657604713775942240146406353326516796226743644352775845592753073345808756905124624190005079634397122631151217250859321508176323431570524946523951218230095846952134726815599578176674225427922406825743468238887866721532464021523719548406739826672417782772849643705468106332142387575081099643057690426234480381351974600686113337479790815627203421295960767169890277328518363398159108583903102534569241553708978308726632806293976379222018683167737007284551270960340213503483440304075691777537378639225590631785983489446319739145188277815647457083608027295341004304123924312901215103621072934968459030789706365572224554954433904719024711611370613273559732147918043018117859880925132877304864362655863918283872292365778129124705598485648126578519053722097919950019523269524560982780538242108924374413058855411787966952813572027577601263639948912597
+bits 4096 class 1 limbs 64 reps 60 ok 1
+powm_ms 10.9470
+rqft_full_ms 31.3041
+rqft_core_ms 31.0072
+chain_ms 20.0129
+qpower_ms 10.9264
+prescreen_ms 0.0597
+four_pairs_ms 0.2668
+inverse_ms 0.0257
+sqr_us 0.7683
+mul_us 0.9352
+reduce_us 1.3702
+triple_doublings_ms 29.4979
+triple_add_one_us 9.6292
+ratio_full 2.860
+ratio_core 2.832
+ratio_chain 1.828
+ratio_qpower 0.998
+ratio_triple_doublings 2.695
+=== bench 4096 3 60 11  (load: 129.02 132.74 132.50)
+n = 971324297336542313437139238070470804667840245121146586572134373183414042490754559200895249705446710924881314972659931162628820090293330488888120669591786899278722033402199312428976099075667725166180930805813232269189854698154009416752973056040897276708609890444424012081212479117015029703347611567445034853238714234466953753307330211228231202499109626806886666671515406771019656305273222142228323647362773331401951815325225653000810184195331044976246142138953692297212284949202019539643340845362395526950231972771107946193214587937287605799496778016623373624299651150167070760189542930882108130155496004706614012260797941287542416251385506530101958179651738015302211561287360561597745035507715179710413409682225806558962026171197923981722035493451975364120575209603915269193184664760228661652768561614866285665540062725940630125296932151953879768611347290419624930061455731139866516735639097728871456650846514778362214336295284645643555093404063445997194686852570750433300947489952937424732815481511579035974802558775691432218735950778919495814836767170027613196516612521852656221981072976664278969554137080417623079057260082962372848121556802480694203780858443638299351575821074058069652323670690547910603798079476908827259843321351
+bits 4096 class 3 limbs 64 reps 60 ok 1
+powm_ms 10.8901
+rqft_full_ms 30.9062
+rqft_core_ms 30.7135
+chain_ms 19.8235
+qpower_ms 10.8534
+prescreen_ms 0.0595
+four_pairs_ms 0.2634
+inverse_ms 0.0258
+sqr_us 0.7781
+mul_us 0.9048
+reduce_us 1.3798
+triple_doublings_ms 28.7727
+triple_add_one_us 9.5275
+ratio_full 2.838
+ratio_core 2.820
+ratio_chain 1.820
+ratio_qpower 0.997
+ratio_triple_doublings 2.642
+=== bench 4096 3 60 12  (load: 128.52 132.24 132.33)
+n = 532987915866265921620648625458809987060407478277966413165311349230477656947490575239081017739144322434305411805320991976634903336562153948177429355376212767376763200815776839745627222146391647609121974107344103436763860522726301825423727473849006752791324682472500920515145158169388863276740040071537309973467547213000045216147742019062375571598205606695200761423125374580070632154413440398285810479680681625759095593167501024018885903187210799891057796741533153029769111497187831731541508111198055986546871882649774940340859473948331324269248074500520356534507123923320342130944746770164499318152900190865454941785260751091685230722392337314676380021528143061065559962036382812189048485561458247102908241974094063261434827155169892813232808585278161026696696389421921184116955962905716942865309237938044048682061770752900326074006104262051564629520876803635174395130471995637726011384067136187938489134740583990667450480041555293743952984275276584008167666928762451174841445274506730623060371292667923843853862196764358838278030900427518409968702022880772313296795590086884567669900983375902471904064444256906736225191029081142532055278705884566495202530821085609519363609249551579633355883736324694077211564856379746059714851388491
+bits 4096 class 3 limbs 64 reps 60 ok 1
+powm_ms 10.3934
+rqft_full_ms 30.3372
+rqft_core_ms 30.2738
+chain_ms 19.3618
+qpower_ms 10.5389
+prescreen_ms 0.0585
+four_pairs_ms 0.2463
+inverse_ms 0.0208
+sqr_us 0.7606
+mul_us 0.9525
+reduce_us 1.4283
+triple_doublings_ms 28.8335
+triple_add_one_us 9.5467
+ratio_full 2.919
+ratio_core 2.913
+ratio_chain 1.863
+ratio_qpower 1.014
+ratio_triple_doublings 2.774
+=== bench 4096 3 60 21  (load: 122.32 130.35 131.64)
+n = 1011883641877006641581008921887811315522446777868082679288258169083149439608375812771543247514272096627140878721548457859231618573560545273719370879417178728028079967292099315654865780139270184395675036756152840121038708704567863495829237241306772183348735639062517465633978681107233812620096090005510812974164770380909721791494724708446380074571924410983407612399171405918739549469996362821721822848746177392145921440292959770182154001211642482406731210264659493034264275350172660880094834241288792672497388386580435303432221201556309056483646791969577359869948047802573261441694158731432703117623770061183770000432733696253716845636744920563960917063208767650029701343259042346259935744562718660285636414535618259981313235617993595702802999232622611683410044535957230605886588546333629158194607898687266937681570088669322942413175350543657005810917801086753256131716279041196428767955375634958133677725877995144254533796820839969491257121937632573735137604853299923475616331844092566047488164249753914019941982020906006217015189922326958073516087993653872302805167122162416021520052557792108927391233962857570680466722400136099828311814035222629459384780133707240385673483799367159232822916979551040908919541981577130582618889707903
+bits 4096 class 3 limbs 64 reps 60 ok 1
+powm_ms 10.9035
+rqft_full_ms 31.2242
+rqft_core_ms 30.8842
+chain_ms 19.9246
+qpower_ms 10.8739
+prescreen_ms 0.0610
+four_pairs_ms 0.2737
+inverse_ms 0.0243
+sqr_us 0.7946
+mul_us 0.9496
+reduce_us 1.4431
+triple_doublings_ms 29.4243
+triple_add_one_us 10.0250
+ratio_full 2.864
+ratio_core 2.833
+ratio_chain 1.827
+ratio_qpower 0.997
+ratio_triple_doublings 2.699
+=== bench 4096 3 60 22  (load: 118.15 128.88 131.08)
+n = 701856247772587242764349318841801854552354607057814576431864516021946951466432831018177330075142452568261106618403881343240546661802020317037434151021533511580151034002639469759976525035807997827763211403997804902628162053471971703571107328517990054144802396731481018925214260890772517705449851038243059353533169843176653429168100879054785312422970791305229302349358718531502259578558665850385519158883671561223097566993127440362783914530301486601324013856377833460317141177736106245532824773242660918107840183198710623988534587799218440728695362872644668256561841097940626839202920046915177809411388194969839807513678236765020940231047709195399766374132773868230159373990500965835926663476780477978621509383152719298790789300919010615235352647809531128747443870499283609187659512030573406281404960584691477024706622660413493210885296220866693207386491759005246993905040467539637810670589173441282814315229071987876677498357753639699514508130846750918048866589892583693246430058661593940335911332768499546858284932359501372076999498551602557438636796324710416788729281057596165091128961844850738951316694167323538994070110373261772206125757042476043814692237871266735189460761387362117687638095534174340177840677418154953871239870711
+bits 4096 class 3 limbs 64 reps 60 ok 1
+powm_ms 10.8778
+rqft_full_ms 31.2658
+rqft_core_ms 31.0304
+chain_ms 19.8888
+qpower_ms 10.8643
+prescreen_ms 0.0598
+four_pairs_ms 0.2493
+inverse_ms 0.0196
+sqr_us 0.7844
+mul_us 0.9427
+reduce_us 1.4575
+triple_doublings_ms 29.3952
+triple_add_one_us 10.0375
+ratio_full 2.874
+ratio_core 2.853
+ratio_chain 1.828
+ratio_qpower 0.999
+ratio_triple_doublings 2.702
+exit 0
+
+################################################################################
+## [1] rqft_test.py small 121
+################################################################################
+small: odd n in [3, 121], all pairs 1 <= b, c < n: 295240 pairs, reference == fast on every one
+small: stage counts {'gcd': 116568, 'pass': 29536, 'step3': 9868, 'step4': 860, 'step5': 18, 'symbols': 138390} seconds 8.1
+exit 0
+
+################################################################################
+## [1] rqft_fast exhaust 3 399 --check (fast against literal evaluation, with values), column sums
+################################################################################
+odd n in [3, 399]: 199; pairs 10586800; gcd 4474724 skip 4657334 step3 537268 step4 32352 step5 308 pass 884814
+stderr of the run:
+exit 0
+
+################################################################################
+## [1] build with -DPORTABLE_REDUCTION: exhaust 3 99 --check and rqft_test.py agree 1500 404
+################################################################################
+exhaust 3 99 --check: odd n 49; pairs 161700
+exhaust exit 0
+agree: 1500 cases (seed 404); kinds {'edge': 42, 'family_pass': 82, 'family_random': 42, 'family_step4': 29, 'family_step5': 41, 'forced_gcd0': 18, 'forced_gcd1': 25, 'forced_gcd2': 21, 'forced_gcd3': 28, 'form_6_12_18': 60, 'power': 69, 'prime': 455, 'product2': 211, 'product3': 123, 'product4': 65, 'product5': 73, 'random_odd': 70, 'small_factor': 46}
+agree: reference == fast on all 1500 cases (verdict, stage, j, x^((n+1)/2), x^(n+1))
+agree: outcomes {'composite/gcd': 64, 'composite/square': 37, 'composite/step3': 493, 'composite/step4': 29, 'composite/step5': 41, 'composite/trial': 110, 'probable_prime/pass': 400, 'skip/symbols': 326}
+agree: bits of n: min 35 max 600 mean 277; seconds fast 10.9 reference 5.3
+exit 0
+
+################################################################################
+## [1] rqft_test.py agree 6000 303
+################################################################################
+agree: 6000 cases (seed 303); kinds {'edge': 213, 'family_pass': 297, 'family_random': 149, 'family_step4': 158, 'family_step5': 164, 'forced_gcd0': 75, 'forced_gcd1': 99, 'forced_gcd2': 88, 'forced_gcd3': 89, 'form_6_12_18': 264, 'power': 223, 'prime': 1800, 'product2': 864, 'product3': 535, 'product4': 249, 'product5': 274, 'random_odd': 281, 'small_factor': 178}
+agree: reference == fast on all 6000 cases (verdict, stage, j, x^((n+1)/2), x^(n+1))
+agree: outcomes {'composite/gcd': 262, 'composite/square': 138, 'composite/step3': 1994, 'composite/step4': 158, 'composite/step5': 164, 'composite/trial': 430, 'probable_prime/pass': 1580, 'skip/symbols': 1274}
+agree: bits of n: min 28 max 669 mean 273; seconds fast 20.4 reference 40.4
+exit 0
+
+################################################################################
+## [1] rqft_test.py identities 101 3000 5
+################################################################################
+identities: addition, doubling and x^j formulas of the triple verified on 2437 random (n, b, c, j, k)
+identities: exponent identities for s and 2^(e+1) s verified for all odd n < 20001
+identities: w^(n-1) = -1 mod n has no solution for odd n < 3001 (all w)
+identities: triple evaluation == reference on all 28954 pairs with symbols (-1,+1), 0 <= b < n, odd n <= 101
+identities: pair search with the two symbols (D/n), (-c b^2/n) == steps P2, P3 on 171700 small pairs and 3000 random cases
+identities: triple evaluation == reference on 1908 qualifying random cases; stages {'pass': 772, 'step3': 990, 'step4': 72, 'step5': 74}; seconds 67.6
+exit 0
+
+################################################################################
+## [1] rqft_test.py search 51
+################################################################################
+search: exponent counting == ring-based local tables on 48 random products of 2..5 primes below 80
+search: all products of 2 odd primes below 600: 5778 numbers
+        largest acceptance probability of the algorithm, pass_alg / M_alg:
+           2.3041e-03   n = 5 * 7
+           2.1067e-03   n = 5 * 13
+           1.1530e-03   n = 13 * 43
+        largest 4 (passing pairs modulo n) / n^2:
+           1.7778e-02   n = 3 * 5
+           9.7959e-03   n = 5 * 7
+           5.6805e-03   n = 5 * 13
+search: all products of 3 odd primes below 300: 35990 numbers
+        largest acceptance probability of the algorithm, pass_alg / M_alg:
+           6.3106e-05   n = 5 * 17 * 29
+           3.8031e-05   n = 13 * 97 * 181
+           2.2349e-05   n = 5 * 7 * 19
+        largest all-inert part, 4 (passing pairs with all (D/p) = -1) / n^2; the bound of Lemma 2.12 for it is 2^-(3k-2) + 2^-(4k-3) = 9.7656e-03 for every such n, whatever the primes:
+           3.7481e-04   n = 3 * 7 * 11   (0.038 of the bound)
+           1.8432e-04   n = 5 * 17 * 29   (0.019 of the bound)
+           1.8161e-04   n = 7 * 19 * 43   (0.019 of the bound)
+        largest 4 (passing pairs modulo n) / n^2:
+           3.7481e-04   n = 3 * 7 * 11
+           1.8432e-04   n = 5 * 17 * 29
+           1.8161e-04   n = 7 * 19 * 43
+search: all products of 5 odd primes below 110: 98280 numbers
+        largest acceptance probability of the algorithm, pass_alg / M_alg:
+           1.6574e-09   n = 11 * 17 * 19 * 37 * 41
+           1.5155e-09   n = 5 * 13 * 23 * 37 * 41
+           1.5017e-09   n = 11 * 17 * 31 * 41 * 43
+        largest all-inert part, 4 (passing pairs with all (D/p) = -1) / n^2; the bound of Lemma 2.12 for it is 2^-(3k-2) + 2^-(4k-3) = 1.2970e-04 for every such n, whatever the primes:
+           7.0233e-09   n = 7 * 11 * 19 * 59 * 67   (0.000 of the bound)
+           4.6195e-09   n = 5 * 13 * 23 * 37 * 41   (0.000 of the bound)
+           2.8315e-09   n = 3 * 7 * 19 * 67 * 83   (0.000 of the bound)
+        largest 4 (passing pairs modulo n) / n^2:
+           4.4641e-08   n = 3 * 5 * 7 * 13 * 23
+           3.5829e-08   n = 5 * 7 * 11 * 13 * 19
+           1.7742e-08   n = 3 * 5 * 7 * 11 * 13
+search: all products of 7 odd primes below 60: 11440 numbers
+        largest acceptance probability of the algorithm, pass_alg / M_alg:
+           3.9013e-14   n = 5 * 7 * 11 * 13 * 17 * 19 * 37
+           3.5455e-14   n = 5 * 7 * 13 * 17 * 19 * 23 * 31
+           3.0705e-14   n = 5 * 7 * 11 * 19 * 31 * 37 * 53
+        largest all-inert part, 4 (passing pairs with all (D/p) = -1) / n^2; the bound of Lemma 2.12 for it is 2^-(3k-2) + 2^-(4k-3) = 1.9372e-06 for every such n, whatever the primes:
+           4.4215e-14   n = 3 * 7 * 11 * 19 * 23 * 43 * 59   (0.000 of the bound)
+           5.5227e-15   n = 3 * 7 * 11 * 19 * 23 * 31 * 43   (0.000 of the bound)
+           2.6313e-15   n = 5 * 13 * 17 * 23 * 37 * 41 * 47   (0.000 of the bound)
+        largest 4 (passing pairs modulo n) / n^2:
+           2.3366e-13   n = 5 * 7 * 11 * 13 * 17 * 19 * 37
+           1.8147e-13   n = 5 * 7 * 11 * 13 * 19 * 31 * 43
+           1.6001e-13   n = 5 * 7 * 13 * 17 * 19 * 37 * 43
+search: seconds 206.5
+exit 0
+
+################################################################################
+## [1] rqft_fast bench BITS CLASS 25 SEED, seeds 11 12
+################################################################################
+=== bench 1024 1 25 11  (load: 138.92 155.36 148.22)
+n = 179161671663403594125973623696979866538600040421603306059581030572136403023790406041833790011322609011950687654743033644778272618645130227888868165894470288337148064745302464792788923818977661194481466972594397659641910019409412634915670601519580737913996759160570589225997800948385028384914322445397699754977
+bits 1024 class 1 limbs 16 reps 25 ok 1
+powm_ms 0.2222
+rqft_full_ms 0.7018
+rqft_core_ms 0.6432
+chain_ms 0.4125
+qpower_ms 0.2228
+prescreen_ms 0.0197
+four_pairs_ms 0.0366
+inverse_ms 0.0033
+sqr_us 0.0680
+mul_us 0.0877
+reduce_us 0.1042
+triple_doublings_ms 0.5997
+triple_add_one_us 0.8706
+literal_core_ms 5.6712
+ratio_full 3.158
+ratio_core 2.895
+ratio_chain 1.857
+ratio_qpower 1.002
+ratio_triple_doublings 2.699
+=== bench 1024 1 25 12  (load: 138.92 155.36 148.22)
+n = 98934823829031097755931287028452531658897799644196595554620632912884601985245799052133971151800795861835647714976644384687973439644462293632341245606411311930333689097424926207989831953416489032306581314024648045617586888411081087480791326626752279876209915974768708353264880098850976464388488659621363192089
+bits 1024 class 1 limbs 16 reps 25 ok 1
+powm_ms 0.2188
+rqft_full_ms 0.6904
+rqft_core_ms 0.6332
+chain_ms 0.4067
+qpower_ms 0.2180
+prescreen_ms 0.0198
+four_pairs_ms 0.0368
+inverse_ms 0.0034
+sqr_us 0.0685
+mul_us 0.0876
+reduce_us 0.1049
+triple_doublings_ms 0.5914
+triple_add_one_us 0.8367
+literal_core_ms 6.6830
+ratio_full 3.156
+ratio_core 2.894
+ratio_chain 1.859
+ratio_qpower 0.996
+ratio_triple_doublings 2.703
+=== bench 1024 3 25 11  (load: 137.40 154.77 148.05)
+n = 132187012632031192739415802301656906888671278112595540824103559723582635157559075365021885448936043393948839961061048029871340720707885186439828406723409078839882927581302206553094837779184016651138437075101640868039831181109196751169168587845476547009752088677430915274065942480488604003832716559440242613967
+bits 1024 class 3 limbs 16 reps 25 ok 1
+powm_ms 0.2205
+rqft_full_ms 0.6996
+rqft_core_ms 0.6418
+chain_ms 0.4141
+qpower_ms 0.2209
+prescreen_ms 0.0197
+four_pairs_ms 0.0365
+inverse_ms 0.0033
+sqr_us 0.0698
+mul_us 0.0876
+reduce_us 0.1053
+triple_doublings_ms 0.5947
+triple_add_one_us 0.8673
+literal_core_ms 5.3358
+ratio_full 3.173
+ratio_core 2.911
+ratio_chain 1.878
+ratio_qpower 1.002
+ratio_triple_doublings 2.698
+=== bench 1024 3 25 12  (load: 137.40 154.77 148.05)
+n = 137259751056108140624793031932992676215307838285382855990088209109670674648087660170395906428299243894167967531148473286303409389863218959578196580244280387462457670086500243065514507213430172056213791008575749371517065669153910844092183317535678922564584247414497711218354572806272324805403812936314345545327
+bits 1024 class 3 limbs 16 reps 25 ok 1
+powm_ms 0.2208
+rqft_full_ms 0.6955
+rqft_core_ms 0.6390
+chain_ms 0.4112
+qpower_ms 0.2215
+prescreen_ms 0.0198
+four_pairs_ms 0.0367
+inverse_ms 0.0032
+sqr_us 0.0682
+mul_us 0.0877
+reduce_us 0.1055
+triple_doublings_ms 0.5971
+triple_add_one_us 0.8564
+literal_core_ms 5.2728
+ratio_full 3.150
+ratio_core 2.894
+ratio_chain 1.862
+ratio_qpower 1.003
+ratio_triple_doublings 2.704
+=== bench 2048 1 25 11  (load: 137.40 154.77 148.05)
+n = 32076964943940404287340154742600734661436752741715391091319524034859647116947058347944833401498762845536011830819120598320493679895901473478053601455677080186202575373675411375979960795519618437075901174737305480273345348886628541643616918328171806747134455410029248108396699827850809817227722841532262238270158134168550237418612047109606381652119856160314598085568867182592170322939990953741789197914203687860474048710962829427772863646821542438887842335521855449159247740849327764882013248181481185593627652849385751376900359420263617284383572080413817114377064997607492146357075097106938360098882517752365532912709
+bits 2048 class 1 limbs 32 reps 25 ok 1
+powm_ms 1.4771
+rqft_full_ms 4.3922
+rqft_core_ms 4.2623
+chain_ms 2.7686
+qpower_ms 1.4716
+prescreen_ms 0.0316
+four_pairs_ms 0.0842
+inverse_ms 0.0072
+sqr_us 0.2357
+mul_us 0.2972
+reduce_us 0.3660
+triple_doublings_ms 4.0242
+triple_add_one_us 2.8789
+literal_core_ms 33.2464
+ratio_full 2.974
+ratio_core 2.886
+ratio_chain 1.874
+ratio_qpower 0.996
+ratio_triple_doublings 2.724
+=== bench 2048 1 25 12  (load: 137.40 154.77 148.05)
+n = 18014927878950638098270187530016553020944959791182263708397763901683520088526595140178446956206706990065862655078150086995026422407013403019076825573922710112441113462613018643602062377514711831315408194658126368602225623045627869821024431309869248223236709940455306589719960032006394710504037400796350861037723962450376065419595645920892219403420555282924555719836650848351533521686827610487522717052243028846658729764500207586612158282756375127862540838375350325445835143842059143628294758478054039739988762773037219466768532238396072343711582682979501560363047654355060859418513877138715238294022450162264530883077
+bits 2048 class 1 limbs 32 reps 25 ok 1
+powm_ms 1.4621
+rqft_full_ms 4.3760
+rqft_core_ms 4.2284
+chain_ms 2.7431
+qpower_ms 1.4662
+prescreen_ms 0.0311
+four_pairs_ms 0.0841
+inverse_ms 0.0070
+sqr_us 0.2362
+mul_us 0.3022
+reduce_us 0.3772
+triple_doublings_ms 3.9780
+triple_add_one_us 2.8692
+literal_core_ms 32.5389
+ratio_full 2.993
+ratio_core 2.892
+ratio_chain 1.876
+ratio_qpower 1.003
+ratio_triple_doublings 2.721
+=== bench 2048 3 25 11  (load: 136.57 154.31 147.93)
+n = 16249029217666537894974930798686078328009233021961219119601438246727594237282136915152634446784514261357058538526844776073230811450023129283490818020357424240570927841780476324673010841695471489413530164978557556781398424553740852061481966790442079955252868831546213079408573632670719443657256562998874416631068620895024772185075469979801984862177079210406593865204833425394288531660014302937294280315229893344454575180879590201228322591073608269358964639166765949678068255073122456905270377170475231633428942968713752980484224685294532072374767923991756693647432938839654889117411474286512627930608270011457517813027
+bits 2048 class 3 limbs 32 reps 25 ok 1
+powm_ms 1.4660
+rqft_full_ms 4.3307
+rqft_core_ms 4.2023
+chain_ms 2.7180
+qpower_ms 1.4675
+prescreen_ms 0.0310
+four_pairs_ms 0.0804
+inverse_ms 0.0071
+sqr_us 0.2359
+mul_us 0.2988
+reduce_us 0.3742
+triple_doublings_ms 3.9510
+triple_add_one_us 2.8047
+literal_core_ms 36.1393
+ratio_full 2.954
+ratio_core 2.867
+ratio_chain 1.854
+ratio_qpower 1.001
+ratio_triple_doublings 2.695
+=== bench 2048 3 25 12  (load: 136.57 154.31 147.93)
+n = 16492490507634581329215589883439540440273224583650246882698911154231460925594806539237624100869214319824810975297491735176446515986120704425156237088558970446026851850681478751309570551968143328612538049793152594079593548045006513138712459839369955949915510229264957416907823333955737250681415286095252763999541826464140048984817238914955157050025658308162686566366901325624368916041746494825638644425449920536056206707041146989582741545825853381395865885917892700502210878936446740523535810138129459737772907028346986545336770072660754746108451896167095299286694968931375510835512467796365862043740993848674116230027
+bits 2048 class 3 limbs 32 reps 25 ok 1
+powm_ms 1.4733
+rqft_full_ms 4.3454
+rqft_core_ms 4.2285
+chain_ms 2.7408
+qpower_ms 1.4691
+prescreen_ms 0.0312
+four_pairs_ms 0.0803
+inverse_ms 0.0070
+sqr_us 0.2401
+mul_us 0.3093
+reduce_us 0.3767
+triple_doublings_ms 3.9804
+triple_add_one_us 2.8772
+literal_core_ms 35.2657
+ratio_full 2.949
+ratio_core 2.870
+ratio_chain 1.860
+ratio_qpower 0.997
+ratio_triple_doublings 2.702
+=== bench 4096 1 25 11  (load: 136.57 154.31 147.93)
+n = 525119975880239452321680033466233463623317485000554300392239731400247657996097805927013485219484206425699251553613235222896725866594583988029998536482413258203315736890913638409995324560591866678828110627498382694446812217276378493547560862418172043597830572845148389342727289774289331910087344186482343790816864998724010250129825640999145176134997944813492650284687054478924176047889173451083595946908885416206507597985403042926625418969660842102775164026983099995421563408626947569603797634516159637236975877457151908657597068767957007482775957329955605946622185834056353474920048272394594634224660208436251699162763214307229675867146648340994858710464633434810669270426776172841141826409358695445645195950437754715268438350741459110529097265297384252675252447117470128575019234106773534832047465298755836860423312515291968904552222804921564395577687220609758671046970501370009007470612558881163108916269896360551838792685949350486253387349173076419292427385601279861871218955235772430350472577017053040414763502955088482433947526954518948892705704035450748081377488699761191949595445766448430939317231063563515417968204981232811412813670031112863981264538125113754708664711957292727712783273949277487468548688592015833566650638069
+bits 4096 class 1 limbs 64 reps 25 ok 1
+powm_ms 10.4993
+rqft_full_ms 31.0155
+rqft_core_ms 30.6173
+chain_ms 19.3215
+qpower_ms 10.8842
+prescreen_ms 0.0575
+four_pairs_ms 0.2578
+inverse_ms 0.0237
+sqr_us 0.7571
+mul_us 0.9058
+reduce_us 1.3938
+triple_doublings_ms 28.5777
+triple_add_one_us 9.5600
+ratio_full 2.954
+ratio_core 2.916
+ratio_chain 1.840
+ratio_qpower 1.037
+ratio_triple_doublings 2.722
+=== bench 4096 1 25 12  (load: 133.93 153.15 147.59)
+n = 749568384945084993748256118179892681035441741456795235346622560398781341721052077407881861638529184837577738356707099873915266512381926548154895325571631360108442576869555993987688426798929289741397437077849442695179525194800477554328800873241559869184710453740814673552343844579823434530148849867998539391317161631464143314244027687257734452155453284446489558331817733446474827039602107752808933207492076872533565430532921473780882673352298413639140932598714878992085650740999765837715142562687808517958474564159829021541907562821540111652057886034290061698122564728775470360703299360664168466724280578480491012077907146335861881168609428452559115319008395059783002997322019887527125263341659488064452294043837110979514754480893100032098302629054220376977843228892776279382248788238184616943266143465679724548973815480731269946863988961018237119286303092510156015276764887142144109541224694938342816092260031234195420719523067655932513037832284744645670393202932411352951958909463105089221080312922700070042436094049818489925066069553405879081130415367698318712462410970782898971076313613464743098751835940529289294264612642298482670193051150674544249669508897174347338557211705630992995643897517808261025550777523643279172975265897
+bits 4096 class 1 limbs 64 reps 25 ok 1
+powm_ms 10.3962
+rqft_full_ms 30.1706
+rqft_core_ms 30.1479
+chain_ms 19.3743
+qpower_ms 10.5373
+prescreen_ms 0.0576
+four_pairs_ms 0.2493
+inverse_ms 0.0206
+sqr_us 0.7529
+mul_us 0.8994
+reduce_us 1.4052
+triple_doublings_ms 28.9588
+triple_add_one_us 9.5350
+ratio_full 2.902
+ratio_core 2.900
+ratio_chain 1.864
+ratio_qpower 1.014
+ratio_triple_doublings 2.786
+=== bench 4096 3 25 11  (load: 129.34 150.21 146.71)
+n = 971324297336542313437139238070470804667840245121146586572134373183414042490754559200895249705446710924881314972659931162628820090293330488888120669591786899278722033402199312428976099075667725166180930805813232269189854698154009416752973056040897276708609890444424012081212479117015029703347611567445034853238714234466953753307330211228231202499109626806886666671515406771019656305273222142228323647362773331401951815325225653000810184195331044976246142138953692297212284949202019539643340845362395526950231972771107946193214587937287605799496778016623373624299651150167070760189542930882108130155496004706614012260797941287542416251385506530101958179651738015302211561287360561597745035507715179710413409682225806558962026171197923981722035493451975364120575209603915269193184664760228661652768561614866285665540062725940630125296932151953879768611347290419624930061455731139866516735639097728871456650846514778362214336295284645643555093404063445997194686852570750433300947489952937424732815481511579035974802558775691432218735950778919495814836767170027613196516612521852656221981072976664278969554137080417623079057260082962372848121556802480694203780858443638299351575821074058069652323670690547910603798079476908827259843321351
+bits 4096 class 3 limbs 64 reps 25 ok 1
+powm_ms 10.4146
+rqft_full_ms 30.5536
+rqft_core_ms 30.1497
+chain_ms 19.0889
+qpower_ms 10.6930
+prescreen_ms 0.0577
+four_pairs_ms 0.2578
+inverse_ms 0.0206
+sqr_us 0.7656
+mul_us 0.8975
+reduce_us 1.3821
+triple_doublings_ms 28.6492
+triple_add_one_us 9.5150
+ratio_full 2.934
+ratio_core 2.895
+ratio_chain 1.833
+ratio_qpower 1.027
+ratio_triple_doublings 2.751
+=== bench 4096 3 25 12  (load: 125.28 148.65 146.20)
+n = 532987915866265921620648625458809987060407478277966413165311349230477656947490575239081017739144322434305411805320991976634903336562153948177429355376212767376763200815776839745627222146391647609121974107344103436763860522726301825423727473849006752791324682472500920515145158169388863276740040071537309973467547213000045216147742019062375571598205606695200761423125374580070632154413440398285810479680681625759095593167501024018885903187210799891057796741533153029769111497187831731541508111198055986546871882649774940340859473948331324269248074500520356534507123923320342130944746770164499318152900190865454941785260751091685230722392337314676380021528143061065559962036382812189048485561458247102908241974094063261434827155169892813232808585278161026696696389421921184116955962905716942865309237938044048682061770752900326074006104262051564629520876803635174395130471995637726011384067136187938489134740583990667450480041555293743952984275276584008167666928762451174841445274506730623060371292667923843853862196764358838278030900427518409968702022880772313296795590086884567669900983375902471904064444256906736225191029081142532055278705884566495202530821085609519363609249551579633355883736324694077211564856379746059714851388491
+bits 4096 class 3 limbs 64 reps 25 ok 1
+powm_ms 10.2928
+rqft_full_ms 30.5308
+rqft_core_ms 30.4296
+chain_ms 19.4079
+qpower_ms 10.5558
+prescreen_ms 0.0555
+four_pairs_ms 0.2448
+inverse_ms 0.0210
+sqr_us 0.7512
+mul_us 0.9058
+reduce_us 1.3629
+triple_doublings_ms 28.4568
+triple_add_one_us 9.5333
+ratio_full 2.966
+ratio_core 2.956
+ratio_chain 1.886
+ratio_qpower 1.026
+ratio_triple_doublings 2.765
+exit 0
+
+################################################################################
+## [1, old driver] rqft_test.py primes 20000 7
+################################################################################
+primes: 20000 random primes of 40..600 bits (seed 7) + 26 special primes; n mod 8 histogram {1: 4959, 3: 4998, 5: 4937, 7: 5132}
+primes: fast: 2403120 pairs drawn, 601845 qualified, 601845 accepted, 0 primes with any rejection
+primes: fast == literal (inside the binary) on 10014 qualifying pairs of 5007 primes; not accepted: 0
+primes: reference: 20026 primes, one qualifying pair each, rejected 0; result lines equal to fast
+primes: histogram of the accepting index j (-1 means x^s = 1): {-1: 3351, 0: 3371, 1: 6610, 2: 3359, 3: 1632, 4: 878, 5: 414, 6: 199, 7: 99, 8: 35, 9: 29, 10: 10, 11: 7, 12: 2, 13: 1, 14: 1, 15: 1, 17: 1, 38: 1, 39: 1, 60: 1, 62: 2, 88: 1, 95: 2, 106: 1, 125: 1, 126: 1, 127: 1, 199: 2, 250: 1, 254: 1, 296: 1, 298: 1, 396: 1, 399: 1, 497: 1, 499: 1, 520: 1, 586: 1, 589: 1, 606: 1}
+primes: seconds 1426.9
+exit 0
+
+################################################################################
+## [1, old driver] rqft_test.py agree 52000 101
+################################################################################
+agree: 52000 cases (seed 101); kinds {'edge': 1595, 'family_pass': 2718, 'family_random': 1400, 'family_step4': 1357, 'family_step5': 1342, 'forced_gcd0': 774, 'forced_gcd1': 791, 'forced_gcd2': 789, 'forced_gcd3': 757, 'form_6_12_18': 2051, 'power': 2135, 'prime': 15630, 'product2': 7021, 'product3': 4715, 'product4': 2353, 'product5': 2417, 'random_odd': 2596, 'small_factor': 1559}
+agree: reference == fast on all 52000 cases (verdict, stage, j, x^((n+1)/2), x^(n+1))
+agree: outcomes {'composite/gcd': 2354, 'composite/square': 1312, 'composite/step3': 17104, 'composite/step4': 1367, 'composite/step5': 1342, 'composite/trial': 3891, 'probable_prime/pass': 14082, 'skip/symbols': 10548}
+agree: bits of n: min 30 max 677 mean 274; seconds fast 119.5 reference 727.2
+exit 0
+
+################################################################################
+## [1, old driver] rqft_test.py agree 52000 202
+################################################################################
+agree: 52000 cases (seed 202); kinds {'edge': 1596, 'family_pass': 2625, 'family_random': 1426, 'family_step4': 1279, 'family_step5': 1355, 'forced_gcd0': 742, 'forced_gcd1': 734, 'forced_gcd2': 772, 'forced_gcd3': 804, 'form_6_12_18': 2101, 'power': 2082, 'prime': 15758, 'product2': 7098, 'product3': 4733, 'product4': 2371, 'product5': 2345, 'random_odd': 2653, 'small_factor': 1526}
+agree: reference == fast on all 52000 cases (verdict, stage, j, x^((n+1)/2), x^(n+1))
+agree: outcomes {'composite/gcd': 2248, 'composite/square': 1275, 'composite/step3': 17201, 'composite/step4': 1288, 'composite/step5': 1355, 'composite/trial': 3926, 'probable_prime/pass': 14118, 'skip/symbols': 10589}
+agree: bits of n: min 28 max 689 mean 272; seconds fast 123.2 reference 718.5
+exit 0
+
+################################################################################
+## [1, old driver] rqft_test.py mc 1 31
+################################################################################
+mc: 40 composites, all prime factors > 50000; generation seconds 18.4
+mc: columns: pairs drawn | proper gcd | not qualifying | qualifying | fail S3 | fail S4 | fail S5 | ACCEPTED
+mc: 2 primes just above 50000
+      n = 50069 * 52631 (32 bits)
+      1000000 | 115 | 750246 | 249639 | 249639 | 0 | 0 | 0
+mc: 2 primes just above 50000
+      n = 50599 * 54319 (32 bits)
+      1000000 | 112 | 750617 | 249271 | 249271 | 0 | 0 | 0
+mc: 2 primes just above 50000
+      n = 50833 * 52181 (32 bits)
+      1000000 | 111 | 749951 | 249938 | 249938 | 0 | 0 | 0
+mc: 2 primes just above 50000
+      n = 50227 * 53831 (32 bits)
+      1000000 | 136 | 750119 | 249745 | 249745 | 0 | 0 | 0
+mc: 2 primes just above 50000
+      n = 50599 * 50821 (32 bits)
+      1000000 | 119 | 750219 | 249662 | 249662 | 0 | 0 | 0
+mc: 2 primes just above 50000
+      n = 51343 * 52999 (32 bits)
+      1000000 | 124 | 749467 | 250409 | 250409 | 0 | 0 | 0
+mc: 3 primes just above 50000
+      n = 50821 * 53959 * 54277 (48 bits)  [Lemma 2.12 bound for this n, all-inert part: 7.373e-25]
+      1000000 | 175 | 749486 | 250339 | 250339 | 0 | 0 | 0
+mc: 3 primes just above 50000
+      n = 50147 * 50857 * 54151 (47 bits)  [Lemma 2.12 bound for this n, all-inert part: 3.539e-26]
+      1000000 | 192 | 749080 | 250728 | 250728 | 0 | 0 | 0
+mc: 3 primes just above 50000
+      n = 50329 * 50777 * 53699 (47 bits)  [Lemma 2.12 bound for this n, all-inert part: 7.885e-26]
+      1000000 | 159 | 749129 | 250712 | 250712 | 0 | 0 | 0
+mc: 3 primes just above 50000
+      n = 51343 * 52999 * 54091 (48 bits)  [Lemma 2.12 bound for this n, all-inert part: 6.231e-27]
+      1000000 | 169 | 750156 | 249675 | 249675 | 0 | 0 | 0
+mc: 3 primes just above 50000
+      n = 52289 * 52529 * 52957 (48 bits)  [Lemma 2.12 bound for this n, all-inert part: 6.381e-27]
+      1000000 | 125 | 750419 | 249456 | 249456 | 0 | 0 | 0
+mc: 3 primes just above 50000
+      n = 50513 * 51197 * 53299 (47 bits)  [Lemma 2.12 bound for this n, all-inert part: 1.340e-22]
+      1000000 | 187 | 749660 | 250153 | 250153 | 0 | 0 | 0
+mc: 2 primes of 40..64 bits
+      n = 24530530888867 * 69566598944197 (91 bits)
+      500000 | 0 | 374866 | 125134 | 125134 | 0 | 0 | 0
+mc: 3 primes of 40..64 bits
+      n = 111731836625569 * 1466732286130225957 * 1778962257789774599 (168 bits)  [Lemma 2.12 bound for this n, all-inert part: 1.588e-99]
+      500000 | 0 | 374532 | 125468 | 125468 | 0 | 0 | 0
+mc: 2 primes of 40..64 bits
+      n = 5170800995729 * 798599810858568473 (102 bits)
+      500000 | 0 | 375101 | 124899 | 124899 | 0 | 0 | 0
+mc: 3 primes of 40..64 bits
+      n = 1180478557949 * 12286528360559 * 2715789631302793 (135 bits)  [Lemma 2.12 bound for this n, all-inert part: 8.701e-80]
+      500000 | 0 | 374977 | 125023 | 125023 | 0 | 0 | 0
+mc: 2 primes of 40..64 bits
+      n = 17927028215061869 * 22066867023944647 (109 bits)
+      500000 | 0 | 374635 | 125365 | 125365 | 0 | 0 | 0
+mc: 3 primes of 40..64 bits
+      n = 15451190098931 * 26549102743934789 * 89559634848685021 (155 bits)  [Lemma 2.12 bound for this n, all-inert part: 1.250e-89]
+      500000 | 0 | 374907 | 125093 | 125093 | 0 | 0 | 0
+mc: 2 primes of 100..256 bits
+      n = 19165570377364963228480818157244578728256431463 * 7330118829032491640740252627862834167018858180751 (317 bits)
+      100000 | 0 | 74984 | 25016 | 25016 | 0 | 0 | 0
+mc: 3 primes of 100..256 bits
+      n = 201641343389241697848944586854663910768172488743 * 2479486262394280500629330217438014365626496796639 * 44882780998073099761357035029422020539891655162998051 (493 bits)  [Lemma 2.12 bound for this n, all-inert part: 3.485e-294]
+      100000 | 0 | 75222 | 24778 | 24778 | 0 | 0 | 0
+mc: 2 primes of 100..256 bits
+      n = 30628354660439498213602328639143093634029249457216158565417 * 9444454716435684135273075976392588643562579047358703757693451069 (407 bits)
+      100000 | 0 | 75095 | 24905 | 24905 | 0 | 0 | 0
+mc: 3 primes of 100..256 bits
+      n = 280889267989712772512255645428242221975617877 * 199689137057644690423693216920080607652601589863 * 1512859103174168342568301388375668324316706044070027362578529096249639372819 (555 bits)  [Lemma 2.12 bound for this n, all-inert part: 0.000e+00]
+      100000 | 0 | 74733 | 25267 | 25267 | 0 | 0 | 0
+mc: L2.7: p^3
+      n = 50021 * 50021 * 50021 (47 bits)
+      1000000 | 56 | 750296 | 249648 | 249648 | 0 | 0 | 0
+mc: L2.7: p^2 q, q = 2p-1
+      n = 50077 * 50077 * 100153 (48 bits)
+      1000000 | 81 | 749231 | 250688 | 250688 | 0 | 0 | 0
+mc: L2.9: twin primes p (p+2)
+      n = 50021 * 50023 (32 bits)
+      1000000 | 125 | 749264 | 250611 | 125390 | 125221 | 0 | 0
+mc: L2.9: p (2p-1)
+      n = 50077 * 100153 (33 bits)
+      1000000 | 94 | 749785 | 250121 | 250121 | 0 | 0 | 0
+mc: L2.9: p (2p+1), (p+1) | (q+1)
+      n = 50021 * 100043 (33 bits)
+      1000000 | 104 | 749556 | 250340 | 250340 | 0 | 0 | 0
+mc: L2.9: p q, q = 2(p-1)-1, (p-1) | (q+1)
+      n = 50023 * 100043 (33 bits)
+      4000000 | 355 | 2999934 | 999711 | 874429 | 125282 | 0 | 0
+mc: L2.9: p q, q = (p^2+1)/2, (q-1) | (p^2-1)
+      n = 50101 * 1255055101 (46 bits)
+      1000000 | 50 | 750538 | 249412 | 249412 | 0 | 0 | 0
+mc: L2.9: p q, p = 12 (q^2-1) + 1
+      n = 50021 * 30025205281 (51 bits)
+      1000000 | 67 | 749568 | 250365 | 250365 | 0 | 0 | 0
+mc: L2.11: (6m+1)(12m+1)(18m+1)
+      n = 50647 * 101293 * 151939 (50 bits)  [Lemma 2.12 bound for this n, all-inert part: 2.004e-15]
+      1000000 | 113 | 750151 | 249736 | 249736 | 0 | 0 | 0
+mc: L2.11: (6m+1)(12m+1)(18m+1)
+      n = 50821 * 101641 * 152461 (50 bits)  [Lemma 2.12 bound for this n, all-inert part: 4.960e-17]
+      1000000 | 121 | 750182 | 249697 | 249697 | 0 | 0 | 0
+mc: L2.11: 3 primes, largest prod gcd(n-p,p^2-1)/n^2 of 200000 random triples (3.73e-17)
+      n = 51001 * 53401 * 54001 (48 bits)  [Lemma 2.12 bound for this n, all-inert part: 1.349e-18]
+      1000000 | 167 | 750206 | 249627 | 249627 | 0 | 0 | 0
+mc: L2.12: 5 primes = +-3 mod 8 just above 50000
+      n = 51691 * 51971 * 52691 * 53381 * 54269 (79 bits)  [Lemma 2.12 bound for this n, all-inert part: 1.344e-40]
+      1000000 | 286 | 749813 | 249901 | 249901 | 0 | 0 | 0
+mc: L2.12: 5 primes = +-3 mod 8 just above 50000
+      n = 50147 * 50411 * 51893 * 52069 * 54293 (79 bits)  [Lemma 2.12 bound for this n, all-inert part: 7.509e-45]
+      1000000 | 334 | 750327 | 249339 | 249339 | 0 | 0 | 0
+mc: L2.12: 5 primes = +-3 mod 8 just above 50000
+      n = 50723 * 51899 * 52861 * 53101 * 54347 (79 bits)  [Lemma 2.12 bound for this n, all-inert part: 7.204e-42]
+      1000000 | 326 | 750985 | 248689 | 248689 | 0 | 0 | 0
+mc: L2.12: 5 primes = +-3 mod 8 just above 50000
+      n = 50683 * 51197 * 51539 * 51803 * 52067 (79 bits)  [Lemma 2.12 bound for this n, all-inert part: 3.969e-44]
+      1000000 | 317 | 749627 | 250056 | 250056 | 0 | 0 | 0
+mc: L2.12: 5 primes = +-3 mod 8, largest Lemma-2.12 count bound of 300000 random 5-sets
+      n = 50909 * 56923 * 59509 * 73309 * 108109 (81 bits)  [Lemma 2.12 bound for this n, all-inert part: 1.115e-30]
+      2000000 | 454 | 1499882 | 499664 | 499664 | 0 | 0 | 0
+mc: L2.12: 7 primes = +-3 mod 8 just above 50000
+      n = 50741 * 51109 * 52147 * 52181 * 52837 * 53939 * 54011 (110 bits)  [Lemma 2.12 bound for this n, all-inert part: 2.177e-55]
+      500000 | 176 | 375004 | 124820 | 124820 | 0 | 0 | 0
+mc: L2.12: 7 primes = +-3 mod 8 just above 50000
+      n = 50923 * 51203 * 51563 * 52379 * 53101 * 53147 * 53899 (110 bits)  [Lemma 2.12 bound for this n, all-inert part: 1.645e-59]
+      500000 | 207 | 374655 | 125138 | 125138 | 0 | 0 | 0
+mc: TOTAL  36400000 | 5157 | 27296605 | 9098238 | 8847735 | 250503 | 0 | 0
+mc: qualifying pairs 9098238, accepted 0; 1/7710 of the qualifying pairs would be 1180.1
+mc: seconds 533.0
+exit 0

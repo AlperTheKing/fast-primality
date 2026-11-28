@@ -1,0 +1,10 @@
+{
+  "inputs/1536-phi4-minus-0.txt": "8a7d2e27c7d63236e1acc7361d0c2c92b0da5bf51b8e243cc1b01b1231924150",
+  "inputs/1536-phi4-plus-0.txt": "bf9d460afcd32b7fa422af92fd346dfd74ab2d56678016883762eda701d6a6aa",
+  "inputs/1536-phi8-minus-0.txt": "cbf6840f81e4676f1d2f6df982f77ab52ceac798c18a64ab589542fdd4b85979",
+  "inputs/1536-phi8-plus-0.txt": "07319aba584b3ccf978015b6ca6832745e158c8859a481ec4a29148a3d6da648",
+  "inputs/1536-s7-minus-0.txt": "c08315bf55c08d171364a3deee55035b7012f8e5484948d3cf8b6b6b2f07b1ff",
+  "inputs/1536-s7-plus-0.txt": "9256e1471eab4fc636fb35cf8f54144aaff6cc77b74d1f43d2d249ae96190208",
+  "inputs/1536-composite-0.txt": "23d0ab7c2d775b71d7ad4f4b4ad097d19286ab8d0461329209b5ba21d4fbfe46",
+  "inputs/1536-composite-1.txt": "418a95537ec79d4b5b2d53cca1928de393d75199d676d41af66d185c1ed0ed6d"
+}

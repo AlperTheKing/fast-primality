@@ -1,0 +1,8 @@
+[package]
+name = "kfuzz"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+grhprime = { path = "../../../../.." }
+neon-kernel = { path = "../../../../../vendor/neon-kernel-r2" }

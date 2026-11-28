@@ -1,0 +1,243 @@
+sampler_bound_B_check.py   python 3.11.16, numpy 2.4.6, mpmath 1.3.0, sympy 1.14.0
+====================================================================================================
+0. constants
+   -zeta'/zeta(1.25) = 3.46665448124476    psi(0.625) = -1.45270876457657    psi(1.125) = -0.388492663295855
+   -zeta'/zeta(1.5) = 1.50523535578827    psi(0.75) = -1.08586087978647    psi(1.25) = -0.227453533376265
+   -zeta'/zeta(2.0) = 0.569960993094533    psi(1.0) = -0.577215664901533    psi(1.5) = 0.0364899739785765
+   cH0 = 3.49424583081   cH1 = 3.06241708933   cH2 = 2.02173259883   cBDY = 13.2232215478
+   3 cH2 = 6.065197796   3(cH1 + 2 cH0) = 30.15272625   3 cH0 (|zeta'/zeta(2)| + log 2) + 3/4 = 13.99083141
+   parity a=0:  A_3(f) = min( log f/5 + 0.8671740624 , 4 log f/15 + 0.2079679856 , 2 log f/5 + -0.2328094258 )
+                A_2(f) = min( 2 log f/3 + 0.519919964 , log f + -0.5820235646 )
+   parity a=1:  A_3(f) = min( log f/5 + 1.080017283 , 4 log f/15 + 0.4368766113 , 2 log f/5 + 0.01267282973 )
+                A_2(f) = min( 2 log f/3 + 1.092191528 , log f + 0.03168207432 )
+====================================================================================================
+1. kernel constants of Lemma 5.2: exact polynomial identities (sympy, rational arithmetic)
+   kappa_3(3/4)=2/5: 9*cubic-100(9/16+u)^2 = u(9u^2-(85/4)u+531/16) identity OK
+      discriminant of 9u^2-(85/4)u+531/16 = -11891/16 (negative: True)
+   kappa_3(1)=8/15:  64*cubic-225(1+u)^2 = 64u^3+335u^2+586u    identity OK
+   kappa_3(3/2)=4/5: 36(1/4+u)(25/4+u)-25(9/4+u) = 36u^2+209u   identity OK
+   kappa_2(1)=4/3:   16(1/4+u)(9/4+u)-9(1+u)^2 = 7u^2+22u       identity OK
+   kappa_2(3/2)=2:   9(1/4+u)-(9/4+u) = 8u                      identity OK
+      grid sup of (t^2+g^2)/(t|rho(rho+1)(rho+2)|), t=0.75: 0.400000000000   claimed kappa_3 = 0.400000000000
+      grid sup of (t^2+g^2)/(t|rho(rho+1)(rho+2)|), t=1.00: 0.533333333333   claimed kappa_3 = 0.533333333333
+      grid sup of (t^2+g^2)/(t|rho(rho+1)(rho+2)|), t=1.50: 0.800000000000   claimed kappa_3 = 0.800000000000
+      grid sup of (t^2+g^2)/(t|rho(rho+1)|),        t=1.00: 1.333333333333   claimed kappa_2 = 1.333333333333
+      grid sup of (t^2+g^2)/(t|rho(rho+1)|),        t=1.50: 2.000000000000   claimed kappa_2 = 2.000000000000
+      (informative) min over t of kappa_3(t) = 0.3904 at t = 0.732 ;  (1/2pi) int dgamma/|rho(rho+1)(rho+2)| = 0.17598828  (must be <= kappa_3/2 = 0.2)
+   kernel identities: ALL OK
+[    1.2s]
+====================================================================================================
+2. evaluation of the bound for T = 2^64
+   J(T)/(T^2.5/log T)  = 1.07749845566   (integral, tanh-sinh quadrature)
+   J*(T)/(T^2.5/log T) = 1.08519747063   (closed form, proved in the note)
+   PP*(T)/(T^2.5/log T) = 1.26622848873
+   D_low0(T)/(T^3/log T) = 0.9999999999999999998373697
+   linear closed form, valid for 3 <= q, log q <= 2^25 log 2:
+        delta(q, 2^64) <= (a log q + c) / 2^32   with   a = 1.30223721331 ,  c = 10.8308783203
+        rounded up:  a = 1.3023 , c = 10.9   (a_exact <= a: True, c_exact <= c: True)
+
+   table  (delta_lin = (1.3023 log q + 10.9)/2^32 ; delta_closed: Lemma B with J*, PP* ; delta_int: with the integral J)
+        log2(q)          log q      delta_lin   delta_closed      delta_int
+           1024         709.78   2.177549e-07   2.177284e-07   2.161900e-07
+           4096        2839.13   8.634059e-07   8.633483e-07   8.572295e-07
+          16384       11356.52   3.446010e-06   3.445828e-06   3.421388e-06
+          65536       45426.09   1.377643e-05   1.377575e-05   1.367802e-05
+         131072       90852.19   2.755032e-05   2.754897e-05   2.735353e-05
+        1048576      726817.50   2.203848e-04   2.203741e-04   2.188107e-04
+       16777216    11629079.97   3.526118e-03   3.525948e-03   3.500933e-03
+
+   largest log q with bound < 4e-04 :  linear form 1.319186e+06 (log2 q = 1.903183e+06) ; closed form 1.319250e+06 ; integral form 1.328676e+06 (log2 q = 1.916875e+06)
+   largest log q with bound < 5e-03 :  linear form 1.648992e+07 (log2 q = 2.378993e+07) ; closed form 1.649072e+07 ; integral form 1.660855e+07 (log2 q = 2.396107e+07)
+   on the program domain log q < 131072 log 2 = 90852.19 :  delta < 2.755032e-05 (linear form), 2.754897e-05 (closed form)
+       breakdown there: zero term 6 A_3 J*/Den = 2.754808e-05 ; prime powers 3 PP*/Den = 8.845e-10 ; all T^2-terms = 5.254e-12
+   grid check on log 3 <= log q <= 2^25 log 2 (4001 points): delta_closed increasing: True ; delta_closed <= delta_lin: True ; max ratio 0.999952
+   section 2: OK
+[   15.4s]
+====================================================================================================
+3. Lemmas 3.1, 3.2, 3.3, 7.1, 7.2, inequality (2.2) and E1 against direct computation
+   (a) Taylor kernel identity at T=1000, six values of n: max relative error 1.7026e-31
+       moments of nu_T: int (x-1)^2 = H(1), int 2(x-1) = |H'(1)|, int 2 = H''(1): max relative error 1.1867e-31
+       H(1)/T^2 = 3.4852411 <= cH0 = 3.4942458 ;  |H'(1)|/T^2 = 3.0572166 <= cH1 = 3.0624171 ;  H''(1)/T^2 = 2.0178111 <= cH2 = 2.0217326
+   (b) J(T): definition vs (15/16)-form vs closed form J*  (unit T^2.5/log T)
+       T=2^16   J_def=2.0879461384  J_(15/16)=2.0879461384  J*=3.95216324217   OK
+       T=2^20   J_def=1.54811439803  J_(15/16)=1.54811439803  J*=2.71789295508   OK
+       T=2^22   J_def=1.41593768753  J_(15/16)=1.41593768753  J*=2.33155301646   OK
+       T=2^32   J_def=1.18555091587  J_(15/16)=1.18555091587  J*=1.43405725224   OK
+   (c) PP(T) exact vs PP*(T);  sum of w(p) vs D_low0(T);  Rosser-Schoenfeld (3.5),(3.6) for integers 17 <= m < min(T,2^22)
+       T=2^16  PP/T^2=22.5236 PP*/T^2=69.1935 | sum_w/D_low0=1.213341 | pi(m)>m/log m: True, pi(m)<1.25506 m/log m: True   OK
+       T=2^20  PP/T^2=61.6087 PP*/T^2=187.2786 | sum_w/D_low0=1.163583 | pi(m)>m/log m: True, pi(m)<1.25506 m/log m: True   OK
+       T=2^22  PP/T^2=105.2297 PP*/T^2=312.4805 | sum_w/D_low0=1.145924 | pi(m)>m/log m: True, pi(m)<1.25506 m/log m: True   OK
+       T=2^24  PP/T^2=182.8437 PP*/T^2=527.4384 | sum_w/D_low0=1.131549 | pi(m)>m/log m: True, pi(m)<1.25506 m/log m: True   OK
+       T=2^26  PP/T^2=323.2343 PP*/T^2=901.4124 | sum_w/D_low0=1.119674 | pi(m)>m/log m: True, pi(m)<1.25506 m/log m: True   OK
+   section 3: OK
+[   35.5s]
+====================================================================================================
+4. explicit formula (4.1) of Proposition 4.1 [EF] and the identity of Lemma 5.1 [ZS] against actual zeros of L(s,chi)
+   chi_-3 (mod 3, real, odd): 68 zeros with |gamma| <= 80.0 (main term of the counting formula: 67.3)   [8.1s]
+          x=2.5    Psi_2=(-0.1732867951 + 0.0j)       |EF residual|=1.96e-5    allowed (truncation of the zero sum) 0.00305
+          x=7.0    Psi_2=(-17.52810654 + 0.0j)        |EF residual|=0.000333   allowed (truncation of the zero sum) 0.0401
+          x=19.3   Psi_2=(-238.9808636 + 0.0j)        |EF residual|=0.0455     allowed (truncation of the zero sum) 0.506
+          x=60.0   Psi_2=(-2642.869984 + 0.0j)        |EF residual|=0.662      allowed (truncation of the zero sum) 8.62
+          x=200.0  Psi_2=(-38219.08303 + 0.0j)        |EF residual|=8.86       allowed (truncation of the zero sum) 175.0
+          ZS  sigma=1.25: zeros 0.0709603 + tail 0.01385 = 0.0848151 vs formula 0.0847622 (rel.diff 0.00062)
+          ZS  sigma=1.5: zeros 0.0943177 + tail 0.01847 = 0.112791 vs formula 0.11272 (rel.diff 0.00063)
+          ZS  sigma=2.0: zeros 0.140233 + tail 0.02771 = 0.167943 vs formula 0.167835 (rel.diff 0.00064)
+          Z_3 = 0.00692605 <= A_3 = 0.4521 ;  Z_2 = 0.112627 <= A_2 = 1.1303     OK
+   chi_-4 (mod 4, real, odd): 74 zeros with |gamma| <= 80.0 (main term of the counting formula: 74.6)   [7.6s]
+          x=2.5    Psi_2=(0.0 + 0.0j)                 |EF residual|=4.97e-5    allowed (truncation of the zero sum) 0.00327
+          x=7.0    Psi_2=(-11.14004497 + 0.0j)        |EF residual|=0.000146   allowed (truncation of the zero sum) 0.0429
+          x=19.3   Psi_2=(-189.2867753 + 0.0j)        |EF residual|=0.0352     allowed (truncation of the zero sum) 0.541
+          x=60.0   Psi_2=(-2342.072216 + 0.0j)        |EF residual|=1.14       allowed (truncation of the zero sum) 9.22
+          x=200.0  Psi_2=(-23039.55476 + 0.0j)        |EF residual|=3.46       allowed (truncation of the zero sum) 187.0
+          ZS  sigma=1.25: zeros 0.101432 + tail 0.01471 = 0.116146 vs formula 0.116249 (rel.diff 0.00089)
+          ZS  sigma=1.5: zeros 0.13446 + tail 0.01962 = 0.154078 vs formula 0.154215 (rel.diff 0.00089)
+          ZS  sigma=2.0: zeros 0.198462 + tail 0.02943 = 0.227888 vs formula 0.228093 (rel.diff 0.00089)
+          Z_3 = 0.0128368 <= A_3 = 0.5672 ;  Z_2 = 0.153658 <= A_2 = 1.4180     OK
+   chi_5  (mod 5, real, even): 80 zeros with |gamma| <= 80.0 (main term of the counting formula: 80.3)   [14.6s]
+          x=2.5    Psi_2=(-0.1732867951 + 0.0j)       |EF residual|=4.21e-6    allowed (truncation of the zero sum) 0.00343
+          x=7.0    Psi_2=(-28.66815151 + 0.0j)        |EF residual|=0.000604   allowed (truncation of the zero sum) 0.045
+          x=19.3   Psi_2=(-547.2225883 + 0.0j)        |EF residual|=0.0394     allowed (truncation of the zero sum) 0.568
+          x=60.0   Psi_2=(-9236.575791 + 0.0j)        |EF residual|=0.178      allowed (truncation of the zero sum) 9.68
+          x=200.0  Psi_2=(-156057.9773 + 0.0j)        |EF residual|=1.63       allowed (truncation of the zero sum) 196.0
+          ZS  sigma=1.25: zeros 0.101699 + tail 0.01538 = 0.117078 vs formula 0.117086 (rel.diff 7.1e-5)
+          ZS  sigma=1.5: zeros 0.134988 + tail 0.02051 = 0.155494 vs formula 0.155504 (rel.diff 6.9e-5)
+          ZS  sigma=2.0: zeros 0.199945 + tail 0.03076 = 0.230703 vs formula 0.230717 (rel.diff 6.2e-5)
+          Z_3 = 0.0116237 <= A_3 = 0.4110 ;  Z_2 = 0.155162 <= A_2 = 1.0274     OK
+   chi_8  (mod 8, real, even): 92 zeros with |gamma| <= 80.0 (main term of the counting formula: 92.3)   [13.5s]
+          x=2.5    Psi_2=(0.0 + 0.0j)                 |EF residual|=3.06e-5    allowed (truncation of the zero sum) 0.00378
+          x=7.0    Psi_2=(-24.01554827 + 0.0j)        |EF residual|=0.000137   allowed (truncation of the zero sum) 0.0496
+          x=19.3   Psi_2=(-462.3268798 + 0.0j)        |EF residual|=0.0506     allowed (truncation of the zero sum) 0.626
+          x=60.0   Psi_2=(-7498.077444 + 0.0j)        |EF residual|=0.105      allowed (truncation of the zero sum) 10.7
+          x=200.0  Psi_2=(-123822.2392 + 0.0j)        |EF residual|=13.2       allowed (truncation of the zero sum) 216.0
+          ZS  sigma=1.25: zeros 0.158784 + tail 0.01678 = 0.175565 vs formula 0.175567 (rel.diff 1.2e-5)
+          ZS  sigma=1.5: zeros 0.209882 + tail 0.02238 = 0.232257 vs formula 0.232259 (rel.diff 9.7e-6)
+          ZS  sigma=2.0: zeros 0.307408 + tail 0.03356 = 0.340972 vs formula 0.340973 (rel.diff 4.3e-6)
+          Z_3 = 0.0238933 <= A_3 = 0.5990 ;  Z_2 = 0.231303 <= A_2 = 1.4974     OK
+   chi mod 5 with chi(2)=i (complex, odd): 80 zeros with |gamma| <= 80.0 (main term of the counting formula: 80.3)   [26.2s]
+          x=2.5    Psi_2=(0.0 + 0.1732867951j)        |EF residual|=5.21e-5    allowed (truncation of the zero sum) 0.00343
+          x=7.0    Psi_2=(-6.238324625 - 0.2491171047j) |EF residual|=0.000395   allowed (truncation of the zero sum) 0.045
+          x=19.3   Psi_2=(-106.3362226 + 34.63536225j) |EF residual|=0.0316     allowed (truncation of the zero sum) 0.568
+          x=60.0   Psi_2=(-2128.443757 + 653.4297381j) |EF residual|=1.15       allowed (truncation of the zero sum) 9.68
+          x=200.0  Psi_2=(-29388.17856 - 1592.526914j) |EF residual|=14.8       allowed (truncation of the zero sum) 196.0
+          ZS  sigma=1.25: zeros 0.135923 + tail 0.01538 = 0.151302 vs formula 0.151366 (rel.diff 0.00043)
+          ZS  sigma=1.5: zeros 0.179338 + tail 0.02051 = 0.199843 vs formula 0.199929 (rel.diff 0.00043)
+          ZS  sigma=2.0: zeros 0.261477 + tail 0.03076 = 0.292235 vs formula 0.292362 (rel.diff 0.00043)
+          Z_3 = 0.0214924 <= A_3 = 0.6564 ;  Z_2 = 0.198887 <= A_2 = 1.6411     OK
+   chi mod 7 with chi(3)=e(1/3) (complex, even): 88 zeros with |gamma| <= 80.0 (main term of the counting formula: 88.9)   [44.1s]
+          x=2.5    Psi_2=(-0.08664339757 - 0.1500707667j) |EF residual|=4.35e-5    allowed (truncation of the zero sum) 0.00368
+          x=7.0    Psi_2=(-23.7912762 + 0.04303287159j) |EF residual|=0.000239   allowed (truncation of the zero sum) 0.0483
+          x=19.3   Psi_2=(-457.3186739 - 23.03913534j) |EF residual|=0.0413     allowed (truncation of the zero sum) 0.609
+          x=60.0   Psi_2=(-8371.469044 - 746.5238671j) |EF residual|=0.854      allowed (truncation of the zero sum) 10.4
+          x=200.0  Psi_2=(-150880.8787 - 9583.362115j) |EF residual|=16.5       allowed (truncation of the zero sum) 211.0
+          ZS  sigma=1.25: zeros 0.145802 + tail 0.01638 = 0.162185 vs formula 0.162258 (rel.diff 0.00045)
+          ZS  sigma=1.5: zeros 0.192681 + tail 0.02184 = 0.214525 vs formula 0.214622 (rel.diff 0.00045)
+          ZS  sigma=2.0: zeros 0.282101 + tail 0.03277 = 0.314867 vs formula 0.315011 (rel.diff 0.00046)
+          Z_3 = 0.0216786 <= A_3 = 0.5456 ;  Z_2 = 0.21364 <= A_2 = 1.3639     OK
+   EF residuals: at most 0.00052 of |Psi_2| ; the truncation allowance exceeds the residual by a factor >= 8.08 in all 30 cases
+   section 4: OK
+[  149.6s]
+====================================================================================================
+4b. explicit formula integrated against nu_T (identity behind (6.1), Proposition 6.1) at T' = 2^20, and the inequalities of its proof
+   J(T') by Gauss-Legendre 1.2573244943e+14, by tanh-sinh 1.2573244943e+14 (relative difference 0.0e+00)
+   chi_-3 (mod 3, real, odd)
+        S_Lambda/T^2: direct -1.717981+0.000000i ; from zeros -1.716938-0.000000i ; |difference| 1.04e-03 (allowed by truncation at |gamma|<=80: 3.53e-02)
+        zero part |ZP|/T^2 = 0.59598 <= 2 Z_3 J/T^2 = 1.58403 ; lower-order part 1.12096 <= 5.24353 ; trivial zeros |sum U|/T^2 = 0.95574 <= V_a/T^2 = 3.49425   OK
+   chi_-4 (mod 4, real, odd)
+        S_Lambda/T^2: direct -0.215550+0.000000i ; from zeros -0.216875+0.000000i ; |difference| 1.32e-03 (allowed by truncation at |gamma|<=80: 3.78e-02)
+        zero part |ZP|/T^2 = 0.45536 <= 2 Z_3 J/T^2 = 2.93586 ; lower-order part 0.67224 <= 5.37581 ; trivial zeros |sum U|/T^2 = 0.95574 <= V_a/T^2 = 3.49425   OK
+   chi_5  (mod 5, real, even)
+        S_Lambda/T^2: direct -4.934616+0.000000i ; from zeros -4.932536+0.000000i ; |difference| 2.08e-03 (allowed by truncation at |gamma|<=80: 3.97e-02)
+        zero part |ZP|/T^2 = 1.10196 <= 2 Z_3 J/T^2 = 2.65842 ; lower-order part 3.83057 <= 8.00352 ; trivial zeros |sum U|/T^2 = 3.42956 <= V_a/T^2 = 5.41776   OK
+   chi_8  (mod 8, real, even)
+        S_Lambda/T^2: direct -4.374118+0.000000i ; from zeros -4.374103+0.000000i ; |difference| 1.56e-05 (allowed by truncation at |gamma|<=80: 4.37e-02)
+        zero part |ZP|/T^2 = 1.26679 <= 2 Z_3 J/T^2 = 5.46454 ; lower-order part 3.10732 <= 8.35773 ; trivial zeros |sum U|/T^2 = 3.42956 <= V_a/T^2 = 5.41776   OK
+   chi mod 5 with chi(2)=i (complex, odd)
+        S_Lambda/T^2: direct 0.306917+0.209803i ; from zeros 0.306140+0.209762i ; |difference| 7.79e-04 (allowed by truncation at |gamma|<=80: 3.97e-02)
+        zero part |ZP|/T^2 = 0.65992 <= 2 Z_3 J/T^2 = 4.91545 ; lower-order part 0.48867 <= 5.82733 ; trivial zeros |sum U|/T^2 = 0.95574 <= V_a/T^2 = 3.49425   OK
+   chi mod 7 with chi(3)=e(1/3) (complex, even)
+        S_Lambda/T^2: direct -5.549672-0.410933i ; from zeros -5.548304-0.411885i ; |difference| 1.67e-03 (allowed by truncation at |gamma|<=80: 4.26e-02)
+        zero part |ZP|/T^2 = 2.23485 <= 2 Z_3 J/T^2 = 4.95803 ; lower-order part 3.32933 <= 8.34799 ; trivial zeros |sum U|/T^2 = 3.42956 <= V_a/T^2 = 5.41776   OK
+   section 4b: OK
+[  151.0s]
+====================================================================================================
+5. SANITY EXPERIMENT: true b(chi) for all nonprincipal characters modulo q' at scaled-down T'
+   self-test of the character-group code (conductor, parity, FFT convention; brute force for q=3..64): OK
+   T'=2^16: J/T^2=48.1963, PP/T^2=22.5236, D_low0/T^2=5909.01 ; closed forms: J*/T^2=91.2283, PP*/T^2=69.1935   [  151.2s]
+   all q' in [3,1000]: T'=2^16, 998 moduli, 303192 nonprincipal characters
+        max true/bound (Lemma B, conductor and parity of each chi, J integral, PP exact) = 0.1866 at q'=55, conductor 5, parity a=0: b=7.942770e-03, delta=4.257510e-02
+        max true/bound (bound in (q,T) only: f=q, omega<=1+log q/log 3)              = 0.1689 at q'=677: max b=2.630347e-02, delta=1.556938e-01
+        max true/bound (closed forms J*, PP* instead of J, PP)                        = 0.0971
+        largest ratios: 0.187 (q'=880,f=5,a=0); 0.187 (q'=605,f=5,a=0); 0.187 (q'=550,f=5,a=0); 0.187 (q'=440,f=5,a=0); 0.187 (q'=275,f=5,a=0)
+   special and large q': T'=2^16, 14 moduli, 1319556 nonprincipal characters
+        max true/bound (Lemma B, conductor and parity of each chi, J integral, PP exact) = 0.1934 at q'=1000003, conductor 1000003, parity a=0: b=4.786556e-02, delta=2.475158e-01
+        max true/bound (bound in (q,T) only: f=q, omega<=1+log q/log 3)              = 0.1805 at q'=1000003: max b=4.846875e-02, delta=2.685471e-01
+        max true/bound (closed forms J*, PP* instead of J, PP)                        = 0.1113
+        largest ratios: 0.193 (q'=1000003,f=1000003,a=0); 0.186 (q'=131071,f=131071,a=0); 0.179 (q'=3125,f=5,a=0); 0.177 (q'=1009,f=1009,a=1); 0.173 (q'=65537,f=65537,a=1)
+        time for this T': 0.5s
+   T'=2^20: J/T^2=114.3530, PP/T^2=61.6087, D_low0/T^2=75638.55 ; closed forms: J*/T^2=200.7598, PP*/T^2=187.2786   [  151.8s]
+   all q' in [3,3000]: T'=2^20, 2998 moduli, 2733188 nonprincipal characters
+        max true/bound (Lemma B, conductor and parity of each chi, J integral, PP exact) = 0.2809 at q'=2201, conductor 2201, parity a=1: b=7.879334e-03, delta=2.805450e-02
+        max true/bound (bound in (q,T) only: f=q, omega<=1+log q/log 3)              = 0.2781 at q'=2201: max b=7.879334e-03, delta=2.833499e-02
+        max true/bound (closed forms J*, PP* instead of J, PP)                        = 0.1573
+        largest ratios: 0.281 (q'=2201,f=2201,a=1); 0.279 (q'=586,f=293,a=0); 0.279 (q'=293,f=293,a=0); 0.279 (q'=1172,f=293,a=0); 0.279 (q'=2344,f=293,a=0)
+   special and large q': T'=2^20, 16 moduli, 2907994 nonprincipal characters
+        max true/bound (Lemma B, conductor and parity of each chi, J integral, PP exact) = 0.2783 at q'=1048583, conductor 1048583, parity a=1: b=1.172469e-02, delta=4.212930e-02
+        max true/bound (bound in (q,T) only: f=q, omega<=1+log q/log 3)              = 0.2747 at q'=1048583: max b=1.172469e-02, delta=4.268613e-02
+        max true/bound (closed forms J*, PP* instead of J, PP)                        = 0.1595
+        largest ratios: 0.278 (q'=1048583,f=1048583,a=1); 0.276 (q'=1000003,f=1000003,a=1); 0.270 (q'=131071,f=131071,a=0); 0.265 (q'=65537,f=65537,a=0); 0.263 (q'=15625,f=5,a=0)
+        time for this T': 2.7s
+   T'=2^22: J/T^2=190.1630, PP/T^2=105.2297, D_low0/T^2=275049.88 ; closed forms: J*/T^2=313.1318, PP*/T^2=312.4805   [  155.0s]
+   all q' in [3,1200]: T'=2^22, 1198 moduli, 436586 nonprincipal characters
+        max true/bound (Lemma B, conductor and parity of each chi, J integral, PP exact) = 0.3128 at q'=763, conductor 763, parity a=1: b=3.456379e-03, delta=1.105130e-02
+        max true/bound (bound in (q,T) only: f=q, omega<=1+log q/log 3)              = 0.3109 at q'=763: max b=3.456379e-03, delta=1.111789e-02
+        max true/bound (closed forms J*, PP* instead of J, PP)                        = 0.1797
+        largest ratios: 0.313 (q'=763,f=763,a=1); 0.310 (q'=1184,f=148,a=1); 0.310 (q'=592,f=148,a=1); 0.310 (q'=296,f=148,a=1); 0.310 (q'=148,f=148,a=1)
+   special and large q': T'=2^22, 12 moduli, 5371328 nonprincipal characters
+        max true/bound (Lemma B, conductor and parity of each chi, J integral, PP exact) = 0.3306 at q'=4194319, conductor 4194319, parity a=1: b=6.509036e-03, delta=1.968959e-02
+        max true/bound (bound in (q,T) only: f=q, omega<=1+log q/log 3)              = 0.3278 at q'=4194319: max b=6.509036e-03, delta=1.985489e-02
+        max true/bound (closed forms J*, PP* instead of J, PP)                        = 0.1971
+        largest ratios: 0.331 (q'=4194319,f=4194319,a=1); 0.320 (q'=1000003,f=1000003,a=0); 0.298 (q'=65537,f=65537,a=1); 0.282 (q'=3125,f=5,a=0); 0.280 (q'=510510,f=85085,a=1)
+        time for this T': 4.5s
+   T'=2^24: J/T^2=327.6123, PP/T^2=182.8437, D_low0/T^2=1008516.75 ; closed forms: J*/T^2=502.8836, PP*/T^2=527.4384   [  159.8s]
+   all q' in [3,200]: T'=2^24, 198 moduli, 12032 nonprincipal characters
+        max true/bound (Lemma B, conductor and parity of each chi, J integral, PP exact) = 0.3167 at q'=55, conductor 5, parity a=0: b=4.466612e-04, delta=1.410354e-03
+        max true/bound (bound in (q,T) only: f=q, omega<=1+log q/log 3)              = 0.3124 at q'=157: max b=1.314665e-03, delta=4.207637e-03
+        max true/bound (closed forms J*, PP* instead of J, PP)                        = 0.1858
+        largest ratios: 0.317 (q'=110,f=5,a=0); 0.317 (q'=55,f=5,a=0); 0.317 (q'=190,f=5,a=0); 0.317 (q'=95,f=5,a=0); 0.317 (q'=145,f=5,a=0)
+   special and large q': T'=2^24, 6 moduli, 1074828 nonprincipal characters
+        max true/bound (Lemma B, conductor and parity of each chi, J integral, PP exact) = 0.3436 at q'=1000003, conductor 1000003, parity a=0: b=2.735529e-03, delta=7.961649e-03
+        max true/bound (bound in (q,T) only: f=q, omega<=1+log q/log 3)              = 0.3417 at q'=1000003: max b=2.880204e-03, delta=8.429612e-03
+        max true/bound (closed forms J*, PP* instead of J, PP)                        = 0.2146
+        largest ratios: 0.344 (q'=1000003,f=1000003,a=0); 0.338 (q'=65537,f=65537,a=1); 0.312 (q'=2310,f=5,a=0); 0.309 (q'=30030,f=5,a=0); 0.284 (q'=4096,f=4096,a=1)
+        time for this T': 2.8s
+   T'=2^26: J/T^2=579.0329, PP/T^2=323.2343, D_low0/T^2=3723754.65 ; closed forms: J*/T^2=829.1791, PP*/T^2=901.4124   [  162.9s]
+   all q' in [3,60]: T'=2^26, 58 moduli, 1042 nonprincipal characters
+        max true/bound (Lemma B, conductor and parity of each chi, J integral, PP exact) = 0.3188 at q'=55, conductor 5, parity a=0: b=2.108947e-04, delta=6.616231e-04
+        max true/bound (bound in (q,T) only: f=q, omega<=1+log q/log 3)              = 0.3126 at q'=43: max b=5.142762e-04, delta=1.645222e-03
+        max true/bound (closed forms J*, PP* instead of J, PP)                        = 0.1913
+        largest ratios: 0.319 (q'=55,f=5,a=0); 0.318 (q'=20,f=5,a=0); 0.318 (q'=40,f=5,a=0); 0.318 (q'=50,f=5,a=0); 0.318 (q'=25,f=5,a=0)
+   special and large q': T'=2^26, 4 moduli, 5260860 nonprincipal characters
+        max true/bound (Lemma B, conductor and parity of each chi, J integral, PP exact) = 0.3897 at q'=4194319, conductor 4194319, parity a=1: b=1.643693e-03, delta=4.217631e-03
+        max true/bound (bound in (q,T) only: f=q, omega<=1+log q/log 3)              = 0.3886 at q'=4194319: max b=1.643693e-03, delta=4.229813e-03
+        max true/bound (closed forms J*, PP* instead of J, PP)                        = 0.2589
+        largest ratios: 0.390 (q'=4194319,f=4194319,a=1); 0.376 (q'=1000003,f=1000003,a=1); 0.349 (q'=65537,f=65537,a=0); 0.307 (q'=1009,f=1009,a=1)
+        time for this T': 4.0s
+   summary (maximal ratio true/bound):
+       T' moduli                    #moduli  #characters      Lemma B      Cor. B1 closed forms
+     2^16 all q' in [3,1000]            998       303192       0.1866       0.1689       0.0971
+     2^16 special and large q'           14      1319556       0.1934       0.1805       0.1113
+     2^20 all q' in [3,3000]           2998      2733188       0.2809       0.2781       0.1573
+     2^20 special and large q'           16      2907994       0.2783       0.2747       0.1595
+     2^22 all q' in [3,1200]           1198       436586       0.3128       0.3109       0.1797
+     2^22 special and large q'           12      5371328       0.3306       0.3278       0.1971
+     2^24 all q' in [3,200]             198        12032       0.3167       0.3124       0.1858
+     2^24 special and large q'            6      1074828       0.3436       0.3417       0.2146
+     2^26 all q' in [3,60]               58         1042       0.3188       0.3126       0.1913
+     2^26 special and large q'            4      5260860       0.3897       0.3886       0.2589
+   total number of (T', q', chi) tested: 19420606
+   LARGEST RATIO true/bound over the whole experiment: 0.3897 at T'=2^26, (q', conductor, parity, b, delta) = (4194319, 4194319, 1, 0.0016436927237702098, 0.004217631070109175)
+   section 5: OK (ratio never exceeds 1)
+[  165.7s]
+====================================================================================================
+SUMMARY: kernel: OK, T64: OK, aux: OK, EF: OK, EF-integrated: OK, sanity: OK
+exit code 0

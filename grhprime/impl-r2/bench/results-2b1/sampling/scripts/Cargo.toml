@@ -1,0 +1,9 @@
+[package]
+name = "grhprime"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+build = "build.rs"
+
+[dependencies]
+neon-kernel = { path = "vendor/neon-kernel-r2" }

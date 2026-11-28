@@ -1,0 +1,9 @@
+{
+  "bits": 1024,
+  "class": "s7",
+  "root_exponent": 521,
+  "power": 1,
+  "offset": 870,
+  "witness": 2,
+  "k_hex": "686392bdb82a4c12b04890bbbfd66a42ec60e03f2ae699764cc781d095c91fb07671e74bd3a24240c12969dc876168da264c27ddf1dd00f9634e2754485b5e"
+}

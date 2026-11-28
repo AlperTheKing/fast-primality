@@ -1,0 +1,46 @@
+=== REFEREE ADVERSARIAL CORRECTNESS AUDIT ===
+load_start=[3.3291015625, 3.77294921875, 4.03564453125]
+
+Arnault 397-digit Carmichael (1318 bits, 500 reps/method):
+  arnault ours-short: 0/500 accepted
+  arnault ours-wide: 0/500 accepted
+  arnault best: 0/500 accepted
+  arnault sqft3: 0/500 accepted
+  arnault rqft: 0/500 accepted
+  arnault mr7-neon: 0/500 accepted
+
+=== 6. Threading & schedule audit (k = 1, 2, 3, 7; gated vs eager) ===
+  prime-s7-k2: Best Gated -> branch=sqft3 rounds_run=2 workers=2 elapsed_us=513 cpu_us=668
+  prime-s7-k3: Best Gated -> branch=sqft3 rounds_run=2 workers=2 elapsed_us=517 cpu_us=672
+  prime-s7-k7: Best Gated -> branch=sqft3 rounds_run=2 workers=2 elapsed_us=550 cpu_us=696
+  prime-s7-k2: Ours Gated -> branch=S7 rounds_run=7 workers=2 elapsed_us=702 cpu_us=1192
+  prime-s7-k3: Ours Gated -> branch=S7 rounds_run=7 workers=3 elapsed_us=533 cpu_us=1183
+  prime-s7-k7: Ours Gated -> branch=S7 rounds_run=7 workers=6 elapsed_us=416 cpu_us=1239
+  prime-s7-k2: Sqft3 Gated -> branch=sqft3 rounds_run=2 workers=2 elapsed_us=554 cpu_us=702
+  prime-s7-k3: Sqft3 Gated -> branch=sqft3 rounds_run=2 workers=2 elapsed_us=563 cpu_us=746
+  prime-s7-k7: Sqft3 Gated -> branch=sqft3 rounds_run=2 workers=2 elapsed_us=535 cpu_us=688
+  prime-s7-k2: Rqft Gated -> branch=rqft rounds_run=2 workers=1 elapsed_us=853 cpu_us=853
+  prime-s7-k3: Rqft Gated -> branch=rqft rounds_run=2 workers=1 elapsed_us=779 cpu_us=779
+  prime-s7-k7: Rqft Gated -> branch=rqft rounds_run=2 workers=1 elapsed_us=790 cpu_us=790
+  prime-s7-k2: Mr7Neon Gated -> branch=mr7-neon rounds_run=7 workers=2 elapsed_us=737 cpu_us=1279
+  prime-s7-k3: Mr7Neon Gated -> branch=mr7-neon rounds_run=7 workers=3 elapsed_us=553 cpu_us=1276
+  prime-s7-k7: Mr7Neon Gated -> branch=mr7-neon rounds_run=7 workers=7 elapsed_us=382 cpu_us=1575
+  prime-s7-k2: Mr7 Gated -> branch=mr7 rounds_run=7 workers=2 elapsed_us=792 cpu_us=1378
+  prime-s7-k3: Mr7 Gated -> branch=mr7 rounds_run=7 workers=3 elapsed_us=601 cpu_us=1381
+  prime-s7-k7: Mr7 Gated -> branch=mr7 rounds_run=7 workers=7 elapsed_us=397 cpu_us=1694
+  composite-k2: Best Gated -> branch=mr2 rounds_run=2 workers=2 worker_cpu_ns=[528583, 158375]
+  composite-k2: Best Eager -> branch=mr2 rounds_run=2 workers=2 worker_cpu_ns=[499667, 157291]
+  composite-k2: Ours Gated -> branch=S7 rounds_run=1 workers=0 worker_cpu_ns=[]
+  composite-k2: Ours Eager -> branch=S7 rounds_run=7 workers=2 worker_cpu_ns=[695916, 485208]
+  composite-k2: Sqft3 Gated -> branch=mr2 rounds_run=2 workers=2 worker_cpu_ns=[519291, 155500]
+  composite-k2: Sqft3 Eager -> branch=mr2 rounds_run=2 workers=2 worker_cpu_ns=[508958, 154917]
+  composite-k2: Rqft Gated -> branch=step3 rounds_run=1 workers=1 worker_cpu_ns=[586917]
+  composite-k2: Rqft Eager -> branch=step3 rounds_run=1 workers=1 worker_cpu_ns=[800708]
+  composite-k2: Mr7Neon Gated -> branch=mr7-neon rounds_run=2 workers=2 worker_cpu_ns=[184375, 185291]
+  composite-k2: Mr7Neon Eager -> branch=mr7-neon rounds_run=2 workers=2 worker_cpu_ns=[182459, 183917]
+  composite-k2: Mr7 Gated -> branch=mr7 rounds_run=2 workers=2 worker_cpu_ns=[201125, 200791]
+  composite-k2: Mr7 Eager -> branch=mr7 rounds_run=2 workers=2 worker_cpu_ns=[201833, 200875]
+
+=== SUMMARY ===
+total_prime_tests=0, prime_rejections=0
+elapsed_s=0.81, load_end=[3.3291015625, 3.77294921875, 4.03564453125]

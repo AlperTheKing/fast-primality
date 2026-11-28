@@ -1,0 +1,68 @@
+==============================================================================================================
+T' = 2^22: 295946 odd primes; Z = sum w(p) = 5.544760877e+18
+   A: I L/T^2.5 = 4.215931, Z0/Z = 0.924829, Pi_2 = 175.259 <= P = 277.045;   B: J/(T^2.5/L) = 1.415938 (J* 2.331554), PP/T^2 = 105.2297 (PP* 312.4805), Den0/D0 = 0.872658
+   Rosser-Schoenfeld: pi(x) > x/log x for all real 17 <= x < T': True;  pi(n) < 1.25506 n/log n for 2 <= n < T': True
+   F1: all q in [3,2500]: 1897378 nonprincipal characters (743217 imprimitive)   [24s]
+       max true/bound  A  Lemma A (2.1): f, a, omega                              0.2941  at q=2083 f=2083 a=0 b=3.473267e-03 bound=1.180847e-02
+       max true/bound  A  (2.2): q, omega                                         0.2935  at q=763 max b=3.456379e-03 bound=1.177698e-02
+       max true/bound  B  Lemma B: f, a, omega(2q), J integral, PP exact          0.3128  at q=763 f=763 a=1 b=3.456379e-03 bound=1.105130e-02
+       max true/bound  B  Corollary B1: q only (J integral, PP exact)             0.3109  at q=763 max b=3.456379e-03 bound=1.111789e-02
+       max true/bound  B  Corollary B1 with closed forms J*, PP*                  0.1791  at q=763 max b=3.456379e-03 bound=1.929874e-02
+       max true/bound  A (2.1), imprimitive characters only                       0.2935  at q=1526 f=763 a=1 b=3.456379e-03 bound=1.177693e-02
+       max true/bound  B Lemma, imprimitive characters only                       0.3128  at q=1526 f=763 a=1 b=3.456379e-03 bound=1.105130e-02
+       max true/bound  A (2.1), real characters only                              0.2936  at q=2117 f=2117 a=0 b=3.474898e-03 bound=1.183366e-02
+       max true/bound  B Lemma, real characters only                              0.3128  at q=763 f=763 a=1 b=3.456379e-03 bound=1.105130e-02
+   F2: 56 special moduli between 1031 and 9699690: 45549186 more characters   [75s]
+       max true/bound  A  Lemma A (2.1): f, a, omega                              0.3499  at q=524309 f=524309 a=1 b=6.203642e-03 bound=1.772763e-02
+       max true/bound  A  (2.2): q, omega                                         0.3499  at q=524309 max b=6.203642e-03 bound=1.772768e-02
+       max true/bound  B  Lemma B: f, a, omega(2q), J integral, PP exact          0.3485  at q=524309 f=524309 a=1 b=6.203642e-03 bound=1.780322e-02
+       max true/bound  B  Corollary B1: q only (J integral, PP exact)             0.3457  at q=524309 max b=6.203642e-03 bound=1.794724e-02
+       max true/bound  B  Corollary B1 with closed forms J*, PP*                  0.2056  at q=524309 max b=6.203642e-03 bound=3.017214e-02
+       max true/bound  A (2.1), imprimitive characters only                       0.3259  at q=4194304 f=2097152 a=1 b=6.186200e-03 bound=1.898213e-02
+       max true/bound  B Lemma, imprimitive characters only                       0.3247  at q=4194304 f=2097152 a=1 b=6.186200e-03 bound=1.904967e-02
+       max true/bound  A (2.1), real characters only                              0.2936  at q=2117 f=2117 a=0 b=3.474898e-03 bound=1.183366e-02
+       max true/bound  B Lemma, real characters only                              0.3128  at q=763 f=763 a=1 b=3.456379e-03 bound=1.105130e-02
+   F4: scaling ladder, primes q near 2^k and 3*2^(k-1) with smooth q-1 (all nonprincipal characters mod q)   [96s]
+                q    log q        max b        rms b  max*sqrtT  rms*sqrtT    A(2.2)        B1 |  max/A2.1     max/B
+                5    1.609  8.69109e-04  5.02767e-04     1.7799     1.0297  7.18e-03  4.18e-03 |    0.1379    0.2821
+               11    2.398  6.85661e-04  2.98744e-04     1.4042     0.6118  7.90e-03  5.59e-03 |    0.0868    0.1235
+               17    2.833  1.14942e-03  5.07331e-04     2.3540     1.0390  8.30e-03  6.36e-03 |    0.1386    0.1817
+               37    3.611  1.86447e-03  7.20265e-04     3.8184     1.4751  9.00e-03  7.50e-03 |    0.2070    0.2501
+               67    4.205  1.66315e-03  7.91887e-04     3.4061     1.6218  9.55e-03  8.21e-03 |    0.1918    0.2322
+              131    4.875  2.18237e-03  9.75960e-04     4.4695     1.9988  1.02e-02  9.01e-03 |    0.2148    0.2438
+              257    5.549  2.27241e-03  1.13503e-03     4.6539     2.3245  1.08e-02  9.82e-03 |    0.2109    0.2331
+              521    6.256  2.79679e-03  1.24411e-03     5.7278     2.5479  1.14e-02  1.07e-02 |    0.2449    0.2641
+             1031    6.938  3.05377e-03  1.32267e-03     6.2541     2.7088  1.20e-02  1.15e-02 |    0.2735    0.2936
+             2053    7.627  3.35811e-03  1.45990e-03     6.8774     2.9899  1.27e-02  1.23e-02 |    0.2651    0.2750
+             4099    8.318  3.91124e-03  1.55630e-03     8.0102     3.1873  1.33e-02  1.31e-02 |    0.2941    0.3001
+             8233    9.016  3.96334e-03  1.67519e-03     8.1169     3.4308  1.39e-02  1.40e-02 |    0.2844    0.2860
+            16633    9.719  4.06956e-03  1.76495e-03     8.3345     3.6146  1.46e-02  1.48e-02 |    0.2791    0.2776
+            33601   10.422  4.73040e-03  1.85407e-03     9.6879     3.7971  1.52e-02  1.54e-02 |    0.3108    0.3090
+            65537   11.090  4.74516e-03  1.93968e-03     9.7181     3.9725  1.58e-02  1.60e-02 |    0.2998    0.2981
+           131221   11.785  5.70882e-03  2.02672e-03    11.6917     4.1507  1.65e-02  1.67e-02 |    0.3468    0.3450
+           262501   12.478  5.22846e-03  2.10673e-03    10.7079     4.3146  1.71e-02  1.73e-02 |    0.3058    0.3044
+           525001   13.171  5.55494e-03  2.18395e-03    11.3765     4.4727  1.77e-02  1.79e-02 |    0.3133    0.3120
+           786433   13.575  5.76133e-03  2.23501e-03    11.7992     4.5773  1.81e-02  1.83e-02 |    0.3183    0.3171
+          1051051   13.865  5.92752e-03  2.26708e-03    12.1396     4.6430  1.84e-02  1.86e-02 |    0.3228    0.3216
+          1584001   14.275  6.08674e-03  2.30415e-03    12.4656     4.7189  1.87e-02  1.90e-02 |    0.3249    0.3237
+          2099521   14.557  6.15831e-03  2.33227e-03    12.6122     4.7765  1.90e-02  1.92e-02 |    0.3242    0.3231
+          3150001   14.963  6.21522e-03  2.36607e-03    12.7288     4.8457  1.94e-02  1.96e-02 |    0.3210    0.3199
+          4201751   15.251  6.46562e-03  2.38281e-03    13.2416     4.8800  1.96e-02  1.99e-02 |    0.3296    0.3284
+          6307841   15.657  6.75609e-03  2.39942e-03    13.8365     4.9140  2.00e-02  2.02e-02 |    0.3380    0.3368
+          8408401   15.945  6.96922e-03  2.40766e-03    14.2730     4.9309  2.02e-02  2.05e-02 |    0.3442    0.3430
+         12597121   16.349  6.93767e-03  2.41586e-03    14.2083     4.9477  2.06e-02  2.09e-02 |    0.3366    0.3363
+         16796161   16.637  6.97043e-03  2.41996e-03    14.2754     4.9561  2.09e-02  2.11e-02 |    0.3338    0.3327
+       random-phase model for q >> T': rms*sqrtT ~ 4.981 ; max*sqrtT ~ rms*sqrt(log q)
+       max true/bound  A  Lemma A (2.1): f, a, omega                              0.3499  at q=524309 f=524309 a=1 b=6.203642e-03 bound=1.772763e-02
+       max true/bound  A  (2.2): q, omega                                         0.3499  at q=524309 max b=6.203642e-03 bound=1.772768e-02
+       max true/bound  B  Lemma B: f, a, omega(2q), J integral, PP exact          0.3485  at q=524309 f=524309 a=1 b=6.203642e-03 bound=1.780322e-02
+       max true/bound  B  Corollary B1: q only (J integral, PP exact)             0.3457  at q=524309 max b=6.203642e-03 bound=1.794724e-02
+       max true/bound  B  Corollary B1 with closed forms J*, PP*                  0.2056  at q=524309 max b=6.203642e-03 bound=3.017214e-02
+   F3: chi* of conductor f induced to q = f * (k further primes), the k primes chosen among those with chi*(p) = -N*/|N*| direction
+       max true/bound  A Lemma (2.1), family F3                                   0.8267  at T'=2^22 f=5 a=0 k=8059 (largest removed prime 177761) b=8.04533e-02 bound=9.73196e-02
+       max true/bound  A Lemma (2.1), family F3, restricted to bound <= 3*bound(k=0) 0.6578  at T'=2^22 f=29 a=0 k=1501 (largest removed prime 27689) b=1.56041e-02 bound=2.37229e-02
+       max true/bound  B Lemma, family F3                                         0.8146  at T'=2^22 f=5 a=0 k=4918 (largest removed prime 103391) b=4.88284e-02 bound=5.99383e-02
+       max true/bound  B Lemma, family F3, restricted to bound <= 3*bound(k=0)    0.6727  at T'=2^22 f=5 a=0 k=559 (largest removed prime 9161) b=6.21198e-03 bound=9.23421e-03
+   total: 105479746 nonprincipal characters in F1, F2, F4 (8722219 imprimitive); time 99s
+   SUMMARY T'=2^22 | F1+F2+F4: A(2.1) 0.3499, A(2.2) 0.3499, B lemma 0.3485, B1 0.3457, B1 closed 0.2056 | F3: A(2.1) 0.8267, B lemma 0.8146
+   LARGEST RATIO true/bound at T'=2^22 over all families and all five forms of the bounds: 0.8267  -> no violation

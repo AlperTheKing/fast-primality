@@ -1,0 +1,3 @@
+bench: completed 1024 bits (32 blocks)
+bench: completed 2048 bits (32 blocks)
+bench/results-2a/single

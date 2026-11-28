@@ -1,0 +1,11 @@
+Fri Nov 27 09:51:21 EST 2026 start gmalloc_probe: env DYLD_INSERT_LIBRARIES=/usr/lib/libgmalloc.dylib ../harness/target2/release/kfuzz diff --seed 8000 --kmin 2 --kmax 4 --cases 200 --faillog fail_gmalloc.txt
+Fri Nov 27 09:51:21 EST 2026 end gmalloc_probe rc=0
+Fri Nov 27 09:51:22 EST 2026 start gmalloc_small: env DYLD_INSERT_LIBRARIES=/usr/lib/libgmalloc.dylib ../harness/target2/release/kfuzz diff --seed 8001 --kmin 2 --kmax 16 --cases 50000 --faillog fail_gmalloc.txt
+Fri Nov 27 09:51:27 EST 2026 end gmalloc_small rc=0
+Fri Nov 27 09:51:27 EST 2026 start gmalloc_med: env DYLD_INSERT_LIBRARIES=/usr/lib/libgmalloc.dylib ../harness/target2/release/kfuzz diff --seed 8002 --kmin 17 --kmax 64 --cases 10000 --lenprof 2 --full 10 --faillog fail_gmalloc.txt
+Fri Nov 27 09:51:41 EST 2026 end gmalloc_med rc=0
+Fri Nov 27 09:51:41 EST 2026 start gmalloc_large: env DYLD_INSERT_LIBRARIES=/usr/lib/libgmalloc.dylib ../harness/target2/release/kfuzz diff --seed 8003 --kmin 65 --kmax 300 --cases 1000 --lenprof 2 --full 5 --faillog fail_gmalloc.txt
+Fri Nov 27 09:52:48 EST 2026 end gmalloc_large rc=0
+Fri Nov 27 09:52:49 EST 2026 start winexh: ../harness/target2/release/kfuzz winexh --emax 2048 --faillog fail_winexh.txt
+Fri Nov 27 09:53:42 EST 2026 end winexh rc=0
+Fri Nov 27 09:53:42 EST 2026 ALL DONE

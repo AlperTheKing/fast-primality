@@ -1,0 +1,10 @@
+# r3check built with --features p1 against ../neon-ilp/snapshots/p1 (link r3check/kernel), 27 Nov 2026
+# command: r3check/target-p1/release/r3check vectors_small.txt vectors_mid.txt vectors_large.txt
+records 10568, failures 0
+# six copies at once: r3check vectors_mid.txt vectors_large.txt (each prints one summary line)
+records 3400, failures 0
+records 3400, failures 0
+records 3400, failures 0
+records 3400, failures 0
+records 3400, failures 0
+records 3400, failures 0

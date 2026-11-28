@@ -1,0 +1,7 @@
+{
+  "bits": 16384,
+  "class": "phi4",
+  "type": "large_factor_chain",
+  "generator_seed": 2772659042,
+  "raw_certificate_sha256": "7d6f3bda8387de8f1032a4e1905102ae7414da4afa7c3f410c7b4d0d7c868676"
+}

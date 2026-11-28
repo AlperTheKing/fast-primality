@@ -1,0 +1,23 @@
+(a) values quoted in the notes, recomputed
+    note A (section 7 [7]):
+       T'=2^20 q'=30011   max b = 9.104148e-03 (note 9.104148e-03)   delta(q',T') = 3.316551e-02 (note 3.316551e-02)   ok
+       T'=2^22 q'=7001    max b = 4.218969e-03 (note 4.218969e-03)   delta(q',T') = 1.378922e-02 (note 1.378922e-02)   ok
+       T'=2^24 q'=20011   max b = 2.286537e-03 (note 2.286537e-03)   delta(q',T') = 6.900246e-03 (note 6.900246e-03)   ok
+       T'=2^24 q'=30011   max b = 2.248512e-03 (note 2.248512e-03)   delta(q',T') = 7.074216e-03 (note 7.074216e-03)   ok
+       T'=2^24 q'=4096    max b = 1.691597e-03 (note 1.691597e-03)   delta(q',T') = 6.216489e-03 (note 6.216489e-03)   ok
+       T'=2^20 q'=2310    max b = 5.285548e-03 (note 5.285548e-03)   delta(q',T') = 2.816335e-02 (note 2.816335e-02)   ok
+       T'=2^24 q'=470, conductor 235: b = 1.6244674e-03 (note 1.6244674e-03), delta(q',T') = 5.292809e-03 (note 5.292809e-03), ratio 0.3069 (note 0.3069)
+    note B (section 11, part 5):
+       T'=2^16 q'=1009     max b = 2.812971e-02 (note 2.812971e-02)   ok
+       T'=2^16 q'=1000003  max b = 4.846875e-02 (note 4.846875e-02)   Cor. B1: 2.685472e-01 (note 2.685471e-01)   ok
+       T'=2^20 q'=2201     max b = 7.879334e-03 (note 7.879334e-03)   Lemma B at the argmax of the ratio: b = 7.879334e-03, delta = 2.805451e-02 (note 2.805450e-02), ratio 0.2809   Cor. B1: 2.833500e-02 (note 2.833499e-02)   ok
+       T'=2^22 q'=4194319  max b = 6.509036e-03 (note 6.509036e-03)   Lemma B at the argmax of the ratio: b = 6.509036e-03, delta = 1.968959e-02 (note 1.968959e-02), ratio 0.3306   Cor. B1: 1.985489e-02 (note 1.985489e-02)   ok
+       T'=2^24 q'=1000003  max b = 2.880204e-03 (note 2.880204e-03)   Cor. B1: 8.429613e-03 (note 8.429612e-03)   ok
+       T'=2^26 q'=4194319  max b = 1.643693e-03 (note 1.643693e-03)   Lemma B at the argmax of the ratio: b = 1.643693e-03, delta = 4.217631e-03 (note 4.217631e-03), ratio 0.3897   Cor. B1: 4.229813e-03 (note 4.229813e-03)   ok
+       T'=2^16 q'=55: character of conductor 5, parity 0: b = 7.942770e-03 (note 7.942770e-03), delta = 4.257512e-02 (note 4.257510e-02)
+    [22s]
+(b) F5: real characters (p/q) for random primes q = 1 mod 4 near 2^61, T' = 2^16
+    1500 characters, log q ~ 42.3 (log T' = 11.09): mean of N/D = -0.00042 (random-sign model: 0 +- 0.00042), rms of N/D about its mean = 0.01599 (random-sign model 0.01626)
+    (the Chebyshev-type bias of real characters, about -3 PP/D = -0.00943 for q << T', is absent for q >> T': the mean is 0 within sampling error)
+    max b = 0.05042;  Lemma A (2.1) bound 0.5135, Lemma B bound 0.6292;  largest ratio 0.0982 (A), 0.0801 (B)
+    [563s]

@@ -1,0 +1,13 @@
+input: bits=8192 id=0 kind=P; paddings 0..1472 step 64; 4 visits per padding, shuffled
+U (mpz_powm wide)          per-padding minimum cycles /10000: 24389 24705 25481 25245 25692 25399 24469 24992 24681 24631 24080 25323 24105 24507 24260 23491 24429 24317 23977 24639 24951 24755 23698 26554
+U (mpz_powm wide)          lowest 234914244  median 246392535  highest 265546948  (highest/lowest 1.130); instructions 1189415556..1191897254
+mpz_powm base 2            per-padding minimum cycles /10000: 21777 21997 22107 21470 21651 22249 21194 21403 21590 21852 21063 21459 21721 21816 21046 21364 21278 22025 21616 22130 22004 21941 22261 22668
+mpz_powm base 2            lowest 210463507  median 217777684  highest 226680831  (highest/lowest 1.077); instructions 1039985788..1042796706
+mpz_probab_prime_p(n,24)   per-padding minimum cycles /10000: 75631 78239 77064 75859 78134 75974 77384 76630 76019 76727 78681 76894 76184 78382 78084 77704 76511 76078 78558 76783 76186 78045 76405 77469
+mpz_probab_prime_p(n,24)   lowest 756315239  median 768947397  highest 786815579  (highest/lowest 1.040); instructions 3451556262..3456822807
+fmpz_is_probabprime        per-padding minimum cycles /10000: 62228 64896 62479 61848 61719 64873 64776 61865 62009 61335 62208 61191 59919 64892 65177 63631 63233 63412 62091 61702 61552 64344 63983 62604
+fmpz_is_probabprime        lowest 599195513  median 624791444  highest 651776843  (highest/lowest 1.088); instructions 3074490675..3079308298
+ratio mpz_powm base 2            to U: lowest/lowest 0.896  median/median 0.884  lowest/highest 0.793  highest/lowest 0.965
+ratio mpz_probab_prime_p(n,24)   to U: lowest/lowest 3.220  median/median 3.121  lowest/highest 2.848  highest/lowest 3.349
+ratio fmpz_is_probabprime        to U: lowest/lowest 2.551  median/median 2.536  lowest/highest 2.256  highest/lowest 2.775
+sink=291

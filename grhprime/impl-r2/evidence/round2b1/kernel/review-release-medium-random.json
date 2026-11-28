@@ -1,0 +1,91 @@
+{
+  "fingerprint": {
+    "driver": "ed302fdc36a097276f26c4b19c9ae8f9d429e3388ab64fe3c5c32bc4ac884574",
+    "kernel": "096fd114318f55c1a7f07de32d8be620b643eb7f8349bf1477fdde2e4af879da",
+    "vendor": "7b254029c6cfaa25306b1ad805a4bff96266fa256868492114d5c391830d5ee0",
+    "profile": "release",
+    "release_profile": {
+      "opt-level": 3,
+      "lto": "thin",
+      "codegen-units": 1,
+      "overflow-checks": false
+    },
+    "inputs": {
+      "Cargo.toml": "b917db477ac265669b0f1aebadd2830f2d3e1938083f5d9dae33d2fa3d590886",
+      "Cargo.lock": "72be5aeb5b73dc7a20c7b9137491c5116df0d6a8eb8dc43ee5ff50dbd1331055",
+      "src/main.rs": "0c25162b66c6d2e25145d62acd6630628ac91f796490cfb38ea0c3b5bd023737",
+      "src/common.rs": "3adaaccf71f4fb078fdc6c44a7a1a104d4803fbb66ffc21b04e6e332c431f411"
+    }
+  },
+  "command": [
+    "target/release/harness_diff",
+    "main",
+    "20261127",
+    "10000",
+    "1"
+  ],
+  "binary_sha256": "4a8fe349940004e5085655f8c85894d97c6be2d6f3b83d033076108dbe8cb4ce",
+  "start_unix": 1795796993.435439,
+  "start_load": [
+    12.90283203125,
+    11.41552734375,
+    13.24609375
+  ],
+  "other_known_project_jobs": "serial private kernel review; D1 vectors on up to two other lanes; E, F, and vendor suites finished",
+  "returncode": 0,
+  "end_unix": 1795797003.191278,
+  "end_load": [
+    12.77001953125,
+    11.4345703125,
+    13.2314453125
+  ],
+  "log_sha256": "426baeeeae3eb21f62c1fa6922a98ebf6dd29b8a7eaf0cef26dc39ae143ed996",
+  "locally_observed_overlapping_campaigns": [
+    "D1 serial regression prime",
+    "D1 vector configuration matrix",
+    "Independent private arithmetic tests on the instrumented copy"
+  ],
+  "independent_project_jobs": [
+    "Independent kernel review, queue A, diff_large_3005",
+    "Independent kernel review, queue B, corpus_pass2_4096b"
+  ],
+  "sibling_activity_evidence": {
+    "ledger": "evidence/round2b1/kernel/sibling-activity/later/intervals.json",
+    "ledger_sha256": "aec4a4be1ba800971a2172c8e6782d78a5601056b2c14bb76b345c3dc125953b",
+    "snapshot_utc": "2026-11-27T17:45:13.353134+00:00",
+    "observations_utc": [
+      [
+        "2026-11-27T16:29:53.435439+00:00",
+        "2026-11-27T16:30:03.191278+00:00"
+      ]
+    ],
+    "intersections": [
+      {
+        "label": "Independent kernel review, queue B, corpus_pass2_4096b",
+        "source": "notes/kernel_review/fuzz/logs/runB.status",
+        "overlap_start_utc": "2026-11-27T16:29:53.435439+00:00",
+        "overlap_end_utc": "2026-11-27T16:30:03.191278+00:00",
+        "window_end_status": "end"
+      },
+      {
+        "label": "Independent kernel review, queue A, diff_large_3005",
+        "source": "notes/kernel_review/fuzz/logs/runA.status",
+        "overlap_start_utc": "2026-11-27T16:29:53.435439+00:00",
+        "overlap_end_utc": "2026-11-27T16:30:03.191278+00:00",
+        "window_end_status": "end"
+      }
+    ],
+    "output_events": [],
+    "output_event_interpretation": "File writes are point evidence. Their producing jobs have unknown start and end times.",
+    "observations_extend_past_snapshot": false
+  },
+  "launcher_description_as_recorded": "serial private kernel review; D1 vectors on up to two other lanes; E, F, and vendor suites finished",
+  "concurrent_project_jobs": [
+    "D1 serial regression prime",
+    "D1 vector configuration matrix",
+    "Independent kernel review, queue A, diff_large_3005",
+    "Independent kernel review, queue B, corpus_pass2_4096b",
+    "Independent private arithmetic tests on the instrumented copy"
+  ],
+  "inventory_as_recorded": "bench/results-2b1/as-recorded/correctness-and-kernel/evidence/round2b1/kernel/review-release-medium-random.json"
+}

@@ -1,0 +1,376 @@
+{
+  "protocol_version": 2,
+  "launcher_concurrent_project_jobs": [],
+  "independent_project_jobs": [
+    "Independent arithmetic checks observed before launch: diff_large.py, kfuzz and run_oracle. A process snapshot is recorded in host_preflight."
+  ],
+  "concurrent_project_jobs": [
+    "Independent arithmetic checks observed before launch: diff_large.py, kfuzz and run_oracle. A process snapshot is recorded in host_preflight."
+  ],
+  "suspended_project_jobs": [],
+  "inventory_source": "Launcher declaration. A null inventory was not supplied.",
+  "status": "complete",
+  "start_utc": "2026-11-27T17:58:56.247449+00:00",
+  "start_load_average": [
+    6.6240234375,
+    7.40234375,
+    11.0244140625
+  ],
+  "bits": [
+    2048
+  ],
+  "blocks_per_size": {
+    "2048": 32
+  },
+  "shuffle_seed": 20261127,
+  "series": "calibration",
+  "methods": [
+    "ours-short",
+    "sqft3"
+  ],
+  "order": "One visit per applicable (input,method) in each shuffled block. Offsets are shuffled in groups of 16 blocks.",
+  "clocks": "thread CPU nanoseconds and process cycles/instructions, one thread",
+  "witnesses": "Fresh OS randomness. The order seed controls scheduling only.",
+  "inputs": [
+    {
+      "file": "inputs/2048-phi4-minus-0.txt",
+      "bits": "2048",
+      "class": "phi4",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "4f7d45f9bdbc371f8791e1d7ec8c162fc5f5562c3e02ee9389c0062a0f7ea0de",
+      "seed": "grhprime-fixtures-v1",
+      "certificate": "certs/proof-c6f379f1e6f00d5e.json",
+      "certificate_sha256": "d7d410b43b4b6c3f5f84260d9951644f37499726114fc80fd865ce041b58dd6a"
+    },
+    {
+      "file": "inputs/2048-phi4-minus-1.txt",
+      "bits": "2048",
+      "class": "phi4",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "f344cdfa764434cad5166ac8ea8ef3d70b055f6b026c0af26717acf080ef2b9b",
+      "seed": "425636397",
+      "certificate": "certs/proof-78ec8bed3e85bf8f.json",
+      "certificate_sha256": "f4fbb5761518f336e07713a1b10381e8d99354a8e883451582cdb813f457bb65"
+    },
+    {
+      "file": "inputs/2048-phi4-minus-2.txt",
+      "bits": "2048",
+      "class": "phi4",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "7222a92744ba00d50cc913328095fa69724ef07d2790f3943c1f217cfe36be07",
+      "seed": "802919499",
+      "certificate": "certs/proof-3edcc80b2315d9df.json",
+      "certificate_sha256": "bb224153e1f11e2a97960c6f354b062d59519c3ed53a6e3fb019b35c8dbb4101"
+    },
+    {
+      "file": "inputs/2048-phi4-plus-0.txt",
+      "bits": "2048",
+      "class": "phi4",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "9b4dfbf7729522805b443a74bce7e62b9771ff45a0bd77d45b476408a867b880",
+      "seed": "3255844095",
+      "certificate": "certs/proof-28d4e3b320a986dd.json",
+      "certificate_sha256": "fd99deef84456cceb67ead90838a5fe2fa8f518e130cda9ecba21c141818bfc0"
+    },
+    {
+      "file": "inputs/2048-phi4-plus-1.txt",
+      "bits": "2048",
+      "class": "phi4",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "ad7e387dfdaa583694158b14d83b743700ca42975d5a687aff88fe15dc9b555d",
+      "seed": "3738461983",
+      "certificate": "certs/proof-5781627667f6135d.json",
+      "certificate_sha256": "f3e1ab0763580e9b312ea25ec8e1a9e0207ff3e7eb2cc9fa6deaf169fe9b106e"
+    },
+    {
+      "file": "inputs/2048-phi4-plus-2.txt",
+      "bits": "2048",
+      "class": "phi4",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "9caa10d56c5e45d6f1d63351a4efcd96499e7bfa50d504e76e3b6fb53ad53d13",
+      "seed": "corpus-v2/2048/5mod8/plus/2",
+      "certificate": "certs/generated-2048-phi4-1-2.json",
+      "certificate_sha256": "969c846c72013c569191a4242a44033a68911e79efb0a805ca72e107d10fe09c"
+    },
+    {
+      "file": "inputs/2048-phi8-minus-0.txt",
+      "bits": "2048",
+      "class": "phi8",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "799e38c2b50526bc7ecec3d8a9d34d1b8af3227fcf7be2680e83f037cac5c175",
+      "seed": "grhprime-fixtures-v1",
+      "certificate": "certs/proof-647a8e81b67e7e48.json",
+      "certificate_sha256": "1c1a5d60c90713e7eb4575ac8a9ba25c06795fdde8b1b0e87832065bcd2551fa"
+    },
+    {
+      "file": "inputs/2048-phi8-minus-1.txt",
+      "bits": "2048",
+      "class": "phi8",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "01e56acd2cf6651f4cfc35c62353fb3b9c98dceb51fe19d3a4d761220e743e5d",
+      "seed": "3856117504",
+      "certificate": "certs/proof-08e14d3840557214.json",
+      "certificate_sha256": "2c90cee94aa465265828a62b0a1cd0a39f97592d80b947cea1f794c8ad221199"
+    },
+    {
+      "file": "inputs/2048-phi8-minus-2.txt",
+      "bits": "2048",
+      "class": "phi8",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "dddb450c161796ec895f150bb6b1da75db25aadb4eaeb41291010d3115b2baae",
+      "seed": "3412131420",
+      "certificate": "certs/proof-c08a4abbddc6756d.json",
+      "certificate_sha256": "44570f55a6265cc3ca5f326f380061d85079f6cd54faf0ef83a67e223788cb1b"
+    },
+    {
+      "file": "inputs/2048-phi8-plus-0.txt",
+      "bits": "2048",
+      "class": "phi8",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "91677cc72b7a77c5e6e529076db49453906a384e4dc2c5d1a7f773746500fa22",
+      "seed": "318195657",
+      "certificate": "certs/proof-a8c24acd48f5c327.json",
+      "certificate_sha256": "dcba7b116b47a8b3622633086e2e09e2ce80fe5d43d6c2cd181c76863d92e382"
+    },
+    {
+      "file": "inputs/2048-phi8-plus-1.txt",
+      "bits": "2048",
+      "class": "phi8",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "2c8eef5d7fd2f6490f538b9dd181daf0f6bf9510769a4042d4041ac6d1b941ad",
+      "seed": "3142390625",
+      "certificate": "certs/proof-3c9b747ee28e4ee6.json",
+      "certificate_sha256": "ed075fe8778aeb796b81b1d290cbf89fd5cfe6c77d214039b7dbb5d408735cf5"
+    },
+    {
+      "file": "inputs/2048-phi8-plus-2.txt",
+      "bits": "2048",
+      "class": "phi8",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "b1bbb760170490ab8336279ce2aa48854f9aa3195ce68b8c380b661aff80b2dc",
+      "seed": "2016885239",
+      "certificate": "certs/proof-dda5f2482fc48965.json",
+      "certificate_sha256": "5b4bc4fe3b360ae1b18b3c81050ea2f649d5fb6a63282709d3a0153bd585d2dd"
+    },
+    {
+      "file": "inputs/2048-s7-minus-0.txt",
+      "bits": "2048",
+      "class": "s7",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "51ee8af542f01e1ad7557aa6a6d188b2f30ff90e2a733874ace82dc3274448d9",
+      "seed": "grhprime-fixtures-v1",
+      "certificate": "certs/proof-bf31eea94f06f8c6.json",
+      "certificate_sha256": "daafe0b9157e0925d4c92783458fc2a4d6fab9ff877070c00a168e96597f0067"
+    },
+    {
+      "file": "inputs/2048-s7-minus-1.txt",
+      "bits": "2048",
+      "class": "s7",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "7bcceef37ec25ea50cee09ddf45f0d9e8470001d2145383a42b887a256c3b319",
+      "seed": "1928474978",
+      "certificate": "certs/proof-62d69dcdf4f2594a.json",
+      "certificate_sha256": "0a4d43a5cdc2bace851e8ee98da7fc3edcab57f684a00fb3ff58c1a4868b7022"
+    },
+    {
+      "file": "inputs/2048-s7-minus-2.txt",
+      "bits": "2048",
+      "class": "s7",
+      "jacobi5": "-1",
+      "kind": "prime",
+      "sha256": "d5ebb1dc05b1af3d7c6578145c81ab82d6461b9346b1e4b8c7a7c786d23af2fb",
+      "seed": "3902930395",
+      "certificate": "certs/proof-060889db4c40fd1e.json",
+      "certificate_sha256": "c5589bb687dbcee3d0b1e5804f7ac89680d1f96a69165de5149dcf23f7b147e5"
+    },
+    {
+      "file": "inputs/2048-s7-plus-0.txt",
+      "bits": "2048",
+      "class": "s7",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "c568fd5e438381b73e8075d71b7596ba6bc108cd185699862613107c4e3d06ad",
+      "seed": "3780637284",
+      "certificate": "certs/proof-7645e221b755d3aa.json",
+      "certificate_sha256": "6f9c8e69db45b9157490f9427161f403d8d13cfe6b18dc35295bbd3d30ba80f5"
+    },
+    {
+      "file": "inputs/2048-s7-plus-1.txt",
+      "bits": "2048",
+      "class": "s7",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "93d98249b9a6baea70e71fee03314114735434f5e9d4e09265e82416ef2476f0",
+      "seed": "1764294105",
+      "certificate": "certs/proof-97db009461ca8371.json",
+      "certificate_sha256": "05f7a5eed1eeb6e5ddab4d5bb487229349e732f48bf9551d4b1f6eae382bf82a"
+    },
+    {
+      "file": "inputs/2048-s7-plus-2.txt",
+      "bits": "2048",
+      "class": "s7",
+      "jacobi5": "1",
+      "kind": "prime",
+      "sha256": "c58f6d150af9c1cc062b9b5c69c4870041e11b19f12a3f888cc4e8fd1df53208",
+      "seed": "751475702",
+      "certificate": "certs/proof-0df2bd825c4c726a.json",
+      "certificate_sha256": "05b019a4f391a1692f95db6a0121df2d41bcf03a0a63e3784ca294c7d31bdec1"
+    }
+  ],
+  "certificate_sha256": {
+    "certs/proof-c6f379f1e6f00d5e.json": "d7d410b43b4b6c3f5f84260d9951644f37499726114fc80fd865ce041b58dd6a",
+    "certs/proof-78ec8bed3e85bf8f.json": "f4fbb5761518f336e07713a1b10381e8d99354a8e883451582cdb813f457bb65",
+    "certs/proof-3edcc80b2315d9df.json": "bb224153e1f11e2a97960c6f354b062d59519c3ed53a6e3fb019b35c8dbb4101",
+    "certs/proof-28d4e3b320a986dd.json": "fd99deef84456cceb67ead90838a5fe2fa8f518e130cda9ecba21c141818bfc0",
+    "certs/proof-5781627667f6135d.json": "f3e1ab0763580e9b312ea25ec8e1a9e0207ff3e7eb2cc9fa6deaf169fe9b106e",
+    "certs/generated-2048-phi4-1-2.json": "969c846c72013c569191a4242a44033a68911e79efb0a805ca72e107d10fe09c",
+    "certs/proof-647a8e81b67e7e48.json": "1c1a5d60c90713e7eb4575ac8a9ba25c06795fdde8b1b0e87832065bcd2551fa",
+    "certs/proof-08e14d3840557214.json": "2c90cee94aa465265828a62b0a1cd0a39f97592d80b947cea1f794c8ad221199",
+    "certs/proof-c08a4abbddc6756d.json": "44570f55a6265cc3ca5f326f380061d85079f6cd54faf0ef83a67e223788cb1b",
+    "certs/proof-a8c24acd48f5c327.json": "dcba7b116b47a8b3622633086e2e09e2ce80fe5d43d6c2cd181c76863d92e382",
+    "certs/proof-3c9b747ee28e4ee6.json": "ed075fe8778aeb796b81b1d290cbf89fd5cfe6c77d214039b7dbb5d408735cf5",
+    "certs/proof-dda5f2482fc48965.json": "5b4bc4fe3b360ae1b18b3c81050ea2f649d5fb6a63282709d3a0153bd585d2dd",
+    "certs/proof-bf31eea94f06f8c6.json": "daafe0b9157e0925d4c92783458fc2a4d6fab9ff877070c00a168e96597f0067",
+    "certs/proof-62d69dcdf4f2594a.json": "0a4d43a5cdc2bace851e8ee98da7fc3edcab57f684a00fb3ff58c1a4868b7022",
+    "certs/proof-060889db4c40fd1e.json": "c5589bb687dbcee3d0b1e5804f7ac89680d1f96a69165de5149dcf23f7b147e5",
+    "certs/proof-7645e221b755d3aa.json": "6f9c8e69db45b9157490f9427161f403d8d13cfe6b18dc35295bbd3d30ba80f5",
+    "certs/proof-97db009461ca8371.json": "05f7a5eed1eeb6e5ddab4d5bb487229349e732f48bf9551d4b1f6eae382bf82a",
+    "certs/proof-0df2bd825c4c726a.json": "05b019a4f391a1692f95db6a0121df2d41bcf03a0a63e3784ca294c7d31bdec1"
+  },
+  "build": {
+    "profile": "release",
+    "opt_level": "3",
+    "rustflags": "",
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14) (Homebrew)",
+    "debug": "false",
+    "cflags": "-O3 -std=c11 -Wall -Wextra -Werror -I/opt/homebrew/Cellar/flint/3.5.0/include -I/opt/homebrew/Cellar/gmp/6.3.0/include -I/opt/homebrew/Cellar/mpfr/4.2.2/include",
+    "gmp": "6.3.0",
+    "flint": "3.5.0"
+  },
+  "host": {
+    "system": "Darwin",
+    "release": "27.2.0",
+    "arch": "arm64",
+    "macos": "27.2.1"
+  },
+  "executable_sha256": "3b7d8fc18473ed7c8b0fb9462478b3e06f66d5cac4f42f40dfc49e8bafa4e99b",
+  "source_sha256": {
+    ".cargo/config.toml": "a0b1542053f9d522092181748676cd3248ef5bc61d7856d863d2478c6d640f0a",
+    "Cargo.lock": "782bc7043dc4c1322efbb29450e9badb13cbfc2e6bf5fde1cc91de00fcc6bcb1",
+    "Cargo.toml": "05f5854e88c6404fd7fd593a4fc79e39b8baa9353e41fce392fdb74212b12aaf",
+    "bench/archive_v2.py": "e548400e3f8c7a5b936df645573c115e50b7b0a6e9534e0c057d2be7762d6281",
+    "bench/campaign_2b1.py": "610a95dd0caf74588ea4900ee91611db1c0a9b220189c4a6a293b2f8e5d527a3",
+    "bench/campaign_2b2.py": "45ed63829768be164db7ca82c180268bf75cb6bc87a00030ae58ae67cc240360",
+    "bench/campaign_files.py": "8f552116ef058fab0c4937fb95bfd8c2844f7a76b64644ea9249981767bc5010",
+    "bench/corpus/proof.c": "c46c6063a8e4c910211baca578ea91028acfb6b9889a151f504c88454ddcf80a",
+    "bench/corpus/verify.py": "8bbd785d55017b8225bd38a3216c978334cb4a0a8c86dfe0323871c55a6bc51f",
+    "bench/process_snapshot.py": "dfc974c8f807db273b133ce994bcb0a3d3a86e48361601cfe9337c4c32e7f71f",
+    "bench/results-2b2/build/calibration.json": "e5976564bfb79aeb4ec4c8262f8abcc97ca9e7a90de4adb1340f6d52eaa55fa3",
+    "bench/results-2b2/single/dispatch.csv": "d8f60f560c7fc892f8f8fa3873ae33d43d681138ed5df9181c59c6785e51bc33",
+    "build.rs": "8954ca7812f9cde509e46815937fadd2b8ffb6aec7d2b57a718c8c6638d0ca03",
+    "examples/sampling_cost.rs": "b42aa7b99a91baa2d556583fee847f5569c53c7ad209c5cfe56e09b0c098ef38",
+    "grh_bound.c": "a2ea8d108656b5afc7cb44c841c07b9321a79d82c8395bc6cd3e2abef11e062b",
+    "native.c": "a295b950c66e0fc998245428c89f84abbac7c19addeb44137d2c0ed15586ba8c",
+    "src/bench.rs": "1b11c70a7b1e3894637b90f0d63e07952ab68e487b5594df4de42a50ae969f16",
+    "src/bench_units.rs": "329ff311172b319cb1b3338ba74ef8f135cae694cb6bef7117c959b4a95bf4d6",
+    "src/best.rs": "8b1a0874a3327e611ab23abbe0458655caacd836aa48fe24b3ce4e7f2846a5dc",
+    "src/constants.rs": "eb887e94ddc26be4dcb23b4bbb0870d28c11f75c02eeeda71f10b2f1f051952a",
+    "src/deterministic.rs": "b4d2864275f2be49bd160c79b9fc7bc7c49b7f043a82540db1a5e4818930b059",
+    "src/integer.rs": "ab2d8e835fbcb9a7495ea385ea674fe539143d821b4d5cf6544f5e543045b8c3",
+    "src/kernel.rs": "4fea45ea93e9d7bd34cc45e9b542ed2075fa8880cc3cafcb2ca4aa3190f67081",
+    "src/lib.rs": "61fffa534678192c94a08b6ed66c7f0247b6200218d6a094955039fa5cc678a8",
+    "src/main.rs": "7d446b929e112ca05bf035d845bd23d7fdc2c69bc65a2331ab0cb42981d4bede",
+    "src/rqft/verification.rs": "f1e6ea92e5b3807a4b8edc7e1722edbeaa262fc4fa26a6ab3499f9b6b5690917",
+    "src/rqft.rs": "d072d37ef2ef732cf6320c2d07aa7f416bc7c881a47b3cd29b68047b8895822a",
+    "src/sampler.rs": "2a4020669452359a66dcb56124d23a7bbed3d544a8a5ecff7690caa583d64e62",
+    "src/sqft3/validation.rs": "6a50f7c19e14c335ed245e7ccad215b78de5baf06c41db495d43ab103f0929d9",
+    "src/sqft3.rs": "9c397339c349cd3315f0fc77bf64d2049e70f6edbba1f0d1367be051366fb586",
+    "src/thread_bench.rs": "79007833cf2552b0f71638999794af4b33e3ac79c9741799bd088778b1512a26",
+    "vendor/neon-kernel-r2/Cargo.toml": "d5bf14abd1b3cbd3b596b63c916b692c522f1481fc32aaf94a708b8efff952d2",
+    "vendor/neon-kernel-r2/build.rs": "dfe9fbfbaed6349bf7928d0e622ea695e8f1f3cf940a400994876b40f55a1b24",
+    "vendor/neon-kernel-r2/src/gmp.rs": "6767da6dea297aa6a312efd9aa86c25c6818e900fd2ff1a0038ac7c5b6cd3389",
+    "vendor/neon-kernel-r2/src/lib.rs": "004233178305e59756f6843b8ec9a651c80b803274450e03b37ff2e4795fead0",
+    "vendor/neon-kernel-r2/src/medium.rs": "60a7ee48f59b9c667719379a752ed6b43681dcdc5c5f867f4fcb0d50fdd6ee7d",
+    "vendor/neon-kernel-r2/src/mont.rs": "dd276760ab253c17368c4b863019143e86e35103bd1622c38f83b180e01a0304",
+    "vendor/neon-kernel-r2/src/quad.rs": "0d1081a2f6f7a021042a641abe580132ca7f06aa5bf1405238ecace57392ba49",
+    "vendor/neon-kernel-r2/src/small.rs": "783ab2f6e2bdd0849e7217dd985069966d18b97a4c590bb79f2fd5b140842b86",
+    "vendor/neon-kernel-r2/src/wide.rs": "848639c72ab74e38f56f946540e8ba5b95d739da4d36990d07d4935350152033"
+  },
+  "guarantees": "The short bounds under GRH are 6.15243506890e-5 for Phi8, 6.12169926379e-5 for Phi4 and 6.10749012242e-5 for S7. Ours-wide, mr7 and mr7-neon give 1/16384. SQFT3 gives 16/331776 (unrefereed) and RQFT plus one strong round gives 1/30840 (refereed). Best inherits its selected procedure\u2019s bound. GMP and FLINT have no proven numerical bound. Units measure a single power.",
+  "command": [
+    "bench/results-2b2/calibration/grhprime",
+    "bench",
+    "--bits",
+    "2048",
+    "--out",
+    "bench/results-2b2/calibration/bits-2048",
+    "--seed",
+    "20261127",
+    "--series",
+    "calibration"
+  ],
+  "notes": {
+    "gmp31": "Its seven extra bases are fixed by N. No proven per-input bound.",
+    "gmp24": "No proven per-input bound.",
+    "flint": "No proven per-input bound.",
+    "mr7": "Seven independent uniform wide bases. False-pass bound 4^-7 in the random-bit model."
+  },
+  "release_profile": {
+    "opt-level": 3,
+    "lto": "thin",
+    "codegen-units": 1
+  },
+  "build_manifest_sha256": "e5976564bfb79aeb4ec4c8262f8abcc97ca9e7a90de4adb1340f6d52eaa55fa3",
+  "setup_sha256": {
+    "inputs.tsv": "94f892cbb032b7549e20a76cff910a28fdfd4f269665fadb77ddf82ddcee52ba",
+    "verification.txt": "e85c5df7821b7b1f4ada8a3b9a7e2ed49664e6de352fc799ad54a6e2e3fbdc3b"
+  },
+  "end_utc": "2026-11-27T17:59:01.985694+00:00",
+  "end_load_average": [
+    6.49365234375,
+    7.3623046875,
+    10.98876953125
+  ],
+  "sample_rows": 1152,
+  "offsets_bytes": [
+    0,
+    1088,
+    2176,
+    3264,
+    4352,
+    5440,
+    6528,
+    7616,
+    8704,
+    9792,
+    10880,
+    11968,
+    13056,
+    14144,
+    15232,
+    16384
+  ],
+  "output_sha256": {
+    "inputs.tsv": "94f892cbb032b7549e20a76cff910a28fdfd4f269665fadb77ddf82ddcee52ba",
+    "offsets.csv": "e78eebec8cdd27b4e30ad9087d4bf1406d800a26d92a1912cde7025d53b62dc6",
+    "round_summary.csv": "cf854e1315795777197ce31f1627c0cec9e7b0689e2a3136091e8bda90be2966",
+    "rounds.csv": "2d3889e7d74048ad2ce30a16a3a3aac3611998649d16e601e39dd04f8d3cd411",
+    "samples.csv": "c71c31665cc26b081d1ba4dd88fb890001497a70317a5ef33136ba4ae1a8be9b",
+    "summary.csv": "e0c823363b4fb37998a11a56c7e888112b3fe8d81674491036967db5fae6c635",
+    "verification.txt": "e85c5df7821b7b1f4ada8a3b9a7e2ed49664e6de352fc799ad54a6e2e3fbdc3b"
+  }
+}

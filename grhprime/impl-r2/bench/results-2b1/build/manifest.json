@@ -1,0 +1,137 @@
+{
+  "command": [
+    "cargo",
+    "build",
+    "--release",
+    "--offline",
+    "--locked",
+    "--verbose"
+  ],
+  "release_profile": {
+    "opt-level": 3,
+    "lto": "thin",
+    "codegen-units": 1
+  },
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14) (Homebrew)\nbinary: rustc\ncommit-hash: 59807616e1fa2540724bfbac14d7976d7e4a3860\ncommit-date: 2026-04-14\nhost: aarch64-apple-darwin\nrelease: 1.95.0\nLLVM version: 22.1.3",
+  "cargo": "cargo 1.95.0 (f2d3ce0bd 2026-03-21) (Homebrew)",
+  "concurrent_project_jobs": [
+    "Integrated kernel differential release build and test",
+    "D2 serial extremal decisions",
+    "Independent base sampler verification",
+    "Independent decision logic verification",
+    "Independent kernel review, queue A, chk_diff_large_6003",
+    "Independent kernel review, queue A, chk_diff_med_6002",
+    "Independent kernel review, queue B, corpus_pass2_le2048",
+    "Independent kernel verification"
+  ],
+  "executable": "target/release/grhprime",
+  "executable_sha256": "532a2564102e99cd470792d06a28fce9be4f3b1759f140bcbfd7494f7d53f134",
+  "source_sha256": {
+    "Cargo.toml": "05f5854e88c6404fd7fd593a4fc79e39b8baa9353e41fce392fdb74212b12aaf",
+    "Cargo.lock": "782bc7043dc4c1322efbb29450e9badb13cbfc2e6bf5fde1cc91de00fcc6bcb1",
+    ".cargo/config.toml": "a0b1542053f9d522092181748676cd3248ef5bc61d7856d863d2478c6d640f0a",
+    "bench/results-2b1/build/build.log": "22c8d22c09e7fc88659006be8eda042d2c9c5f76b583b8ebb2daffb0c6aabcff",
+    "bench/results-2b1/build/units.json": "c715ff48f6a9a01e6f2ebb83cf89ec70a5fc912a4dcba4564e1d96dc9defa1fe",
+    "bench/results-2b1/build/run.sh": "c013f7aa39868633b67e93da8d917d55996ee730cb489fa4bc0752e1f141abe4",
+    "bench/results-2b1/build/record.py": "9498c1e16532aac3a4a78254050c298063db543fe8b3dd06d3ee4552cc7d08e3"
+  },
+  "inventory_time_basis": "First build.log creation through the last example.log write for the build/test script.",
+  "independent_project_jobs": [
+    "Independent base sampler verification",
+    "Independent decision logic verification",
+    "Independent kernel review, queue A, chk_diff_large_6003",
+    "Independent kernel review, queue A, chk_diff_med_6002",
+    "Independent kernel review, queue B, corpus_pass2_le2048",
+    "Independent kernel verification"
+  ],
+  "sibling_activity_evidence": {
+    "ledger": "evidence/round2b1/kernel/sibling-activity/intervals.json",
+    "ledger_sha256": "ff1f42af6f62b8e9e1e60979ff4f93f7e636c31645009e6533ff1541d2cbf2af",
+    "snapshot_utc": "2026-11-27T16:33:20.457686+00:00",
+    "observations_utc": [
+      [
+        "2026-11-27T15:23:05.792395+00:00",
+        "2026-11-27T15:30:50.906296+00:00"
+      ]
+    ],
+    "intersections": [
+      {
+        "label": "Independent kernel review, queue B, corpus_pass2_le2048",
+        "source": "notes/kernel_review/fuzz/logs/runB.status",
+        "overlap_start_utc": "2026-11-27T15:23:05.792395+00:00",
+        "overlap_end_utc": "2026-11-27T15:30:50.906296+00:00",
+        "window_end_status": "end"
+      },
+      {
+        "label": "Independent kernel review, queue A, chk_diff_med_6002",
+        "source": "notes/kernel_review/fuzz/logs/runA.status",
+        "overlap_start_utc": "2026-11-27T15:23:05.792395+00:00",
+        "overlap_end_utc": "2026-11-27T15:28:24+00:00",
+        "window_end_status": "end"
+      },
+      {
+        "label": "Independent kernel review, queue A, chk_diff_large_6003",
+        "source": "notes/kernel_review/fuzz/logs/runA.status",
+        "overlap_start_utc": "2026-11-27T15:28:24+00:00",
+        "overlap_end_utc": "2026-11-27T15:30:50.906296+00:00",
+        "window_end_status": "end"
+      }
+    ],
+    "output_events": [
+      {
+        "label": "Independent kernel verification",
+        "time_utc": "2026-11-27T15:23:59.660611+00:00",
+        "source": "notes/code_review/kernel_verify/logs/kv_alloc_log_run2.log"
+      },
+      {
+        "label": "Independent base sampler verification",
+        "time_utc": "2026-11-27T15:28:25.126663+00:00",
+        "source": "notes/code_review/sampler_verify/out/s7_short_b.jsonl"
+      },
+      {
+        "label": "Independent decision logic verification",
+        "time_utc": "2026-11-27T15:29:03.455778+00:00",
+        "source": "notes/code_review/logic_verify/build_harness.log"
+      },
+      {
+        "label": "Independent base sampler verification",
+        "time_utc": "2026-11-27T15:29:39.099122+00:00",
+        "source": "notes/code_review/sampler_verify/out/phi8_short_rates.jsonl"
+      },
+      {
+        "label": "Independent base sampler verification",
+        "time_utc": "2026-11-27T15:29:43.632496+00:00",
+        "source": "notes/code_review/sampler_verify/out/phi8_rates_analysis.txt"
+      },
+      {
+        "label": "Independent decision logic verification",
+        "time_utc": "2026-11-27T15:29:56.261714+00:00",
+        "source": "notes/code_review/logic_verify/constants/recompute.txt"
+      },
+      {
+        "label": "Independent base sampler verification",
+        "time_utc": "2026-11-27T15:30:35.810590+00:00",
+        "source": "notes/code_review/sampler_verify/out/s7_wide.jsonl"
+      },
+      {
+        "label": "Independent base sampler verification",
+        "time_utc": "2026-11-27T15:30:37.586891+00:00",
+        "source": "notes/code_review/sampler_verify/out/s7_all.jsonl"
+      },
+      {
+        "label": "Independent base sampler verification",
+        "time_utc": "2026-11-27T15:30:38.036916+00:00",
+        "source": "notes/code_review/sampler_verify/out/s7_rates_analysis.txt"
+      }
+    ],
+    "output_event_interpretation": "File writes are point evidence. Their producing jobs have unknown start and end times.",
+    "observations_extend_past_snapshot": false
+  },
+  "launcher_concurrent_project_jobs": [
+    "Integrated kernel differential release build and test",
+    "D2 serial extremal decisions"
+  ],
+  "inventory_source": "Original launcher inventory and retrospective overlap with frozen sibling logs.",
+  "as_recorded_manifest": "as-recorded-timing/build/manifest.json",
+  "as_recorded_manifest_sha256": "97b5c046e5f97dca621cfa8fdb7e5d76ebe41954756a38c53429dcafe459f88f"
+}

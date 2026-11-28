@@ -1,0 +1,58 @@
+{
+  "status": "complete",
+  "start": "2026-11-27T15:29:40.292053+00:00",
+  "start_load": [
+    60.77099609375,
+    69.8984375,
+    81.775390625
+  ],
+  "input_fields": [
+    "replicate",
+    "target",
+    "18544244232165345091",
+    "extremal",
+    "ours",
+    "short",
+    "neon",
+    "1",
+    "gated",
+    "2000000"
+  ],
+  "command": [
+    "target/release/examples/decision_campaign"
+  ],
+  "stage": 6,
+  "reference_rate": 0.25,
+  "hypothesis": "one-sided excess, alpha=0.01",
+  "analysis": "fixed 2000000 fresh decisions on one input, no interim tests",
+  "release_profile": {
+    "opt-level": 3,
+    "lto": "thin",
+    "codegen-units": 1
+  },
+  "concurrent_project_jobs": [
+    "Release test build",
+    "Integrated kernel differential",
+    "Serial independent-vector regression campaign (during part of run)"
+  ],
+  "source_sha256": {
+    "target/release/examples/decision_campaign": "dbe7e8f8adcdb66c6ad764b5dd25e44e0fc53956ccc8edea47c620e223bf09ae",
+    "examples/decision_campaign.rs": "cc11c860fb8648693dd328a3debe846310c9aa7381fabeb4020cb7e29a30fa21",
+    "bench/results-2b1/correctness/stage6-replication/run.py": "be7e7bbbd4ca76c27de03beb0ff6a9a8b5c1eeae0ff34474251144ca51b0e862"
+  },
+  "end": "2026-11-27T15:30:13.591931+00:00",
+  "end_load": [
+    62.72021484375,
+    69.3447265625,
+    81.0927734375
+  ],
+  "entered": 1949,
+  "passed": 503,
+  "fraction": 0.25808106721395585,
+  "interval99": [
+    0.23291320392184323,
+    0.2844446996077907
+  ],
+  "p_one_sided": 0.21205064586390932,
+  "output_sha256": "4d0fd32311977621516edcf3efad5f408f4c2e1347727c1bada6a0ab38993227"
+}

@@ -1,0 +1,2 @@
+    Checking grhprime v0.1.0 (/repo/grhprime/impl)
+    Finished `release` profile [optimized] target(s) in 0.29s

@@ -346,6 +346,9 @@ pub(crate) struct SmeScratch {
     off_c_aos: usize,
     pub lc_stride: usize,
     off_spill_buf: usize,
+    /// Modulus limb count of the last single-call use of this workspace (0 while it is fresh).
+    #[allow(dead_code)]
+    last_k: usize,
 }
 
 impl SmeScratch {
@@ -395,6 +398,25 @@ impl SmeScratch {
             off_c_aos,
             lc_stride,
             off_spill_buf,
+            last_k: 0,
+        }
+    }
+
+    /// Call before a single-call kernel (`mont_sqr_multi`, `mont_mul_multi`) on a caller-owned workspace.
+    ///
+    /// The kernels read zero padding around the AoS operands and only rewrite the limbs of the
+    /// current modulus. After a use with a larger modulus that padding would hold the earlier
+    /// operands, and the products would be wrong. When the limb count changes, the workspace is
+    /// therefore returned to its freshly allocated all-zero state; calls with an unchanged limb
+    /// count pay nothing.
+    #[allow(dead_code)]
+    #[inline]
+    pub(crate) fn prepare_single_call(&mut self, k: usize) {
+        if self.last_k != k {
+            if self.last_k != 0 {
+                self.buf.zero_all();
+            }
+            self.last_k = k;
         }
     }
 
@@ -805,6 +827,7 @@ pub(crate) fn mont_sqr_multi_sme<const S: usize>(
     let k = m.n.len();
     debug_assert!(k >= 8 && (k & 3) == 0);
     let sme = m.sme_data();
+    scr.prepare_single_call(k);
     scr.zero_inactive_lc(S, k);
 
     let x_soa = scr.x_soa_ptr();
@@ -853,6 +876,7 @@ pub(crate) fn mont_mul_multi_sme<const S: usize>(
     let k = m.n.len();
     debug_assert!(k >= 8 && (k & 3) == 0);
     let sme = m.sme_data();
+    scr.prepare_single_call(k);
     scr.zero_inactive_lc(S, k);
 
     let x_soa = scr.x_soa_ptr();

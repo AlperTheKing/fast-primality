@@ -154,9 +154,10 @@ impl Modulus {
     ) {
         assert!(S >= 1 && S <= 8, "mont_sqr_multi requires 1 <= S <= 8");
         let k = self.n.len();
-        debug_assert!(scratch.limbs() >= k);
+        // Checked in release builds too: the kernels write through raw pointers sized by `k`.
+        assert!(scratch.limbs() >= k, "scratch.limbs() must be at least self.limbs()");
         for s in 0..S {
-            debug_assert_eq!(x[s].len(), k);
+            assert_eq!(x[s].len(), k, "x[{s}].len() must equal self.limbs()");
         }
 
         #[cfg(has_sme2_asm)]
@@ -183,10 +184,11 @@ impl Modulus {
     ) {
         assert!(S >= 1 && S <= 8, "mont_mul_multi requires 1 <= S <= 8");
         let k = self.n.len();
-        debug_assert!(scratch.limbs() >= k);
+        // Checked in release builds too: the kernels write through raw pointers sized by `k`.
+        assert!(scratch.limbs() >= k, "scratch.limbs() must be at least self.limbs()");
         for s in 0..S {
-            debug_assert_eq!(x[s].len(), k);
-            debug_assert_eq!(y[s].len(), k);
+            assert_eq!(x[s].len(), k, "x[{s}].len() must equal self.limbs()");
+            assert_eq!(y[s].len(), k, "y[{s}].len() must equal self.limbs()");
         }
 
         #[cfg(has_sme2_asm)]

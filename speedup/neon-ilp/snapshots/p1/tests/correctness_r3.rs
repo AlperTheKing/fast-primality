@@ -568,3 +568,29 @@ fn test_r3_mont_sqr_mul_multi_matrix() {
         }
     }
 }
+
+/// A `MontScratch` may be reused with moduli of any size up to its capacity, in any order.
+///
+/// Regression test: the matrix test above only walks the sizes upwards. After a use with a larger
+/// modulus, `mont_sqr_multi` and `mont_mul_multi` returned wrong residues for a smaller one,
+/// because the SME2 kernels read the earlier operands where they expect zero padding.
+#[test]
+fn test_r3_mont_multi_scratch_reuse_any_order() {
+    let mut rng = Rng(0x1357_9bdf_0246_8ace);
+    // Descending, ascending and repeated sizes. From 24 limbs up (32 for three residues) the
+    // calls take the SME2 single-call path; the smaller sizes take the scalar path.
+    let order = [256, 64, 128, 32, 48, 24, 96, 16, 192, 28, 8, 64, 20, 256, 24];
+    let mut shared = neon_kernel::MontScratch::new(256);
+
+    for (step, &k) in order.iter().enumerate() {
+        let n = make_modulus(k, step % 8, &mut rng);
+        let m = Modulus::new(&n);
+        let mut scr_ref = m.new_scratch();
+        let xs: Vec<Vec<u64>> = (0..8).map(|_| rand_canonical(&n, &mut rng)).collect();
+        let ys: Vec<Vec<u64>> = (0..8).map(|_| rand_canonical(&n, &mut rng)).collect();
+
+        check_mont_ops_s::<8>(&m, &xs, &ys, &mut shared, &mut scr_ref, "shared_scr_s8");
+        check_mont_ops_s::<5>(&m, &xs, &ys, &mut shared, &mut scr_ref, "shared_scr_s5");
+        check_mont_ops_s::<3>(&m, &xs, &ys, &mut shared, &mut scr_ref, "shared_scr_s3");
+    }
+}

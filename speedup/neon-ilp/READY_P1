@@ -52,3 +52,10 @@ mont_sqr_multi & mont_mul_multi (cycles per stream per single call, incl. smstar
  6144   96 |   13808.9    8182.4    5944.4    4811.1    3157.3 |   16532.1    8635.0    6178.1    5033.8    3247.0
  8192  128 |   24879.5   12408.7    8999.6    7242.1    4770.4 |   26958.1   12966.2    9304.2    7572.3    4922.0
 16384  256 |   73184.0   36375.4   26237.6   21159.8   13701.9 |   78818.2   37263.5   27055.5   21862.2   14031.5
+
+CHANGES AFTER THE FREEZE (27 Nov 2026):
+- Fixed: mont_sqr_multi and mont_mul_multi returned wrong residues when a MontScratch was used with a smaller modulus after a larger one (e.g. 64 limbs, then 32). The SME2 kernels read zero padding around their operands, and the earlier, longer operands were still there. The workspace is now cleared whenever the modulus limb count changes (src/sme/mod.rs, prepare_single_call). pow_limb_multi and pow_wide_multi were not affected: they use a fresh workspace for every call.
+- mont_sqr_multi and mont_mul_multi now check the scratch capacity and the slice lengths in release builds too (src/multi.rs); before, a scratch that was too small was only caught by a debug assertion.
+- New regression test in tests/correctness_r3.rs: test_r3_mont_multi_scratch_reuse_any_order. It fails on the state before the fix and passes after it.
+- Re-verified on an Apple M5 Max (SME2 active): cargo test --release --offline: PASS (correctness 5/5, correctness_r3 5/5, 0 warnings).
+- The tables above were measured before these changes. The changes add one comparison and the length checks to each single call of mont_sqr_multi and mont_mul_multi, and nothing to the two exponentiation functions.

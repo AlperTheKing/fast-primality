@@ -66,5 +66,6 @@ cd speedup/claude-check/r3check && cargo build --release --offline --features p1
 ## Notes
 
 - `neon` in crate names is the project's name for the Montgomery kernel, not the ARM NEON instruction set.
+- The snapshot `speedup/neon-ilp/snapshots/p1/` was changed once after it was frozen: `mont_sqr_multi` and `mont_mul_multi` returned wrong results when a scratch buffer was reused for a smaller modulus after a larger one. This is fixed and has a regression test; `speedup/neon-ilp/READY_P1` lists the changes. The timings above use `pow_limb_multi`, which was not affected.
 - Absolute paths of the machine the work ran on are written as `/repo` (the root of this repository). Identical copies of files, mostly source snapshots stored with each benchmark run, were removed and one copy of each is kept; hash records inside the result folders refer to the files as they were.
 - Licence: MIT (`LICENSE`). Short excerpts of third-party code quoted in the notes (from GMP, FLINT and a Lean formalization) remain under their own licences.

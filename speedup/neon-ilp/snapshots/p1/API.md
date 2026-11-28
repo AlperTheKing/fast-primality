@@ -39,7 +39,8 @@ pub struct MontScratch { /* opaque, 128-byte-aligned reusable scratch */ }
 - `pub fn MontScratch::new(k: usize) -> MontScratch` (`k >= 2`).
 - `pub fn limbs(&self) -> usize` — maximum modulus limb count supported by this buffer.
 - Allocate once per thread (or per modulus) outside any hot loop. **No Montgomery, lazy-reduction, or quadratic-ring operation allocates memory.**
-- A `MontScratch` with `scratch.limbs() >= modulus.limbs()` may be reused across multiple `Modulus` instances of size `<= scratch.limbs()`.
+- A `MontScratch` with `scratch.limbs() >= modulus.limbs()` may be reused across multiple `Modulus` instances of size `<= scratch.limbs()`, in any order of sizes.
+- Slice lengths and `scratch.limbs() >= modulus.limbs()` are preconditions. The single-stream Montgomery, lazy-reduction and quadratic-ring functions of sections 2 and 3 check them with `debug_assert!` only: in a release build a wrong length or a scratch that is too small is not detected and leads to out-of-bounds access. `pow_limb`, `pow_wide` and the multi-stream functions (`pow_limb_multi`, `pow_wide_multi`, `mont_sqr_multi`, `mont_mul_multi`) check them in every build.
 
 ---
 
@@ -216,8 +217,9 @@ fn pow_quad_example(m: &Modulus, a0: &[u64], b0: &[u64], c_abs: u64, c_neg: bool
 
     m.to_mont(a0, &mut base_a, &mut scr);
     m.to_mont(b0, &mut base_b, &mut scr);
-    cur_a.copy_from_slice(&base_a);
-    cur_b.copy_from_slice(&base_b);
+    // Start from 1 + 0*x (cur_b is already zero), so that the loop computes (a0 + b0*x)^exp[0].
+    // Starting from the base instead would compute the power 2^64 + exp[0].
+    cur_a.copy_from_slice(m.mont_one());
 
     // Zero allocations inside the exponentiation loop:
     for bit_idx in (0..64).rev() {

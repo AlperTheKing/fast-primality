@@ -78,3 +78,4 @@ for n in range(5, lim, 2):
     if a and any(n % p == 0 for p in range(3, math.isqrt(n) + 1, 2)): psp.append(n)
 print("checked", cnt, "odd n <", lim, "mismatches", mism)
 print("strong Lucas pseudoprimes (Method A*) found:", psp[:30], "count", len(psp))
+sys.exit(1 if mism else 0)  # a mismatch must not look like a pass to a caller that only reads the status

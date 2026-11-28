@@ -62,6 +62,10 @@ def check_cert(c):
         for f in c["factors"]:
             q = check_cert(f["cert"])
             e, a = f["e"], f["a"]
+            # A float or negative exponent would turn F into a float, and the two tests on F
+            # below would then pass for composites.
+            if type(e) is not int or e < 1 or type(a) is not int:
+                raise ValueError("e must be a positive integer and a an integer")
             F *= q ** e
             if (n - 1) % q:
                 raise ValueError("q does not divide n-1")
@@ -85,6 +89,9 @@ def check_cert(c):
             out = subprocess.run([tool, str(n)], capture_output=True, text=True).stdout.split()
             if len(out) < 2 or out[1] != "1":
                 raise ValueError("flint_prove does not confirm primality")
+        else:
+            print(f"NOTE {current_id[0]}: tools/flint_prove is not built, so this {n.bit_length()}-bit "
+                  "library certificate was accepted on the Fermat tests alone", flush=True)
         nlib += 1
         memo[c["n"]] = True
         return n

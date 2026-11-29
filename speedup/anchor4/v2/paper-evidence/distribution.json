@@ -1,0 +1,44 @@
+{
+  "source": {
+    "merged": "e8cf9aefcda5148dbd491bc631fe081eaa9797d47883d0a9518e5988b1847aa4",
+    "kernel": "4b23ef25db9b962e80c29032ddb61cfa9358471cd9adae21cd8572fd4c39891f",
+    "scalar": "88edded017fd51fd3dd73d6c84be0f9774de039b4274b6210f2aa6507bb6ad71",
+    "parent": "e9d5fc133aef131f56ada11c1a3b67687364c8be13d7e148c6af1c87c7f44544",
+    "full": "9a43bb062b36b75083abe44929f80cd3bb8ba213f2c2d4f1ea0567fdff295402",
+    "cubic_patch": "9d024f7a704134335441bee86b04c7d5617e7370e8ff8cbcaf397df7ba7b469b"
+  },
+  "clean_apply": true,
+  "sanitizers": {
+    "selftest": [
+      "ladder: 3192 powers equal to the chain in R, 1408 not comparable",
+      "exact order fixture: prime 8650753",
+      "default         primes by the anchored rounds 9589: lifted 720, 2-part doubled 1578, learning 293, torus 2431 (ladder 2440)",
+      "-S              primes by the anchored rounds 9587: lifted 505, 2-part doubled 2298, learning 598, torus 0 (ladder 0)",
+      "-J              primes by the anchored rounds 9589: lifted 1006, 2-part doubled 431, learning 46, torus 8412 (ladder 8747)",
+      "-P              primes by the anchored rounds 9589: lifted 791, 2-part doubled 1344, learning 289, torus 3256 (ladder 187)",
+      "-P -J           primes by the anchored rounds 9588: lifted 1000, 2-part doubled 315, learning 60, torus 8411 (ladder 0)",
+      "--no-lift       primes by the anchored rounds 9589: lifted 0, 2-part doubled 1614, learning 285, torus 2506 (ladder 2539)",
+      "--no-dyadic     primes by the anchored rounds 9589: lifted 720, 2-part doubled 0, learning 493, torus 2431 (ladder 2440)",
+      "--no-learn      primes by the anchored rounds 9589: lifted 720, 2-part doubled 1578, learning 0, torus 2431 (ladder 2440)",
+      "-J --no-ladder  primes by the anchored rounds 9589: lifted 1006, 2-part doubled 431, learning 46, torus 8412 (ladder 0)",
+      "all off         primes by the anchored rounds 9589: lifted 0, 2-part doubled 0, learning 0, torus 2368 (ladder 0)",
+      "selftest: ok"
+    ],
+    "k128_prime_first_False": {
+      "decisions": 15,
+      "cubic": 2
+    },
+    "k128_prime_first_True": {
+      "decisions": 15,
+      "cubic": 1
+    },
+    "k256_prime_first_False": {
+      "decisions": 15,
+      "cubic": 7
+    },
+    "k256_prime_first_True": {
+      "decisions": 15,
+      "cubic": 5
+    }
+  }
+}

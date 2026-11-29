@@ -1,5 +1,7 @@
 # Primality testing of large integers on Apple silicon
 
+A4 v2 now includes the reviewed scalar cubic test and shared exponent chain. In a paired one-worker 4096-bit trial, the combined implementation led the five measured algorithms on SME2 at the 128-bit error target. Fable v2 led the other three backend/target combinations. [A4 results and paper handoff](speedup/anchor4/v2/FABLE-HANDOFF.md)
+
 This code was developed for Apple silicon: it runs the modular arithmetic of primality tests on the SME2 matrix unit of the M4 and later chips. It decides whether one odd integer N of 512 to 16384 bits is prime.
 
 ## Goal

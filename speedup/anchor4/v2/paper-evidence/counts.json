@@ -1,0 +1,42 @@
+{
+  "moduli": 336,
+  "native_predicate_decisions": 871902,
+  "native_moduli_with_authenticated_cubic": 208,
+  "direct_full_d2_CRT_matches": 259,
+  "factored_profiles": {
+    "Omega5-d2": 2175,
+    "Omega5-d4": 231,
+    "Omega5-d10": 9,
+    "Omega5-d8": 9,
+    "Omega5-d14": 3,
+    "Omega5-d20": 1,
+    "Omega5-d16": 1,
+    "Omega6-d2": 6945,
+    "Omega6-d4": 508,
+    "Omega6-d10": 11,
+    "Omega6-d8": 14
+  },
+  "native_examples": [
+    {
+      "n": 8125,
+      "tests": 8124,
+      "weak": 8,
+      "strong": 0,
+      "root": 0
+    },
+    {
+      "n": 16807,
+      "tests": 33612,
+      "weak": 6,
+      "strong": 6,
+      "root": 1353
+    },
+    {
+      "n": 34375,
+      "tests": 34374,
+      "weak": 2,
+      "strong": 0,
+      "root": 0
+    }
+  ]
+}

@@ -1,8 +1,10 @@
 # A4, version 2
 
+The current decision includes the post-v2 patch. On the ordinary 4096-bit panel it had the lowest measured mean in one of four backend/target combinations. The older measurements below use the original v2 executable at `bf6d95c`. [Results, proof notes and paper handoff](FABLE-HANDOFF.md)
+
 `a4v2` is the anchored probable-prime test of [`../README.md`](../README.md) with the improvements that were found after version 1 was frozen, merged into one program. The guarantee is the same: a prime is never rejected, and a composite is reported "probable prime" with probability at most $2^{-e}$ for the exponent $e\ge k$ that the program prints.
 
-Against version 1, in one process on the same inputs (424 certified primes of 512 to 8192 bits, 72 products of two primes of equal size, targets $2^{-128}$ and $2^{-256}$):
+Against version 1, in one process on the same inputs (424 A4-positive inputs of 512 to 8192 bits, 72 products of two primes of equal size, targets $2^{-128}$ and $2^{-256}$):
 
 - a **composite without small factors** is rejected in 63 to 71 percent of the time of version 1. It costs 0.92 to 0.98 Miller–Rabin rounds; version 1 spent a power in $R$ on a quarter to a third of such inputs and averaged 1.3 to 1.5 rounds;
 - a **prime** is accepted in 94 percent (512 bits) to 101 percent (4096 bits) of the time of version 1 in the default order of work, and in 96 to 99 percent at every size with the option `-P`.
@@ -35,7 +37,7 @@ target/a4v2 -k 256 -v < ../data/random_2048.txt
 target/a4v2 -P -k 128 N        # N is expected to be prime
 ```
 
-Output is `prime` (proved by trial division), `composite`, or `probable-prime error<=2^-E`. With `-v` the line also shows the plan. In the anchor lists, `3^2~1` is an anchor of partial order ($3^2$ tested, one power of 3 missing), `+J2` marks the doubled 2-part and `+L5.1` a learning step at 5 that found a root (`.0`: it did not); `chain=scalar+ladder` means that the torus chain was run after the scalar chain. Building needs a C11 compiler and GMP (`GMP_PREFIX`, default `/opt/homebrew/opt/gmp`). The certified bound assumes the operating system's random generator.
+Output is `prime` (proved by trial division or a conclusive order certificate), `composite`, or `probable-prime error<=2^-E`. With `-v` the line also shows the plan. In the anchor lists, `3^2~1` is an anchor of partial order ($3^2$ tested, one power of 3 missing), `+J2` marks the doubled 2-part and `+L5.1` a learning step at 5 that found a root (`.0`: it did not); `chain=scalar+ladder` means that the torus chain was run after the scalar chain. Building needs a C11 compiler and GMP (`GMP_PREFIX`, default `/opt/homebrew/opt/gmp`). The certified bound assumes the operating system's random generator.
 
 Default order or `-P`? The default rejects a composite after one modular power, whatever its shape; use it when the input may be composite, for example in a search for primes. `-P` lets the program start with the ring chain when that is the cheaper way to accept a prime; a composite then costs up to 2.6 powers.
 
@@ -45,7 +47,7 @@ Apple M5 Max, portable C with GMP, the scalar Montgomery kernel of the reference
 
 ### One process, in Miller–Rabin rounds
 
-Method of version 1: per input, three repetitions of the whole decision, of 16 Miller–Rabin rounds with uniform bases (time divided by 16) and of SQFT3 at the same target, in rotated order; medians. The primes are the 424 certified primes of `../data/holdout_*.txt`. `a4v2`, `a4v2 -P` and version 1 ran at the same time on three cores.
+Method of version 1: per input, three repetitions of the whole decision, of 16 Miller–Rabin rounds with uniform bases (time divided by 16) and of SQFT3 at the same target, in rotated order; medians. The primes are the 424 A4-positive inputs of `../data/holdout_*.txt`. `a4v2`, `a4v2 -P` and version 1 ran at the same time on three cores.
 
 Default order of work:
 
@@ -138,14 +140,14 @@ The bound is Theorem′ of [PROOF-v2.md](PROOF-v2.md): the Theorem of `../PROOF.
 | Check | Result |
 |---|---|
 | Exact acceptance counts of the program on small moduli (`ref/check_counts.py`): for 1 419 odd composites below 4000, every admissible base, 17 option sets and two targets, 1 484 distinct plans reach the random rounds; for 987 of them every scalar base and every element of $R$ was put through the acceptance code and the exact probability of "probable prime" compared with $2^{-e}$ | 0 violations; the bound of the ring round is attained |
-| 848 certified primes of 512 to 8192 bits, ten option sets, two targets (`ref/primes_check.py`) | 16 960 decisions, all accepted with $e\ge k$; with `-P` all 1 696 plans equal those of Codex's build of the same refinements |
+| 848 A4-positive inputs of 512 to 8192 bits, ten option sets, two targets (`ref/primes_check.py`) | 16 960 decisions, all accepted with $e\ge k$; with `-P` all 1 696 plans equal those of Codex's build of the same refinements |
 | 127 certified vectors, 967 constructed composites, 72 inputs of the validation panel (`ref/composites_check.py`) | 82 610 decisions, no mismatch, no composite accepted |
 | Every odd $n<10^5$ without trial division in ten option sets; the ladder against the chain in $R$; the prime table (`a4v2 selftest`) | all primes accepted, no composite accepted; 3 192 powers equal |
 | Address and undefined-behaviour sanitizers on the self-test, counts, primes and composites | no report |
 | Nine independent reviews: Codex and Neon as referees of the note and of the conformance of the program; seven reviewers with their own enumerations of the lemmas (62 867 cases of anchors of partial order, 371 million ring elements for the doubled 2-part), an independent implementation that reproduces every counted line, a white-box harness (30 million queries), sanitizer instruments, and 6 725 primes of special shapes | no error in the bound or the program; all remarks worked in ([`review/README.md`](review/README.md)) |
 <!-- CHECKS-END -->
 
-`make check` reruns the self-test and the exact counts (about ten minutes on eight cores); `make check-primes` the certified primes and the composites.
+`make check` reruns the self-test and the exact counts (about ten minutes on eight cores); `make check-primes` the positive panels and the composites.
 
 ## Files
 

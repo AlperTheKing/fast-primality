@@ -59,6 +59,7 @@
 #undef main
 
 #include <math.h>
+#include <limits.h>
 #include <stdbool.h>
 #if defined(__APPLE__) || defined(__FreeBSD__) || defined(__OpenBSD__)
 #define A4_HAVE_ARC4 1
@@ -461,7 +462,20 @@ typedef struct {
     uint32_t mask;
 } anchor_t;
 
+typedef struct projection_step {
+    int dst;
+    mpz_t times;
+    struct projection_step *next;
+} projection_step_t;
+
 typedef struct {
+    mpz_t row[2][2];
+    projection_step_t *steps;
+    int shared, from_plus;
+} projection_plan_t;
+
+typedef struct {
+    projection_plan_t *projection;
     mpz_t n, nm1, np1, dm, dp, em, ep, D, E, Es, t1, t2, t3;
     ctx_t C;
     long c;
@@ -472,7 +486,9 @@ typedef struct {
     anchor_t sa[A4_MAX_ANCHOR], ta[A4_MAX_ANCHOR];
     int ring_rounds, scalar_rounds;
     long exponent;
-    int joint_two;
+    int joint_two, gaussian_order, merged_eighth;
+    limb *merge_norm;
+    unsigned gaussian_digit;
     limb *fixed_half, *joint_inverse;
     mpz_t joint_odd, joint_odd_half;
     unsigned learn_now;
@@ -975,14 +991,28 @@ static double sqft3_cost(int bits, int k_target)
 
 /* The reference SQFT3 decision (same start, same rounds, linked cubic state) with the
    samples drawn from the OS generator.  n odd > 200.  Returns 1 = passes, 0 = composite. */
-static int sqft3_os(const mpz_t n, int t, unsigned long *cm, unsigned long *cs, unsigned long *cr)
+static int sqft3_from_fixed(const mpz_t n, int t, unsigned long *cm, unsigned long *cs, unsigned long *cr,
+                            const limb *saved_alpha, long saved_c, int learn, int *used)
 {
+    if (learn<0 || learn>5)
+        die("unknown Frobenius startup mode");
+    if (learn==3 || learn==4 || learn==5) {
+        if ((t!=8 && t!=15) || mpz_sgn(n)<=0 || mpz_even_p(n) ||
+            mpz_sizeinbase(n,2)<512 || mpz_fdiv_ui(n,15)!=14 ||
+            mpz_fdiv_ui(n,9)==8 || mpz_fdiv_ui(n,25)==24 ||
+            (learn>=4 && mpz_fdiv_ui(n,120)!=59) || (learn==5 && t!=8))
+            die("unsupported adaptive fifth schedule or modulus");
+    }
     for (unsigned j = 0; j < sizeof(PRIMES200) / sizeof(PRIMES200[0]); j++)
         if (mpz_divisible_ui_p(n, PRIMES200[j]))
             return 0;
     long c;
     limb r8 = mpz_getlimbn(n, 0) & 7;
-    if ((r8 & 3) == 3) {
+    if (learn == 4 || learn == 5) {
+        c=-1;
+    } else if (learn >= 2) {
+        c = -3;
+    } else if ((r8 & 3) == 3) {
         c = -1;
     } else if (r8 == 5) {
         c = 2;
@@ -1005,12 +1035,82 @@ static int sqft3_os(const mpz_t n, int t, unsigned long *cm, unsigned long *cs, 
     limb *alpha = xmalloc(sizeof(limb) * 4 * (size_t)k), *p0 = alpha + k, *p1 = alpha + 2 * k, *nm = alpha + 3 * k;
     mpz_t tz;
     mpz_init(tz);
-    int res = mr2_run(&C, alpha, &eps);
+    int reached=0;
+    int res = 0;
+    if (learn == 4 || learn == 5) {
+        if (learn == 5) {
+            mpz_sub_ui(tz,n,3);
+            mpz_fdiv_q_2exp(tz,tz,2);
+            small_base_pow(&C,alpha,2,tz);
+            mmul(&C,C.x1,alpha,alpha);
+            mod_dbl(&C,C.x1,C.x1);
+            if (!limbs_eq(&C,C.x1,C.mone)) {
+                res=C_MR2;
+            } else {
+                mpn_copyi(eps.e0,alpha,k);
+                mpn_copyi(eps.e1,alpha,k);
+            }
+        }
+        if (!res) {
+            mpz_add_ui(tz,n,1);
+            mpz_fdiv_q_2exp(tz,tz,2);
+            small_base_pow(&C,alpha,3,tz);
+        }
+        if (!res) {
+            mmul(&C,C.x1,alpha,alpha);
+            mod_mul_small(&C,C.x2,C.one,3);
+            if (!limbs_eq(&C,C.x1,C.x2)) res=C_MR2;
+            saved_alpha=alpha;
+        }
+        if (learn != 5) r_set_one(&C,&eps);
+    } else if (learn) {
+        r_set_one(&C,&eps); /* First witness authenticates the eighth root. */
+    } else if (!saved_alpha || c != saved_c) {
+        res = mr2_run(&C, alpha, &eps);
+    } else {
+        /* The fixed chain supplied the exact power in mr2_run. Check its endpoint
+           again and construct the same oriented eighth root for the first round. */
+        mpn_copyi(alpha, saved_alpha, k);
+        mmul(&C, C.x1, alpha, alpha);
+        if (r8 == 3) {
+            mod_dbl(&C, C.x1, C.x1);
+            if (!limbs_eq(&C, C.x1, C.one) && !limbs_eq(&C, C.x1, C.mone))
+                res = C_MR2;
+            mpn_copyi(eps.e0, alpha, k);
+            mpn_copyi(eps.e1, alpha, k);
+        } else if (r8 == 5) {
+            if (!limbs_eq(&C, C.x1, C.mone))
+                res = C_MR2;
+            mpn_zero(eps.e0, k);
+            mod_add(&C, C.x1, C.one, alpha);
+            mod_half(&C, eps.e1, C.x1);
+        } else if (r8 == 1) {
+            mmul(&C, C.x1, C.x1, C.x1);
+            if (!limbs_eq(&C, C.x1, C.mone))
+                res = C_MR2;
+            mpn_copyi(eps.e0, alpha, k);
+            mpn_zero(eps.e1, k);
+        } else {
+            die("unexpected residue in saved SQFT3 startup");
+        }
+    }
     if (!res) {
         round_t P;
         round_init(&C, &P, &eps);
-        r_set_one(&C, &st);
+        if (learn) {
+            P.learn_eighth = learn==5 ? 0 : (learn==1 || learn==4) ? 1 : 2;
+            if (learn==3 || learn==4 || learn==5) {
+                fifth_begin(&C,&P);
+                P.fifth_mode=1;
+                mpz_fdiv_q_ui(P.fifth_E,P.s,40);
+                P.fifth_rem=(int)mpz_fdiv_ui(P.s,40)/5;
+            }
+            mod_half(&C,st.e0,C.mone);
+            mod_half(&C,st.e1,(learn == 1 || learn >= 4) ? saved_alpha : C.one);
+        } else { r_set_one(&C, &st); }
+        if (learn==5) t=7;
         for (int r = 0; r < t && !res; r++) {
+            reached=r+1;
             for (;;) {
                 a4_uniform(&C, p0, 0);
                 a4_uniform(&C, p1, 0);
@@ -1030,10 +1130,20 @@ static int sqft3_os(const mpz_t n, int t, unsigned long *cm, unsigned long *cs, 
             if (res)
                 break;
             int i;
-            int code = round_eval(&C, &P, &z, &st, 1, r + 1 < t, &out, &i, NULL);
+            int code = round_eval(&C, &P, &z, &st, 1, !learn && r + 1 < t, &out, &i, P.learn_eighth ? &eps : NULL);
+            if (code == C_PASS && P.fifth_mode) {
+                code=fifth_endpoint(&C,&P);
+                if (r==0 && code==C_PASS && P.fifth_mode==2)
+                    {
+                        if (learn==5 && t==7) t=5;
+                        else if (t==8) t=6;
+                        else if (t==15) t=10;
+                        else die("unsupported adaptive fifth continuation");
+                    }
+            }
             if (code != C_PASS)
                 res = code;
-            else if (r + 1 < t)
+            else if (!learn && r + 1 < t)
                 r_copy(&C, &st, &out);
         }
         round_clear(&P);
@@ -1050,15 +1160,21 @@ static int sqft3_os(const mpz_t n, int t, unsigned long *cm, unsigned long *cs, 
     elt_free(&out);
     elt_free(&z);
     ctx_clear(&C);
+    if (used) *used=reached;
     return res == 0;
 }
 
 /* ================================================================== the decision */
 
+static int sqft3_os(const mpz_t n, int t, unsigned long *cm, unsigned long *cs, unsigned long *cr)
+{
+    return sqft3_from_fixed(n, t, cm, cs, cr, NULL, 0, 0, NULL);
+}
+
 typedef struct {
     int verdict;
     long exponent;
-    int ring_rounds, scalar_rounds, ns, nt, bits;
+    int ring_rounds, scalar_rounds, ns, nt, bits, gaussian3;
     uint32_t a;
     long c;
     char dm[512], dp[512];
@@ -1298,6 +1414,185 @@ static bool joint_member(a4_t *S)
 }
 
 /* the ring round for the element in S->z (a unit whose norm has Jacobi symbol -1) */
+/* S->E initially equals e=(N-1)/em, em=2f with f odd. */
+static bool gaussian_setup(a4_t *S, const mpz_t fixed_product)
+{
+    ctx_t *C = &S->C;
+    if (S->gaussian_order == 8) {
+        /* b=2^((N+1)/4). fixed_half=2^floor((N-1)/(2F)). */
+        mpz_fdiv_q_2exp(S->t1, fixed_product, 1);
+        m_pow_window(C, &S->W, S->s1, S->fixed_half, S->t1);
+        mpz_add_ui(S->t2, S->t1, 1);
+        mpz_fdiv_q_2exp(S->t2, S->t2, 1);
+        small_base_pow(C, S->s2, 2, S->t2);
+        mmul(C, S->joint_inverse, S->s1, S->s2); /* b, in Montgomery form */
+        mmul(C, S->s1, S->joint_inverse, S->joint_inverse);
+        mod_dbl(C, S->s2, C->mone);
+        if (!limbs_eq(C, S->s1, S->s2))
+            return false;
+    }
+    unsigned step = S->gaussian_order / 2;
+    S->gaussian_digit = mpz_fdiv_ui(S->E, step);
+    mpz_fdiv_q_ui(S->E, S->E, step);
+    mpz_fdiv_q_2exp(S->joint_odd, S->em, 1);
+    mpz_mul_ui(S->joint_odd_half, S->joint_odd, S->gaussian_digit);
+    mpz_fdiv_q_ui(S->joint_odd_half, S->joint_odd_half, step);
+    return true;
+}
+
+static void gaussian_scalar_projection(a4_t *S)
+{
+    ctx_t *C = &S->C;
+    r_sqr(C, &S->A, &S->v);
+    if (S->gaussian_order == 8)
+        r_sqr(C, &S->A, &S->A);
+    /* Both Gaussian routes use an odd remainder, equal to 1 or 3. */
+    if (S->gaussian_digit == 3 && mpz_sizeinbase(S->E, 2) < 2) {
+        r_sqr(C, &S->r1, &S->z);
+        r_mul(C, &S->A, &S->A, &S->r1);
+        r_mul(C, &S->A, &S->A, &S->z);
+    } else {
+        r_mul(C, &S->A, &S->A, &S->tab[(S->gaussian_digit - 1) / 2]);
+    }
+}
+
+static bool gaussian_oriented(ctx_t *C, const elt *value, const limb *scale, int order)
+{
+    /* Inputs are canonical Montgomery residues. The scratch is private to the context. */
+    if (order == 4)
+        return mpn_zero_p(value->e0, C->k)
+            && (limbs_eq(C, value->e1, C->one) || limbs_eq(C, value->e1, C->mone));
+    mod_neg(C, C->x3, value->e0);
+    if (!limbs_eq(C, value->e0, value->e1) && !limbs_eq(C, C->x3, value->e1))
+        return false;
+    mmul(C, C->x3, value->e0, scale);
+    return limbs_eq(C, C->x3, C->one) || limbs_eq(C, C->x3, C->mone);
+}
+
+static bool gaussian_member(a4_t *S)
+{
+    ctx_t *C = &S->C;
+    /* W=z^floor(N/T); v and its odd-power table still refer to this draw. */
+    r_pow_bin(C, &S->B, &S->v, S->joint_odd);
+    r_pow_bin(C, &S->r1, &S->z, S->joint_odd_half);
+    r_mul(C, &S->B, &S->B, &S->r1);
+    r_norm(C, S->s6, &S->B);
+    r_sqr(C, &S->U, &S->B);
+    if (S->gaussian_order == 4) {
+        r_sqr(C, &S->r1, &S->z);
+        r_mul(C, &S->U, &S->U, &S->r1);
+    } else {
+        r_mul(C, &S->U, &S->U, &S->z);
+    }
+    r_scal(C, &S->U, S->s6, &S->U);
+    return gaussian_oriented(C, &S->U, S->joint_inverse, S->gaussian_order);
+}
+
+/* B=z^((n+1)/ep), merge_norm=Norm(W), B=W^2 z, ep=4f with f odd. */
+static bool merged_eighth_member(a4_t *S)
+{
+    ctx_t *C=&S->C;
+    m_pow_window(C,&S->W,S->s1,S->merge_norm,S->joint_odd);
+    r_norm(C,S->s6,&S->z);
+    m_pow_window(C,&S->W,S->s2,S->s6,S->joint_odd_half);
+    mmul(C,S->s6,S->s1,S->s2);
+    r_pow_bin(C,&S->U,&S->B,S->joint_odd);
+    r_scal(C,&S->r2,S->s6,&S->U);
+    return gaussian_oriented(C,&S->r2,S->joint_inverse,8);
+}
+
+/* Full products for the binary ring power: two per ring square, three per multiply. */
+static size_t projection_cost(const mpz_t e)
+{
+    if (!mpz_sgn(e)) return 0;
+    return 2*(mpz_sizeinbase(e,2)-1) + 3*(mpz_popcount(e)-1);
+}
+
+static projection_plan_t *projection_plan(a4_t *S)
+{
+    projection_plan_t *P=xmalloc(sizeof(*P));
+    P->steps=NULL;
+    for (int i=0;i<2;++i)
+        for (int j=0;j<2;++j) mpz_init(P->row[i][j]);
+    mpz_set(P->row[0][0],S->ep);
+    mpz_set(P->row[1][0],S->em);
+    mpz_t rho,q,tmp;
+    mpz_inits(rho,q,tmp,NULL);
+    mpz_mul(tmp,S->em,S->ep);
+    mpz_mod(rho,S->n,tmp);
+    mpz_sub_ui(tmp,rho,1); mpz_divexact(P->row[0][1],tmp,S->em);
+    mpz_add_ui(tmp,rho,1); mpz_divexact(P->row[1][1],tmp,S->ep);
+    size_t old=6, cost=0;
+    for (int i=0;i<2;++i)
+        for (int j=0;j<2;++j) old+=projection_cost(P->row[i][j]);
+
+    for (;;) {
+        int dst;
+        int cmp0=mpz_cmp(P->row[0][0],P->row[1][0]);
+        int cmp1=mpz_cmp(P->row[0][1],P->row[1][1]);
+        if (cmp0>=0 && cmp1>=0) dst=0;
+        else if (cmp0<=0 && cmp1<=0) dst=1;
+        else break;
+        mpz_t *large=P->row[dst], *small=P->row[1-dst];
+        int first=mpz_sgn(small[0]) ? 0 : 1;
+        mpz_fdiv_q(q,large[first],small[first]);
+        if (mpz_sgn(small[1-first])) {
+            mpz_fdiv_q(tmp,large[1-first],small[1-first]);
+            if (mpz_cmp(tmp,q)<0) mpz_set(q,tmp);
+        }
+        /* The determinant is two, so the smaller vector is nonzero and q>=1. */
+        for (int j=0;j<2;++j) mpz_submul(large[j],small[j],q);
+        projection_step_t *step=xmalloc(sizeof(*step));
+        step->dst=dst;
+        mpz_init_set(step->times,q);
+        step->next=P->steps; P->steps=step;
+        cost+=projection_cost(q)+3;
+    }
+    for (int i=0;i<2;++i) {
+        if (mpz_sgn(P->row[i][0]) && mpz_sgn(P->row[i][1])) cost+=3;
+        for (int j=0;j<2;++j) cost+=projection_cost(P->row[i][j]);
+    }
+    P->shared=cost<old;
+    P->from_plus=projection_cost(S->ep)+2 < projection_cost(S->em)+3;
+    mpz_clears(rho,q,tmp,NULL);
+    return P;
+}
+
+static void projection_clear(projection_plan_t *P)
+{
+    if (!P) return;
+    while (P->steps) {
+        projection_step_t *s=P->steps;
+        P->steps=s->next;
+        mpz_clear(s->times); free(s);
+    }
+    for (int i=0;i<2;++i)
+        for (int j=0;j<2;++j) mpz_clear(P->row[i][j]);
+    free(P);
+}
+
+static void projection_pair(a4_t *S)
+{
+    ctx_t *C=&S->C;
+    elt *out[2]={&S->A,&S->B};
+    projection_plan_t *P=S->projection;
+    for (int i=0;i<2;++i) {
+        mpz_t *row=P->row[i];
+        if (!mpz_sgn(row[0])) r_pow_bin(C,out[i],&S->z,row[1]);
+        else if (!mpz_sgn(row[1])) r_pow_bin(C,out[i],&S->v,row[0]);
+        else {
+            r_pow_bin(C,out[i],&S->v,row[0]);
+            r_pow_bin(C,&S->r1,&S->z,row[1]);
+            r_mul(C,out[i],out[i],&S->r1);
+        }
+    }
+    for (projection_step_t *step=P->steps;step;step=step->next) {
+        int dst=step->dst;
+        r_pow_bin(C,&S->r1,out[1-dst],step->times);
+        r_mul(C,out[dst],out[dst],&S->r1);
+    }
+}
+
 static bool ring_accept(a4_t *S)
 {
     ctx_t *C = &S->C;
@@ -1322,6 +1617,8 @@ static bool ring_accept(a4_t *S)
         if (S->joint_two) {
             r_sqr(C, &S->A, &S->v);
             r_mul(C, &S->A, &S->A, &S->z);
+        } else if (S->gaussian_order) {
+            gaussian_scalar_projection(S);
         } else if (S->learn_now) {
             /* v=z^((N-1)/(em*q)). Extract a future scalar root, then
                reconstruct precisely the original ring round's A. */
@@ -1331,6 +1628,8 @@ static bool ring_accept(a4_t *S)
         } else {
             r_copy(C, &S->A, &S->v);
         }
+    } else if (S->projection && S->projection->shared) {
+        projection_pair(S);
     } else {
         /* E = floor(n / (em ep)), n = E em ep + rho:
            A = v^ep z^((rho-1)/em) = z^((n-1)/em), B = v^em z^((rho+1)/ep) = z^((n+1)/ep) */
@@ -1343,9 +1642,21 @@ static bool ring_accept(a4_t *S)
         r_mul(C, &S->A, &S->A, &S->r1);
         mpz_add_ui(S->t3, S->t2, 1);
         mpz_divexact(S->t3, S->t3, S->ep);
-        r_pow_bin(C, &S->B, &S->v, S->em);
-        r_pow_bin(C, &S->r1, &S->z, S->t3);
-        r_mul(C, &S->B, &S->B, &S->r1);
+        if (S->merged_eighth) {
+            /* Reconstruct W=z^(((n+1)/ep-1)/2) from the same long power. */
+            mpz_fdiv_q_2exp(S->t1,S->em,1);
+            mpz_fdiv_q_2exp(S->t3,S->t3,1);
+            r_pow_bin(C,&S->B,&S->v,S->t1);
+            r_pow_bin(C,&S->r1,&S->z,S->t3);
+            r_mul(C,&S->B,&S->B,&S->r1);
+            r_norm(C,S->merge_norm,&S->B);
+            r_sqr(C,&S->r1,&S->B);
+            r_mul(C,&S->B,&S->r1,&S->z);
+        } else {
+            r_pow_bin(C, &S->B, &S->v, S->em);
+            r_pow_bin(C, &S->r1, &S->z, S->t3);
+            r_mul(C, &S->B, &S->B, &S->r1);
+        }
     }
     /* Frobenius: z^n = A^em z must be conj(z) */
     if (S->joint_two) {
@@ -1365,6 +1676,14 @@ static bool ring_accept(a4_t *S)
     r_norm(C, S->s6, &S->A);
     if (!scalar_membership(S, S->s6, 1)) {
         a4_why = "ring round: scalar membership";
+        return false;
+    }
+    if (S->merged_eighth && !merged_eighth_member(S)) {
+        a4_why="joint Gaussian eighth membership";
+        return false;
+    }
+    if (S->gaussian_order && !gaussian_member(S)) {
+        a4_why = "Gaussian dyadic membership";
         return false;
     }
     if (S->joint_two && !joint_member(S)) {
@@ -1420,6 +1739,65 @@ static bool scalar_accept(a4_t *S)
         return false;
     }
     return true;
+}
+
+/* Weak rounds compare the cubic order in every residue field. Strong rounds
+   compare the actual cubic label with an already authenticated diagonal. */
+static long cubic_exponent(int bits, const mpz_t D, int rings, const mpz_t d, int weak, int strong)
+{
+    mpz_t product, scalar, power;
+    mpz_inits(product, scalar, power, NULL);
+    mpz_pow_ui(scalar, d, (unsigned long)(weak + strong));
+    mpz_ui_pow_ui(power, 3, (unsigned long)strong);
+    mpz_mul(scalar, scalar, power);
+    long best = LONG_MAX;
+    for (size_t i = 0; i < sizeof(DF_ROW)/sizeof(DF_ROW[0]); ++i) {
+        long df = (long)DF_ROW[i].num * (bits-1) / DF_ROW[i].den - DF_ROW[i].two;
+        mpz_pow_ui(product, D, (unsigned long)(rings*(DF_ROW[i].om-1)));
+        mpz_pow_ui(power, scalar, (unsigned long)(DF_ROW[i].Om-1));
+        mpz_mul(product, product, power);
+        long value = rings * (df > 0 ? df : 0) + ilog2z(product);
+        if (value < best) best = value;
+    }
+    mpz_pow_ui(product, D, (unsigned long)rings);
+    mpz_mul(product, product, scalar);
+    mpz_pow_ui(power, product, 5);    /* Ω ≥ 6 */
+    long even_bound = ilog2z(power);
+    if (even_bound < best) best = even_bound;
+    mpz_pow_ui(product, product, 4);  /* Ω = 5 */
+    mpz_ui_pow_ui(power, 3, (unsigned long)weak);
+    mpz_mul(product, product, power);
+    long odd_bound = ilog2z(product);
+    if (odd_bound < best) best = odd_bound;
+    mpz_clears(product, scalar, power, NULL);
+    return best;
+}
+
+/* The long exponent is (n−1)/(3 em). Reconstruct both projections. In a
+   prime field the cubic factorization is (X−1)(X²+X+1); those factors
+   have disjoint roots modulo each divisor of n since gcd(n,3)=1. */
+static bool cubic_scalar_round(a4_t *S, int have_root, int *nontrivial)
+{
+    ctx_t *C = &S->C;
+    a4_uniform(C, S->s6, 1);
+    to_form(C, S->s5, S->s6);
+    m_pow_window(C, &S->W, S->s6, S->s5, S->Es);
+    m_pow_u64(C, S->s2, S->s6, mpz_get_ui(S->em), S->s4);
+    *nontrivial = !limbs_eq(C, S->s2, C->one);
+    if (*nontrivial) {
+        if (have_root) {
+            mod_add(C, S->s1, S->s2, S->learn_root);
+            if (!limbs_eq(C, S->s2, S->learn_root) && !limbs_eq(C, S->s1, C->mone))
+                return false;
+        } else {
+            mmul(C, S->s1, S->s2, S->s2);
+            mod_add(C, S->s1, S->s1, S->s2);
+            if (!limbs_eq(C, S->s1, C->mone)) return false;
+            mpn_copyi(S->learn_root, S->s2, C->k);
+        }
+    }
+    m_pow_u64(C, S->s6, S->s6, 3, S->s4);
+    return scalar_membership(S, S->s6, 0);
 }
 
 static bool scalar_round(a4_t *S)
@@ -1624,6 +2002,171 @@ static void side_order(const hits_t *h, const int *kap, const int *use, mpz_t d)
     mpz_clear(t);
 }
 
+static unsigned coprime_pair(unsigned a, unsigned b)
+{
+    while (b) {
+        unsigned remainder = a % b;
+        a = b;
+        b = remainder;
+    }
+    return a == 1;
+}
+
+static bool pair_exposes_factor(const mpz_t n, unsigned limit)
+{
+    if (limit <= 2)
+        return false;
+    mpz_t disc, numerator, factor;
+    mpz_inits(disc, numerator, factor, NULL);
+    bool found = false;
+    for (unsigned a = 1; !found && a * (a + 1) < limit; ++a) {
+        for (unsigned b = a + 1; a * b < limit; ++b) {
+            if (!coprime_pair(a, b))
+                continue;
+            unsigned ab = a * b;
+            mpz_mul_ui(disc, n, 4 * ab);
+            mpz_add_ui(disc, disc, (b - a) * (b - a));
+            if (!mpz_perfect_square_p(disc))
+                continue;
+            mpz_sqrt(numerator, disc);
+            mpz_sub_ui(numerator, numerator, a + b);
+            if (mpz_sgn(numerator) <= 0 || !mpz_divisible_ui_p(numerator, 2 * ab))
+                continue;
+            mpz_divexact_ui(factor, numerator, 2 * ab);
+            mpz_mul_ui(factor, factor, a);
+            mpz_add_ui(factor, factor, 1);
+            if (mpz_cmp_ui(factor, 1) > 0 && mpz_cmp(factor, n) < 0 && mpz_divisible_p(n, factor)) {
+                found = true;
+                break;
+            }
+        }
+    }
+    mpz_clears(disc, numerator, factor, NULL);
+    return found;
+}
+
+/* Exact decisions from already authenticated full local orders.
+   OPEN means that the public anchored test must continue. */
+enum { ORDER_OPEN = -1, ORDER_WINDOW = 8 };
+static bool selftest_anchored_rounds_only;
+
+static unsigned ceil_log2_word(uint32_t q)
+{
+    unsigned bits = 0;
+    for (--q; q; q >>= 1)
+        ++bits;
+    return bits;
+}
+
+static unsigned long order_log_upper(const hits_t *h, const int *keep, const int *gap)
+{
+    unsigned long bits = 0;
+    for (int i = 0; i < h->n; ++i)
+        if (keep[i])
+            bits += (unsigned long)(h->v[i] - gap[i]) * ceil_log2_word(h->q[i]);
+    return bits;
+}
+
+static void authenticated_product(mpz_t out, const hits_t *h, const int *keep,
+                                  const int *gap, mpz_t power)
+{
+    mpz_set_ui(out, 1);
+    for (int i = 0; i < h->n; ++i) {
+        if (keep[i]) {
+            mpz_ui_pow_ui(power, h->q[i], h->v[i] - gap[i]);
+            mpz_mul(out, out, power);
+        }
+    }
+}
+
+/* p = 1 mod A, p = +/-1 mod B. gcd(A,B) divides gcd(n-1,n+1)=2. */
+static int check_order_classes(const mpz_t n, const mpz_t A, const mpz_t B)
+{
+    mpz_t g, a, b, modulus, start, limit, inv;
+    mpz_inits(g, a, b, modulus, start, limit, inv, NULL);
+    mpz_gcd(g, A, B);
+    mpz_divexact(a, A, g);
+    mpz_divexact(b, B, g);
+    mpz_mul(modulus, A, b);
+    mpz_sqrt(limit, n);
+    int verdict = ORDER_OPEN;
+    /* Every positive-sign class has its first candidate at modulus+1.
+       Limit work independently of n. */
+    mpz_mul_ui(start, modulus, ORDER_WINDOW + 1);
+    if (mpz_cmp(start, limit) <= 0)
+        goto finished;
+    int all_covered = 1;
+    for (int sign = 0; sign < 2; ++sign) {
+        if (!sign) {
+            mpz_add_ui(start, modulus, 1);
+        } else {
+            if (mpz_cmp_ui(B, 2) <= 0)
+                break; /* same class */
+            if (mpz_cmp_ui(g, 2) > 0 || !mpz_invert(inv, a, b))
+                goto finished;
+            /* p=1+A*t, (A/g)*t=-2/g mod B/g */
+            mpz_mul_si(start, inv, -(long)(2 / mpz_get_ui(g)));
+            mpz_mod(start, start, b);
+            mpz_mul(start, start, A);
+            mpz_add_ui(start, start, 1);
+        }
+        int tried = 0;
+        while (mpz_cmp(start, limit) <= 0 && tried < ORDER_WINDOW) {
+            if (mpz_divisible_p(n, start)) {
+                verdict = A4_COMPOSITE;
+                goto finished;
+            }
+            mpz_add(start, start, modulus);
+            ++tried;
+        }
+        if (mpz_cmp(start, limit) <= 0)
+            all_covered = 0;
+    }
+    if (all_covered)
+        verdict = A4_PRIME;
+finished:
+    mpz_clears(g, a, b, modulus, start, limit, inv, NULL);
+    return verdict;
+}
+
+static int from_orders(const mpz_t n, int bits, const hits_t *minus, const int *um,
+                       const int *gm, const hits_t *plus, const int *up, const int *gp)
+{
+    if (selftest_anchored_rounds_only)
+        return ORDER_OPEN;
+    unsigned long upper = order_log_upper(minus, um, gm);
+    if (plus)
+        upper += order_log_upper(plus, up, gp);
+    /* L=lcm(A,B) <= 2^upper. If sqrt(n) >= 16*2^upper the
+       positive class alone exceeds the search budget. */
+    if (bits - 1 >= 2 * (long)(upper + 4))
+        return ORDER_OPEN;
+    mpz_t A, B, power;
+    mpz_inits(A, B, power, NULL);
+    authenticated_product(A, minus, um, gm, power);
+    mpz_set_ui(B, 1);
+    if (plus)
+        authenticated_product(B, plus, up, gp, power);
+    int verdict = check_order_classes(n, A, B);
+    mpz_clears(A, B, power, NULL);
+    return verdict;
+}
+
+/* Keep the earlier stack's G4/G8 domain. A separate cubic route owned
+   these inputs in that experiment. Here normal corrected A4 handles them
+   whenever the preceding pair/fifth selector did not return. Called at c=-1. */
+static bool reserved_cubic_profile(const mpz_t n, int k_target, const hits_t *hm, const hits_t *hp)
+{
+    if (a4_prime_first || a4_mode || a4_force_a || a4_force_t || a4_no_trial ||
+        a4_no_sqft3 || a4_counting || (k_target != 128 && k_target != 256) ||
+        hm->n != 1 || hm->q[0] != 2 || hm->v[0] != 1 || hp->n < 3 || mpz_fdiv_ui(n,12) != 11)
+        return false;
+    for (int i=0; i<hp->n; ++i)
+        if (hp->q[i] == 3 && hp->v[i] == 1)
+            return true;
+    return false;
+}
+
 static int a4_decide(const mpz_t n, int k_target, a4_result_t *out)
 {
     memset(out, 0, sizeof(*out));
@@ -1700,6 +2243,25 @@ static int a4_decide(const mpz_t n, int k_target, a4_result_t *out)
         return out->verdict = A4_COMPOSITE;
     }
 
+    if (bits >= 512 && hm.n==1 && hp.n==3 && mpz_fdiv_ui(n,120)==59 &&
+        mpz_fdiv_ui(n,9)!=8 && mpz_fdiv_ui(n,25)!=24 && (k_target==128 || k_target==256) &&
+        !a4_counting && !a4_no_trial && !a4_no_fallback && !a4_no_sqft3 &&
+        !a4_force_a && !a4_force_t && !a4_mode && !a4_prime_first && !a4_bound_override &&
+        !a4_force_dyadic && !a4_no_dyadic && !a4_no_lift && !a4_no_learn && !a4_no_ladder) {
+        /* Same unconditional AB < 8 prefilter as odd-order/order_test.cpp. */
+        if (pair_exposes_factor(n,8)) {
+            out->why="bounded semiprime pair";
+            return out->verdict=A4_COMPOSITE;
+        }
+        int t=sqft3_rounds(k_target),used=t;
+        int ok=sqft3_from_fixed(n,t,&out->mul,&out->sqr,&out->redc,NULL,0,k_target==128 ? 5 : 4,&used);
+        out->exponent=k_target==128 ? 128 : 262;
+        out->c=-1;
+        out->gaussian3=1;
+        out->ring_rounds=used;
+        out->why=k_target==128 ? "fixed eighth and cubic roots, adaptive fifth" : "Gaussian scalar square root, learned eighth and fifth";
+        return out->verdict=ok ? A4_PROBABLE : A4_COMPOSITE;
+    }
     /* fixed scalar base: least prime with Jacobi symbol -1 */
     uint32_t a = 0;
     if (a4_force_a) {
@@ -1860,6 +2422,13 @@ static int a4_decide(const mpz_t n, int k_target, a4_result_t *out)
        chain giving the anchors of both sides, as in version 1. */
     int R = -1, r = -1;
     int joint_first = 0;
+    limb *saved_alpha = NULL;
+    unsigned residue8 = (unsigned)(mpz_getlimbn(n, 0) & 7);
+    /* Require the normal trial prefix to cover SQFT3's primes and, for residue
+       one, its search up to the scalar base. Unsupported controls restart. */
+    int can_reuse = !a4_counting && !a4_no_sqft3 && !a4_no_trial && !a4_force_a &&
+                    mpz_cmp_ui(n, 200) > 0 && bound >= 199 && (residue8 != 1 || bound >= a);
+    int keep_half = can_reuse && residue8 == 3 && a == 2 && mpz_sizeinbase(F, 2) <= (size_t)bits / 4;
     limb tf = 0;
     double sq_cost = (a4_no_sqft3 || mpz_cmp_ui(n, 200) <= 0) ? 0.5 * k_target : sqft3_cost(bits, k_target);
     if (a4_no_fallback)
@@ -1983,7 +2552,19 @@ static int a4_decide(const mpz_t n, int k_target, a4_result_t *out)
     } else {
         /* fixed scalar chain: w = a^((n-1)/F) */
         mpz_divexact(m, S->nm1, F);
-        if (n4 == 1 && !a4_no_dyadic && (long)a == c && hm.v[0] == kapm[0]) {
+        if (keep_half) {
+            /* The ordinary word power already squares and doubles at its final
+               odd bit. Keep the value immediately before that operation. */
+            mpz_fdiv_q_2exp(t, m, 1);
+            if (mpz_sgn(t)) {
+                small_base_pow(C, S->fixed_half, 2, t);
+                mmul(C, w, S->fixed_half, S->fixed_half);
+                mod_dbl(C, w, w);
+            } else {
+                mpn_copyi(S->fixed_half, C->one, k);
+                mod_mul_small(C, w, C->one, 2);
+            }
+        } else if (n4 == 1 && !a4_no_dyadic && (long)a == c && hm.v[0] == kapm[0]) {
             /* keep a^((m-1)/2) for the square root of the 2-anchor in R (setup_joint_root) */
             mpz_fdiv_q_2exp(S->t1, m, 1);
             if (mpz_sgn(S->t1))
@@ -2043,6 +2624,17 @@ static int a4_decide(const mpz_t n, int k_target, a4_result_t *out)
         a4_why = "order of the fixed base differs among the prime factors";
         mpz_clear(Fp);
         goto done;
+    }
+
+
+    if (!a4_counting) {
+        int exact = from_orders(n, bits, &hm, usem, gapm, NULL, NULL, NULL);
+        if (exact != ORDER_OPEN) {
+            verdict = exact;
+            a4_why = "exact scalar order classes";
+            mpz_clear(Fp);
+            goto done;
+        }
     }
 
     /* ---- after a scalar chain: is a separate torus chain worth its cost? */
@@ -2148,6 +2740,16 @@ static int a4_decide(const mpz_t n, int k_target, a4_result_t *out)
     }
     mpz_clear(Fp);
 
+
+    if (have_u0 && !a4_counting) {
+        int exact = from_orders(n, bits, &hm, usem, gapm, &hp, usep, gapp);
+        if (exact != ORDER_OPEN) {
+            verdict = exact;
+            a4_why = "exact joint order classes";
+            goto done;
+        }
+    }
+
     /* ---- final plan with the anchors actually retained */
     side_order(&hm, kapm, usem, S->dm);
     side_order(&hp, kapp, usep, S->dp);
@@ -2166,7 +2768,67 @@ static int a4_decide(const mpz_t n, int k_target, a4_result_t *out)
             cost = cheaper;
         }
     }
+    if (bits >= 512 && !a4_counting && !a4_no_dyadic &&
+        n4 == 3 && c == -1 && S->chain == 0 && !have_u0 && mpz_cmp_ui(S->dp, 1) == 0 &&
+        !reserved_cubic_profile(n, k_target, &hm, &hp)) {
+        int order = keep_half ? 8 : 4;
+        int next_R, next_r;
+        mpz_mul_2exp(S->t3, S->D, order == 8 ? 2 : 1);
+        double quote = best_plan(bits, S->t3, S->dm, k_target, ring_cost, &next_R, &next_r);
+        /* Give ordinary first-round learning the full saving from a successful draw
+           when comparing. Its conditional credit is kept only on its original route. */
+        int fewer = r;
+        if (R > 0 && r > 0 && !a4_no_learn)
+            select_learning_axis(S, &hm, usem, k_target, R, r, &fewer);
+        double learn_quote = R > 0 ? R * ring_cost + fewer * COST_SCALAR : 1e30;
+        if (next_R > 0 && quote + 0.25 < learn_quote && quote + 0.25 < cost) {
+            S->gaussian_order = order;
+            R = next_R;
+            r = next_r;
+            cost = quote;
+        }
+    }
+    if (bits>=512 && (k_target==128 || k_target==256) && !a4_prime_first &&
+        !a4_counting && !a4_mode && !a4_no_trial && !a4_no_sqft3 && !a4_no_fallback &&
+        !a4_force_a && !a4_force_t && !a4_bound_override && !a4_no_dyadic && !a4_force_dyadic &&
+        !a4_no_lift && !a4_no_ladder && !a4_no_learn && keep_half && residue8==3 && a==2 && c==-1 &&
+        S->chain==2 && have_u0 && hp.n>=2 && hp.q[0]==2 && usep[0] && kapp[0]==2) {
+        int small_odd=0, all_full=1;
+        for (int i=1;i<hp.n;++i) {
+            if (!usep[i]) continue;
+            if (hp.q[i]<=A4_LINEAR_MAX) small_odd=1;
+            if (gapp[i] || kapp[i]!=hp.v[i]) all_full=0;
+        }
+        if (small_odd && all_full) {
+            int next_R,next_r;
+            /* The existing torus two-part is four. Replacing it by eight doubles D. */
+            mpz_mul_2exp(S->t3,S->D,1);
+            double quote=best_plan(bits,S->t3,S->dm,k_target,ring_cost,&next_R,&next_r);
+            if (next_R>0 && quote+0.25<cost && quote<=sq_cost) {
+                S->merged_eighth=1;
+                R=next_R; r=next_r; cost=quote;
+            }
+        }
+    }
     if (R < 0 || cost > sq_cost) {
+        if (can_reuse && !joint_first && (keep_half || residue8 == 1 || (residue8 == 5 && a == 2))) {
+            saved_alpha = xmalloc((size_t)k * sizeof(limb));
+            if (keep_half) {
+                /* F=2u, m=(n-1)/F. (n-3)/4=m*(u-1)/2+(m-1)/2. */
+                mpz_fdiv_q_2exp(t, F, 2);
+                if (mpz_sgn(t)) {
+                    m_pow_window(C, &S->W, saved_alpha, w, t);
+                    mmul(C, saved_alpha, saved_alpha, S->fixed_half);
+                } else {
+                    mpn_copyi(saved_alpha, S->fixed_half, k);
+                }
+            } else {
+                int endpoint = residue8 == 1 ? 3 : 2;
+                mpn_copyi(saved_alpha, gq, k);
+                for (int j = endpoint; j < fm[0]; ++j)
+                    mmul(C, saved_alpha, saved_alpha, saved_alpha);
+            }
+        }
         verdict = A4_FALLBACK;
         a4_why = "anchors too small";
         goto done;
@@ -2184,8 +2846,8 @@ static int a4_decide(const mpz_t n, int k_target, a4_result_t *out)
             int R2, r2;
             side_order(&hm, kapm, usem, S->t2);
             ring_credit(S, &hm, kapm, usem, &hp, kapp, usep, S->t3);
-            if (S->joint_two)
-                mpz_mul_2exp(S->t3, S->t3, 1);
+            if (S->joint_two || S->gaussian_order || S->merged_eighth)
+                mpz_mul_2exp(S->t3, S->t3, S->gaussian_order == 8 ? 2 : 1);
             double c2 = best_plan(bits, S->t3, S->t2, k_target, ring_cost, &R2, &r2);
             if (R2 < 0 || c2 > cost + 1e-9)
                 use[i] = 1;
@@ -2194,8 +2856,8 @@ static int a4_decide(const mpz_t n, int k_target, a4_result_t *out)
     side_order(&hm, kapm, usem, S->dm);
     side_order(&hp, kapp, usep, S->dp);
     ring_credit(S, &hm, kapm, usem, &hp, kapp, usep, S->D);
-    if (S->joint_two)
-        mpz_mul_2exp(S->D, S->D, 1);
+    if (S->joint_two || S->gaussian_order || S->merged_eighth)
+        mpz_mul_2exp(S->D, S->D, S->gaussian_order == 8 ? 2 : 1);
     cost = best_plan(bits, S->D, S->dm, k_target, ring_cost, &R, &r);
     S->ring_rounds = R;
     S->scalar_rounds = r;
@@ -2243,6 +2905,7 @@ static int a4_decide(const mpz_t n, int k_target, a4_result_t *out)
 
     /* ---- ring rounds */
     if (S->nt) {
+        if (!S->merged_eighth) S->projection=projection_plan(S);
         mpz_mul(S->t1, S->em, S->ep);
         mpz_fdiv_q(S->E, n, S->t1);
     } else {
@@ -2259,8 +2922,43 @@ static int a4_decide(const mpz_t n, int k_target, a4_result_t *out)
         size_t len = strlen(S->sa_str);
         snprintf(S->sa_str + len, sizeof(S->sa_str)-len, "+J2");
     }
+    if (S->merged_eighth) {
+        /* fixed_half=2^((m-1)/2), w=2^m and m=(n-1)/F.
+           rho=2^((n-3)/4)=fixed_half*w^floor(F/4). */
+        mpz_fdiv_q_2exp(S->t1,F,2);
+        if (mpz_sgn(S->t1)) {
+            m_pow_window(C,&S->W,S->s1,w,S->t1);
+            mmul(C,S->joint_inverse,S->fixed_half,S->s1);
+        } else {
+            mpn_copyi(S->joint_inverse,S->fixed_half,k);
+        }
+        mod_dbl(C,S->joint_inverse,S->joint_inverse);
+        mmul(C,S->s1,S->joint_inverse,S->joint_inverse);
+        mod_dbl(C,S->s2,C->mone);
+        if (!limbs_eq(C,S->s1,S->s2)) {
+            a4_why="fixed merged Gaussian root";
+            goto done;
+        }
+        if (S->nt<2 || S->ta[0].q!=2 || S->ta[0].kap!=2 || mpz_fdiv_ui(S->ep,8)!=4)
+            die("unexpected joint Gaussian torus denominator");
+        mpz_fdiv_q_2exp(S->joint_odd,S->ep,2);
+        mpz_fdiv_q_2exp(S->joint_odd_half,S->joint_odd,1);
+        S->merge_norm=pool_get(S,1);
+        size_t len=strlen(S->sa_str);
+        snprintf(S->sa_str+len,sizeof(S->sa_str)-len,"+G8T");
+    }
+    if (S->gaussian_order) {
+        if (S->nt || C->c != -1 || !S->ns || S->sa[0].q != 2 || S->sa[0].kap != 1)
+            die("unexpected Gaussian profile");
+        if (!gaussian_setup(S, F)) {
+            a4_why = "fixed Gaussian root";
+            goto done;
+        }
+        size_t len = strlen(S->sa_str);
+        snprintf(S->sa_str + len, sizeof(S->sa_str)-len, "+G%d", S->gaussian_order);
+    }
     int fewer = r, acquired = 0;
-    unsigned q = (S->joint_two || a4_no_learn) ? 0 : select_learning_axis(S, &hm, usem, k_target, R, r, &fewer);
+    unsigned q = (S->joint_two || S->gaussian_order || a4_no_learn) ? 0 : select_learning_axis(S, &hm, usem, k_target, R, r, &fewer);
     if (q) {
         S->learn_now = q;
         mpz_divexact_ui(S->E, S->E, q);
@@ -2309,9 +3007,40 @@ static int a4_decide(const mpz_t n, int k_target, a4_result_t *out)
     }
     /* ---- scalar rounds */
     mpz_divexact(S->Es, S->nm1, S->em);
-    for (int i = 0; i < r; i++)
-        if (!scalar_round(S))
-            goto done;
+    int cubic_miss = r, cubic_hit = r;
+    if (bits >= 512 && r >= 2 && !a4_no_learn && !mpz_divisible_ui_p(S->em, 3) &&
+        mpz_fits_ulong_p(S->em) && mpz_divisible_ui_p(S->Es, 3) &&
+        !mpz_divisible_ui_p(S->Es, 9)) {
+        while (cubic_miss > 1 && cubic_exponent(bits, S->D, R, S->dm, cubic_miss-1, 0) >= k_target)
+            --cubic_miss;
+        cubic_hit = cubic_miss;
+        while (cubic_hit > 1 && cubic_exponent(bits, S->D, R, S->dm, 1, cubic_hit-2) >= k_target)
+            --cubic_hit;
+    }
+    if (cubic_hit < r) {
+        mpz_divexact_ui(S->Es, S->Es, 3);
+        int have_root = 0;
+        r = cubic_miss;
+        for (int i=0; i<r; ++i) {
+            int nontrivial;
+            if (!cubic_scalar_round(S, have_root, &nontrivial)) {
+                a4_why = "scalar cubic order";
+                goto done;
+            }
+            if (i == 0) {
+                have_root = nontrivial;
+                if (have_root) r = cubic_hit;
+            }
+        }
+        size_t len = strlen(S->sa_str);
+        snprintf(S->sa_str+len, sizeof(S->sa_str)-len, "+C3.%d", have_root);
+        S->scalar_rounds = r;
+        S->exponent = k_target;
+    } else {
+        for (int i = 0; i < r; i++)
+            if (!scalar_round(S))
+                goto done;
+    }
     verdict = A4_PROBABLE;
     a4_why = "";
 
@@ -2340,6 +3069,7 @@ done:
     mpz_clear(F);
     mpz_clear(m);
     mpz_clear(t);
+    projection_clear(S->projection);
     free(S->pool);
     free(S->slots);
     ctx_clear(&S->C);
@@ -2351,7 +3081,8 @@ done:
         if (!a4_no_sqft3 && mpz_cmp_ui(n, 200) > 0) {
             /* anchors too small on both sides: the published test SQFT3 */
             int tt = sqft3_rounds(k_target);
-            ok = sqft3_os(n, tt, &m1, &s1, &r1);
+            ok = sqft3_from_fixed(n, tt, &m1, &s1, &r1, saved_alpha, c, 0, NULL);
+            free(saved_alpha);
             out->exponent = (long)floor(tt * log2(331776.0) - 4.0);
             out->ring_rounds = tt;
             out->scalar_rounds = 0;
@@ -2393,13 +3124,8 @@ static int cmp_dbl(const void *a, const void *b)
     return (x > y) - (x < y);
 }
 
-/* Timing driver.  Per input: `reps` repetitions of A4 (complete decision), Miller-Rabin
-   (16 uniform bases, time divided by 16) and SQFT3 (reference rounds, t rounds for the
-   same target), with the order of the three rotated between repetitions; medians.
-   All three draw from the same generator (the OS one unless --seeded).  The prime table
-   is built before the first timed call and its cost is reported in the header.  With
-   full > 0 the first `full` inputs are also timed with one complete Miller-Rabin
-   decision of ceil(k/2) rounds, to check the extrapolation from 16 rounds. */
+/* Four separate decisions per repetition, each timed from setup through return.
+   The complete Miller-Rabin call normally stops at its first witness. */
 static int run_bench(const char *file, int reps, int k_target, int full)
 {
     FILE *f = fopen(file, "r");
@@ -2411,7 +3137,7 @@ static int run_bench(const char *file, int reps, int k_target, int full)
     mpz_init(n);
     int sq_rounds = sqft3_rounds(k_target), half = (k_target + 1) / 2;
     double *ta = xmalloc(sizeof(double) * (size_t)reps), *tm = xmalloc(sizeof(double) * (size_t)reps),
-           *tq = xmalloc(sizeof(double) * (size_t)reps);
+           *tq = xmalloc(sizeof(double) * (size_t)reps), *tf = xmalloc(sizeof(double) * (size_t)reps);
     int first = 1, index = 0;
     double full_sum = 0, full_min = 1e30, full_max = 0;
     int full_n = 0;
@@ -2423,6 +3149,7 @@ static int run_bench(const char *file, int reps, int k_target, int full)
         if (first) {
             printf("# coins: %s; order of work: %s\n", a4_os_random ? "OS generator" : "seeded",
                    a4_prime_first ? "prime expected (-P)" : "default");
+            puts("# MR timing: separate one-round and full-target decisions, both measured");
             printf("# bits a4_ms mr1_ms a4/mr1 mr%d_ms sqft3x%d_ms sqft3/a4 mr/a4 exponent ring scalar ns nt dm dp verdict\n", half,
                    sq_rounds);
             first = 0;
@@ -2430,8 +3157,8 @@ static int run_bench(const char *file, int reps, int k_target, int full)
         a4_result_t Rr;
         int mr_ok = 1, sq_ok = 1, a4_verdict = -1, same = 1;
         for (int i = 0; i < reps; i++) {
-            for (int j = 0; j < 3; j++) {
-                int which = (i + j) % 3;
+            for (int j = 0; j < 4; j++) {
+                int which = (i % 4 + j) % 4;
                 double t0 = now_seconds();
                 if (which == 0) {
                     a4_decide(n, k_target, &Rr);
@@ -2440,26 +3167,28 @@ static int run_bench(const char *file, int reps, int k_target, int full)
                         same = 0;
                     a4_verdict = Rr.verdict;
                 } else if (which == 1) {
-                    mr_ok &= mr_rounds(n, 16, NULL, NULL, NULL);
-                    tm[i] = (now_seconds() - t0) / 16;
-                } else {
+                    mr_rounds(n, 1, NULL, NULL, NULL);
+                    tm[i] = now_seconds() - t0;
+                } else if (which == 2) {
                     sq_ok &= sqft3_os(n, sq_rounds, NULL, NULL, NULL);
                     tq[i] = now_seconds() - t0;
+                } else {
+                    mr_ok &= mr_rounds(n, half, NULL, NULL, NULL);
+                    tf[i] = now_seconds() - t0;
                 }
             }
         }
         qsort(ta, (size_t)reps, sizeof(double), cmp_dbl);
         qsort(tm, (size_t)reps, sizeof(double), cmp_dbl);
         qsort(tq, (size_t)reps, sizeof(double), cmp_dbl);
-        double a = ta[reps / 2], m1 = tm[reps / 2], q = tq[reps / 2];
+        qsort(tf, (size_t)reps, sizeof(double), cmp_dbl);
+        double a = ta[reps / 2], m1 = tm[reps / 2], q = tq[reps / 2], mr = tf[reps / 2];
         printf("%5d %9.4f %8.4f %6.2f %9.3f %9.3f %6.2f %6.2f  %ld %d %d %d %d %s %s %s%s%s%s\n", Rr.bits, a * 1e3, m1 * 1e3,
-               a / m1, m1 * 1e3 * half, q * 1e3, q / a, m1 * half / a, Rr.exponent, Rr.ring_rounds, Rr.scalar_rounds,
+               a / m1, mr * 1e3, q * 1e3, q / a, mr / a, Rr.exponent, Rr.ring_rounds, Rr.scalar_rounds,
                Rr.ns, Rr.nt, Rr.dm[0] ? Rr.dm : "-", Rr.dp[0] ? Rr.dp : "-", verdict_name(Rr.verdict),
                mr_ok ? "" : " MR:composite", sq_ok ? "" : " SQFT3:composite", same ? "" : " A4:verdicts-differ");
-        if (index < full) {
-            double t0 = now_seconds();
-            mr_rounds(n, half, NULL, NULL, NULL);
-            double ratio = (now_seconds() - t0) / (m1 * half);
+        if (index < full && a4_verdict != A4_COMPOSITE && mr_ok && sq_ok && same) {
+            double ratio = mr / (m1 * half);
             full_sum += ratio;
             full_n++;
             if (ratio < full_min)
@@ -2471,11 +3200,12 @@ static int run_bench(const char *file, int reps, int k_target, int full)
         fflush(stdout);
     }
     if (full_n)
-        printf("# complete Miller-Rabin decision of %d rounds on the first %d inputs: measured / (%d x mr1) mean %.4f min %.4f max %.4f\n",
+        printf("# complete Miller-Rabin decision of %d rounds on %d accepted inputs in the requested prefix: measured / (%d x mr1) mean %.4f min %.4f max %.4f\n",
                half, full_n, half, full_sum / full_n, full_min, full_max);
     free(ta);
     free(tm);
     free(tq);
+    free(tf);
     free(line);
     mpz_clear(n);
     fclose(f);
@@ -2484,12 +3214,51 @@ static int run_bench(const char *file, int reps, int k_target, int full)
 
 static int run_selftest(void);
 
+static int parse_bench_count(const char *text, int minimum)
+{
+    int value = 0;
+    if (!*text)
+        die("bench count must be decimal digits");
+    for (const char *p = text; *p; ++p) {
+        if (*p < '0' || *p > '9' || value > (INT_MAX - (*p - '0')) / 10)
+            die("bench count must be decimal digits in range");
+        value = 10 * value + (*p - '0');
+    }
+    if (value < minimum)
+        die("bench REPS must be positive");
+    return value;
+}
+
+static int parse_target_bits(const char *text)
+{
+    unsigned bits = 0;
+    for (const char *p = text; *p; ++p) {
+        if (*p < '0' || *p > '9')
+            die("target exponent must be decimal digits from 1 to 4096");
+        bits = 10 * bits + (unsigned)(*p - '0');
+        if (bits > 4096)
+            die("target exponent out of range");
+    }
+    if (bits == 0)
+        die("target exponent out of range");
+    return (int)bits;
+}
+
 int main(int argc, char **argv)
 {
+    if (argc==2 && (!strcmp(argv[1],"--help") || !strcmp(argv[1],"-h"))) {
+        puts("Usage: gaussian [-k K] [-v] [N ...]");
+        puts("Default Gaussian fifth test: at K=128 use base 2 and 3 for fixed eighth/cubic roots; at K=256 acquire the eighth root on the first round.");
+        puts("It requires 512+ bits, N=59 mod 120, and screened smooth parts 2 and 60 for N-1 and N+1.");
+        puts("Verbose a=-3 is the Gaussian cubic Euler equivalent. At K=128 power-bases=2,3, at K=256 power-base=3.");
+        puts("On the Gaussian route it first checks the coprime factor shapes AB < 8.");
+        puts("Other inputs use the corrected A4 selector.");
+        return 0;
+    }
     int k_target = 128, i = 1;
     for (; i < argc; i++) {
         if (!strcmp(argv[i], "-k") && i + 1 < argc)
-            k_target = atoi(argv[++i]);
+            k_target = parse_target_bits(argv[++i]);
         else if (!strcmp(argv[i], "-v"))
             a4_verbose = 1;
         else if (!strcmp(argv[i], "-B") && i + 1 < argc)
@@ -2531,12 +3300,15 @@ int main(int argc, char **argv)
         else
             break;
     }
-    if (k_target < 1 || k_target > 4096)
-        die("target exponent out of range");
     if (i < argc && !strcmp(argv[i], "selftest"))
         return run_selftest();
-    if (i + 2 < argc && !strcmp(argv[i], "bench"))
-        return run_bench(argv[i + 1], atoi(argv[i + 2]), k_target, i + 3 < argc ? atoi(argv[i + 3]) : 0);
+    if (i < argc && !strcmp(argv[i], "bench")) {
+        if (argc - i < 3 || argc - i > 4)
+            die("usage: bench FILE REPS [FULL]");
+        int reps = parse_bench_count(argv[i + 2], 1);
+        int full = argc - i == 4 ? parse_bench_count(argv[i + 3], 0) : 0;
+        return run_bench(argv[i + 1], reps, k_target, full);
+    }
     mpz_t n;
     mpz_init(n);
     if (i + 1 < argc && !strcmp(argv[i], "count")) {
@@ -2549,7 +3321,7 @@ int main(int argc, char **argv)
                 return 2;
             }
             unsigned long alast = 0;
-            if (a4_count_all)
+            if (a4_count_all && mpz_cmp_ui(n, 1) > 0)
                 alast = mpz_cmp_ui(n, 4096) < 0 ? mpz_get_ui(n) - 1 : 4095;
             if (alast > a4_base_limit)
                 alast = a4_base_limit;
@@ -2609,13 +3381,14 @@ int main(int argc, char **argv)
         else if (Rr.verdict == A4_PROBABLE)
             printf(" seeded-coins-no-certified-bound plan-exponent=%ld", Rr.exponent);
         if (a4_verbose)
-            printf(" bits=%d a=%u c=%ld chain=%s t=%lu sa=%s ta=%s dm=%s dp=%s D=%s ring=%d scalar=%d fallback=%d trunc=%d "
+            printf(" bits=%d a=%ld c=%ld chain=%s t=%lu sa=%s ta=%s dm=%s dp=%s D=%s ring=%d scalar=%d fallback=%d trunc=%d "
                    "mul=%lu sqr=%lu redc=%lu dlp=%lu time_ns=%.0f why=%s",
-                   Rr.bits, Rr.a, Rr.c,
+                   Rr.bits, Rr.gaussian3 ? -3L : (long)Rr.a, Rr.c,
                    Rr.chain == 1 ? "ring" : Rr.chain == 2 ? (Rr.ladder ? "scalar+ladder" : "scalar+torus") : "scalar", Rr.tfix,
                    Rr.sa[0] ? Rr.sa : "-", Rr.ta[0] ? Rr.ta : "-", Rr.dm[0] ? Rr.dm : "-", Rr.dp[0] ? Rr.dp : "-",
                    Rr.D[0] ? Rr.D : "-", Rr.ring_rounds, Rr.scalar_rounds, Rr.fallback, Rr.trunc, Rr.mul, Rr.sqr, Rr.redc,
                    Rr.dlp_steps, (t1 - t0) * 1e9, Rr.why[0] ? Rr.why : "-");
+        if (a4_verbose && Rr.gaussian3) printf(Rr.exponent==128 ? " power-bases=2,3" : " power-base=3");
         printf("\n");
     }
     free(line);
@@ -2757,6 +3530,19 @@ static int run_selftest(void)
         {0, 0, 0, 1, 0, 0, "--no-dyadic"}, {0, 0, 0, 0, 1, 0, "--no-learn"},  {2, 0, 0, 0, 0, 1, "-J --no-ladder"},
         {0, 0, 1, 1, 1, 1, "all off"},
     };
+    {
+        a4_result_t proved;
+        mpz_set_ui(n, 8650753);
+        a4_decide(n, 1216, &proved);
+        if (proved.verdict != A4_PRIME || !strstr(proved.why, "order classes")) {
+            printf("FAIL exact order fixture\n");
+            ++bad;
+        } else {
+            printf("exact order fixture: prime 8650753\n");
+        }
+    }
+    /* Run the full original round suite without the exact shortcut. */
+    selftest_anchored_rounds_only = true;
     a4_no_trial = 1;
     a4_bound_override = 64;
     for (unsigned ci = 0; ci < sizeof(CFG) / sizeof(CFG[0]); ci++) {
@@ -2777,14 +3563,14 @@ static int run_selftest(void)
             mpz_set_ui(n, x);
             a4_result_t Rr;
             a4_decide(n, 40, &Rr);
-            int says = Rr.verdict != A4_COMPOSITE;
+            int says = Rr.verdict == A4_PROBABLE || Rr.verdict == A4_PRIME;
             if (prime && !says) {
                 printf("FAIL %s: prime %lu rejected (%s)\n", CFG[ci].name, x, Rr.why);
                 bad++;
             }
             if (!prime && says)
                 accepted_composites++;
-            if (prime && says && !Rr.fallback) {
+            if (prime && Rr.verdict == A4_PROBABLE && !Rr.fallback) {
                 primes++;
                 if (Rr.exponent < 40) {
                     printf("FAIL %s: prime %lu exponent %ld\n", CFG[ci].name, x, Rr.exponent);
@@ -2804,6 +3590,7 @@ static int run_selftest(void)
         printf("%-15s primes by the anchored rounds %ld: lifted %ld, 2-part doubled %ld, learning %ld, torus %ld (ladder %ld)\n",
                CFG[ci].name, primes, lifted, dyadic, learnt, torus, ladders);
     }
+    selftest_anchored_rounds_only = false;
     a4_mode = 0;
     a4_prime_first = a4_no_lift = a4_no_dyadic = a4_no_learn = a4_no_ladder = 0;
     a4_bound_override = 0;

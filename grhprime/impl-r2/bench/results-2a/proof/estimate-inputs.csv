@@ -1,4 +1,0 @@
-file,bits,cutoff,base_count,sampled_powers,pow_thread_cpu_ns
-bench/corpus/inputs/1024-s7-minus-0.txt,1024,512873,42504,128,33203243
-bench/corpus/inputs/2048-s7-minus-0.txt,2048,2042499,151883,128,190539091
-bench/corpus/inputs/4096-s7-minus-0.txt,4096,8139737,548515,128,1457291421

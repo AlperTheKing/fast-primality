@@ -1,9 +1,0 @@
-   Compiling neon-kernel v0.1.0 (/repo/grhprime/impl-r2/vendor/neon-kernel-r2)
-    Finished `release` profile [optimized] target(s) in 4m 04s
-     Running tests/correctness.rs (target/round2b1-vendor-release/release/deps/correctness-2c2c7f0a81a7f820)
-
-running 1 test
-test edge_cases_all_regimes ... ok
-
-test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 85.01s
-

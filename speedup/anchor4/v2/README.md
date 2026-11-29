@@ -1,7 +1,5 @@
 # A4, version 2
 
-The current decision includes the post-v2 patch. On the ordinary 4096-bit panel it had the lowest measured mean in one of four backend/target combinations. The older measurements below use the original v2 executable at `bf6d95c`. [Results, proof notes and paper handoff](FABLE-HANDOFF.md)
-
 `a4v2` is the anchored probable-prime test of [`../README.md`](../README.md) with the improvements that were found after version 1 was frozen, merged into one program. The guarantee is the same: a prime is never rejected, and a composite is reported "probable prime" with probability at most $2^{-e}$ for the exponent $e\ge k$ that the program prints.
 
 Against version 1, in one process on the same inputs (424 A4-positive inputs of 512 to 8192 bits, 72 products of two primes of equal size, targets $2^{-128}$ and $2^{-256}$):
@@ -24,7 +22,7 @@ The mathematics is that of version 1: the same anchors, the same theorem, the sa
 | The separate torus chain is a ladder on traces: one square and one product per bit instead of two products | when that chain is run: 5 percent on the whole decision at 1024 and 2048 bits, nothing at 4096 | after Codex, `joint-ladder` |
 | The table of primes is compiled in (`primes_gap.h`); no sieve per process | 0.02 to 2.4 ms per process | this version |
 
-The studies named in the last column are under `speedup/odd-order/comparison/fable-a4/`. They are built by patching `../a4.c`, which is why that file is kept unchanged and this version lives in its own directory. [Statement and proofs of every change](PROOF-v2.md)
+The studies named in the last column are Codex's experiments on version 1; they are not kept in this repository. They are built by patching `../a4.c`, which is why that file is kept unchanged and this version lives in its own directory. [Statement and proofs of every change](PROOF-v2.md)
 
 Not merged: keeping intermediate residues of an Euler test that runs before the scan of $n\pm1$ (`quotient-prefix`: it saves the scan on composites and costs primes about 3 percent), signed word chains, PRAC traces, and the Gaussian and Eisenstein roots of `canonical-rings` (about 1 percent on primes for a second ring).
 
@@ -108,11 +106,11 @@ Rejecting a composite without small factors (24 products of two primes of equal 
 SQFT3 starts its power before any scan of $n\mp1$; in `a4v2` the scan comes first and costs up to a tenth of the power. That is the difference between the two columns.
 <!-- BENCH-END -->
 
-Reproduce with `data/run_bench.sh` and `python3 data/table.py primes v2` (or `v2P`, `v1`; `reject semi-v2` prints the composites with the Miller–Rabin unit of the driver, which on a composite is one round divided by 16). Raw lines are in `results/`; `results/first-run/` holds the same panels for the program before the last two changes.
+Reproduce with `data/run_bench.sh` and `python3 data/table.py primes v2` (or `v2P`, `v1`; `reject semi-v2` prints the composites with the Miller–Rabin unit of the driver, which on a composite is one round divided by 16). Raw lines are in `results/`.
 
 ### Whole processes, against version 1 and the other builds
 
-One fresh process per decision, on 36 certified primes and 24 balanced semiprimes at each of 1024, 2048 and 4096 bits, both targets, 11 programs, five repetitions in rotated order; per input the median, minus the launch time of the same program on a trivial input; 19 800 decisions, none disagreeing with the label. The table gives the mean time as a fraction of version 1, for $2^{-128}$ / $2^{-256}$.
+One fresh process per decision, on 36 primes and 24 balanced semiprimes at each of 1024, 2048 and 4096 bits, both targets, 11 programs, five repetitions in rotated order; per input the median, minus the launch time of the same program on a trivial input; 19 800 decisions, none disagreeing with the label. The table gives the mean time as a fraction of version 1, for $2^{-128}$ / $2^{-256}$.
 
 | Input | Program | 1024 bits | 2048 bits | 4096 bits |
 |---|---|---:|---:|---:|
@@ -128,7 +126,7 @@ One fresh process per decision, on 36 certified primes and 24 balanced semiprime
 | semiprime | Codex, Euler first | (0.70 / 0.58) | 0.76 / 0.70 | 0.73 / 0.71 |
 | semiprime | SQFT3 | (0.47 / 0.46) | 0.61 / 0.59 | 0.64 / 0.62 |
 
-Mean times of `a4v2` on the primes: 1.32 / 1.94 ms, 6.91 / 10.10 ms and 48.5 / 70.1 ms; version 1: 1.38 / 2.10, 7.21 / 10.58 and 49.4 / 71.2 ms. On the semiprimes at 2048 and 4096 bits: 1.24 / 1.25 ms and 8.52 / 8.44 ms. The 1024-bit semiprime figures are in brackets because such a decision takes about 0.2 ms, a tenth of the launch time that is subtracted, and the ratios moved between two runs (`a4v2`: 0.57 to 0.88); the table of the previous section is the measurement to use there. A process of version 1 also sieves its prime table (0.02 to 2.4 ms), which `a4v2` does not. Inputs, raw times and the scripts are in `handoff-evidence/fable/a4v2-compare/` of the project folder (outside this repository).
+Mean times of `a4v2` on the primes: 1.32 / 1.94 ms, 6.91 / 10.10 ms and 48.5 / 70.1 ms; version 1: 1.38 / 2.10, 7.21 / 10.58 and 49.4 / 71.2 ms. On the semiprimes at 2048 and 4096 bits: 1.24 / 1.25 ms and 8.52 / 8.44 ms. The 1024-bit semiprime figures are in brackets because such a decision takes about 0.2 ms, a tenth of the launch time that is subtracted, and the ratios moved between two runs (`a4v2`: 0.57 to 0.88); the table of the previous section is the measurement to use there. A process of version 1 also sieves its prime table (0.02 to 2.4 ms), which `a4v2` does not.
 
 Limits of these numbers: as for version 1. They are means over random primes and over products of two random primes. Inputs whose $n^2-1$ has few small prime factors cost more and are handed to SQFT3. Inputs with a very smooth $n-1$ or $n+1$ also cost more, because every listed prime needs its component of the fixed chain: the factorial prime $166!-1$ (990 bits) takes 23 Miller–Rabin rounds (version 1: 140), $340!+1$ takes 7 (version 1: 50).
 
@@ -144,7 +142,7 @@ The bound is Theorem′ of [PROOF-v2.md](PROOF-v2.md): the Theorem of `../PROOF.
 | 127 certified vectors, 967 constructed composites, 72 inputs of the validation panel (`ref/composites_check.py`) | 82 610 decisions, no mismatch, no composite accepted |
 | Every odd $n<10^5$ without trial division in ten option sets; the ladder against the chain in $R$; the prime table (`a4v2 selftest`) | all primes accepted, no composite accepted; 3 192 powers equal |
 | Address and undefined-behaviour sanitizers on the self-test, counts, primes and composites | no report |
-| Nine independent reviews: Codex and Neon as referees of the note and of the conformance of the program; seven reviewers with their own enumerations of the lemmas (62 867 cases of anchors of partial order, 371 million ring elements for the doubled 2-part), an independent implementation that reproduces every counted line, a white-box harness (30 million queries), sanitizer instruments, and 6 725 primes of special shapes | no error in the bound or the program; all remarks worked in ([`review/README.md`](review/README.md)) |
+| Nine independent reviews: Codex and Neon as referees of the note and of the conformance of the program; seven reviewers with their own enumerations of the lemmas (62 867 cases of anchors of partial order, 371 million ring elements for the doubled 2-part), an independent implementation that reproduces every counted line, a white-box harness (30 million queries), sanitizer instruments, and 6 725 primes of special shapes | no error in the bound or the program; all remarks worked in |
 <!-- CHECKS-END -->
 
 `make check` reruns the self-test and the exact counts (about ten minutes on eight cores); `make check-primes` the positive panels and the composites.
@@ -156,6 +154,5 @@ The bound is Theorem′ of [PROOF-v2.md](PROOF-v2.md): the Theorem of `../PROOF.
 | `a4v2.c` | the test, the Miller–Rabin and SQFT3 baselines, the timing driver, the exact counter |
 | `primes_gap.h`, `gen_primes.py` | the compiled table of primes below $2^{20}$ and its generator |
 | `PROOF-v2.md` | what changed, with proofs; refers to `../PROOF.md` |
-| `ref/` | `check_counts.py` (exact acceptance counts of the program on small moduli), `primes_check.py`, `composites_check.py`, logs |
-| `data/`, `results/` | semiprimes of the timing panels (the primes are in `../data`), timing lines, `table.py` |
-| `review/` | independent reviews: Codex, Neon, and seven reviewers with their own enumerations and harnesses |
+| `ref/` | `check_counts.py` (exact acceptance counts of the program on small moduli), `primes_check.py`, `composites_check.py` |
+| `data/`, `results/` | semiprimes of the timing panels (the primes are in `../data`), the constructed composites of the checks, timing lines, `table.py` |

@@ -1,8 +1,0 @@
-[package]
-name = "harness_diff"
-version = "0.1.0"
-edition = "2024"
-
-[dependencies]
-grhprime = { path = "../../../../.." }
-neon-kernel = { path = "../../../../../vendor/neon-kernel-r2" }

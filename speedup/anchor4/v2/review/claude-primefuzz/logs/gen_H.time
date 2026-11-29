@@ -1,1 +1,0 @@
-python3 gen_primes.py H > logs/gen_H.log 2>&1  6.01s user 0.03s system 99% cpu 6.059 total

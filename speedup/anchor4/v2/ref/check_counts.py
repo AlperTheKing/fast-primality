@@ -184,8 +184,8 @@ def features(rec, fac):
     return f
 
 
-# Plans that the option sets above do not reach, found by the independent reviewers
-# (review/claude-lemmaC, review/claude-torus): torus anchors of partial order need other
+# Plans that the option sets above do not reach, found by the independent reviewers:
+# torus anchors of partial order need other
 # fixed ring elements t + X, and an anchor of partial order with two missing powers
 # (b - j = 2 in Lemma C) needs every prime of n to be 1 modulo 27, first for 17767 = 109 * 163.
 SPECIAL = [
@@ -282,7 +282,8 @@ def main():
     stats = dict(plans=0, ring_nonempty=0, learnt=0)
     by = {f: dict(plans=0, ring_nonempty=0) for f in FEATURES + ("none",)}
     tight = dict(scalar=(Fraction(0), None), ring_Om=(Fraction(0), None), ring_w=(Fraction(0), None), total=(Fraction(0), None))
-    raw = open(os.path.join(HERE, "logs", "counts_%d_%d.raw.txt" % (lo, hi)), "w")
+    os.makedirs(os.path.join(HERE, "..", "target"), exist_ok=True)
+    raw = open(os.path.join(HERE, "..", "target", "counts_%d_%d.raw.txt" % (lo, hi)), "w")
     def absorb(line, rec, n, a, feats, names, k):
         raw.write(line + "\n")
         fac = facs[n]

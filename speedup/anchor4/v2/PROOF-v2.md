@@ -4,7 +4,7 @@ Version 2 (`a4v2.c`) is the test of [`../PROOF.md`](../PROOF.md) with a differen
 
 This note lists every change and proves what it needs. Notation, Lemmas 1–4 and the Theorem are those of `PROOF.md`; a primed number (Lemma 2′) replaces the statement with the same number. Sections 2–4 change nothing in the set of accepted inputs or only move work; Sections 5–7 change acceptance conditions and are the ones that need a proof.
 
-The refinements of Sections 3 (one terminal test, last digit), 5, 6 and 7 and the idea of a ladder for the torus chain (Section 4) were found and first implemented by Codex in the studies under `speedup/odd-order/comparison/fable-a4/` (`early-components`, `partial`, `dyadic`, `partial/learn`, `joint-ladder`). The proofs below were written independently of those notes and then compared with them; the checks of Section 9 were run on this program.
+The refinements of Sections 3 (one terminal test, last digit), 5, 6 and 7 and the idea of a ladder for the torus chain (Section 4) were found and first implemented by Codex in studies on version 1 (`early-components`, `partial`, `dyadic`, `partial/learn`, `joint-ladder`; not kept in this repository). The proofs below were written independently of those notes and then compared with them; the checks of Section 9 were run on this program.
 
 ## 1. Summary of the algorithm
 
@@ -140,7 +140,7 @@ The ring credit $D$ is not changed by learning: the first round has no anchor at
 
 ## 9. Checks
 
-Run on the final program; the logs are in `ref/logs/`.
+Run on the program of commit `bf6d95c`.
 
 | Check | What it covers | Result |
 |---|---|---|
@@ -150,8 +150,8 @@ Run on the final program; the logs are in `ref/logs/`.
 | `ref/check_counts.py 9 4000 12 24` | the acceptance sets of the program itself. For 1 419 odd composite non-squares below 4000, every admissible base (above 700: bases up to 300), 17 option sets and two targets the deterministic part is run: 5 330 826 cases, of which 1 484 distinct plans reach the random rounds. For every plan below 700, for up to 80 plans per refinement above 700 and for ten plans found by the reviewers, **every** scalar base and **every** element of $R$ is put through the acceptance code: 987 plans, 532 of them with a non-empty set of accepted ring elements. Compared with Lemmas 2′ and 3′, with the classification of Section 7, and the exact $\Pr[\text{probable prime}]$ with $2^{-e}$ | 0 violations. First bound of Lemma 3′ attained (ratio 1) with the doubled 2-part; largest $\Pr\cdot2^e$: 0.016 |
 | the same, by refinement | anchors of partial order: 184 plans (9 of them on the torus side, one with two missing powers); doubled 2-part: 112; learning planned: 313 (a root can be learnt in 11, is learnt in 3); torus anchors: 23; ladder: 19 | |
 | `ref/check_counts.py 4001 16000 12` | the same for 4 657 moduli, counting only plans with torus anchors or a learnable root: 4 plans | 0 violations |
-| `ref/primes_check.py` | 848 certified primes of 512 to 8192 bits, ten option sets, two targets: 16 960 decisions. With `-P` and seeded coins, the 1 696 plans against Codex's build of the same refinements on version 1 | all accepted with $e\ge k$; all plans equal; operation counts equal in all 1 685 cases without the ladder |
-| `ref/composites_check.py` | 127 certified vectors in 30 option sets; 967 constructed composites in 80 option sets (77 360 decisions, 708 of them rejected only in the random rounds); 72 inputs of the validation panel | no mismatch, no composite accepted |
+| `ref/primes_check.py` | the 848 primes of `../data`, 512 to 8192 bits, ten option sets, two targets: 16 960 decisions. With `-P` and seeded coins, the 1 696 plans against Codex's build of the same refinements on version 1 | all accepted with $e\ge k$; all plans equal; operation counts equal in all 1 685 cases without the ladder |
+| `ref/composites_check.py` | 127 certified vectors in 30 option sets; 967 constructed composites in 80 option sets (77 360 decisions, 708 of which ended in the random rounds); 72 inputs of the validation panel | no mismatch, no composite accepted |
 | sanitizers | self-test, counts, primes and composites under ASan and UBSan | no report |
 
-Not covered by the author's counts: a plan that starts with the ring chain (`-P`) never reached the random rounds on a composite below 16 000, and the counted plans use anchors at the primes 2, 3, 5 and 7 only. The independent reviews close most of this: they reproduce every counted line with a separate implementation, enumerate the lemmas far beyond these ranges, and test the membership code on moduli of up to three words ([`review/README.md`](review/README.md)).
+Not covered by the author's counts: a plan that starts with the ring chain (`-P`) never reached the random rounds on a composite below 16 000, and the counted plans use anchors at the primes 2, 3, 5 and 7 only. The independent reviews close most of this: they reproduce every counted line with a separate implementation, enumerate the lemmas far beyond these ranges, and test the membership code on moduli of up to three words.

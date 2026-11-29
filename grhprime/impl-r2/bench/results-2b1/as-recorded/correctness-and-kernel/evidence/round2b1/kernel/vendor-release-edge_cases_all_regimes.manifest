@@ -1,6 +1,0 @@
-concurrent_project_jobs=Round 2b1 implementation and campaign preparation; no other kernel job; independent project jobs not observable
- 9:58  1 user, load averages: 128.98 123.31 120.97
-10:04  1 user, load averages: 90.11 117.03 120.17
-known_overlap_at_run=independent vector certificate verifier, native proof reference k1, deterministic proof k1, release builds, brief sampling cost campaign
-system_process_listing=denied; no other jobs in sibling project folders known
-release_profile=opt-level=3,lto=thin,codegen-units=1,overflow-checks=false (vendored crate was the Cargo root)

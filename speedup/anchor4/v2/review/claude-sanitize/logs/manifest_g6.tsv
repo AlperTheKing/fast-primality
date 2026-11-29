@@ -1,3 +1,0 @@
-0000	pattern	selftest	0	2.080	 bin/a4v2-pattern selftest
-0001	plain+malloc	selftest	0	2.621	MallocGuardEdges=1 MallocPreScribble=1 MallocScribble=1 bin/a4v2-plain selftest
-0002	author+malloc	selftest	0	2.611	MallocGuardEdges=1 MallocPreScribble=1 MallocScribble=1 ../../target/a4v2 selftest

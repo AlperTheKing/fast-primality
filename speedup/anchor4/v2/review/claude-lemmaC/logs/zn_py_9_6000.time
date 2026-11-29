@@ -1,1 +1,0 @@
-python3 zn_lifted.py 9 6000 3000 > logs/zn_py_9_6000.txt  4.74s user 0.02s system 99% cpu 4.772 total

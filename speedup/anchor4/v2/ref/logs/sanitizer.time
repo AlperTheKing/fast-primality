@@ -1,1 +1,0 @@
-( echo ; target/a4v2-san selftest; echo "# exact counts (one base each)";      11.98s user 0.34s system 100% cpu 12.281 total

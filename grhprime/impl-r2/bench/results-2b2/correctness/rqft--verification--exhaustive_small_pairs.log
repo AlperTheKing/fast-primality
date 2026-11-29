@@ -1,9 +1,0 @@
-    Finished `release` profile [optimized] target(s) in 0.00s
-     Running unittests src/lib.rs (target/release/deps/grhprime-406a18561608f323)
-
-running 1 test
-test rqft::verification::exhaustive_small_pairs ... odd_moduli=75 pairs=573800 nonnull_ring_coefficients=327992 stages={"gcd": 226336, "pass": 57954, "step3": 21444, "step4": 2572, "step5": 28, "symbols": 265466} mismatches=0
-ok
-
-test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.31s
-

@@ -1,9 +1,0 @@
-file	bits	class	symbol5	kind
-inputs/3072-phi4-minus-0.txt	3072	phi4	-1	prime
-inputs/3072-phi4-plus-0.txt	3072	phi4	1	prime
-inputs/3072-phi8-minus-0.txt	3072	phi8	-1	prime
-inputs/3072-phi8-plus-0.txt	3072	phi8	1	prime
-inputs/3072-s7-minus-0.txt	3072	s7	-1	prime
-inputs/3072-s7-plus-0.txt	3072	s7	1	prime
-inputs/3072-composite-0.txt	3072	s7	-1	composite
-inputs/3072-composite-1.txt	3072	s7	-1	composite

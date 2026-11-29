@@ -1,1 +1,0 @@
-verified 27 fixture rows including the 397-digit factorization, all 62 prime-base congruences below 307, and the exponent-1536 prime certificate

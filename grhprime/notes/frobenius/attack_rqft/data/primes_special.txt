@@ -1,1 +1,0 @@
-special primes (53 of them, 17..1279 bits) seed 77: {'primes': 53, 'drawn': 68522, 'qual': 17020, 'eval_ladder': 17020, 'j9': 13251, 'eval_triple': 17020, 'eval_plain': 4204, 'j8': 88, 'iterations': 53, 'j6': 15, 'j5': 11, 'j7': 42, 'j1': 1071, 'j-1': 525, 'j0': 540, 'j2': 870, 'j4': 391, 'j3': 216, 'seconds': 5}

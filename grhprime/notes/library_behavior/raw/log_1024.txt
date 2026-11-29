@@ -1,7 +1,0 @@
-done bits=1024 id=0 kind=P
-done bits=1024 id=1 kind=P
-done bits=1024 id=2 kind=P
-done bits=1024 id=3 kind=P
-done bits=1024 id=4 kind=P
-done bits=1024 id=5 kind=P
-done bits=1024 id=6 kind=S

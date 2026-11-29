@@ -1,8 +1,0 @@
-k=2 calls=300000 moduli(norm,band,scaled)=[6001, 5968, 6090] window_path=118756 trivial=27005 e_longer_than_k=148574 ALL MATCH
-k=3 calls=300000 moduli(norm,band,scaled)=[5920, 6108, 6120] window_path=118956 trivial=26421 e_longer_than_k=133746 ALL MATCH
-k=4 calls=300000 moduli(norm,band,scaled)=[6206, 6038, 6009] window_path=119324 trivial=26196 e_longer_than_k=119845 ALL MATCH
-k=5 calls=300000 moduli(norm,band,scaled)=[5938, 6126, 6137] window_path=119030 trivial=26078 e_longer_than_k=114608 ALL MATCH
-k=6 calls=300000 moduli(norm,band,scaled)=[5998, 6145, 6067] window_path=119380 trivial=25802 e_longer_than_k=111259 ALL MATCH
-k=7 calls=300000 moduli(norm,band,scaled)=[5914, 6108, 6076] window_path=119265 trivial=25668 e_longer_than_k=108635 ALL MATCH
-k=8 calls=300000 moduli(norm,band,scaled)=[5958, 6052, 6044] window_path=118762 trivial=25613 e_longer_than_k=106308 ALL MATCH
-TOTAL 2100000 calls, all equal to mpz_powm and canonical

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""a4v2 on labelled inputs other than the certified primes of ../data.
+"""a4v2 on labelled inputs other than the primes of ../../data.
 
 1. the certified corpus grhprime/bench/vectors (primes, Carmichael numbers, prime
    powers, semiprimes, strong pseudoprimes to many bases, ...): verdict against the kind
-2. the 967 composites of ../review/composites/constructed.txt, built so that the fixed
+2. the 967 composites of ../data/constructed_composites.txt, built so that the fixed
    chains pass more often than for random composites (products of primes p with
    p-1 | n-1, k(p-1)+1 families, ...): never "probable-prime"; with --no-trial as well
-3. the 72 certified primes and balanced semiprimes of Codex's validation panel
+3. the 72 primes and balanced semiprimes of the validation panel of an earlier study,
+   when that study is present (speedup/odd-order, not part of this repository)
 
 usage: composites_check.py [RUNS]     (OS coins; RUNS repetitions of part 2, default 2)
 """
@@ -56,7 +57,7 @@ def main():
     print("corpus: %d vectors %s, %d option sets, %d decisions" % (len(recs), dict(kinds), len(jobs), total))
     # ---- 2. constructed composites
     cons = []
-    for line in open(os.path.join(HERE, "..", "..", "review", "composites", "constructed.txt")):
+    for line in open(os.path.join(HERE, "..", "data", "constructed_composites.txt")):
         f = line.split()
         if len(f) >= 3 and not line.startswith("#"):
             cons.append((f[0], int(f[1]), int(f[2])))

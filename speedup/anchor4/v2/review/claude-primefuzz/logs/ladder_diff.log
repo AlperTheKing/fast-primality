@@ -1,4 +1,0 @@
-flags -k 128 -J --seeded: 6457 primes, ladder used in 3280, plans differing from --no-ladder: 0
-flags -k 256 -J --seeded --no-trial -B 2048: 6457 primes, ladder used in 6049, plans differing from --no-ladder: 0
-flags -k 128 -P -J --seeded: 6457 primes, ladder used in 0, plans differing from --no-ladder: 0
-flags -k 64 -J --seeded --no-fallback: 6457 primes, ladder used in 3282, plans differing from --no-ladder: 0

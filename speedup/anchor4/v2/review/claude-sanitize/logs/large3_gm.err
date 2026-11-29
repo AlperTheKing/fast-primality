@@ -1,4 +1,0 @@
-GuardMalloc[a4v2-sep-8982]: Allocations will be placed on pointer-size (8 byte) boundaries.
-GuardMalloc[a4v2-sep-8982]:  - Small buffer overruns may not be noticed.
-GuardMalloc[a4v2-sep-8982]:  - Applications using vector instructions (e.g., SSE) may fail.
-GuardMalloc[a4v2-sep-8982]: version 064578.81.1

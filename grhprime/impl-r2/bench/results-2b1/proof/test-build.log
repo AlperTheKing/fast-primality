@@ -1,9 +1,0 @@
-   Compiling grhprime v0.1.0 (/repo/grhprime/impl-r2)
-    Finished `release` profile [optimized] target(s) in 10.53s
-  Executable unittests src/lib.rs (target/release/deps/grhprime-697ecdc0972f32c1)
-  Executable unittests src/main.rs (target/release/deps/grhprime-e6fd8d792e891409)
-  Executable tests/cli.rs (target/release/deps/cli-5bfa615297b0c13a)
-  Executable tests/flint_threads.rs (target/release/deps/flint_threads-5e17e0b11b7fc422)
-  Executable tests/kernel.rs (target/release/deps/kernel-e56d2625c35defd4)
-  Executable tests/scripted.rs (target/release/deps/scripted-ba452176a9c062f6)
-  Executable tests/verdicts.rs (target/release/deps/verdicts-63feb036c56280c1)

@@ -1,10 +1,16 @@
-# speedup: a faster primality test for one large odd N (not tied to RH)
+# speedup: faster primality tests for one large odd N
 
-Started 27 Nov 2026 from the end state of `../grhprime` (read-only here; its final report is `../grhprime/impl-r2/REPORT_2b2.md`). Work in progress.
+The second and third parts of this repository: arithmetic on the SME2 unit of Apple silicon, and A4, a probable-prime test with a proven error bound.
 
-## Goal
+| Folder | Contents |
+|---|---|
+| `anchor4/` | A4, version 1 and (in `v2/`) version 2: programs, proofs, checks, timing panels. Start with [`anchor4/README.md`](anchor4/README.md) |
+| `neon-ilp/` | kernel r3: multi-stream Montgomery arithmetic and exponentiation on the SME2 unit, with scalar code as fallback; `snapshots/p1/` is its first frozen state, `micro_bench/` holds the prototypes |
+| `micro/` | hardware probes |
+| `claude-check/`, `notes/` | an independent checker for the kernel, and checks of two derivations |
+| `m5-max/` | the kernel measurements repeated on an Apple M5 Max |
 
-A primality test for a single odd N of 512 to 16384 bits that is faster than today's libraries and literature, measured, with the guarantee of every method stated. Targets on this machine (Apple M4 Max, single P-core), in units of one `mpz_powm` with a full-width base:
+The rest of this file records the measurements on which the kernel was designed (Apple M4 Max, one performance core, 27 November 2026). The baseline they were compared with, in units of one `mpz_powm` with a full-width base (prime inputs of 512 to 16384 bits, from `../grhprime/impl-r2/REPORT_2b2.md`):
 
 | Method | Guarantee | Units |
 |---|---|---|
@@ -14,11 +20,7 @@ A primality test for a single odd N of 512 to 16384 bits that is faster than tod
 | FLINT `fmpz_is_probabprime` (BPSW) | none proven; no counterexample known | 2.4-3.1 |
 | GMP `mpz_probab_prime_p(N, 24)` (BPSW) | same | 3.2-4.9 |
 
-The ranges are over the prime rows, 512 to 16384 bits, of `../grhprime/impl-r2/bench/results-2b2/single/tables.md` (section "Ratio to the wide unit, from cycles"). The title of this file and the factor of ten below are targets, not results.
-
-The target was raised on 27 Nov: a jump of the order of 10x over the libraries, by any route (not only RH).
-
-## Hardware facts measured here (27 Nov)
+## Hardware facts
 
 The figures of this section are from single runs of the programs in `micro/` while other jobs were running; their outputs were not stored, so treat them as indicative.
 
@@ -27,15 +29,6 @@ The figures of this section are from single runs of the programs in `micro/` whi
 - GMP 6.3 on this core: `mpn_sqr` 16 limbs 253 cycles, 32: 846, 64: 2653; `mpn_mul_n` 16: 320 (1.25 c/product), 64: 3102; `redc_1` 16: 367, 32: 1266, 64: 5581 (1.36 c/product, twice the squaring at 64 limbs); `sqr + redc_1` 16: 609, 32: 2102, 64: 8334. So GMP and the grhprime kernel run at 45-55 % of the multiplier peak.
 - Naive C prototype of fused multi-stream CIOS (`micro/ilp.c`), cycles per Montgomery product: n = 16 limbs 911 (1 stream) -> 693 (2) -> 619 (3) -> 608 (4); n = 32: 4819 -> 2576 -> 2450. Interleaving independent products with the same modulus recovers idle multiplier capacity.
 - SME (streaming, SVL 512 bits): `smstart`/`smstop` 36 cycles; UMOPA u16->u64 4-way: 1 per cycle (256 16x16 MACs per cycle, about 10x the scalar multiplier), latency 4; FMOPA f64 1 per cycle; streaming SVE vector ALU ops (add, lsr, and, ext, tbl) 1 per cycle, latency 3; MOVA ZA->Z 0.5 per cycle single, 1 vector per cycle multi-vector; ADD into ZA array 4 vectors per cycle; LD1D x4 4 vectors per cycle; STR ZA 36 cycles. First estimate from these rates: no gain at <= 2048 bits, about 1.7x at 4096, 3-4x at 16384. The prototypes below showed that this estimate was too low.
-
-## Work packages
-
-| WP | Who | Folder | What |
-|---|---|---|---|
-| A | Neon | `neon-ilp/` | kernel r3: multi-stream Montgomery arithmetic and exponentiation on the SME2 unit, with the scalar kernel as fallback |
-| B | Codex | `codex-tests/` | BPSW-type tests and the 2^-128 validator on the kernel, decision-level harness vs FLINT/GMP/SQFT3/combined, correctness corpus, guarantees |
-| C | Claude | `notes/`, `claude-check/` | guarantees and literature, adversarial checks, an independent checker for the kernel |
-| E | Codex (second run) | `codex-lit/` | literature scan beyond RH and the search for a route to 10x: `SURVEY.md`, `FLOOR.md`, `IDEAS.md` |
 
 ## Measurement protocol (from grhprime)
 
@@ -61,5 +54,3 @@ Independent checks of that snapshot (`claude-check/`):
 
 - `r3check` with `--features p1`: 10568 records with adversarial moduli against Python-integer results, no failure (output in `claude-check/r3check_p1.txt`); six copies at once on the two larger files, 20400 records, no failure.
 - `time_multi` (wall-clock minima, load average about 6, output in `claude-check/time_multi_p1.txt`): with 64-bit bases, eight residues at once are 1.2x, 2.3x, 4.4x, 5.4x, 5.6x faster per exponentiation than `mpz_powm` with a full-width base at 1024, 2048, 4096, 8192, 16384 bits; one residue 1.2x, 1.1x, 1.6x, 2.4x, 2.9x.
-
-No primality decision has been measured on this kernel yet.

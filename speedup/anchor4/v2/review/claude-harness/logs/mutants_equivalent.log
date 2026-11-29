@@ -1,5 +1,0 @@
-lifted_scalar_no_generator_flag    SURVIVED lifted: 0 disagreements, ring: 0 disagreements   [lifted_scalar: no generator condition at positive height (implied by the least height and membership)]
-lifted_torus_no_generator_flag     SURVIVED lifted: 0 disagreements, ring: 0 disagreements   [lifted_torus: the same]
-joint_member_no_zero_test          SURVIVED ring: 0 disagreements   [joint_member: no test of the first coordinate of U (implied by Frobenius and condition 3 at full level)]
-mutants killed: 0 of 3
-python3 mutants.py equivalent  40.64s user 3.73s system 297% cpu 14.935 total

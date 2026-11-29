@@ -1,8 +1,0 @@
-all primes 23 <= n < 1000000: 55s
-   ('sqft/least', 'probably prime') 78490
-   ('sqft/random', 'probably prime') 78490
-   ('sqft3/least', 'probably prime') 78452
-   ('sqft3/random', 'probably prime') 78452
-   ('sqft3chain/least', 'probably prime') 78452
-   ('sqft3chain/random', 'probably prime') 78452
-REJECTED PRIMES: 0

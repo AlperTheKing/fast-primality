@@ -1,1 +1,0 @@
-coset checks passed: 889 non-square composite N = 1 (mod 4) below 5000 (plus [8911, 18721, 29341, 31417]), 1252 (N, k, anchor) accepting sets, all single cosets inside J = -1; strong liars inside subgroup H of index >= 4 for every odd composite N != 9 examined

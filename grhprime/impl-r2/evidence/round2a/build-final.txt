@@ -1,2 +1,0 @@
-   Compiling grhprime v0.1.0 (/repo/grhprime/impl-r2)
-    Finished `release` profile [optimized] target(s) in 29.18s

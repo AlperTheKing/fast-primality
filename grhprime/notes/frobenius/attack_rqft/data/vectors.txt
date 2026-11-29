@@ -1,2 +1,0 @@
-vectors 318 mismatches 0
-[(('composite', 'gcd'), 15), (('composite', 'square'), 10), (('composite', 'step3'), 53), (('composite', 'step4'), 14), (('composite', 'step5'), 14), (('composite', 'trial'), 15), (('probable_prime', 'pass'), 150), (('skip', 'symbols'), 47)]

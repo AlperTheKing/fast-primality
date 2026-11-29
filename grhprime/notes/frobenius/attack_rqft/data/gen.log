@@ -1,5 +1,0 @@
-constructed (full): {'pass': 1628, 'fail4': 1628, 'fail5': 1605}
-constructed (core): {'pass': 1746, 'fail4': 1746, 'fail5': 1688}
-diff_full 56165
-diff_core 41920
-python3 atk_gen.py 31415 data  43.13s user 0.07s system 99% cpu 43.219 total

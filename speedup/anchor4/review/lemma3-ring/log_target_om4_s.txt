@@ -1,3 +1,0 @@
-## omega=4 pmax=110 odd scalar>=1 odd torus>=0 nsf=False: 1 candidates
-n=2846077 c=968255 fac=[(13, 1), (37, 1), (61, 1), (97, 1)] chi=[-1, -1, -1, 1] |H|=331776 F=4.211e-08 scal={2: (2, 16), 3: (1, 16)} tor={2: (1, 1)} configs=81/81 nonzero=81 worst=0.9469 viol=0 t=8s
-TOTAL {'run': 1, 'configs': 81, 'viol': 0, 'nonzero_configs': 81} time 8.1s

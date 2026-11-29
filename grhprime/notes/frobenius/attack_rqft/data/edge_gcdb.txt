@@ -1,6 +1,0 @@
-ladder accepts, definition rejects: 27 9 26 step3 ('pass', 1)
-ladder accepts, definition rejects: 27 18 26 step3 ('pass', 1)
-ladder accepts, definition rejects: 63 21 62 step3 ('pass', 1)
-ladder accepts, definition rejects: 63 42 62 step3 ('pass', 1)
-ladder accepts, definition rejects: 75 15 74 step3 ('pass', 1)
-pairs with proper gcd(b, n) and good symbols, odd n <= 151: 14010; ladder = definition 13420; ladder accepts but definition rejects 18; ladder rejects but definition accepts 0; other stage differences 572; exceptions 0

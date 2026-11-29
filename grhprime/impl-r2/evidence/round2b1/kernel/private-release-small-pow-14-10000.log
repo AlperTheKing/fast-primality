@@ -1,1 +1,0 @@
-{"calls": 10000, "moduli": 295, "routine": "pow", "k": 14, "seed": 214, "seconds": 10.4, "pow_modes_bin_win_api": [3241, 3445, 3314], "failures": 0}

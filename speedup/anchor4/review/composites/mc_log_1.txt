@@ -1,4 +1,0 @@
-[4] n=1509709 --no-trial --no-sqft3  k=6 N=10000000 X=19 freq=1.9e-06 bound=2^-7=0.00781 exact=1.65e-06 freq/bound=0.000243 tail_vs_bound=1 p_vs_exact=0.601 plan_ok=True 67s
-[5] n=121463 --no-trial --no-sqft3  k=6 N=10000000 X=3 freq=3e-07 bound=2^-13=0.000122 exact=8.57e-07 freq/bound=0.00246 tail_vs_bound=1 p_vs_exact=0.0574 plan_ok=True 56s
-[6] n=49141 --no-trial --no-sqft3  k=6 N=10000000 X=10 freq=1e-06 bound=2^-14=6.1e-05 exact=7.7e-07 freq/bound=0.0164 tail_vs_bound=1 p_vs_exact=0.494 plan_ok=True 51s
-[7] n=14089 --no-trial --no-sqft3  k=6 N=10000000 X=6 freq=6e-07 bound=2^-11=0.000488 exact=4.79e-07 freq/bound=0.00123 tail_vs_bound=1 p_vs_exact=0.693 plan_ok=True 60s

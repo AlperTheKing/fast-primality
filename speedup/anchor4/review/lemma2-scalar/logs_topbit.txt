@@ -1,5 +1,0 @@
-(1) 30 primes with bit length in (64,128,192,256,320): scalar rounds run 1800, wrong 0
-(2) 36 composites with bit length in (64,128,192): coins 3060, predicate accepts 1255 rejects 1805, mismatches 0
-RESULT: ok
-(2) 36 composites with bit length in (64,128,192): coins 3060, predicate accepts 1255 rejects 1805, mismatches 0
-RESULT: ok

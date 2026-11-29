@@ -1,7 +1,0 @@
-n=18 checked=10000 lo==hi:2152 |lo-hi|==1:1485 lo==0 or hi==0:3603 lo or hi all ones:3550 x==0:720 x==B^n-1:718
-n=20 checked=10000 lo==hi:2169 |lo-hi|==1:1482 lo==0 or hi==0:3489 lo or hi all ones:3558 x==0:686 x==B^n-1:731
-n=22 checked=10000 lo==hi:2123 |lo-hi|==1:1457 lo==0 or hi==0:3544 lo or hi all ones:3520 x==0:686 x==B^n-1:699
-n=24 checked=10000 lo==hi:2152 |lo-hi|==1:1432 lo==0 or hi==0:3641 lo or hi all ones:3627 x==0:721 x==B^n-1:738
-n=26 checked=10000 lo==hi:2176 |lo-hi|==1:1401 lo==0 or hi==0:3608 lo or hi all ones:3639 x==0:749 x==B^n-1:699
-n=28 checked=10000 lo==hi:2171 |lo-hi|==1:1454 lo==0 or hi==0:3607 lo or hi all ones:3600 x==0:720 x==B^n-1:726
-TOTAL 60000 FAILURES 0

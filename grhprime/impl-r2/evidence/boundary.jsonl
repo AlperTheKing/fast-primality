@@ -1,2 +1,0 @@
-{"bits": 131072, "known_factor": 1019, "hex_sha256": "03e225f3ff18c0612710e1f8442c97bb69db812c2783cfbb3409b616c7e381a7", "verdict": "composite", "branch": "Phi8", "rounds_run": 1, "bases": "short", "false_pass_bound": 0, "elapsed_ns": 366255883166, "cpu_ns": 64140993625}
-{"bits": 131073, "known_factor": 1019, "hex_sha256": "c7cddc5f8aee27f3af7be8bea82bc4e1368aac0d1f018c408f83ad442c2cd75c", "verdict": "composite", "branch": "Phi8", "rounds_run": 1, "bases": "wide", "false_pass_bound": 0, "elapsed_ns": 482168160334, "cpu_ns": 70341947166}

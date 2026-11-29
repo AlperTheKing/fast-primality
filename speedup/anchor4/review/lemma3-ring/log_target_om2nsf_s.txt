@@ -1,8 +1,0 @@
-## omega=2 pmax=200 odd scalar>=1 odd torus>=0 nsf=True: 13 candidates
-n=6253 c=2 fac=[(13, 2), (37, 1)] chi=[-1, -1] |H|=576 F=1.483e-05 scal={2: (2, 4), 3: (1, 4)} tor={2: (1, 1)} configs=9/9 nonzero=9 worst=0.9868 viol=0 t=0s
-n=10309 c=2 fac=[(13, 2), (61, 1)] chi=[-1, -1] |H|=576 F=5.454e-06 scal={2: (2, 4), 3: (1, 4)} tor={2: (1, 1)} configs=9/9 nonzero=9 worst=0.9877 viol=0 t=0s
-n=15523 c=2 fac=[(19, 2), (43, 1)] chi=[-1, -1] |H|=576 F=2.398e-06 scal={2: (1, 1), 3: (1, 4)} tor={2: (2, 4)} configs=12/12 nonzero=12 worst=0.9934 viol=0 t=0s
-n=18421 c=2 fac=[(13, 2), (109, 1)] chi=[-1, -1] |H|=576 F=1.708e-06 scal={2: (2, 4), 3: (1, 4)} tor={2: (1, 1)} configs=9/9 nonzero=9 worst=0.9881 viol=0 t=0s
-n=24187 c=2 fac=[(19, 2), (67, 1)] chi=[-1, -1] |H|=576 F=9.876e-07 scal={2: (1, 1), 3: (1, 4)} tor={2: (2, 4)} configs=12/12 nonzero=12 worst=0.9940 viol=0 t=0s
-n=5047 c=3 fac=[(7, 2), (103, 1)] chi=[-1, -1] |H|=2304 F=9.234e-05 scal={2: (1, 1), 3: (1, 4)} tor={2: (3, 16)} configs=24/24 nonzero=24 worst=0.9598 viol=0 t=0s
-TOTAL {'run': 6, 'configs': 75, 'viol': 0, 'nonzero_configs': 75} time 0.1s

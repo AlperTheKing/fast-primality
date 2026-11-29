@@ -1,6 +1,0 @@
-linear programs (quotient): 164, moduli: [15, 85, 91, 125, 325, 343, 451, 561, 697, 703, 1649, 2197, 2701, 4913, 8911, 18721, 29341, 31417, 410041]
-delta values: ['0.0004', '0.000807', '0.005', '0.05', '0.2', '0.333333']  indices h from 4 to 289
-max |LP(quotient) - claimed bound| = 3.9e-08 at ('4913', 'S7  subgroup H = liars', 'h=289', 'delta=0.0004', '39576 rows', '+3.9e-08')
-full-group LPs: 85 (moduli [15, 85, 91, 125, 325, 451, 561]), max |LP(full) - claimed bound| = 1.0e-13
-explicit extremal law: density nonnegative, conditional mass equals the claimed bound (to 1e-9) in every row;
-   its max character bias equals delta up to the 4 printed digits (max relative deviation 9.9e-05)

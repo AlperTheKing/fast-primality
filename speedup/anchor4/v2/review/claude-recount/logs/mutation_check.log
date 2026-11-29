@@ -1,8 +1,0 @@
-lines recounted: 1153 (n <= 1000), all equal to the printed counts without mutation
-  M1 detected by   30 lines at  10 moduli; fields that change: ['lacq', 'lnot', 'racc', 'racc2', 'roots', 'sacc']
-  M2 detected by    8 lines at   1 moduli; fields that change: ['sacc']
-  M3 detected by    0 lines at   0 moduli; fields that change: []
-  M4 detected by   34 lines at   1 moduli; fields that change: ['D', 'exponent', 'racc', 'racc2']
-  M5 detected by   14 lines at   7 moduli; fields that change: ['racc', 'racc2']
-  M6 detected by    7 lines at   2 moduli; fields that change: ['lacq', 'lrej', 'roots']
-python3 mutation_check.py 1000 ../../ref/logs/counts_9_4000.raw.txt   12.18s user 0.10s system 99% cpu 12.396 total

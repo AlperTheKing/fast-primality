@@ -1,4 +1,0 @@
-key	id	bits	kind	method	law	kernel	workers	schedule	decisions	branch	composite	prime	probable	min_rounds	max_rounds	cpu_ns	passed_stages
-primes-064.miller.short.ref.3.gated.0	primes-064	2924	prime	miller	short	ref	3	gated	1	miller	0	1	0	290269	290269	1218038445541	0,0,0,0,0,0,0
-primes-013.miller.short.neon.3.gated.0	primes-013	2048	prime	miller	short	neon	3	gated	1	miller	0	1	0	149909	149909	177004764459	0,0,0,0,0,0,0
-primes-013.miller.short.ref.3.gated.0	primes-013	2048	prime	miller	short	ref	3	gated	1	miller	0	1	0	149909	149909	177172430167	0,0,0,0,0,0,0

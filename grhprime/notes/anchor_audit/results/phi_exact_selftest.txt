@@ -1,1 +1,0 @@
-phi_exact self-test: 7738 lines compared, 0 mismatches

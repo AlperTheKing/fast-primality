@@ -1,8 +1,0 @@
-0000	plain	|sweep	0	0.022	 bin/a4v2-plain -v --seeded --no-trial -B 64 -k 40 < in/small_sweep.txt
-0001	gmalloc-sep	|sweep	0	2.003	 run_gmalloc.sh bin/a4v2-sep -v --seeded --no-trial -B 64 -k 40 < in/small_sweep.txt
-0002	plain	-J|sweep	0	0.028	 bin/a4v2-plain -v --seeded --no-trial -B 64 -k 40 -J < in/small_sweep.txt
-0003	gmalloc-sep	-J|sweep	0	2.006	 run_gmalloc.sh bin/a4v2-sep -v --seeded --no-trial -B 64 -k 40 -J < in/small_sweep.txt
-0004	gmalloc-b-sep	-J|sweep	0	1.979	 run_gmalloc.sh -b bin/a4v2-sep -v --seeded --no-trial -B 64 -k 40 -J < in/small_sweep.txt
-0005	gmalloc-plain	-J|sweep	0	0.526	 run_gmalloc.sh bin/a4v2-plain -v --seeded --no-trial -B 64 -k 40 -J < in/small_sweep.txt
-0006	plain	-P -J|sweep	0	0.026	 bin/a4v2-plain -v --seeded --no-trial -B 64 -k 40 -P -J < in/small_sweep.txt
-0007	gmalloc-sep	-P -J|sweep	0	1.770	 run_gmalloc.sh bin/a4v2-sep -v --seeded --no-trial -B 64 -k 40 -P -J < in/small_sweep.txt

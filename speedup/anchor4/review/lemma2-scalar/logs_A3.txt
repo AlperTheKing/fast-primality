@@ -1,8 +1,0 @@
-A3: 150 composite survivors of the fixed scalar chain found in 28074 tries (63..202 bits)
-A3: survivors=150 reached the rounds=150 (Miller-Rabin fallback: 0) coins=12600 predicate accepts 4819 rejects 7781 limb sizes=[1, 2, 3, 4] mismatches=0
-A3: 150 composite survivors of the fixed scalar chain found in 27227 tries (70..202 bits)
-A3: survivors=150 reached the rounds=150 (Miller-Rabin fallback: 0) coins=12600 predicate accepts 4882 rejects 7718 limb sizes=[2, 3, 4] mismatches=0
-A3: 150 composite survivors of the fixed scalar chain found in 27099 tries (63..202 bits)
-A3: survivors=150 reached the rounds=150 (Miller-Rabin fallback: 0) coins=12600 predicate accepts 4867 rejects 7733 limb sizes=[1, 2, 3, 4] mismatches=0
-A3: 30 composite survivors of the fixed scalar chain found in 5109 tries (62..202 bits)
-A3: survivors=30 reached the rounds=30 (Miller-Rabin fallback: 0) coins=2520 predicate accepts 972 rejects 1548 limb sizes=[1, 2, 3, 4] mismatches=0

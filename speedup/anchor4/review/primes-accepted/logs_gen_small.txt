@@ -1,9 +1,0 @@
-a_sieve.txt                   148933 primes  [2 .. 1999993]
-b_random_30_64.txt             10500 primes  [539081329 .. 18426610626322362287]
-b_near_powers.txt                823 primes  [3 .. 18446744073709551557]
-largest least non-residues (n = 1 mod 8.3.5...29): [101, 97, 89, 89, 89, 83, 83, 83, 83, 83]
-largest least non-residues (n = 4 mod p): [101, 97, 89, 89, 89, 89, 83, 83, 83, 83]
-largest least non-residues below 2e6: [(41, 1083289), (37, 1859881), (37, 1730089), (37, 1672609), (37, 1433041)]
-b_structured.txt                2226 primes  [3 .. 18400203118823090437]
-{'mersenne': 8, 'fermat': 5, 'proth': 151, 'riesel': 151, 'qpow': 752, 'cube': 198, 'square': 60, 'primorial': 118, 'bothsides': 42, 'safe': 312, 'doublypoor': 120, 'lnr': 150, 'lnr4': 150, 'lnr_small': 40}
-nice -n 5 python3 gen_small.py  31.04s user 0.10s system 99% cpu 31.222 total

@@ -1,6 +1,0 @@
-search 0.0s, cases 4
-3+ with partial        n=18721=97*193 B=64 k=12 --force-dyadic -a 56 | sa=2^5.3^1~1+J2 ta=- J2=1 q=0 | |H|=36864=192*192 listed=39948 racc=96 sacc=96 lacq=0 | OK  (0.2s)
-3+ with partial        n=31609=73*433 B=64 k=12 --force-dyadic -a 1307 | sa=2^3.3^1~1+J2 ta=- J2=1 q=0 | |H|=20736=144*144 listed=23842 racc=168 sacc=168 lacq=0 | OK  (0.1s)
-3+ with partial        n=32689=97*337 B=64 k=12 --force-dyadic -a 65 | sa=2^4.3^1~1+J2 ta=- J2=1 q=0 | |H|=9216=96*96 listed=12333 racc=48 sacc=48 lacq=0 | OK  (0.1s)
-3+ with partial        n=42121=73*577 B=64 k=12 --force-dyadic -a 253 | sa=2^3.3^2~2+J2 ta=- J2=1 q=0 | |H|=20736=144*144 listed=23847 racc=72 sacc=72 lacq=0 | OK  (0.2s)
-cases compared: 4, with a difference: 0   (0.6s)

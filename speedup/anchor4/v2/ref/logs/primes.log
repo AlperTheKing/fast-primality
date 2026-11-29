@@ -1,3 +1,0 @@
-primes 848, targets 128 and 256, option sets 10: 16960 decisions
-compared with the reference build (-P, seeded): 1696 plans; 61 with learning; 11 with the trace ladder; operation counts equal in 1685 of the 1685 cases where the fixed chains are the same computation
-failures: 0

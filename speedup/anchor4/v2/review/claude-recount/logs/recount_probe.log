@@ -1,7 +1,0 @@
-lines read 6285, distinct (n, c) 423, enumeration modes {'plan': 423}
-n range 11 .. 7081
-coverage: lines=6285 partial=741 torus_partial=145 J2=622 learning=1139 learnt=0 torus=1137 chain1=12 chain2=1125 racc_nonempty=0 frob_nonunit_checked=0 frob_nonunit_nonzero=0
-lines with a difference: 0
-lines with a remark: 0
-time: wall 0.1s, enumeration 0.0s cpu, lines 0.0s cpu
-python3 recount.py -j 4 --plan-only --out logs/recount_probe.jsonl   0.39s user 0.05s system 237% cpu 0.184 total

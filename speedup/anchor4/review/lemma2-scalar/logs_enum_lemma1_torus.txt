@@ -1,2 +1,0 @@
-torus Lemma 1: n<=1000: moduli=317, (n,c,q) triples=3128, anchored=940, unanchored (confirmed)=2188, anchors=2892, violations=0
-python3 enum_lemma1_torus.py 1000  15.75s user 0.05s system 99% cpu 15.843 total

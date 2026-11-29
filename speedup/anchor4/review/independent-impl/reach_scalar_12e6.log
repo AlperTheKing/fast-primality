@@ -1,2 +1,0 @@
-# scanned [201,12000000): 90 hits
-python3 scan_reach.py 201 12000000 > reach_scalar_12e6.txt  5.58s user 0.02s system 99% cpu 5.622 total

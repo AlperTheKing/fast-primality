@@ -18,8 +18,8 @@ check: target/a4v2
 	target/a4v2 selftest
 	FULL=700 PER=80 python3 ref/check_counts.py 9 4000 12 24
 
-# the 848 certified primes of version 1 in ten option sets, and the plans against the
-# build this version was derived from (needs odd-order/comparison/fable-a4/early-components);
+# the 848 primes of ../data in ten option sets (and, when that study is present, the plans
+# against the build this version was derived from: odd-order/comparison/fable-a4/early-components);
 # then the certified corpus, the constructed composites and the validation panel
 check-primes: target/a4v2
 	python3 ref/primes_check.py

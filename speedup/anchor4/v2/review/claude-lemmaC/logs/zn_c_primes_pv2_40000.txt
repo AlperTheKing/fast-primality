@@ -1,7 +1,0 @@
-# primes 4202
-# prime_cases 2660
-# prime_cases_partial 1541
-# prime_bases_tested 50359954
-#! max v = 0, max j = 0 over the cases
-#! tightest count*q^(j(Omega-1))/(n-1) = 0.000000 at n=0 q=0 j=0
-#! tightest with the anchor at 2 (level 1): count*(2q^j)^(Omega-1)/(n-1) = 0.000000 at n=0 q=0 j=0

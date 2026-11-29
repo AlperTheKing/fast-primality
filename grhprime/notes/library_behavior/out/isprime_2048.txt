@@ -1,2 +1,0 @@
-bits=2048 id=4 kind=P: starting fmpz_is_prime (unit = 1.5548 ms)
-bits=2048 id=4 kind=P: fmpz_is_prime = 1, thread CPU time 24.518 s = 15769 units of one mpz_powm

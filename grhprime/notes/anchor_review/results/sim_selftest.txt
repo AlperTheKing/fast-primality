@@ -1,3 +1,0 @@
-selftest: sieve below 2^22: 295947 primes, disagreements 0
-selftest: 2000000 random odd values up to 64 bits against mpz_probab_prime_p: 119856 primes, disagreements 0
-selftest: 15 known cases (Carmichael numbers, strong pseudoprimes to many bases, large primes): disagreements 0

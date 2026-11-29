@@ -1,4 +1,0 @@
-constructed (full): {'pass': 1581, 'fail4': 1581, 'fail5': 1550}
-constructed (core): {'pass': 1782, 'fail4': 1782, 'fail5': 1747}
-diff_full 56592
-diff_core 41319

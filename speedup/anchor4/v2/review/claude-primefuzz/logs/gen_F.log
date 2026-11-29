@@ -1,8 +1,0 @@
-[F    0.4s] few-factor primes done
-[F    0.5s] proth/riesel done
-[F    2.3s] mersenne done
-[F    3.0s] fermat shapes done
-[F    5.9s] sophie germain / safe done
-[F    6.2s] only-2 primes done
-[F    6.2s] cubic-residue primes done
-[F    6.2s] wrote 665 primes to ../../../../../../speedup/anchor4/v2/review/claude-primefuzz/inputs/primes_F.txt

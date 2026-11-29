@@ -1,4 +1,0 @@
-done bits=8192 id=0 kind=P
-done bits=8192 id=1 kind=P
-done bits=8192 id=2 kind=P
-done bits=8192 id=6 kind=S

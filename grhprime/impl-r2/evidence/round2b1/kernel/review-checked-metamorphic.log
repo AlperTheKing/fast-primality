@@ -1,4 +1,0 @@
-meta start unix 1795798389 seed 4001 kmin 2 kmax 16 cases 100000 lenprof 0 full 100 debug_assertions false
-meta done unix 1795798436 seed 4001 kmin 2 kmax 16: add-law 33161, square-law 33494, crt 33345, fermat-reductions 48732, below-N checks 199816, failures 0, wall 47s cpu 47s
-  per k: {2: 6699, 3: 6597, 4: 6548, 5: 6791, 6: 6661, 7: 6628, 8: 6728, 9: 6738, 10: 6711, 11: 6655, 12: 6597, 13: 6674, 14: 6540, 15: 6725, 16: 6708}
-RESULT meta OK

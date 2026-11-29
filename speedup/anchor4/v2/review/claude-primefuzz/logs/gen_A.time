@@ -1,1 +1,0 @@
-python3 gen_primes.py A > logs/gen_A.log 2>&1  9.23s user 0.04s system 99% cpu 9.313 total

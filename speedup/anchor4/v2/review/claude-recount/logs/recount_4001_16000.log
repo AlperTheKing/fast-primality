@@ -1,6 +1,0 @@
-lines read 4, distinct (n, c) 3, enumeration modes {'filtered': 3}
-n range 9809 .. 14701
-coverage: lines=4 partial=0 torus_partial=0 J2=0 learning=2 learnt=2 torus=2 chain1=0 chain2=2 racc_nonempty=3 frob_nonunit_checked=0 frob_nonunit_nonzero=0
-lines with a difference: 0
-lines with a remark: 0
-time: wall 79.4s, enumeration 98.5s cpu, lines 0.1s cpu

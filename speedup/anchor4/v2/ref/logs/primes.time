@@ -1,1 +1,0 @@
-JOBS=5 python3 ref/primes_check.py > ref/logs/primes.log 2>&1  1447.69s user 70.15s system 414% cpu 6:06.47 total

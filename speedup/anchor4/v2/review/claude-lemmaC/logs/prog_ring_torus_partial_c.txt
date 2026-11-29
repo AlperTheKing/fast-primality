@@ -1,5 +1,0 @@
-candidate moduli below 0: 0;  fixed ring elements t = 1..0
-plans reaching the random rounds: 0;  distinct (n, sa, ta) with a torus anchor of partial order: 0;  with only scalar ones: 0
-ok  n=3869 fac=[(53, 1), (73, 1)] c=2 a=1560 t=573 sa=2^2 ta=3^1~1 D=12 J2=0 |H|=5184 racc=168 exact=168 b-j: scalar -1 torus 1
-counted: torus~ racc>0: 1
-violations: 0

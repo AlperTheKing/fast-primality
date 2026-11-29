@@ -1,6 +1,0 @@
-lines read 419, distinct (n, c) 159, enumeration modes {'filtered': 66, 'brute': 93}
-n range 11 .. 7081
-coverage: lines=419 partial=50 torus_partial=22 J2=22 learning=113 learnt=26 torus=134 chain1=3 chain2=131 racc_nonempty=306 frob_nonunit_checked=285 frob_nonunit_nonzero=97
-lines with a difference: 0
-lines with a remark: 0
-time: wall 10.8s, enumeration 22.9s cpu, lines 1.4s cpu

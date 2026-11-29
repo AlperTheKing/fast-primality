@@ -1,6 +1,0 @@
-bits=4096 seed=5096: raw candidates 133733, after the small-prime filter 32106, data primes 100 in stream order: True; checking stream positions 0..32105 (32106 candidates)
-   independent filter: 100 probable primes in the segment; data file has 100 there
-   primes of the stream missing from the data file: 0
-   data-file numbers rejected by the independent filter: 0
-   RESULT: identical
-python3 check_stream.py 4096  143.54s user 0.72s system 99% cpu 2:24.34 total

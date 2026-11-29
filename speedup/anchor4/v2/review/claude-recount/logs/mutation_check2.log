@@ -1,5 +1,0 @@
-complete counts n>1000   M1:  74 lines with an anchor of partial order; racc changes in   5, sacc changes in   9; moduli that detect it: [1387, 2071]
-complete counts n>1000   M2:  74 lines with an anchor of partial order; racc changes in   5, sacc changes in   9; moduli that detect it: [1387, 2071]
-list comparisons         M1:  34 lines with an anchor of partial order; racc changes in  11, sacc changes in   1; moduli that detect it: [3869, 4913, 9809, 31609]
-list comparisons         M2:  34 lines with an anchor of partial order; racc changes in   7, sacc changes in  17; moduli that detect it: [3869, 4123, 6643, 8911, 9809, 9919, 13699, 31609]
-python3 mutation_check2.py  14.04s user 0.07s system 99% cpu 14.157 total

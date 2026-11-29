@@ -1,7 +1,0 @@
-lines read 307, distinct (n, c) 75, enumeration modes {'brute': 75}
-n range 15 .. 447
-coverage: lines=307 partial=22 torus_partial=0 J2=0 learning=119 learnt=0 torus=2 chain1=0 chain2=2 racc_nonempty=127 frob_nonunit_checked=307 frob_nonunit_nonzero=291
-lines with a difference: 0
-lines with a remark: 16
-     16  scalar INFO gcd(prod(g^(q^(j-1)) - 1), n) != 1 with the anchors of partial order, = 1 without them (possible only with --no-lift)   e.g. n=325 a=7 c=2 t=0 sa=2^2 ta=-
-time: wall 1.2s, enumeration 4.6s cpu, lines 0.0s cpu

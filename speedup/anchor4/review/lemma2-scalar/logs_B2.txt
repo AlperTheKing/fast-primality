@@ -1,3 +1,0 @@
-B2: 140 requests
-B2: cases=140 scalar rounds run=22357152 distinct (q,T)=18 mismatches=0
-python3 verify_code.py B2  13.88s user 0.06s system 99% cpu 14.001 total

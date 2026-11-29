@@ -1,5 +1,0 @@
-binary: ../../../../../../speedup/anchor4/v2/review/claude-primefuzz/a4v2-san (ASan + UBSan, -O1)
-primes up to 1300 bits: 6457 (5875 below 200 bits), composites: 13980
-option runs: 104, decisions: {'P': 351226, 'C': 391440}, wall 7.3s
-wrong answers: 0
-sanitizer reports / abnormal exits: 0

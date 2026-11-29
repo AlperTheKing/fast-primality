@@ -1,0 +1,4 @@
+tries 50
+tries 100
+bits 5852 candidates without small factor tested: 138
+exit 0

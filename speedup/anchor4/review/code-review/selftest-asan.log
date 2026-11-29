@@ -1,0 +1,2 @@
+selftest: ok
+./a4-asan selftest  1.38s user 0.03s system 94% cpu 1.506 total

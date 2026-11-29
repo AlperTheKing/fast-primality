@@ -1,0 +1,34 @@
+a_sieve.txt            --no-trial -S -k 20                n=148933  prime=1      pp=148932  comp=0   fb=3      chains={"scalar":148929} anom=0 1.2s
+a_sieve.txt            --no-trial -S -k 20 -B 64          n=148933  prime=1      pp=148932  comp=0   fb=5      chains={"scalar":148927} anom=0 1.2s
+a_sieve.txt            --no-trial -S -k 20 -B 4096        n=148933  prime=1      pp=148932  comp=0   fb=3      chains={"scalar":148929} anom=0 1.3s
+a_sieve.txt            --no-trial -S -k 20 -B 1000000     n=148933  prime=1      pp=148932  comp=0   fb=3      chains={"scalar":148929} anom=0 15.7s
+a_sieve.txt            --no-trial -S -k 64                n=148933  prime=1      pp=148932  comp=0   fb=3      chains={"scalar":148929} anom=0 2.0s
+a_sieve.txt            --no-trial -S -k 64 -B 64          n=148933  prime=1      pp=148932  comp=0   fb=5      chains={"scalar":148927} anom=0 2.0s
+a_sieve.txt            --no-trial -S -k 64 -B 4096        n=148933  prime=1      pp=148932  comp=0   fb=3      chains={"scalar":148929} anom=0 2.1s
+a_sieve.txt            --no-trial -S -k 64 -B 1000000     n=148933  prime=1      pp=148932  comp=0   fb=3      chains={"scalar":148929} anom=0 16.3s
+a_sieve.txt            --no-trial -S -k 128               n=148933  prime=1      pp=148932  comp=0   fb=6      chains={"scalar":148926} anom=0 3.2s
+a_sieve.txt            --no-trial -S -k 128 -B 64         n=148933  prime=1      pp=148932  comp=0   fb=83     chains={"scalar":148849} anom=0 3.5s
+a_sieve.txt            --no-trial -S -k 128 -B 4096       n=148933  prime=1      pp=148932  comp=0   fb=6      chains={"scalar":148926} anom=0 3.1s
+a_sieve.txt            --no-trial -S -k 128 -B 1000000    n=148933  prime=1      pp=148932  comp=0   fb=6      chains={"scalar":148926} anom=0 17.3s
+a_sieve.txt            --no-trial -S -k 256               n=148933  prime=1      pp=148932  comp=0   fb=19215  chains={"scalar":129717} anom=0 4.8s
+a_sieve.txt            --no-trial -S -k 256 -B 64         n=148933  prime=1      pp=148932  comp=0   fb=30657  chains={"scalar":118275} anom=0 5.6s
+a_sieve.txt            --no-trial -S -k 256 -B 4096       n=148933  prime=1      pp=148932  comp=0   fb=18669  chains={"scalar":130263} anom=0 4.9s
+a_sieve.txt            --no-trial -S -k 256 -B 1000000    n=148933  prime=1      pp=148932  comp=0   fb=27     chains={"scalar":148905} anom=0 18.5s
+a_sieve.txt            --no-trial -S -k 20                n=148933  prime=1      pp=148932  comp=0   fb=3      chains={"scalar":148929} anom=0 1.1s
+a_sieve.txt            --no-trial -S -k 20 -B 64          n=148933  prime=1      pp=148932  comp=0   fb=5      chains={"scalar":148927} anom=0 1.0s
+a_sieve.txt            --no-trial -S -k 20 -B 4096        n=148933  prime=1      pp=148932  comp=0   fb=3      chains={"scalar":148929} anom=0 1.2s
+a_sieve.txt            --no-trial -S -k 20 -B 1000000     n=148933  prime=1      pp=148932  comp=0   fb=3      chains={"scalar":148929} anom=0 15.3s
+a_sieve.txt            --no-trial -S -k 64                n=148933  prime=1      pp=148932  comp=0   fb=3      chains={"scalar":148929} anom=0 2.0s
+a_sieve.txt            --no-trial -S -k 64 -B 64          n=148933  prime=1      pp=148932  comp=0   fb=5      chains={"scalar":148927} anom=0 2.0s
+a_sieve.txt            --no-trial -S -k 64 -B 4096        n=148933  prime=1      pp=148932  comp=0   fb=3      chains={"scalar":148929} anom=0 2.1s
+a_sieve.txt            --no-trial -S -k 64 -B 1000000     n=148933  prime=1      pp=148932  comp=0   fb=3      chains={"scalar":148929} anom=0 16.2s
+a_sieve.txt            --no-trial -S -k 128               n=148933  prime=1      pp=148932  comp=0   fb=6      chains={"scalar":148926} anom=0 3.1s
+a_sieve.txt            --no-trial -S -k 128 -B 64         n=148933  prime=1      pp=148932  comp=0   fb=83     chains={"scalar":148849} anom=0 3.3s
+a_sieve.txt            --no-trial -S -k 128 -B 4096       n=148933  prime=1      pp=148932  comp=0   fb=6      chains={"scalar":148926} anom=0 3.1s
+a_sieve.txt            --no-trial -S -k 128 -B 1000000    n=148933  prime=1      pp=148932  comp=0   fb=6      chains={"scalar":148926} anom=0 16.9s
+a_sieve.txt            --no-trial -S -k 256               n=148933  prime=1      pp=148932  comp=0   fb=19215  chains={"scalar":129717} anom=0 4.7s
+a_sieve.txt            --no-trial -S -k 256 -B 64         n=148933  prime=1      pp=148932  comp=0   fb=30657  chains={"scalar":118275} anom=0 5.2s
+a_sieve.txt            --no-trial -S -k 256 -B 4096       n=148933  prime=1      pp=148932  comp=0   fb=18669  chains={"scalar":130263} anom=0 4.7s
+a_sieve.txt            --no-trial -S -k 256 -B 1000000    n=148933  prime=1      pp=148932  comp=0   fb=27     chains={"scalar":148905} anom=0 19.0s
+JOB a_notrial_S_2: 4765856 decisions, 0 anomalies, 220 s
+nice -n 5 python3 runner.py a_notrial_S_2  218.80s user 1.97s system 100% cpu 3:40.22 total

@@ -1,0 +1,7 @@
+24471 why=ring round: Frobenius
+44079 why=ring round: Frobenius
+97947 why=ring round: Frobenius
+152361 why=ring round: Frobenius
+332541 why=ring round: Frobenius
+438450 why=ring round: Frobenius
+noncomposite 78452

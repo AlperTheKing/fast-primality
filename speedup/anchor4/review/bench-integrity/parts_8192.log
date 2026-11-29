@@ -1,0 +1,3 @@
+parts idx=0 bits=8192 k=128 ring=1 scalar=1 ns=4 nt=0 fallback=0 | a4_os=308774.5 a4_seeded=306969.3 trial=1547.84 | mr_setup=6.31 mr8=70450.67 mr64=70580.39 powm=51800.29 | sqft3_decide=1365858.2 sqft3_os=1361292.7 | qr_mpz=205.33 mpz_jacobi=30.72 sample_z=608.74 a4_sample=144.08 | rand_os=0.576 rand_seeded=0.356
+parts idx=1 bits=8192 k=128 ring=1 scalar=1 ns=3 nt=0 fallback=0 | a4_os=297687.8 a4_seeded=298440.7 trial=1626.95 | mr_setup=6.27 mr8=71011.97 mr64=70126.62 powm=51089.17 | sqft3_decide=1370528.1 sqft3_os=1362437.2 | qr_mpz=217.11 mpz_jacobi=30.09 sample_z=416.71 a4_sample=152.47 | rand_os=0.315 rand_seeded=0.223
+$H parts data/random_8192.txt 2 3 128  51.29s user 0.21s system 99% cpu 51.551 total

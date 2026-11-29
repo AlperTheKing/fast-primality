@@ -1,0 +1,21 @@
+A2 nmax=1500000 mode=1 k=40: composites scanned=635845 reach the random rounds=34; other outcomes={'square': 611, 'fixed base fails Fermat': 633514, 'fixed base fails Euler': 291, 'miller-rabin (anchors too small)': 1373, 'order of the fixed base differs among the prime factors': 22}
+A2 nmax=1500000 mode=1: exhaustive on 34 composites, shapes={(2, 2): 33, (4, 4): 1}, scalar rounds run=17031120, mismatches=0
+   survivors: [3277, 3281, 14089, 44287, 49141, 80581, 88357, 97567, 104653, 121463, 152551, 172369, 173951, 188191, 195313, 196093, 216457, 304921, 313447, 320167, 458989, 489997, 497503, 665281, 838861, 877099, 973241, 1251949, 1266151, 1325843, 1333921, 1373653, 1397419, 1441091] 
+
+real	0m16.196s
+user	0m15.871s
+sys	0m1.499s
+A2 nmax=1500000 mode=2 k=40: composites scanned=635845 reach the random rounds=9; other outcomes={'square': 611, 'factor from the fixed ring element': 78376, 'fixed ring element fails Frobenius': 503063, 'fixed base fails Fermat': 53733, 'fixed base fails Euler': 48, 'order of the fixed base differs among the prime factors': 5}
+A2 nmax=1500000 mode=2: exhaustive on 9 composites, shapes={(2, 2): 9}, scalar rounds run=6345236, mismatches=0
+   survivors: [49141, 88357, 196093, 304921, 665281, 877099, 1325843, 1397419, 1441091] 
+
+real	0m9.891s
+user	0m9.531s
+sys	0m1.904s
+A2 nmax=1500000 mode=0 k=128: composites scanned=635845 reach the random rounds=16; other outcomes={'square': 611, 'factor from the fixed ring element': 78376, 'fixed base fails Fermat': 329954, 'fixed base fails Euler': 239, 'fixed torus element fails u^(n+1) = 1': 18, 'fixed ring element fails Frobenius': 226611, 'order of the fixed base differs among the prime factors': 20}
+A2 nmax=1500000 mode=0: exhaustive on 16 composites, shapes={(2, 2): 16}, scalar rounds run=11534552, mismatches=0
+   survivors: [49141, 88357, 188191, 196093, 216457, 304921, 313447, 497503, 665281, 877099, 1266151, 1325843, 1333921, 1373653, 1397419, 1441091] 
+
+real	0m14.653s
+user	0m14.225s
+sys	0m2.171s

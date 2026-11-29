@@ -1,0 +1,135 @@
+703: no A4 plan (fallback or fixed chain rejects) -- skipped
+n=3277 K=6 plan: sa=2^2.7^1 ta=- R=1 r=0 E=10   (C 10s, mine 2s)  printed plan == port: True
+    accept                         exact p=1.02372e-05 | C        12 (exp 20.5, p=0.0628) | mine        4 (exp 5.1, p=0.84) | C~mine p=0.617
+    ring round: non-unit           exact p=0.0368846 | C     73516 (exp 73769.2, p=0.342) | mine    18497 (exp 18442.3, p=0.682) | C~mine p=0.428
+    ring round: Frobenius          exact p=0.962829 | C   1925923 (exp 1925657.5, p=0.321) | mine   481347 (exp 481414.4, p=0.615) | C~mine p=0.371
+    ring round: scalar membership  exact p=0.000276404 | C       549 (exp 552.8, p=0.871) | mine      152 (exp 138.2, p=0.259) | C~mine p=0.265
+n=3281 K=6 plan: sa=2^4 ta=- R=1 r=0 E=10   (C 10s, mine 2s)  printed plan == port: True
+    accept                         exact p=5.27807e-05 | C       101 (exp 105.6, p=0.703) | mine       24 (exp 26.4, p=0.734) | C~mine p=0.823
+    ring round: non-unit           exact p=0.0271469 | C     53992 (exp 54293.7, p=0.189) | mine    13388 (exp 13573.4, p=0.107) | C~mine p=0.39
+    ring round: Frobenius          exact p=0.972009 | C   1944327 (exp 1944017.3, p=0.184) | mine   486187 (exp 486004.3, p=0.117) | C~mine p=0.418
+    ring round: scalar membership  exact p=0.00079171 | C      1580 (exp 1583.4, p=0.931) | mine      401 (exp 395.9, p=0.809) | C~mine p=0.787
+n=14089 K=6 plan: sa=2^3.3^1 ta=- R=1 r=0 E=11   (C 10s, mine 2s)
+    accept                         exact p=4.78592e-07 | C         0 (exp 1.0, p=0.768) | mine        1 (exp 0.2, p=0.426) | C~mine p=1
+    ring round: non-unit           exact p=0.020824 | C     41754 (exp 41648.0, p=0.6) | mine    10324 (exp 10412.0, p=0.383) | C~mine p=0.311
+    ring round: Frobenius          exact p=0.979165 | C   1958231 (exp 1958329.0, p=0.628) | mine   489672 (exp 489582.3, p=0.374) | C~mine p=0.312
+    ring round: scalar membership  exact p=1.10076e-05 | C        15 (exp 22.0, p=0.153) | mine        3 (exp 5.5, p=0.403) | C~mine p=0.724
+n=44287 K=12 plan: sa=2^1 ta=- R=1 r=3 E=13   (C 10s, mine 3s)
+    ring round: non-unit           exact p=0.00647005 | C     12840 (exp 12940.1, p=0.377) | mine     3252 (exp 3235.0, p=0.765) | C~mine p=0.506
+    ring round: Frobenius          exact p=0.99353 | C   1987160 (exp 1987059.9, p=0.377) | mine   496748 (exp 496765.0, p=0.765) | C~mine p=0.506
+n=49141 K=6 plan: sa=2^2.13^1 ta=- R=1 r=0 E=14   (C 10s, mine 3s)  printed plan == port: True
+    accept                         exact p=7.70262e-07 | C         1 (exp 1.5, p=1) | mine        1 (exp 0.4, p=0.639) | C~mine p=1
+    ring round: non-unit           exact p=0.0127579 | C     25434 (exp 25515.7, p=0.607) | mine     6309 (exp 6378.9, p=0.378) | C~mine p=0.576
+    ring round: Frobenius          exact p=0.987202 | C   1974486 (exp 1974404.2, p=0.607) | mine   493674 (exp 493601.0, p=0.359) | C~mine p=0.554
+    ring round: scalar membership  exact p=3.92834e-05 | C        79 (exp 78.6, p=0.991) | mine       16 (exp 19.6, p=0.49) | C~mine p=0.442
+n=80581 K=6 plan: sa=2^2.3^1.5^1 ta=- R=1 r=0 E=14   (C 12s, mine 3s)
+    accept                         exact p=3.68955e-08 | C         0 (exp 0.1, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.0035572 | C      7138 (exp 7114.4, p=0.779) | mine     1810 (exp 1778.6, p=0.456) | C~mine p=0.589
+    ring round: Frobenius          exact p=0.996441 | C   1992858 (exp 1992881.2, p=0.783) | mine   498190 (exp 498220.3, p=0.472) | C~mine p=0.604
+    ring round: scalar membership  exact p=2.17683e-06 | C         4 (exp 4.4, p=1) | mine        0 (exp 1.1, p=0.673) | C~mine p=1
+n=88357 K=6 plan: sa=2^2.37^1 ta=- R=1 r=0 E=16   (C 11s, mine 3s)
+    accept                         exact p=7.55717e-08 | C         0 (exp 0.2, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00680622 | C     13590 (exp 13612.4, p=0.847) | mine     3450 (exp 3403.1, p=0.42) | C~mine p=0.42
+    ring round: Frobenius          exact p=0.993183 | C   1986386 (exp 1986365.2, p=0.858) | mine   496545 (exp 496591.3, p=0.426) | C~mine p=0.429
+    ring round: scalar membership  exact p=1.1109e-05 | C        24 (exp 22.2, p=0.761) | mine        5 (exp 5.6, p=1) | C~mine p=0.71
+n=97567 K=6 plan: sa=2^1.3^1.7^1 ta=- R=1 r=0 E=14   (C 11s, mine 4s)
+    ring round: non-unit           exact p=0.00283918 | C      5755 (exp 5678.4, p=0.308) | mine     1456 (exp 1419.6, p=0.333) | C~mine p=0.684
+    ring round: Frobenius          exact p=0.997161 | C   1994245 (exp 1994321.6, p=0.308) | mine   498544 (exp 498580.4, p=0.333) | C~mine p=0.684
+n=104653 K=6 plan: sa=2^2.19^1 ta=- R=1 r=0 E=15   (C 11s, mine 3s)  printed plan == port: True
+    accept                         exact p=2.4872e-07 | C         2 (exp 0.5, p=0.179) | mine        0 (exp 0.1, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00874274 | C     17346 (exp 17485.5, p=0.289) | mine     4394 (exp 4371.4, p=0.731) | C~mine p=0.433
+    ring round: Frobenius          exact p=0.991238 | C   1982608 (exp 1982476.7, p=0.319) | mine   495594 (exp 495619.2, p=0.702) | C~mine p=0.43
+    ring round: scalar membership  exact p=1.8654e-05 | C        44 (exp 37.3, p=0.311) | mine       12 (exp 9.3, p=0.46) | C~mine p=0.789
+n=121463 K=6 plan: sa=2^1.11^1 ta=- R=1 r=0 E=13   (C 10s, mine 4s)
+    accept                         exact p=8.56985e-07 | C         0 (exp 1.7, p=0.36) | mine        0 (exp 0.4, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00452638 | C      9071 (exp 9052.8, p=0.848) | mine     2285 (exp 2263.2, p=0.646) | C~mine p=0.746
+    ring round: Frobenius          exact p=0.995455 | C   1990890 (exp 1990909.5, p=0.837) | mine   497706 (exp 497727.4, p=0.653) | C~mine p=0.757
+    ring round: scalar membership  exact p=1.79967e-05 | C        39 (exp 36.0, p=0.659) | mine        9 (exp 9.0, p=1) | C~mine p=0.829
+n=152551 K=12 plan: sa=2^1 ta=- R=1 r=3 E=13   (C 10s, mine 3s)
+    ring round: non-unit           exact p=0.141566 | C    282955 (exp 283131.3, p=0.721) | mine    70784 (exp 70782.8, p=0.996) | C~mine p=0.87
+    ring round: Frobenius          exact p=0.858136 | C   1716447 (exp 1716272.5, p=0.724) | mine   429049 (exp 429068.1, p=0.938) | C~mine p=0.82
+    ring round: scalar membership  exact p=0.000298067 | C       598 (exp 596.1, p=0.939) | mine      167 (exp 149.0, p=0.156) | C~mine p=0.206
+n=172369 K=6 plan: sa=2^4 ta=- R=1 r=0 E=13   (C 12s, mine 3s)
+    accept                         exact p=1.8997e-08 | C         0 (exp 0.0, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.0402006 | C     80378 (exp 80401.1, p=0.934) | mine    20081 (exp 20100.3, p=0.89) | C~mine p=0.931
+    ring round: Frobenius          exact p=0.959799 | C   1919621 (exp 1919598.3, p=0.935) | mine   479918 (exp 479899.6, p=0.894) | C~mine p=0.935
+    ring round: scalar membership  exact p=2.84956e-07 | C         1 (exp 0.6, p=0.869) | mine        1 (exp 0.1, p=0.266) | C~mine p=1
+n=173951 K=6 plan: sa=2^1.7^2 ta=- R=1 r=0 E=16   (C 11s, mine 4s)
+    ring round: non-unit           exact p=0.0200525 | C     40496 (exp 40105.0, p=0.0486) | mine    10040 (exp 10026.2, p=0.89) | C~mine p=0.45
+    ring round: Frobenius          exact p=0.979948 | C   1959504 (exp 1959895.0, p=0.0486) | mine   489960 (exp 489973.8, p=0.89) | C~mine p=0.45
+n=188191 K=6 plan: sa=2^1.17^1 ta=- R=1 r=0 E=15   (C 12s, mine 5s)
+    ring round: non-unit           exact p=0.00651979 | C     13214 (exp 13039.6, p=0.125) | mine     3283 (exp 3259.9, p=0.685) | C~mine p=0.749
+    ring round: Frobenius          exact p=0.99348 | C   1986786 (exp 1986960.4, p=0.125) | mine   496717 (exp 496740.1, p=0.685) | C~mine p=0.749
+n=195313 K=6 plan: sa=2^4 ta=- R=1 r=0 E=13   (C 12s, mine 4s)
+    accept                         exact p=1.67164e-09 | C         0 (exp 0.0, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00724104 | C     14332 (exp 14482.1, p=0.211) | mine     3644 (exp 3620.5, p=0.695) | C~mine p=0.361
+    ring round: Frobenius          exact p=0.992759 | C   1985668 (exp 1985517.9, p=0.211) | mine   496356 (exp 496379.5, p=0.696) | C~mine p=0.361
+    ring round: scalar membership  exact p=2.50746e-08 | C         0 (exp 0.1, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+n=196093 K=6 plan: sa=2^2.13^1 ta=- R=1 r=0 E=15   (C 12s, mine 5s)
+    accept                         exact p=4.86037e-08 | C         0 (exp 0.1, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00327691 | C      6477 (exp 6553.8, p=0.342) | mine     1665 (exp 1638.5, p=0.511) | C~mine p=0.31
+    ring round: Frobenius          exact p=0.996721 | C   1993514 (exp 1993441.1, p=0.367) | mine   498335 (exp 498360.3, p=0.532) | C~mine p=0.334
+    ring round: scalar membership  exact p=2.47879e-06 | C         9 (exp 5.0, p=0.131) | mine        0 (exp 1.2, p=0.579) | C~mine p=1
+n=216457 K=6 plan: sa=2^3.29^1 ta=- R=1 r=0 E=17   (C 14s, mine 4s)  printed plan == port: True
+    accept                         exact p=1.97635e-08 | C         1 (exp 0.0, p=0.0775) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00433075 | C      8682 (exp 8661.5, p=0.825) | mine     2149 (exp 2165.4, p=0.724) | C~mine p=0.679
+    ring round: Frobenius          exact p=0.995665 | C   1991310 (exp 1991329.3, p=0.835) | mine   497850 (exp 497832.3, p=0.704) | C~mine p=0.665
+    ring round: scalar membership  exact p=4.56536e-06 | C         7 (exp 9.1, p=0.618) | mine        1 (exp 2.3, p=0.67) | C~mine p=1
+n=304921 K=6 plan: sa=2^3.3^2 ta=- R=1 r=0 E=17   (C 14s, mine 4s)
+    accept                         exact p=3.09548e-09 | C         0 (exp 0.0, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00133175 | C      2632 (exp 2663.5, p=0.541) | mine      627 (exp 665.9, p=0.132) | C~mine p=0.277
+    ring round: Frobenius          exact p=0.998668 | C   1997368 (exp 1997336.1, p=0.536) | mine   499373 (exp 499334.0, p=0.131) | C~mine p=0.277
+    ring round: scalar membership  exact p=2.19779e-07 | C         0 (exp 0.4, p=1) | mine        0 (exp 0.1, p=1) | C~mine p=1
+n=313447 K=6 plan: sa=2^1.17^1 ta=- R=1 r=0 E=16   (C 13s, mine 5s)
+    ring round: non-unit           exact p=0.00392925 | C      7754 (exp 7858.5, p=0.238) | mine     1948 (exp 1964.6, p=0.707) | C~mine p=0.847
+    ring round: Frobenius          exact p=0.996071 | C   1992246 (exp 1992141.5, p=0.238) | mine   498052 (exp 498035.4, p=0.707) | C~mine p=0.847
+n=320167 K=12 plan: sa=2^1 ta=- R=1 r=3 E=13   (C 13s, mine 4s)
+    ring round: non-unit           exact p=0.0017088 | C      3365 (exp 3417.6, p=0.368) | mine      833 (exp 854.4, p=0.464) | C~mine p=0.799
+    ring round: Frobenius          exact p=0.998291 | C   1996635 (exp 1996582.4, p=0.368) | mine   499167 (exp 499145.6, p=0.464) | C~mine p=0.799
+n=458989 K=6 plan: sa=2^2.23^1 ta=- R=1 r=0 E=17   (C 13s, mine 4s)
+    accept                         exact p=1.57021e-08 | C         0 (exp 0.0, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00243634 | C      4775 (exp 4872.7, p=0.161) | mine     1246 (exp 1218.2, p=0.425) | C~mine p=0.178
+    ring round: Frobenius          exact p=0.997562 | C   1995223 (exp 1995124.4, p=0.158) | mine   498753 (exp 498781.1, p=0.42) | C~mine p=0.174
+    ring round: scalar membership  exact p=1.42889e-06 | C         2 (exp 2.9, p=0.912) | mine        1 (exp 0.7, p=1) | C~mine p=1
+n=489997 K=6 plan: sa=2^2.13^1 ta=- R=1 r=0 E=16   (C 13s, mine 4s)
+    accept                         exact p=7.79154e-09 | C         0 (exp 0.0, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00136159 | C      2660 (exp 2723.2, p=0.226) | mine      683 (exp 680.8, p=0.933) | C~mine p=0.533
+    ring round: Frobenius          exact p=0.998638 | C   1997340 (exp 1997276.0, p=0.22) | mine   499317 (exp 499319.0, p=0.939) | C~mine p=0.533
+    ring round: scalar membership  exact p=3.97368e-07 | C         0 (exp 0.8, p=0.903) | mine        0 (exp 0.2, p=1) | C~mine p=1
+n=497503 K=6 plan: sa=2^1.83^1 ta=- R=1 r=0 E=18   (C 12s, mine 4s)
+    ring round: non-unit           exact p=0.00400998 | C      7958 (exp 8020.0, p=0.488) | mine     1995 (exp 2005.0, p=0.823) | C~mine p=0.912
+    ring round: Frobenius          exact p=0.99599 | C   1992042 (exp 1991980.0, p=0.488) | mine   498005 (exp 497995.0, p=0.823) | C~mine p=0.912
+n=665281 K=6 plan: sa=2^6 ta=- R=1 r=0 E=17   (C 11s, mine 4s)
+    accept                         exact p=4.67693e-08 | C         0 (exp 0.1, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00346768 | C      6901 (exp 6935.4, p=0.679) | mine     1724 (exp 1733.8, p=0.813) | C~mine p=0.978
+    ring round: Frobenius          exact p=0.996529 | C   1993089 (exp 1993058.7, p=0.715) | mine   498274 (exp 498264.7, p=0.822) | C~mine p=0.97
+    ring round: scalar membership  exact p=2.94647e-06 | C        10 (exp 5.9, p=0.154) | mine        2 (exp 1.5, p=0.866) | C~mine p=0.773
+n=838861 K=6 plan: sa=2^2.11^1 ta=- R=1 r=0 E=16   (C 11s, mine 4s)
+    accept                         exact p=2.24886e-09 | C         0 (exp 0.0, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00190346 | C      3742 (exp 3806.9, p=0.292) | mine      971 (exp 951.7, p=0.532) | C~mine p=0.301
+    ring round: Frobenius          exact p=0.998096 | C   1996258 (exp 1996192.9, p=0.291) | mine   499029 (exp 499048.2, p=0.533) | C~mine p=0.301
+    ring round: scalar membership  exact p=9.67008e-08 | C         0 (exp 0.2, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+n=877099 K=6 plan: sa=2^1.3^1.17^1 ta=- R=1 r=0 E=17   (C 10s, mine 4s)
+    accept                         exact p=1.03875e-07 | C         0 (exp 0.2, p=1) | mine        0 (exp 0.1, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00142002 | C      2862 (exp 2840.0, p=0.68) | mine      725 (exp 710.0, p=0.573) | C~mine p=0.751
+    ring round: Frobenius          exact p=0.998569 | C   1997107 (exp 1997138.8, p=0.552) | mine   499269 (exp 499284.7, p=0.557) | C~mine p=0.797
+    ring round: scalar membership  exact p=1.04914e-05 | C        31 (exp 21.0, p=0.0478) | mine        6 (exp 5.2, p=0.854) | C~mine p=0.565
+973241: skipped (H too large (17438976))
+n=1251949 K=6 plan: sa=2^2.3^1 ta=- R=1 r=0 E=11   (C 12s, mine 4s)
+    accept                         exact p=8.80744e-09 | C         0 (exp 0.0, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00972073 | C     19593 (exp 19441.5, p=0.275) | mine     4832 (exp 4860.4, p=0.683) | C~mine p=0.394
+    ring round: Frobenius          exact p=0.990279 | C   1980407 (exp 1980558.3, p=0.275) | mine   495168 (exp 495139.6, p=0.682) | C~mine p=0.394
+    ring round: scalar membership  exact p=9.68819e-08 | C         0 (exp 0.2, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+n=1266151 K=6 plan: sa=2^1.3^1.23^1 ta=- R=1 r=0 E=19   (C 12s, mine 4s)
+    ring round: non-unit           exact p=0.000542446 | C      1100 (exp 1084.9, p=0.646) | mine      281 (exp 271.2, p=0.568) | C~mine p=0.747
+    ring round: Frobenius          exact p=0.999458 | C   1998900 (exp 1998915.1, p=0.646) | mine   499719 (exp 499728.8, p=0.568) | C~mine p=0.747
+n=1325843 K=6 plan: sa=2^1.83^1 ta=- R=1 r=0 E=19   (C 12s, mine 4s)
+    accept                         exact p=1.50979e-09 | C         0 (exp 0.0, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00151206 | C      3009 (exp 3024.1, p=0.783) | mine      771 (exp 756.0, p=0.586) | C~mine p=0.542
+    ring round: Frobenius          exact p=0.998488 | C   1996990 (exp 1996975.4, p=0.79) | mine   499229 (exp 499243.8, p=0.589) | C~mine p=0.547
+    ring round: scalar membership  exact p=2.49115e-07 | C         1 (exp 0.5, p=0.785) | mine        0 (exp 0.1, p=1) | C~mine p=1
+n=1333921 K=6 plan: sa=2^5.5^1 ta=- R=1 r=0 E=19   (C 13s, mine 4s)
+    accept                         exact p=3.58565e-10 | C         0 (exp 0.0, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1
+    ring round: non-unit           exact p=0.00621646 | C     12413 (exp 12432.9, p=0.858) | mine     3089 (exp 3108.2, p=0.729) | C~mine p=0.818
+    ring round: Frobenius          exact p=0.993783 | C   1987587 (exp 1987567.0, p=0.857) | mine   496911 (exp 496891.7, p=0.729) | C~mine p=0.818
+    ring round: scalar membership  exact p=5.70118e-08 | C         0 (exp 0.1, p=1) | mine        0 (exp 0.0, p=1) | C~mine p=1

@@ -1,0 +1,13 @@
+mersenne   2^89-1                          89 bits  mod24= 7  0s
+mersenne   2^107-1                        107 bits  mod24= 7  0s
+mersenne   2^127-1                        127 bits  mod24= 7  0s
+mersenne   2^521-1                        521 bits  mod24= 7  0s
+mersenne   2^607-1                        607 bits  mod24= 7  0s
+mersenne   2^1279-1                      1279 bits  mod24= 7  0s
+mersenne   2^2203-1                      2203 bits  mod24= 7  0s
+mersenne   2^2281-1                      2281 bits  mod24= 7  0s
+mersenne   2^3217-1                      3217 bits  mod24= 7  0s
+mersenne   2^4253-1                      4253 bits  mod24= 7  0s
+mersenne   2^4423-1                      4423 bits  mod24= 7  0s
+mersenne: 11 primes in 0 s
+nice -n 5 python3 gen_large.py mersenne  0.41s user 0.01s system 99% cpu 0.420 total

@@ -1,0 +1,28 @@
+703 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2
+3277 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k20 A/k40 A/k8
+3281 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k20 A/k8
+14089 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k20 A/k40 A/k8
+44287 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k8
+49141 -J/k128 -J/k2 -J/k20 -J/k40 -J/k64 -J/k8 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k128 A/k2 A/k20 A/k40 A/k64 A/k8
+80581 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k20 A/k40 A/k8
+88357 -J/k128 -J/k2 -J/k20 -J/k40 -J/k64 -J/k8 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k128 A/k2 A/k20 A/k40 A/k64 A/k8
+97567 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k20 A/k40 A/k64 A/k8
+104653 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k20 A/k40 A/k8
+121463 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k8
+152551 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k8
+172369 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k20 A/k8
+173951 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k20 A/k40 A/k64 A/k8
+188191 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k128 A/k2 A/k20 A/k40 A/k64 A/k8
+195313 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k20 A/k8
+196093 -J/k128 -J/k2 -J/k20 -J/k40 -J/k64 -J/k8 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k128 A/k2 A/k20 A/k40 A/k64 A/k8
+216457 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k128 A/k2 A/k20 A/k40 A/k64 A/k8
+304921 -J/k128 -J/k2 -J/k20 -J/k40 -J/k64 -J/k8 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k128 A/k2 A/k20 A/k40 A/k64 A/k8
+313447 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k128 A/k2 A/k20 A/k40 A/k64 A/k8
+320167 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k8
+458989 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k20 A/k40 A/k64 A/k8
+489997 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k20 A/k40 A/k8
+497503 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k128 A/k2 A/k20 A/k40 A/k64 A/k8
+665281 -J/k128 -J/k2 -J/k20 -J/k40 -J/k64 -J/k8 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k128 A/k2 A/k20 A/k40 A/k64 A/k8
+838861 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k20 A/k40 A/k64 A/k8
+877099 -J/k128 -J/k2 -J/k20 -J/k40 -J/k64 -J/k8 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k128 A/k2 A/k20 A/k40 A/k64 A/k8
+973241 -S/k128 -S/k2 -S/k20 -S/k40 -S/k64 -S/k8 A/k2 A/k20 A/k40 A/k64 A/k8

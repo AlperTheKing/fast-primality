@@ -1,0 +1,2 @@
+512: 5000 synthetic inputs done
+1024: 5000 synthetic inputs done

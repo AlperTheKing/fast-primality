@@ -1,0 +1,20 @@
+probable-prime error<=2^-142 bits=512 a=2 c=-1 chain=ring t=1 sa=- ta=- dm=2 dp=4 D=4 ring=8 scalar=0 fallback=1 mul=12183 sqr=573 redc=12777 dlp=0 time_ns=1099000 why=sqft3 (anchors too small)
+probable-prime error<=2^-142 bits=512 a=2 c=-1 chain=ring t=1 sa=- ta=- dm=2 dp=4 D=4 ring=8 scalar=0 fallback=1 mul=12584 sqr=577 redc=13184 dlp=0 time_ns=1016000 why=sqft3 (anchors too small)
+probable-prime error<=2^-142 bits=512 a=2 c=-1 chain=ring t=1 sa=- ta=- dm=2 dp=4 D=4 ring=8 scalar=0 fallback=1 mul=12353 sqr=601 redc=12989 dlp=0 time_ns=1075000 why=sqft3 (anchors too small)
+probable-prime error<=2^-139 bits=512 a=7 c=-1 chain=ring t=4 sa=2^1 ta=2^5.5^1.1063^1 dm=2 dp=170080 D=170080 ring=2 scalar=0 fallback=0 mul=4622 sqr=21 redc=4650 dlp=105 time_ns=411000 why=-
+probable-prime error<=2^-142 bits=512 a=2 c=-1 chain=ring t=1 sa=- ta=- dm=2 dp=4 D=4 ring=8 scalar=0 fallback=1 mul=12639 sqr=587 redc=13254 dlp=0 time_ns=1149000 why=sqft3 (anchors too small)
+probable-prime error<=2^-128 bits=512 a=5 c=-1 chain=ring t=2 sa=2^1 ta=2^3.7^1.587^1 dm=2 dp=32872 D=32872 ring=2 scalar=2 fallback=0 mul=4752 sqr=1037 redc=5794 dlp=84 time_ns=495000 why=-
+probable-prime error<=2^-210 bits=512 a=7 c=-1 chain=ring t=10 sa=2^1 ta=2^5.3^5.5^4.17^1 dm=2 dp=82620000 D=82620000 ring=2 scalar=0 fallback=0 mul=5107 sqr=21 redc=5135 dlp=0 time_ns=444000 why=-
+probable-prime error<=2^-166 bits=512 a=5 c=-1 chain=ring t=2 sa=2^1 ta=2^3.3^2.7^2.17^1.31^1 dm=2 dp=1859256 D=1859256 ring=2 scalar=0 fallback=0 mul=4883 sqr=17 redc=4905 dlp=0 time_ns=423000 why=-
+probable-prime error<=2^-142 bits=512 a=2 c=-1 chain=ring t=1 sa=- ta=- dm=2 dp=4 D=4 ring=8 scalar=0 fallback=1 mul=12165 sqr=563 redc=12744 dlp=0 time_ns=990000 why=sqft3 (anchors too small)
+probable-prime error<=2^-184 bits=512 a=5 c=-1 chain=ring t=2 sa=2^1 ta=2^4.3^2.13^1.4817^1 dm=2 dp=9017424 D=9017424 ring=2 scalar=0 fallback=0 mul=5106 sqr=17 redc=5128 dlp=204 time_ns=437000 why=-
+probable-prime error<=2^-143 bits=512 a=5 c=-1 chain=ring t=2 sa=2^1 ta=2^4.251^1 dm=2 dp=4016 D=4016 ring=3 scalar=0 fallback=0 mul=5849 sqr=23 redc=5879 dlp=78 time_ns=503000 why=-
+probable-prime error<=2^-142 bits=512 a=2 c=-1 chain=ring t=1 sa=- ta=- dm=2 dp=4 D=4 ring=8 scalar=0 fallback=1 mul=12310 sqr=575 redc=12907 dlp=0 time_ns=1026000 why=sqft3 (anchors too small)
+probable-prime error<=2^-164 bits=512 a=5 c=-1 chain=ring t=2 sa=2^1 ta=2^4.3^2.67^1.157^1 dm=2 dp=1514736 D=1514736 ring=2 scalar=0 fallback=0 mul=4672 sqr=17 redc=4694 dlp=27 time_ns=406000 why=-
+probable-prime error<=2^-142 bits=512 a=2 c=-1 chain=ring t=1 sa=- ta=- dm=2 dp=4 D=4 ring=8 scalar=0 fallback=1 mul=12068 sqr=569 redc=12656 dlp=0 time_ns=982000 why=sqft3 (anchors too small)
+probable-prime error<=2^-142 bits=512 a=2 c=-1 chain=ring t=1 sa=- ta=- dm=2 dp=4 D=4 ring=8 scalar=0 fallback=1 mul=12207 sqr=571 redc=12798 dlp=0 time_ns=993000 why=sqft3 (anchors too small)
+probable-prime error<=2^-135 bits=512 a=5 c=-1 chain=ring t=2 sa=2^1 ta=2^3.11^1.1471^1 dm=2 dp=129448 D=129448 ring=2 scalar=0 fallback=0 mul=4891 sqr=35 redc=4940 dlp=138 time_ns=434000 why=-
+probable-prime error<=2^-152 bits=512 a=5 c=-1 chain=ring t=2 sa=2^1 ta=2^4.3^1.43^1.239^1.419^1.1483^1 dm=2 dp=306522788592 D=306522788592 ring=1 scalar=0 fallback=0 mul=4134 sqr=11 redc=4148 dlp=135 time_ns=372000 why=-
+probable-prime error<=2^-153 bits=512 a=7 c=-1 chain=ring t=6 sa=2^1 ta=2^4.5^1.13^2.43^1 dm=2 dp=581360 D=581360 ring=2 scalar=0 fallback=0 mul=4874 sqr=25 redc=4908 dlp=0 time_ns=423000 why=-
+probable-prime error<=2^-142 bits=512 a=2 c=-1 chain=scalar t=0 sa=- ta=- dm=2 dp=0 D=2 ring=8 scalar=0 fallback=1 mul=10904 sqr=562 redc=11483 dlp=0 time_ns=920000 why=sqft3 (anchors too small)
+probable-prime error<=2^-142 bits=512 a=5 c=-1 chain=ring t=2 sa=2^1 ta=2^4.3^1.7^1.29^1.2237^1.2273^1 dm=2 dp=49545326544 D=49545326544 ring=1 scalar=0 fallback=0 mul=4176 sqr=11 redc=4190 dlp=327 time_ns=365000 why=-

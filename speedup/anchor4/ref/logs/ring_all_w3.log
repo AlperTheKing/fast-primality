@@ -1,0 +1,23 @@
+n=5719 [(7, 1), (19, 1), (43, 1)] c=5718: |R*|=31933440 |H|=380160 F=|H|/|R*|=1.190e-02
+   scalar anchors ((3, 1),) full: d=3 accepted=42240 = |H|/d^(w-1)
+   scalar anchors ((3, 1),) one: d=3 accepted=42240 = |H|/d^(w-1)
+   scalar anchors ((2, 1), (3, 1)) full: d=6 accepted=21120 strictly between
+   scalar anchors ((2, 1), (3, 1)) one: d=6 accepted=21120 strictly between
+n=5719 [(7, 1), (19, 1), (43, 1)] c=3: |R*|=31933440 |H|=380160 F=|H|/|R*|=1.190e-02
+   scalar anchors ((3, 1),) full: d=3 accepted=42240 = |H|/d^(w-1)
+   scalar anchors ((3, 1),) one: d=3 accepted=42240 = |H|/d^(w-1)
+   scalar anchors ((2, 1), (3, 1)) full: d=6 accepted=21120 strictly between
+   scalar anchors ((2, 1), (3, 1)) one: d=6 accepted=21120 strictly between
+n=4123 [(7, 1), (19, 1), (31, 1)] c=4122: |R*|=16588800 |H|=10368 F=|H|/|R*|=6.250e-04
+   scalar anchors ((2, 1),) full: d=2 accepted=5184 strictly between
+   scalar anchors ((2, 1),) one: d=2 accepted=5184 strictly between
+n=4123 [(7, 1), (19, 1), (31, 1)] c=2: |R*|=11664000 |H|=2592 F=|H|/|R*|=2.222e-04
+   scalar anchors ((2, 1),) full: d=2 accepted=1296 strictly between
+   scalar anchors ((2, 1),) one: d=2 accepted=1296 strictly between
+n=8911 [(7, 1), (19, 1), (67, 1)] c=8910: |R*|=77552640 |H|=114048 F=|H|/|R*|=1.471e-03
+   scalar anchors ((2, 1),) full: d=2 accepted=114048 = |H|/(d/2)^(w-1)
+   scalar anchors ((2, 1),) one: d=2 accepted=114048 = |H|/(d/2)^(w-1)
+n=8911 [(7, 1), (19, 1), (67, 1)] c=3: |R*|=77552640 |H|=114048 F=|H|/|R*|=1.471e-03
+   scalar anchors ((2, 1),) full: d=2 accepted=114048 = |H|/(d/2)^(w-1)
+   scalar anchors ((2, 1),) one: d=2 accepted=114048 = |H|/(d/2)^(w-1)
+violations 0

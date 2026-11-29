@@ -1,0 +1,2 @@
+# scanned [201,4000000): 25 hits
+python3 scan_reach.py 201 4000000 --ring > reach_ring_4e6.txt  10.95s user 0.05s system 99% cpu 11.046 total

@@ -1,0 +1,24 @@
+mode default: outcomes of the single pass: {'fixed base fails Fermat': 556509, 'factor from the fixed ring element': 78366, 'fixed base fails Euler': 254, 'miller-rabin (anchors too small)': 46, 'ring round: Frobenius': 35, 'order of the fixed base differs among the prime factors': 22, 'accepted': 2}
+stage 2: n=3281 [(17, 1), (193, 1)] mode=default plan D=16 d=16 ring=1 scalar=0 E=10 | accepted 56 of 1000000 = 5.600e-05 | Lemma 2-3 bound 5.425e-05 | certificate 9.766e-04
+mode ['-S']: outcomes of the single pass: {'fixed base fails Fermat': 634838, 'fixed base fails Euler': 291, 'miller-rabin (anchors too small)': 48, 'ring round: Frobenius': 33, 'order of the fixed base differs among the prime factors': 22, 'ring round: non-unit': 2}
+stage 2: n=3277 [(29, 1), (113, 1)] mode=['-S'] plan D=28 d=28 ring=1 scalar=0 E=10 | accepted 18 of 1000000 = 1.800e-05 | Lemma 2-3 bound 1.063e-05 | certificate 9.766e-04
+stage 2: n=3281 [(17, 1), (193, 1)] mode=['-S'] plan D=16 d=16 ring=1 scalar=0 E=10 | accepted 63 of 1000000 = 6.300e-05 | Lemma 2-3 bound 5.425e-05 | certificate 9.766e-04
+stage 2: n=1441091 [(347, 1), (4153, 1)] mode=['-S'] plan D=2 d=2 ring=1 scalar=0 E=4 | accepted 4 of 1000000 = 4.000e-06 | Lemma 2-3 bound 4.153e-06 | certificate 6.250e-02
+mode ['-J']: outcomes of the single pass: {'fixed ring element fails Frobenius': 503025, 'factor from the fixed ring element': 78366, 'fixed base fails Fermat': 53733, 'fixed base fails Euler': 48, 'miller-rabin (anchors too small)': 47, 'ring round: Frobenius': 9, 'order of the fixed base differs among the prime factors': 5, 'accepted': 1}
+cases (n, mode) run with 30000 trials each: 79; second stage with 1000000 trials: 4; flags: 0
+largest observed frequency relative to the bound of Lemmas 2-3 (1.0 = bound attained):
+   n=3277 mode=['-S'] accepted=18  E=10  lemma bound=1.063e-05  observed/bound=1.693
+   n=3281 mode=['-S'] accepted=63  E=10  lemma bound=5.425e-05  observed/bound=1.161
+   n=3281 mode=default accepted=56  E=10  lemma bound=5.425e-05  observed/bound=1.032
+   n=1441091 mode=['-S'] accepted=4  E=4  lemma bound=4.153e-06  observed/bound=0.963
+   n=1441091 mode=['-J'] accepted=0  E=None  lemma bound=None  observed/bound=0.000
+   n=1441091 mode=default accepted=0  E=None  lemma bound=None  observed/bound=0.000
+   n=1397419 mode=['-S'] accepted=0  E=None  lemma bound=None  observed/bound=0.000
+   n=1397419 mode=['-J'] accepted=0  E=None  lemma bound=None  observed/bound=0.000
+   n=1397419 mode=default accepted=0  E=None  lemma bound=None  observed/bound=0.000
+   n=1373653 mode=['-S'] accepted=0  E=None  lemma bound=None  observed/bound=0.000
+   n=1373653 mode=default accepted=0  E=None  lemma bound=None  observed/bound=0.000
+   n=1333921 mode=['-S'] accepted=0  E=None  lemma bound=None  observed/bound=0.000
+   n=1333921 mode=default accepted=0  E=None  lemma bound=None  observed/bound=0.000
+   n=1325843 mode=['-S'] accepted=0  E=None  lemma bound=None  observed/bound=0.000
+   n=1325843 mode=['-J'] accepted=0  E=None  lemma bound=None  observed/bound=0.000

@@ -1,0 +1,15 @@
+COMPOSITE-ACCEPTED 15 e=2 fallback=1 why=miller-rabin (anchors too small)
+COMPOSITE-ACCEPTED 145 e=2 fallback=1 why=miller-rabin (anchors too small)
+PLAN n=49141 bits=16 a=2 c=2 t=0 chain=0 R=1 r=0 e=14 D=52 dm=52 dp=1 ns=2 nt=0 sa=2:2:2:32527;13:1:1:14362 ta=-
+PLAN n=88357 bits=17 a=2 c=2 t=0 chain=0 R=1 r=0 e=16 D=148 dm=148 dp=1 ns=2 nt=0 sa=2:2:2:81757;37:1:1:76649 ta=-
+PLAN n=196093 bits=18 a=2 c=2 t=0 chain=0 R=1 r=0 e=15 D=52 dm=52 dp=1 ns=2 nt=0 sa=2:2:2:68110;13:1:1:63444 ta=-
+PLAN n=304921 bits=19 a=13 c=13 t=0 chain=0 R=1 r=0 e=17 D=72 dm=72 dp=1 ns=2 nt=0 sa=2:3:3:257408;3:2:2:276360 ta=-
+PLAN n=665281 bits=20 a=13 c=13 t=0 chain=0 R=1 r=0 e=17 D=64 dm=64 dp=1 ns=1 nt=0 sa=2:6:6:58699 ta=-
+PLAN n=877099 bits=20 a=2 c=-1 t=1 chain=1 R=1 r=0 e=18 D=204 dm=102 dp=4 ns=3 nt=1 sa=2:1:1:877098;3:1:1:131071;17:1:1:373014 ta=2:2:2:0:1
+PLAN n=1325843 bits=21 a=2 c=-1 t=1 chain=1 R=1 r=0 e=7 D=4 dm=2 dp=4 ns=1 nt=1 sa=2:1:1:1325842 ta=2:2:2:0:1325842
+PLAN n=1397419 bits=21 a=2 c=-1 t=1 chain=1 R=1 r=0 e=19 D=132 dm=66 dp=4 ns=3 nt=1 sa=2:1:1:1397418;3:1:1:1395371;11:1:1:697686 ta=2:2:2:0:1
+PLAN n=1441091 bits=21 a=2 c=-1 t=1 chain=1 R=1 r=0 e=7 D=4 dm=2 dp=4 ns=1 nt=1 sa=2:1:1:1441090 ta=2:2:2:0:1441090
+PLAN n=1507963 bits=21 a=2 c=-1 t=1 chain=1 R=1 r=0 e=7 D=4 dm=2 dp=4 ns=1 nt=1 sa=2:1:1:1507962 ta=2:2:2:0:1
+PLAN n=1530787 bits=21 a=2 c=-1 t=1 chain=1 R=1 r=0 e=11 D=12 dm=6 dp=4 ns=2 nt=1 sa=2:1:1:1530786;3:1:1:119719 ta=2:2:2:0:1530786
+PLAN n=2004403 bits=21 a=2 c=-1 t=1 chain=1 R=1 r=0 e=19 D=204 dm=102 dp=4 ns=3 nt=1 sa=2:1:1:2004402;3:1:1:131071;17:1:1:156594 ta=2:2:2:0:2004402
+PLAN n=2909197 bits=22 a=2 c=2 t=0 chain=0 R=1 r=0 e=7 D=4 dm=4 dp=1 ns=1 nt=0 sa=2:2:2:2668799 ta=-

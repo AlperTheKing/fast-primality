@@ -1,0 +1,36 @@
+{
+ "K": 2000,
+ "modes": [
+  "default",
+  "S",
+  "J"
+ ],
+ "extra": [],
+ "inputs": 700,
+ "stats": {
+  "lines": 2100,
+  "verdict:probable-prime": 1155,
+  "t-zero": 1332,
+  "params-ok": 2100,
+  "fallback": 966,
+  "t-checked": 768,
+  "plans": 655,
+  "anchors-ok": 655,
+  "anchors-total": 7484,
+  "products-ok": 655,
+  "exponent-exact": 655,
+  "binding:row(2,2)": 200,
+  "verdict:composite": 945,
+  "why:fixed base fails Fermat": 225,
+  "why:fixed ring element fails Frobenius": 235,
+  "binding:row(4,4)": 247,
+  "binding:Omega>=5": 204,
+  "binding:row(3,1)": 4,
+  "why:fixed base fails Euler": 16,
+  "why:order of the fixed base differs among the prime factors": 3
+ },
+ "notes": {
+  "some kept anchors (> 48) dropped by the planner": 138
+ },
+ "findings": []
+}

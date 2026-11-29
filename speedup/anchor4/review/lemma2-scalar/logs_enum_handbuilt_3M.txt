@@ -1,0 +1,15 @@
+== n from handbuilt_3M.txt
+composite n examined          : 60
+(n,q) pairs, q | n-1          : 247
+  with at least one anchor    : 122
+  with no anchor (confirmed)  : 125
+anchors enumerated            : 49522
+single-prime cases (n,q,kappa,g)        : 228756
+  distinct (n,q,kappa,<h>)              : 1911
+multi-prime cases (distinct subgroup tuples): 3080
+  counted with anchor multiplicity      : 372048
+n with >=2 anchored primes    : 46
+anchored n by (omega,Omega)   : {(1, 3): 3, (2, 2): 8, (2, 3): 16, (2, 4): 7, (3, 3): 11, (3, 4): 14, (4, 4): 1}
+max accepted*d^(Omega-1)/(n-1): 0.977274 at (2248091, {131: 3}, [(2, 1), (5, 1), (13, 1)], 130)
+violations                    : 0
+python3 enum_lemma2.py file handbuilt_3M.txt  248.48s user 1.92s system 99% cpu 4:11.36 total

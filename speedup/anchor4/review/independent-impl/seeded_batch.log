@@ -1,0 +1,961 @@
+=== range 1..1000001 K=20 mode=0 no-trial
+C run 2.2s, simulation 22.2s, 500000 lines, K=20 mode=0 trial=False bound=None
+   composite | factor from the fixed ring element                 52025
+   composite | fixed base fails Euler                             215
+   composite | fixed base fails Fermat                            289439
+   composite | fixed ring element fails Frobenius                 76883
+   composite | fixed torus element fails u^(n+1) = 1              4
+   composite | miller-rabin (anchors too small)                   2398
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 16
+   composite | ring round: Frobenius                              23
+   composite | square                                             499
+   lines                                                          500000
+   probable-prime | -                                             78317
+   probable-prime | miller-rabin (anchors too small)              180
+   reached the rounds                                             78340
+   rounds chain=ring                                              14236
+   rounds chain=scalar                                            62584
+   rounds chain=scalar+torus                                      1520
+   MISMATCHES: 0
+=== range 1..1000001 K=20 mode=1 no-trial
+C run 1.8s, simulation 17.3s, 500000 lines, K=20 mode=1 trial=False bound=None
+   composite | fixed base fails Euler                             246
+   composite | fixed base fails Fermat                            383746
+   composite | miller-rabin (anchors too small)                   36971
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 16
+   composite | ring round: Frobenius                              24
+   composite | square                                             499
+   lines                                                          500000
+   probable-prime | -                                             71840
+   probable-prime | miller-rabin (anchors too small)              6657
+   reached the rounds                                             71864
+   rounds chain=scalar                                            71864
+   MISMATCHES: 0
+=== range 1..1000001 K=20 mode=2 no-trial
+C run 3.2s, simulation 26.1s, 500000 lines, K=20 mode=2 trial=False bound=None
+   composite | factor from the fixed ring element                 52025
+   composite | fixed base fails Euler                             42
+   composite | fixed base fails Fermat                            36816
+   composite | fixed ring element fails Frobenius                 329712
+   composite | miller-rabin (anchors too small)                   2398
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 4
+   composite | ring round: Frobenius                              6
+   composite | square                                             499
+   lines                                                          500000
+   probable-prime | -                                             78494
+   probable-prime | miller-rabin (anchors too small)              3
+   reached the rounds                                             78500
+   rounds chain=ring                                              74247
+   rounds chain=scalar                                            4253
+   MISMATCHES: 0
+=== range 1..200001 K=6 mode=0 no-trial
+C run 0.4s, simulation 3.6s, 100000 lines, K=6 mode=0 trial=False bound=None
+   composite | factor from the fixed ring element                 8935
+   composite | fixed base fails Euler                             100
+   composite | fixed base fails Fermat                            63928
+   composite | miller-rabin (anchors too small)                   8812
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 4
+   composite | ring round: Frobenius                              14
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             16267
+   probable-prime | miller-rabin (anchors too small)              1716
+   reached the rounds                                             16281
+   rounds chain=scalar                                            16281
+   MISMATCHES: 0
+=== range 1..200001 K=6 mode=1 no-trial
+C run 0.4s, simulation 2.9s, 100000 lines, K=6 mode=1 trial=False bound=None
+   composite | fixed base fails Euler                             112
+   composite | fixed base fails Fermat                            72851
+   composite | miller-rabin (anchors too small)                   8812
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 4
+   composite | ring round: Frobenius                              14
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             16267
+   probable-prime | miller-rabin (anchors too small)              1716
+   reached the rounds                                             16281
+   rounds chain=scalar                                            16281
+   MISMATCHES: 0
+=== range 1..200001 K=6 mode=2 no-trial
+C run 0.6s, simulation 4.4s, 100000 lines, K=6 mode=2 trial=False bound=None
+   composite | factor from the fixed ring element                 8935
+   composite | fixed base fails Euler                             19
+   composite | fixed base fails Fermat                            7986
+   composite | fixed ring element fails Frobenius                 56041
+   composite | miller-rabin (anchors too small)                   8809
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              3
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             16737
+   probable-prime | miller-rabin (anchors too small)              1246
+   reached the rounds                                             16740
+   rounds chain=ring                                              15625
+   rounds chain=scalar                                            1115
+   MISMATCHES: 0
+=== range 1..200001 K=8 mode=0 no-trial
+C run 0.4s, simulation 3.4s, 100000 lines, K=8 mode=0 trial=False bound=None
+   composite | factor from the fixed ring element                 8938
+   composite | fixed base fails Euler                             100
+   composite | fixed base fails Fermat                            64560
+   composite | fixed torus element fails u^(n+1) = 1              1
+   composite | miller-rabin (anchors too small)                   8176
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 4
+   composite | ring round: Frobenius                              14
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             16382
+   probable-prime | miller-rabin (anchors too small)              1601
+   reached the rounds                                             16396
+   rounds chain=scalar                                            16396
+   MISMATCHES: 0
+=== range 1..200001 K=8 mode=1 no-trial
+C run 0.4s, simulation 3.0s, 100000 lines, K=8 mode=1 trial=False bound=None
+   composite | fixed base fails Euler                             112
+   composite | fixed base fails Fermat                            73486
+   composite | miller-rabin (anchors too small)                   8177
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 4
+   composite | ring round: Frobenius                              14
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             16382
+   probable-prime | miller-rabin (anchors too small)              1601
+   reached the rounds                                             16396
+   rounds chain=scalar                                            16396
+   MISMATCHES: 0
+=== range 1..200001 K=8 mode=2 no-trial
+C run 0.6s, simulation 4.3s, 100000 lines, K=8 mode=2 trial=False bound=None
+   composite | factor from the fixed ring element                 8938
+   composite | fixed base fails Euler                             19
+   composite | fixed base fails Fermat                            8094
+   composite | fixed ring element fails Frobenius                 56565
+   composite | miller-rabin (anchors too small)                   8174
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              3
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             16868
+   probable-prime | miller-rabin (anchors too small)              1115
+   reached the rounds                                             16871
+   rounds chain=ring                                              15754
+   rounds chain=scalar                                            1117
+   MISMATCHES: 0
+=== range 1..200001 K=12 mode=0 no-trial
+C run 0.4s, simulation 3.7s, 100000 lines, K=12 mode=0 trial=False bound=None
+   composite | factor from the fixed ring element                 10199
+   composite | fixed base fails Euler                             100
+   composite | fixed base fails Fermat                            64605
+   composite | fixed ring element fails Frobenius                 6728
+   composite | fixed torus element fails u^(n+1) = 1              2
+   composite | miller-rabin (anchors too small)                   140
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 4
+   composite | ring round: Frobenius                              15
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             17916
+   probable-prime | miller-rabin (anchors too small)              67
+   reached the rounds                                             17931
+   rounds chain=ring                                              1143
+   rounds chain=scalar                                            16375
+   rounds chain=scalar+torus                                      413
+   MISMATCHES: 0
+=== range 1..200001 K=12 mode=1 no-trial
+C run 0.4s, simulation 3.0s, 100000 lines, K=12 mode=1 trial=False bound=None
+   composite | fixed base fails Euler                             112
+   composite | fixed base fails Fermat                            80288
+   composite | miller-rabin (anchors too small)                   1373
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 4
+   composite | ring round: Frobenius                              16
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             17711
+   probable-prime | miller-rabin (anchors too small)              272
+   reached the rounds                                             17727
+   rounds chain=scalar                                            17727
+   MISMATCHES: 0
+=== range 1..200001 K=12 mode=2 no-trial
+C run 0.6s, simulation 4.6s, 100000 lines, K=12 mode=2 trial=False bound=None
+   composite | factor from the fixed ring element                 10199
+   composite | fixed base fails Euler                             19
+   composite | fixed base fails Fermat                            8094
+   composite | fixed ring element fails Frobenius                 63338
+   composite | miller-rabin (anchors too small)                   140
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              3
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             17923
+   probable-prime | miller-rabin (anchors too small)              60
+   reached the rounds                                             17926
+   rounds chain=ring                                              16809
+   rounds chain=scalar                                            1117
+   MISMATCHES: 0
+=== range 1..200001 K=40 mode=0 no-trial
+C run 0.6s, simulation 7.1s, 100000 lines, K=40 mode=0 trial=False bound=None
+   composite | factor from the fixed ring element                 10212
+   composite | fixed base fails Euler                             100
+   composite | fixed base fails Fermat                            51202
+   composite | fixed ring element fails Frobenius                 20259
+   composite | fixed torus element fails u^(n+1) = 1              6
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 4
+   composite | ring round: Frobenius                              10
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             17980
+   probable-prime | miller-rabin (anchors too small)              3
+   reached the rounds                                             17990
+   rounds chain=ring                                              4423
+   rounds chain=scalar                                            13441
+   rounds chain=scalar+torus                                      126
+   MISMATCHES: 0
+=== range 1..200001 K=40 mode=1 no-trial
+C run 0.4s, simulation 5.5s, 100000 lines, K=40 mode=1 trial=False bound=None
+   composite | fixed base fails Euler                             112
+   composite | fixed base fails Fermat                            80288
+   composite | miller-rabin (anchors too small)                   1373
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 4
+   composite | ring round: Frobenius                              16
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             17712
+   probable-prime | miller-rabin (anchors too small)              271
+   reached the rounds                                             17728
+   rounds chain=scalar                                            17728
+   MISMATCHES: 0
+=== range 1..200001 K=40 mode=2 no-trial
+C run 0.8s, simulation 7.9s, 100000 lines, K=40 mode=2 trial=False bound=None
+   composite | factor from the fixed ring element                 10212
+   composite | fixed base fails Euler                             19
+   composite | fixed base fails Fermat                            8094
+   composite | fixed ring element fails Frobenius                 63465
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              3
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             17980
+   probable-prime | miller-rabin (anchors too small)              3
+   reached the rounds                                             17983
+   rounds chain=ring                                              16866
+   rounds chain=scalar                                            1117
+   MISMATCHES: 0
+=== range 1..200001 K=64 mode=0 no-trial
+C run 0.7s, simulation 11.2s, 100000 lines, K=64 mode=0 trial=False bound=None
+   composite | factor from the fixed ring element                 10212
+   composite | fixed base fails Euler                             100
+   composite | fixed base fails Fermat                            50195
+   composite | fixed ring element fails Frobenius                 21266
+   composite | fixed torus element fails u^(n+1) = 1              10
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 4
+   composite | ring round: Frobenius                              6
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             17980
+   probable-prime | miller-rabin (anchors too small)              3
+   reached the rounds                                             17986
+   rounds chain=ring                                              4642
+   rounds chain=scalar                                            13160
+   rounds chain=scalar+torus                                      184
+   MISMATCHES: 0
+=== range 1..200001 K=64 mode=1 no-trial
+C run 0.5s, simulation 8.0s, 100000 lines, K=64 mode=1 trial=False bound=None
+   composite | fixed base fails Euler                             112
+   composite | fixed base fails Fermat                            80288
+   composite | miller-rabin (anchors too small)                   1373
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 4
+   composite | ring round: Frobenius                              16
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             17751
+   probable-prime | miller-rabin (anchors too small)              232
+   reached the rounds                                             17767
+   rounds chain=scalar                                            17767
+   MISMATCHES: 0
+=== range 1..200001 K=64 mode=2 no-trial
+C run 0.8s, simulation 11.4s, 100000 lines, K=64 mode=2 trial=False bound=None
+   composite | factor from the fixed ring element                 10212
+   composite | fixed base fails Euler                             19
+   composite | fixed base fails Fermat                            8094
+   composite | fixed ring element fails Frobenius                 63465
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              3
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             17980
+   probable-prime | miller-rabin (anchors too small)              3
+   reached the rounds                                             17983
+   rounds chain=ring                                              16866
+   rounds chain=scalar                                            1117
+   MISMATCHES: 0
+=== range 1..200001 K=128 mode=0 no-trial
+C run 0.9s, simulation 23.2s, 100000 lines, K=128 mode=0 trial=False bound=None
+   composite | factor from the fixed ring element                 10212
+   composite | fixed base fails Euler                             100
+   composite | fixed base fails Fermat                            48834
+   composite | fixed ring element fails Frobenius                 22627
+   composite | fixed torus element fails u^(n+1) = 1              12
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 4
+   composite | ring round: Frobenius                              4
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             17979
+   probable-prime | miller-rabin (anchors too small)              4
+   reached the rounds                                             17983
+   rounds chain=ring                                              4943
+   rounds chain=scalar                                            12756
+   rounds chain=scalar+torus                                      284
+   MISMATCHES: 0
+=== range 1..200001 K=128 mode=1 no-trial
+C run 0.7s, simulation 17.6s, 100000 lines, K=128 mode=1 trial=False bound=None
+   composite | fixed base fails Euler                             112
+   composite | fixed base fails Fermat                            81049
+   composite | miller-rabin (anchors too small)                   612
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 4
+   composite | ring round: Frobenius                              16
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             17861
+   probable-prime | miller-rabin (anchors too small)              122
+   reached the rounds                                             17877
+   rounds chain=scalar                                            17877
+   MISMATCHES: 0
+=== range 1..200001 K=128 mode=2 no-trial
+C run 1.2s, simulation 24.0s, 100000 lines, K=128 mode=2 trial=False bound=None
+   composite | factor from the fixed ring element                 10212
+   composite | fixed base fails Euler                             19
+   composite | fixed base fails Fermat                            8094
+   composite | fixed ring element fails Frobenius                 63465
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              3
+   composite | square                                             223
+   lines                                                          100000
+   probable-prime | -                                             17979
+   probable-prime | miller-rabin (anchors too small)              4
+   reached the rounds                                             17982
+   rounds chain=ring                                              16865
+   rounds chain=scalar                                            1117
+   MISMATCHES: 0
+=== range 1..300001 K=20 mode=0 WITH trial
+C run 0.1s, simulation 0.6s, 150000 lines, K=20 mode=0 trial=True bound=None
+   composite | n < 2                                              1
+   composite | trial                                              124003
+   lines                                                          150000
+   prime | trial                                                  25996
+   MISMATCHES: 0
+=== range 4180001..4210001 K=20 mode=0 WITH trial (bound^2 = 4194304)
+C run 0.0s, simulation 0.2s, 15000 lines, K=20 mode=0 trial=True bound=None
+   composite | trial                                              13010
+   lines                                                          15000
+   prime | trial                                                  953
+   probable-prime | -                                             1037
+   reached the rounds                                             1037
+   rounds chain=ring                                              113
+   rounds chain=scalar                                            896
+   rounds chain=scalar+torus                                      28
+   MISMATCHES: 0
+=== range 1..300001 K=20 mode=1 WITH trial
+C run 0.1s, simulation 0.7s, 150000 lines, K=20 mode=1 trial=True bound=None
+   composite | n < 2                                              1
+   composite | trial                                              124003
+   lines                                                          150000
+   prime | trial                                                  25996
+   MISMATCHES: 0
+=== range 4180001..4210001 K=20 mode=1 WITH trial (bound^2 = 4194304)
+C run 0.0s, simulation 0.1s, 15000 lines, K=20 mode=1 trial=True bound=None
+   composite | trial                                              13010
+   lines                                                          15000
+   prime | trial                                                  953
+   probable-prime | -                                             1037
+   reached the rounds                                             1037
+   rounds chain=scalar                                            1037
+   MISMATCHES: 0
+=== range 1..300001 K=20 mode=2 WITH trial
+C run 0.1s, simulation 0.6s, 150000 lines, K=20 mode=2 trial=True bound=None
+   composite | n < 2                                              1
+   composite | trial                                              124003
+   lines                                                          150000
+   prime | trial                                                  25996
+   MISMATCHES: 0
+=== range 4180001..4210001 K=20 mode=2 WITH trial (bound^2 = 4194304)
+C run 0.0s, simulation 0.2s, 15000 lines, K=20 mode=2 trial=True bound=None
+   composite | trial                                              13010
+   lines                                                          15000
+   prime | trial                                                  953
+   probable-prime | -                                             1037
+   reached the rounds                                             1037
+   rounds chain=ring                                              997
+   rounds chain=scalar                                            40
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 2 no-trial
+C run 0.2s, simulation 2.7s, 50000 lines, K=24 mode=0 trial=False bound=2
+   composite | factor from the fixed ring element                 3011
+   composite | fixed base fails Euler                             63
+   composite | fixed base fails Fermat                            26855
+   composite | fixed ring element fails Frobenius                 7065
+   composite | miller-rabin (anchors too small)                   3250
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              7
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             8671
+   probable-prime | miller-rabin (anchors too small)              920
+   reached the rounds                                             8678
+   rounds chain=ring                                              2382
+   rounds chain=scalar                                            6296
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 2 WITH trial
+C run 0.2s, simulation 2.8s, 50000 lines, K=24 mode=0 trial=True bound=2
+   composite | factor from the fixed ring element                 3011
+   composite | fixed base fails Euler                             63
+   composite | fixed base fails Fermat                            26855
+   composite | fixed ring element fails Frobenius                 7065
+   composite | miller-rabin (anchors too small)                   3250
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              7
+   composite | square                                             157
+   lines                                                          50000
+   prime | trial                                                  1
+   probable-prime | -                                             8671
+   probable-prime | miller-rabin (anchors too small)              919
+   reached the rounds                                             8678
+   rounds chain=ring                                              2382
+   rounds chain=scalar                                            6296
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 2 no-trial
+C run 0.2s, simulation 2.7s, 50000 lines, K=24 mode=2 trial=False bound=2
+   composite | factor from the fixed ring element                 3011
+   composite | fixed base fails Euler                             62
+   composite | fixed base fails Fermat                            19972
+   composite | fixed ring element fails Frobenius                 13949
+   composite | miller-rabin (anchors too small)                   3250
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              7
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             8671
+   probable-prime | miller-rabin (anchors too small)              920
+   reached the rounds                                             8678
+   rounds chain=ring                                              3902
+   rounds chain=scalar                                            4776
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 2 WITH trial
+C run 0.2s, simulation 2.8s, 50000 lines, K=24 mode=2 trial=True bound=2
+   composite | factor from the fixed ring element                 3011
+   composite | fixed base fails Euler                             62
+   composite | fixed base fails Fermat                            19972
+   composite | fixed ring element fails Frobenius                 13949
+   composite | miller-rabin (anchors too small)                   3250
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              7
+   composite | square                                             157
+   lines                                                          50000
+   prime | trial                                                  1
+   probable-prime | -                                             8671
+   probable-prime | miller-rabin (anchors too small)              919
+   reached the rounds                                             8678
+   rounds chain=ring                                              3902
+   rounds chain=scalar                                            4776
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 3 no-trial
+C run 0.2s, simulation 2.5s, 50000 lines, K=24 mode=0 trial=False bound=3
+   composite | factor from the fixed ring element                 3017
+   composite | fixed base fails Euler                             75
+   composite | fixed base fails Fermat                            27319
+   composite | fixed ring element fails Frobenius                 8430
+   composite | fixed torus element fails u^(n+1) = 1              3
+   composite | miller-rabin (anchors too small)                   1399
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 1
+   composite | ring round: Frobenius                              7
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9392
+   probable-prime | miller-rabin (anchors too small)              199
+   reached the rounds                                             9399
+   rounds chain=ring                                              2533
+   rounds chain=scalar                                            6480
+   rounds chain=scalar+torus                                      386
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 3 WITH trial
+C run 0.2s, simulation 2.0s, 50000 lines, K=24 mode=0 trial=True bound=3
+   composite | factor from the fixed ring element                 2014
+   composite | fixed base fails Euler                             70
+   composite | fixed base fails Fermat                            16253
+   composite | fixed ring element fails Frobenius                 5280
+   composite | fixed torus element fails u^(n+1) = 1              3
+   composite | miller-rabin (anchors too small)                   10
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 1
+   composite | ring round: Frobenius                              7
+   composite | square                                             104
+   composite | trial                                              16666
+   lines                                                          50000
+   prime | trial                                                  3
+   probable-prime | -                                             9391
+   probable-prime | miller-rabin (anchors too small)              197
+   reached the rounds                                             9398
+   rounds chain=ring                                              2533
+   rounds chain=scalar                                            6479
+   rounds chain=scalar+torus                                      386
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 3 no-trial
+C run 0.2s, simulation 2.7s, 50000 lines, K=24 mode=2 trial=False bound=3
+   composite | factor from the fixed ring element                 3017
+   composite | fixed base fails Euler                             53
+   composite | fixed base fails Fermat                            14066
+   composite | fixed ring element fails Frobenius                 21710
+   composite | miller-rabin (anchors too small)                   1399
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 1
+   composite | ring round: Frobenius                              5
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9520
+   probable-prime | miller-rabin (anchors too small)              71
+   reached the rounds                                             9525
+   rounds chain=ring                                              7149
+   rounds chain=scalar                                            2376
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 3 WITH trial
+C run 0.2s, simulation 2.1s, 50000 lines, K=24 mode=2 trial=True bound=3
+   composite | factor from the fixed ring element                 2014
+   composite | fixed base fails Euler                             48
+   composite | fixed base fails Fermat                            5801
+   composite | fixed ring element fails Frobenius                 15759
+   composite | miller-rabin (anchors too small)                   10
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 1
+   composite | ring round: Frobenius                              5
+   composite | square                                             104
+   composite | trial                                              16666
+   lines                                                          50000
+   prime | trial                                                  3
+   probable-prime | -                                             9519
+   probable-prime | miller-rabin (anchors too small)              69
+   reached the rounds                                             9524
+   rounds chain=ring                                              7148
+   rounds chain=scalar                                            2376
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 5 no-trial
+C run 0.2s, simulation 2.4s, 50000 lines, K=24 mode=0 trial=False bound=5
+   composite | factor from the fixed ring element                 3734
+   composite | fixed base fails Euler                             76
+   composite | fixed base fails Fermat                            27620
+   composite | fixed ring element fails Frobenius                 7966
+   composite | fixed torus element fails u^(n+1) = 1              3
+   composite | miller-rabin (anchors too small)                   844
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 1
+   composite | ring round: Frobenius                              7
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9465
+   probable-prime | miller-rabin (anchors too small)              126
+   reached the rounds                                             9472
+   rounds chain=ring                                              2052
+   rounds chain=scalar                                            6911
+   rounds chain=scalar+torus                                      509
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 5 WITH trial
+C run 0.2s, simulation 1.7s, 50000 lines, K=24 mode=0 trial=True bound=5
+   composite | factor from the fixed ring element                 465
+   composite | fixed base fails Euler                             56
+   composite | fixed base fails Fermat                            12935
+   composite | fixed ring element fails Frobenius                 3524
+   composite | fixed torus element fails u^(n+1) = 1              3
+   composite | miller-rabin (anchors too small)                   2
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 1
+   composite | ring round: Frobenius                              7
+   composite | square                                             83
+   composite | trial                                              23332
+   lines                                                          50000
+   prime | trial                                                  8
+   probable-prime | -                                             9460
+   probable-prime | miller-rabin (anchors too small)              123
+   reached the rounds                                             9467
+   rounds chain=ring                                              2052
+   rounds chain=scalar                                            6906
+   rounds chain=scalar+torus                                      509
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 5 no-trial
+C run 0.3s, simulation 2.6s, 50000 lines, K=24 mode=2 trial=False bound=5
+   composite | factor from the fixed ring element                 3734
+   composite | fixed base fails Euler                             49
+   composite | fixed base fails Fermat                            11389
+   composite | fixed ring element fails Frobenius                 24230
+   composite | miller-rabin (anchors too small)                   844
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 1
+   composite | ring round: Frobenius                              4
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9535
+   probable-prime | miller-rabin (anchors too small)              56
+   reached the rounds                                             9539
+   rounds chain=ring                                              7746
+   rounds chain=scalar                                            1793
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 5 WITH trial
+C run 0.2s, simulation 1.7s, 50000 lines, K=24 mode=2 trial=True bound=5
+   composite | factor from the fixed ring element                 465
+   composite | fixed base fails Euler                             31
+   composite | fixed base fails Fermat                            3133
+   composite | fixed ring element fails Frobenius                 13357
+   composite | miller-rabin (anchors too small)                   2
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 1
+   composite | ring round: Frobenius                              4
+   composite | square                                             83
+   composite | trial                                              23332
+   lines                                                          50000
+   prime | trial                                                  8
+   probable-prime | -                                             9530
+   probable-prime | miller-rabin (anchors too small)              53
+   reached the rounds                                             9534
+   rounds chain=ring                                              7742
+   rounds chain=scalar                                            1792
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 7 no-trial
+C run 0.2s, simulation 2.3s, 50000 lines, K=24 mode=0 trial=False bound=7
+   composite | factor from the fixed ring element                 4023
+   composite | fixed base fails Euler                             76
+   composite | fixed base fails Fermat                            27955
+   composite | fixed ring element fails Frobenius                 7580
+   composite | fixed torus element fails u^(n+1) = 1              3
+   composite | miller-rabin (anchors too small)                   606
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 1
+   composite | ring round: Frobenius                              7
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9495
+   probable-prime | miller-rabin (anchors too small)              96
+   reached the rounds                                             9502
+   rounds chain=ring                                              1825
+   rounds chain=scalar                                            7182
+   rounds chain=scalar+torus                                      495
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 7 WITH trial
+C run 0.2s, simulation 1.5s, 50000 lines, K=24 mode=0 trial=True bound=7
+   composite | factor from the fixed ring element                 376
+   composite | fixed base fails Euler                             44
+   composite | fixed base fails Fermat                            10341
+   composite | fixed ring element fails Frobenius                 2426
+   composite | fixed torus element fails u^(n+1) = 1              2
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 1
+   composite | ring round: Frobenius                              7
+   composite | square                                             71
+   composite | trial                                              27140
+   lines                                                          50000
+   prime | trial                                                  14
+   probable-prime | -                                             9485
+   probable-prime | miller-rabin (anchors too small)              92
+   reached the rounds                                             9492
+   rounds chain=ring                                              1825
+   rounds chain=scalar                                            7172
+   rounds chain=scalar+torus                                      495
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 7 no-trial
+C run 0.3s, simulation 2.5s, 50000 lines, K=24 mode=2 trial=False bound=7
+   composite | factor from the fixed ring element                 4023
+   composite | fixed base fails Euler                             39
+   composite | fixed base fails Fermat                            9802
+   composite | fixed ring element fails Frobenius                 25776
+   composite | miller-rabin (anchors too small)                   606
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 1
+   composite | ring round: Frobenius                              4
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9544
+   probable-prime | miller-rabin (anchors too small)              47
+   reached the rounds                                             9548
+   rounds chain=ring                                              8062
+   rounds chain=scalar                                            1486
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 7 WITH trial
+C run 0.2s, simulation 1.6s, 50000 lines, K=24 mode=2 trial=True bound=7
+   composite | factor from the fixed ring element                 376
+   composite | fixed base fails Euler                             15
+   composite | fixed base fails Fermat                            2033
+   composite | fixed ring element fails Frobenius                 10768
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 1
+   composite | ring round: Frobenius                              4
+   composite | square                                             71
+   composite | trial                                              27140
+   lines                                                          50000
+   prime | trial                                                  14
+   probable-prime | -                                             9534
+   probable-prime | miller-rabin (anchors too small)              43
+   reached the rounds                                             9538
+   rounds chain=ring                                              8053
+   rounds chain=scalar                                            1485
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 64 no-trial
+C run 0.2s, simulation 1.9s, 50000 lines, K=24 mode=0 trial=False bound=64
+   composite | factor from the fixed ring element                 4803
+   composite | fixed base fails Euler                             72
+   composite | fixed base fails Fermat                            29248
+   composite | fixed ring element fails Frobenius                 5941
+   composite | fixed torus element fails u^(n+1) = 1              2
+   composite | miller-rabin (anchors too small)                   176
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 2
+   composite | ring round: Frobenius                              7
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9553
+   probable-prime | miller-rabin (anchors too small)              38
+   reached the rounds                                             9560
+   rounds chain=ring                                              1358
+   rounds chain=scalar                                            7887
+   rounds chain=scalar+torus                                      315
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 64 WITH trial
+C run 0.1s, simulation 1.1s, 50000 lines, K=24 mode=0 trial=True bound=64
+   composite | factor from the fixed ring element                 2
+   composite | fixed base fails Euler                             16
+   composite | fixed base fails Fermat                            3029
+   composite | fixed ring element fails Frobenius                 458
+   composite | fixed torus element fails u^(n+1) = 1              1
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              3
+   composite | square                                             47
+   composite | trial                                              36852
+   lines                                                          50000
+   prime | trial                                                  563
+   probable-prime | -                                             9016
+   probable-prime | miller-rabin (anchors too small)              12
+   reached the rounds                                             9019
+   rounds chain=ring                                              1234
+   rounds chain=scalar                                            7477
+   rounds chain=scalar+torus                                      308
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 64 no-trial
+C run 0.3s, simulation 2.2s, 50000 lines, K=24 mode=2 trial=False bound=64
+   composite | factor from the fixed ring element                 4803
+   composite | fixed base fails Euler                             18
+   composite | fixed base fails Fermat                            5595
+   composite | fixed ring element fails Frobenius                 29657
+   composite | miller-rabin (anchors too small)                   176
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              2
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9565
+   probable-prime | miller-rabin (anchors too small)              26
+   reached the rounds                                             9567
+   rounds chain=ring                                              8723
+   rounds chain=scalar                                            844
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 64 WITH trial
+C run 0.2s, simulation 1.2s, 50000 lines, K=24 mode=2 trial=True bound=64
+   composite | factor from the fixed ring element                 2
+   composite | fixed base fails Euler                             2
+   composite | fixed base fails Fermat                            289
+   composite | fixed ring element fails Frobenius                 3214
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              2
+   composite | square                                             47
+   composite | trial                                              36852
+   lines                                                          50000
+   prime | trial                                                  563
+   probable-prime | -                                             9028
+   reached the rounds                                             9030
+   rounds chain=ring                                              8232
+   rounds chain=scalar                                            798
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 100 no-trial
+C run 0.2s, simulation 2.0s, 50000 lines, K=24 mode=0 trial=False bound=100
+   composite | factor from the fixed ring element                 4907
+   composite | fixed base fails Euler                             73
+   composite | fixed base fails Fermat                            29365
+   composite | fixed ring element fails Frobenius                 5743
+   composite | fixed torus element fails u^(n+1) = 1              2
+   composite | miller-rabin (anchors too small)                   152
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 2
+   composite | ring round: Frobenius                              7
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9557
+   probable-prime | miller-rabin (anchors too small)              34
+   reached the rounds                                             9564
+   rounds chain=ring                                              1333
+   rounds chain=scalar                                            7945
+   rounds chain=scalar+torus                                      286
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 100 WITH trial
+C run 0.1s, simulation 1.0s, 50000 lines, K=24 mode=0 trial=True bound=100
+   composite | factor from the fixed ring element                 2
+   composite | fixed base fails Euler                             10
+   composite | fixed base fails Fermat                            1948
+   composite | fixed ring element fails Frobenius                 261
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              2
+   composite | square                                             40
+   composite | trial                                              38145
+   lines                                                          50000
+   prime | trial                                                  1228
+   probable-prime | -                                             8354
+   probable-prime | miller-rabin (anchors too small)              9
+   reached the rounds                                             8356
+   rounds chain=ring                                              1072
+   rounds chain=scalar                                            7022
+   rounds chain=scalar+torus                                      262
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 100 no-trial
+C run 0.3s, simulation 2.4s, 50000 lines, K=24 mode=2 trial=False bound=100
+   composite | factor from the fixed ring element                 4907
+   composite | fixed base fails Euler                             13
+   composite | fixed base fails Fermat                            5018
+   composite | fixed ring element fails Frobenius                 30159
+   composite | miller-rabin (anchors too small)                   152
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              2
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9569
+   probable-prime | miller-rabin (anchors too small)              22
+   reached the rounds                                             9571
+   rounds chain=ring                                              8808
+   rounds chain=scalar                                            763
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 100 WITH trial
+C run 0.2s, simulation 1.3s, 50000 lines, K=24 mode=2 trial=True bound=100
+   composite | factor from the fixed ring element                 2
+   composite | fixed base fails Fermat                            159
+   composite | fixed ring element fails Frobenius                 2060
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              1
+   composite | ring round: non-unit                               1
+   composite | square                                             40
+   composite | trial                                              38145
+   lines                                                          50000
+   prime | trial                                                  1228
+   probable-prime | -                                             8363
+   reached the rounds                                             8365
+   rounds chain=ring                                              7703
+   rounds chain=scalar                                            662
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 1000 no-trial
+C run 0.3s, simulation 2.4s, 50000 lines, K=24 mode=0 trial=False bound=1000
+   composite | factor from the fixed ring element                 5056
+   composite | fixed base fails Euler                             71
+   composite | fixed base fails Fermat                            28376
+   composite | fixed ring element fails Frobenius                 6615
+   composite | fixed torus element fails u^(n+1) = 1              2
+   composite | miller-rabin (anchors too small)                   122
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 2
+   composite | ring round: Frobenius                              7
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9575
+   probable-prime | miller-rabin (anchors too small)              16
+   reached the rounds                                             9582
+   rounds chain=ring                                              1515
+   rounds chain=scalar                                            7931
+   rounds chain=scalar+torus                                      136
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 1000 WITH trial
+C run 0.0s, simulation 0.2s, 50000 lines, K=24 mode=0 trial=True bound=1000
+   composite | n < 2                                              1
+   composite | trial                                              40408
+   lines                                                          50000
+   prime | trial                                                  9591
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 1000 no-trial
+C run 0.3s, simulation 2.7s, 50000 lines, K=24 mode=2 trial=False bound=1000
+   composite | factor from the fixed ring element                 5056
+   composite | fixed base fails Euler                             10
+   composite | fixed base fails Fermat                            4276
+   composite | fixed ring element fails Frobenius                 30785
+   composite | miller-rabin (anchors too small)                   122
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              2
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9586
+   probable-prime | miller-rabin (anchors too small)              5
+   reached the rounds                                             9588
+   rounds chain=ring                                              8949
+   rounds chain=scalar                                            639
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 1000 WITH trial
+C run 0.0s, simulation 0.2s, 50000 lines, K=24 mode=2 trial=True bound=1000
+   composite | n < 2                                              1
+   composite | trial                                              40408
+   lines                                                          50000
+   prime | trial                                                  9591
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 5000 no-trial
+C run 0.3s, simulation 3.8s, 50000 lines, K=24 mode=0 trial=False bound=5000
+   composite | factor from the fixed ring element                 5128
+   composite | fixed base fails Euler                             71
+   composite | fixed base fails Fermat                            29084
+   composite | fixed ring element fails Frobenius                 5909
+   composite | fixed torus element fails u^(n+1) = 1              2
+   composite | miller-rabin (anchors too small)                   48
+   composite | n < 2                                              1
+   composite | order of the fixed base differs among the prime factors 2
+   composite | ring round: Frobenius                              7
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9587
+   probable-prime | miller-rabin (anchors too small)              4
+   reached the rounds                                             9594
+   rounds chain=ring                                              1207
+   rounds chain=scalar                                            8372
+   rounds chain=scalar+torus                                      15
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=0 -B 5000 WITH trial
+C run 0.1s, simulation 0.3s, 50000 lines, K=24 mode=0 trial=True bound=5000
+   composite | n < 2                                              1
+   composite | trial                                              40408
+   lines                                                          50000
+   prime | trial                                                  9591
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 5000 no-trial
+C run 0.4s, simulation 4.1s, 50000 lines, K=24 mode=2 trial=False bound=5000
+   composite | factor from the fixed ring element                 5128
+   composite | fixed base fails Euler                             8
+   composite | fixed base fails Fermat                            3862
+   composite | fixed ring element fails Frobenius                 31203
+   composite | miller-rabin (anchors too small)                   48
+   composite | n < 2                                              1
+   composite | ring round: Frobenius                              2
+   composite | square                                             157
+   lines                                                          50000
+   probable-prime | -                                             9587
+   probable-prime | miller-rabin (anchors too small)              4
+   reached the rounds                                             9589
+   rounds chain=ring                                              9024
+   rounds chain=scalar                                            565
+   MISMATCHES: 0
+=== range 1..100001 K=24 mode=2 -B 5000 WITH trial
+C run 0.1s, simulation 0.3s, 50000 lines, K=24 mode=2 trial=True bound=5000
+   composite | n < 2                                              1
+   composite | trial                                              40408
+   lines                                                          50000
+   prime | trial                                                  9591
+   MISMATCHES: 0
+./run_seeded_batch.sh  304.92s user 5.03s system 99% cpu 5:10.80 total

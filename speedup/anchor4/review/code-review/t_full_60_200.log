@@ -1,0 +1,2 @@
+STATS {'runs': 2520, 'norounds': 1848, 'full': 672, 'bad': 0, 'composite_full': 0}
+python3 t_full.py 60 200 asan  37.75s user 23.36s system 93% cpu 1:05.64 total

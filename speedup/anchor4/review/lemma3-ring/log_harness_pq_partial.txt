@@ -1,0 +1,766 @@
+n=703 -S/k2 fac=[(19, 1), (37, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=3 |H|=1296 whole ring tested=494208 acc=0 Pr_ring=0.000e+00 b1=1.389e-03 b2=5.000e-01 Pr_scalar=2.308e-01 log2Pr_total=-inf vs -3 problems=0
+n=703 -S/k20 fac=[(19, 1), (37, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=3 r=5 e=22 |H|=1296 whole ring tested=494208 acc=0 Pr_ring=0.000e+00 b1=1.389e-03 b2=5.000e-01 Pr_scalar=2.308e-01 log2Pr_total=-inf vs -22 problems=0
+n=703 -S/k40 fac=[(19, 1), (37, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=5 r=11 e=41 |H|=1296 whole ring tested=494208 acc=0 Pr_ring=0.000e+00 b1=1.389e-03 b2=5.000e-01 Pr_scalar=2.308e-01 log2Pr_total=-inf vs -41 problems=0
+n=703 -S/k64 fac=[(19, 1), (37, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=8 r=17 e=65 |H|=1296 whole ring tested=494208 acc=0 Pr_ring=0.000e+00 b1=1.389e-03 b2=5.000e-01 Pr_scalar=2.308e-01 log2Pr_total=-inf vs -65 problems=0
+n=703 -S/k8 fac=[(19, 1), (37, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=3 e=9 |H|=1296 whole ring tested=494208 acc=0 Pr_ring=0.000e+00 b1=1.389e-03 b2=5.000e-01 Pr_scalar=2.308e-01 log2Pr_total=-inf vs -9 problems=0
+n=703 A/k2 fac=[(19, 1), (37, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=3 |H|=1296 whole ring tested=494208 acc=0 Pr_ring=0.000e+00 b1=1.389e-03 b2=5.000e-01 Pr_scalar=2.308e-01 log2Pr_total=-inf vs -3 problems=0
+n=3277 -S/k128 fac=[(29, 1), (113, 1)] chain=0 sa=[(2, 2), (7, 1)] ta=[] D=28 R=1 r=25 e=130 |H|=3136 all of H + 3000 others tested=6136 acc=56 Pr_ring=1.024e-05 b1=1.063e-05 b2=3.571e-02 Pr_scalar=8.547e-03 log2Pr_total=-188.33 vs -130 problems=0
+n=3277 -S/k2 fac=[(29, 1), (113, 1)] chain=0 sa=[(2, 2), (7, 1)] ta=[] D=28 R=1 r=0 e=10 |H|=3136 all of H + 3000 others tested=6136 acc=56 Pr_ring=1.024e-05 b1=1.063e-05 b2=3.571e-02 Pr_scalar=8.547e-03 log2Pr_total=-16.58 vs -10 problems=0
+n=3277 -S/k20 fac=[(29, 1), (113, 1)] chain=0 sa=[(2, 2), (7, 1)] ta=[] D=28 R=1 r=2 e=20 |H|=3136 all of H + 3000 others tested=6136 acc=56 Pr_ring=1.024e-05 b1=1.063e-05 b2=3.571e-02 Pr_scalar=8.547e-03 log2Pr_total=-30.32 vs -20 problems=0
+n=3277 -S/k40 fac=[(29, 1), (113, 1)] chain=0 sa=[(2, 2), (7, 1)] ta=[] D=28 R=2 r=4 e=40 |H|=3136 all of H + 3000 others tested=6136 acc=56 Pr_ring=1.024e-05 b1=1.063e-05 b2=3.571e-02 Pr_scalar=8.547e-03 log2Pr_total=-60.63 vs -40 problems=0
+n=3277 -S/k64 fac=[(29, 1), (113, 1)] chain=0 sa=[(2, 2), (7, 1)] ta=[] D=28 R=2 r=9 e=64 |H|=3136 all of H + 3000 others tested=6136 acc=56 Pr_ring=1.024e-05 b1=1.063e-05 b2=3.571e-02 Pr_scalar=8.547e-03 log2Pr_total=-94.98 vs -64 problems=0
+n=3277 -S/k8 fac=[(29, 1), (113, 1)] chain=0 sa=[(2, 2), (7, 1)] ta=[] D=28 R=1 r=0 e=10 |H|=3136 all of H + 3000 others tested=6136 acc=56 Pr_ring=1.024e-05 b1=1.063e-05 b2=3.571e-02 Pr_scalar=8.547e-03 log2Pr_total=-16.58 vs -10 problems=0
+n=3277 A/k2 fac=[(29, 1), (113, 1)] chain=0 sa=[(2, 2), (7, 1)] ta=[] D=28 R=1 r=0 e=10 |H|=3136 all of H + 3000 others tested=6136 acc=56 Pr_ring=1.024e-05 b1=1.063e-05 b2=3.571e-02 Pr_scalar=8.547e-03 log2Pr_total=-16.58 vs -10 problems=0
+n=3277 A/k20 fac=[(29, 1), (113, 1)] chain=0 sa=[(2, 2), (7, 1)] ta=[] D=28 R=1 r=2 e=20 |H|=3136 all of H + 3000 others tested=6136 acc=56 Pr_ring=1.024e-05 b1=1.063e-05 b2=3.571e-02 Pr_scalar=8.547e-03 log2Pr_total=-30.32 vs -20 problems=0
+n=3277 A/k40 fac=[(29, 1), (113, 1)] chain=0 sa=[(2, 2), (7, 1)] ta=[] D=28 R=2 r=4 e=40 |H|=3136 all of H + 3000 others tested=6136 acc=56 Pr_ring=1.024e-05 b1=1.063e-05 b2=3.571e-02 Pr_scalar=8.547e-03 log2Pr_total=-60.63 vs -40 problems=0
+n=3277 A/k8 fac=[(29, 1), (113, 1)] chain=0 sa=[(2, 2), (7, 1)] ta=[] D=28 R=1 r=0 e=10 |H|=3136 all of H + 3000 others tested=6136 acc=56 Pr_ring=1.024e-05 b1=1.063e-05 b2=3.571e-02 Pr_scalar=8.547e-03 log2Pr_total=-16.58 vs -10 problems=0
+n=3281 -S/k128 fac=[(17, 1), (193, 1)] chain=0 sa=[(2, 4)] ta=[] D=16 R=1 r=30 e=130 |H|=9216 all of H + 3000 others tested=12216 acc=288 Pr_ring=5.278e-05 b1=5.425e-05 b2=6.250e-02 Pr_scalar=4.878e-03 log2Pr_total=-244.59 vs -130 problems=0
+n=3281 -S/k2 fac=[(17, 1), (193, 1)] chain=0 sa=[(2, 4)] ta=[] D=16 R=1 r=0 e=10 |H|=9216 all of H + 3000 others tested=12216 acc=288 Pr_ring=5.278e-05 b1=5.425e-05 b2=6.250e-02 Pr_scalar=4.878e-03 log2Pr_total=-14.21 vs -10 problems=0
+n=3281 -S/k20 fac=[(17, 1), (193, 1)] chain=0 sa=[(2, 4)] ta=[] D=16 R=1 r=3 e=22 |H|=9216 all of H + 3000 others tested=12216 acc=288 Pr_ring=5.278e-05 b1=5.425e-05 b2=6.250e-02 Pr_scalar=4.878e-03 log2Pr_total=-37.25 vs -22 problems=0
+n=3281 -S/k40 fac=[(17, 1), (193, 1)] chain=0 sa=[(2, 4)] ta=[] D=16 R=1 r=8 e=42 |H|=9216 all of H + 3000 others tested=12216 acc=288 Pr_ring=5.278e-05 b1=5.425e-05 b2=6.250e-02 Pr_scalar=4.878e-03 log2Pr_total=-75.65 vs -42 problems=0
+n=3281 -S/k64 fac=[(17, 1), (193, 1)] chain=0 sa=[(2, 4)] ta=[] D=16 R=1 r=14 e=66 |H|=9216 all of H + 3000 others tested=12216 acc=288 Pr_ring=5.278e-05 b1=5.425e-05 b2=6.250e-02 Pr_scalar=4.878e-03 log2Pr_total=-121.72 vs -66 problems=0
+n=3281 -S/k8 fac=[(17, 1), (193, 1)] chain=0 sa=[(2, 4)] ta=[] D=16 R=1 r=0 e=10 |H|=9216 all of H + 3000 others tested=12216 acc=288 Pr_ring=5.278e-05 b1=5.425e-05 b2=6.250e-02 Pr_scalar=4.878e-03 log2Pr_total=-14.21 vs -10 problems=0
+n=3281 A/k2 fac=[(17, 1), (193, 1)] chain=0 sa=[(2, 4)] ta=[] D=16 R=1 r=0 e=10 |H|=9216 all of H + 3000 others tested=12216 acc=288 Pr_ring=5.278e-05 b1=5.425e-05 b2=6.250e-02 Pr_scalar=4.878e-03 log2Pr_total=-14.21 vs -10 problems=0
+n=3281 A/k20 fac=[(17, 1), (193, 1)] chain=0 sa=[(2, 4)] ta=[] D=16 R=1 r=3 e=22 |H|=9216 all of H + 3000 others tested=12216 acc=288 Pr_ring=5.278e-05 b1=5.425e-05 b2=6.250e-02 Pr_scalar=4.878e-03 log2Pr_total=-37.25 vs -22 problems=0
+n=3281 A/k8 fac=[(17, 1), (193, 1)] chain=0 sa=[(2, 4)] ta=[] D=16 R=1 r=0 e=10 |H|=9216 all of H + 3000 others tested=12216 acc=288 Pr_ring=5.278e-05 b1=5.425e-05 b2=6.250e-02 Pr_scalar=4.878e-03 log2Pr_total=-14.21 vs -10 problems=0
+n=44287 -S/k128 fac=[(67, 1), (661, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=10 r=30 e=130 |H|=17424 all of H + 3000 others tested=20424 acc=0 Pr_ring=0.000e+00 b1=4.456e-06 b2=5.000e-01 Pr_scalar=4.918e-02 log2Pr_total=-inf vs -130 problems=0
+n=44287 -S/k2 fac=[(67, 1), (661, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=17424 all of H + 3000 others tested=20424 acc=0 Pr_ring=0.000e+00 b1=4.456e-06 b2=5.000e-01 Pr_scalar=4.918e-02 log2Pr_total=-inf vs -4 problems=0
+n=44287 -S/k20 fac=[(67, 1), (661, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=2 r=5 e=23 |H|=17424 all of H + 3000 others tested=20424 acc=0 Pr_ring=0.000e+00 b1=4.456e-06 b2=5.000e-01 Pr_scalar=4.918e-02 log2Pr_total=-inf vs -23 problems=0
+n=44287 -S/k40 fac=[(67, 1), (661, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=3 r=11 e=41 |H|=17424 all of H + 3000 others tested=20424 acc=0 Pr_ring=0.000e+00 b1=4.456e-06 b2=5.000e-01 Pr_scalar=4.918e-02 log2Pr_total=-inf vs -41 problems=0
+n=44287 -S/k64 fac=[(67, 1), (661, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=5 r=15 e=65 |H|=17424 all of H + 3000 others tested=20424 acc=0 Pr_ring=0.000e+00 b1=4.456e-06 b2=5.000e-01 Pr_scalar=4.918e-02 log2Pr_total=-inf vs -65 problems=0
+n=44287 -S/k8 fac=[(67, 1), (661, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=2 e=10 |H|=17424 all of H + 3000 others tested=20424 acc=0 Pr_ring=0.000e+00 b1=4.456e-06 b2=5.000e-01 Pr_scalar=4.918e-02 log2Pr_total=-inf vs -10 problems=0
+n=44287 A/k2 fac=[(67, 1), (661, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=17424 all of H + 3000 others tested=20424 acc=0 Pr_ring=0.000e+00 b1=4.456e-06 b2=5.000e-01 Pr_scalar=4.918e-02 log2Pr_total=-inf vs -4 problems=0
+n=44287 A/k8 fac=[(67, 1), (661, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=2 e=10 |H|=17424 all of H + 3000 others tested=20424 acc=0 Pr_ring=0.000e+00 b1=4.456e-06 b2=5.000e-01 Pr_scalar=4.918e-02 log2Pr_total=-inf vs -10 problems=0
+n=49141 -J/k128 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=20 e=128 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 -J/k2 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=14 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 -J/k20 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=1 e=20 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 -J/k40 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=2 r=2 e=40 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 -J/k64 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=4 r=1 e=64 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 -J/k8 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=14 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 -S/k128 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=20 e=128 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 -S/k2 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=14 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 -S/k20 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=1 e=20 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 -S/k40 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=2 r=2 e=40 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 -S/k64 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=4 r=1 e=64 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 -S/k8 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=14 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 A/k128 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=20 e=128 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 A/k2 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=14 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 A/k20 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=1 e=20 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 A/k40 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=2 r=2 e=40 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 A/k64 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=4 r=1 e=64 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=49141 A/k8 fac=[(157, 1), (313, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=14 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=80581 -S/k128 fac=[(61, 1), (1321, 1)] chain=0 sa=[(2, 2), (3, 1), (5, 1)] ta=[] D=60 R=2 r=17 e=130 |H|=14400 all of H + 3000 others tested=17400 acc=120 Pr_ring=3.690e-08 b1=3.703e-08 b2=1.667e-02 Pr_scalar=7.446e-04 log2Pr_total=-226.04 vs -130 problems=0
+n=80581 -S/k2 fac=[(61, 1), (1321, 1)] chain=0 sa=[(2, 2), (3, 1), (5, 1)] ta=[] D=60 R=1 r=0 e=14 |H|=14400 all of H + 3000 others tested=17400 acc=120 Pr_ring=3.690e-08 b1=3.703e-08 b2=1.667e-02 Pr_scalar=7.446e-04 log2Pr_total=-24.69 vs -14 problems=0
+n=80581 -S/k20 fac=[(61, 1), (1321, 1)] chain=0 sa=[(2, 2), (3, 1), (5, 1)] ta=[] D=60 R=1 r=1 e=20 |H|=14400 all of H + 3000 others tested=17400 acc=120 Pr_ring=3.690e-08 b1=3.703e-08 b2=1.667e-02 Pr_scalar=7.446e-04 log2Pr_total=-35.08 vs -20 problems=0
+n=80581 -S/k40 fac=[(61, 1), (1321, 1)] chain=0 sa=[(2, 2), (3, 1), (5, 1)] ta=[] D=60 R=2 r=2 e=41 |H|=14400 all of H + 3000 others tested=17400 acc=120 Pr_ring=3.690e-08 b1=3.703e-08 b2=1.667e-02 Pr_scalar=7.446e-04 log2Pr_total=-70.17 vs -41 problems=0
+n=80581 -S/k64 fac=[(61, 1), (1321, 1)] chain=0 sa=[(2, 2), (3, 1), (5, 1)] ta=[] D=60 R=2 r=6 e=65 |H|=14400 all of H + 3000 others tested=17400 acc=120 Pr_ring=3.690e-08 b1=3.703e-08 b2=1.667e-02 Pr_scalar=7.446e-04 log2Pr_total=-111.73 vs -65 problems=0
+n=80581 -S/k8 fac=[(61, 1), (1321, 1)] chain=0 sa=[(2, 2), (3, 1), (5, 1)] ta=[] D=60 R=1 r=0 e=14 |H|=14400 all of H + 3000 others tested=17400 acc=120 Pr_ring=3.690e-08 b1=3.703e-08 b2=1.667e-02 Pr_scalar=7.446e-04 log2Pr_total=-24.69 vs -14 problems=0
+n=80581 A/k2 fac=[(61, 1), (1321, 1)] chain=0 sa=[(2, 2), (3, 1), (5, 1)] ta=[] D=60 R=1 r=0 e=14 |H|=14400 all of H + 3000 others tested=17400 acc=120 Pr_ring=3.690e-08 b1=3.703e-08 b2=1.667e-02 Pr_scalar=7.446e-04 log2Pr_total=-24.69 vs -14 problems=0
+n=80581 A/k20 fac=[(61, 1), (1321, 1)] chain=0 sa=[(2, 2), (3, 1), (5, 1)] ta=[] D=60 R=1 r=1 e=20 |H|=14400 all of H + 3000 others tested=17400 acc=120 Pr_ring=3.690e-08 b1=3.703e-08 b2=1.667e-02 Pr_scalar=7.446e-04 log2Pr_total=-35.08 vs -20 problems=0
+n=80581 A/k40 fac=[(61, 1), (1321, 1)] chain=0 sa=[(2, 2), (3, 1), (5, 1)] ta=[] D=60 R=2 r=2 e=41 |H|=14400 all of H + 3000 others tested=17400 acc=120 Pr_ring=3.690e-08 b1=3.703e-08 b2=1.667e-02 Pr_scalar=7.446e-04 log2Pr_total=-70.17 vs -41 problems=0
+n=80581 A/k8 fac=[(61, 1), (1321, 1)] chain=0 sa=[(2, 2), (3, 1), (5, 1)] ta=[] D=60 R=1 r=0 e=14 |H|=14400 all of H + 3000 others tested=17400 acc=120 Pr_ring=3.690e-08 b1=3.703e-08 b2=1.667e-02 Pr_scalar=7.446e-04 log2Pr_total=-24.69 vs -14 problems=0
+n=88357 -J/k128 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=16 e=131 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 -J/k2 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=0 e=16 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 -J/k20 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=1 e=23 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 -J/k40 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=4 e=45 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 -J/k64 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=7 e=66 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 -J/k8 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=0 e=16 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 -S/k128 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=16 e=131 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 -S/k2 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=0 e=16 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 -S/k20 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=1 e=23 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 -S/k40 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=4 e=45 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 -S/k64 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=7 e=66 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 -S/k8 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=0 e=16 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 A/k128 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=16 e=131 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 A/k2 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=0 e=16 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 A/k20 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=1 e=23 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 A/k40 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=4 e=45 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 A/k64 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=7 e=66 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=88357 A/k8 fac=[(149, 1), (593, 1)] chain=0 sa=[(2, 2), (37, 1)] ta=[] D=148 R=1 r=0 e=16 |H|=87616 sample of H + 3000 others tested=63000 problems=0
+n=97567 -S/k128 fac=[(43, 1), (2269, 1)] chain=0 sa=[(2, 1), (3, 1), (7, 1)] ta=[] D=42 R=9 r=0 e=129 |H|=7056 all of H + 3000 others tested=10056 acc=0 Pr_ring=0.000e+00 b1=1.767e-08 b2=2.381e-02 Pr_scalar=4.305e-04 log2Pr_total=-inf vs -129 problems=0
+n=97567 -S/k2 fac=[(43, 1), (2269, 1)] chain=0 sa=[(2, 1), (3, 1), (7, 1)] ta=[] D=42 R=1 r=0 e=14 |H|=7056 all of H + 3000 others tested=10056 acc=0 Pr_ring=0.000e+00 b1=1.767e-08 b2=2.381e-02 Pr_scalar=4.305e-04 log2Pr_total=-inf vs -14 problems=0
+n=97567 -S/k20 fac=[(43, 1), (2269, 1)] chain=0 sa=[(2, 1), (3, 1), (7, 1)] ta=[] D=42 R=1 r=2 e=25 |H|=7056 all of H + 3000 others tested=10056 acc=0 Pr_ring=0.000e+00 b1=1.767e-08 b2=2.381e-02 Pr_scalar=4.305e-04 log2Pr_total=-inf vs -25 problems=0
+n=97567 -S/k40 fac=[(43, 1), (2269, 1)] chain=0 sa=[(2, 1), (3, 1), (7, 1)] ta=[] D=42 R=1 r=5 e=41 |H|=7056 all of H + 3000 others tested=10056 acc=0 Pr_ring=0.000e+00 b1=1.767e-08 b2=2.381e-02 Pr_scalar=4.305e-04 log2Pr_total=-inf vs -41 problems=0
+n=97567 -S/k64 fac=[(43, 1), (2269, 1)] chain=0 sa=[(2, 1), (3, 1), (7, 1)] ta=[] D=42 R=3 r=4 e=64 |H|=7056 all of H + 3000 others tested=10056 acc=0 Pr_ring=0.000e+00 b1=1.767e-08 b2=2.381e-02 Pr_scalar=4.305e-04 log2Pr_total=-inf vs -64 problems=0
+n=97567 -S/k8 fac=[(43, 1), (2269, 1)] chain=0 sa=[(2, 1), (3, 1), (7, 1)] ta=[] D=42 R=1 r=0 e=14 |H|=7056 all of H + 3000 others tested=10056 acc=0 Pr_ring=0.000e+00 b1=1.767e-08 b2=2.381e-02 Pr_scalar=4.305e-04 log2Pr_total=-inf vs -14 problems=0
+n=97567 A/k2 fac=[(43, 1), (2269, 1)] chain=0 sa=[(2, 1), (3, 1), (7, 1)] ta=[] D=42 R=1 r=0 e=14 |H|=7056 all of H + 3000 others tested=10056 acc=0 Pr_ring=0.000e+00 b1=1.767e-08 b2=2.381e-02 Pr_scalar=4.305e-04 log2Pr_total=-inf vs -14 problems=0
+n=97567 A/k20 fac=[(43, 1), (2269, 1)] chain=0 sa=[(2, 1), (3, 1), (7, 1)] ta=[] D=42 R=1 r=2 e=25 |H|=7056 all of H + 3000 others tested=10056 acc=0 Pr_ring=0.000e+00 b1=1.767e-08 b2=2.381e-02 Pr_scalar=4.305e-04 log2Pr_total=-inf vs -25 problems=0
+n=97567 A/k40 fac=[(43, 1), (2269, 1)] chain=0 sa=[(2, 1), (3, 1), (7, 1)] ta=[] D=42 R=1 r=5 e=41 |H|=7056 all of H + 3000 others tested=10056 acc=0 Pr_ring=0.000e+00 b1=1.767e-08 b2=2.381e-02 Pr_scalar=4.305e-04 log2Pr_total=-inf vs -41 problems=0
+n=97567 A/k64 fac=[(43, 1), (2269, 1)] chain=0 sa=[(2, 1), (3, 1), (7, 1)] ta=[] D=42 R=3 r=4 e=64 |H|=7056 all of H + 3000 others tested=10056 acc=0 Pr_ring=0.000e+00 b1=1.767e-08 b2=2.381e-02 Pr_scalar=4.305e-04 log2Pr_total=-inf vs -64 problems=0
+n=97567 A/k8 fac=[(43, 1), (2269, 1)] chain=0 sa=[(2, 1), (3, 1), (7, 1)] ta=[] D=42 R=1 r=0 e=14 |H|=7056 all of H + 3000 others tested=10056 acc=0 Pr_ring=0.000e+00 b1=1.767e-08 b2=2.381e-02 Pr_scalar=4.305e-04 log2Pr_total=-inf vs -14 problems=0
+n=104653 -S/k128 fac=[(229, 1), (457, 1)] chain=0 sa=[(2, 2), (19, 1)] ta=[] D=76 R=2 r=16 e=130 |H|=207936 sample of H + 3000 others tested=63000 problems=0
+n=104653 -S/k2 fac=[(229, 1), (457, 1)] chain=0 sa=[(2, 2), (19, 1)] ta=[] D=76 R=1 r=0 e=15 |H|=207936 sample of H + 3000 others tested=63000 problems=0
+n=104653 -S/k20 fac=[(229, 1), (457, 1)] chain=0 sa=[(2, 2), (19, 1)] ta=[] D=76 R=1 r=1 e=21 |H|=207936 sample of H + 3000 others tested=63000 problems=0
+n=104653 -S/k40 fac=[(229, 1), (457, 1)] chain=0 sa=[(2, 2), (19, 1)] ta=[] D=76 R=1 r=4 e=40 |H|=207936 sample of H + 3000 others tested=63000 problems=0
+n=104653 -S/k64 fac=[(229, 1), (457, 1)] chain=0 sa=[(2, 2), (19, 1)] ta=[] D=76 R=1 r=8 e=65 |H|=207936 sample of H + 3000 others tested=63000 problems=0
+n=104653 -S/k8 fac=[(229, 1), (457, 1)] chain=0 sa=[(2, 2), (19, 1)] ta=[] D=76 R=1 r=0 e=15 |H|=207936 sample of H + 3000 others tested=63000 problems=0
+n=104653 A/k2 fac=[(229, 1), (457, 1)] chain=0 sa=[(2, 2), (19, 1)] ta=[] D=76 R=1 r=0 e=15 |H|=207936 sample of H + 3000 others tested=63000 problems=0
+n=104653 A/k20 fac=[(229, 1), (457, 1)] chain=0 sa=[(2, 2), (19, 1)] ta=[] D=76 R=1 r=1 e=21 |H|=207936 sample of H + 3000 others tested=63000 problems=0
+n=104653 A/k40 fac=[(229, 1), (457, 1)] chain=0 sa=[(2, 2), (19, 1)] ta=[] D=76 R=1 r=4 e=40 |H|=207936 sample of H + 3000 others tested=63000 problems=0
+n=104653 A/k8 fac=[(229, 1), (457, 1)] chain=0 sa=[(2, 2), (19, 1)] ta=[] D=76 R=1 r=0 e=15 |H|=207936 sample of H + 3000 others tested=63000 problems=0
+n=188191 -S/k128 fac=[(307, 1), (613, 1)] chain=0 sa=[(2, 1), (17, 1)] ta=[] D=34 R=8 r=2 e=130 |H|=374544 sample of H + 3000 others tested=63000 problems=0
+n=188191 -S/k2 fac=[(307, 1), (613, 1)] chain=0 sa=[(2, 1), (17, 1)] ta=[] D=34 R=1 r=0 e=15 |H|=374544 sample of H + 3000 others tested=63000 problems=0
+n=188191 -S/k20 fac=[(307, 1), (613, 1)] chain=0 sa=[(2, 1), (17, 1)] ta=[] D=34 R=1 r=1 e=20 |H|=374544 sample of H + 3000 others tested=63000 problems=0
+n=188191 -S/k40 fac=[(307, 1), (613, 1)] chain=0 sa=[(2, 1), (17, 1)] ta=[] D=34 R=2 r=2 e=40 |H|=374544 sample of H + 3000 others tested=63000 problems=0
+n=188191 -S/k64 fac=[(307, 1), (613, 1)] chain=0 sa=[(2, 1), (17, 1)] ta=[] D=34 R=4 r=1 e=65 |H|=374544 sample of H + 3000 others tested=63000 problems=0
+n=188191 -S/k8 fac=[(307, 1), (613, 1)] chain=0 sa=[(2, 1), (17, 1)] ta=[] D=34 R=1 r=0 e=15 |H|=374544 sample of H + 3000 others tested=63000 problems=0
+n=188191 A/k128 fac=[(307, 1), (613, 1)] chain=0 sa=[(2, 1), (17, 1)] ta=[] D=34 R=8 r=2 e=130 |H|=374544 sample of H + 3000 others tested=63000 problems=0
+n=188191 A/k2 fac=[(307, 1), (613, 1)] chain=0 sa=[(2, 1), (17, 1)] ta=[] D=34 R=1 r=0 e=15 |H|=374544 sample of H + 3000 others tested=63000 problems=0
+n=188191 A/k20 fac=[(307, 1), (613, 1)] chain=0 sa=[(2, 1), (17, 1)] ta=[] D=34 R=1 r=1 e=20 |H|=374544 sample of H + 3000 others tested=63000 problems=0
+n=188191 A/k40 fac=[(307, 1), (613, 1)] chain=0 sa=[(2, 1), (17, 1)] ta=[] D=34 R=2 r=2 e=40 |H|=374544 sample of H + 3000 others tested=63000 problems=0
+n=188191 A/k64 fac=[(307, 1), (613, 1)] chain=0 sa=[(2, 1), (17, 1)] ta=[] D=34 R=4 r=1 e=65 |H|=374544 sample of H + 3000 others tested=63000 problems=0
+n=188191 A/k8 fac=[(307, 1), (613, 1)] chain=0 sa=[(2, 1), (17, 1)] ta=[] D=34 R=1 r=0 e=15 |H|=374544 sample of H + 3000 others tested=63000 problems=0
+n=196093 -J/k128 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=6 r=6 e=128 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 -J/k2 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=15 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 -J/k20 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=1 e=21 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 -J/k40 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=2 r=2 e=42 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 -J/k64 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=3 r=3 e=64 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 -J/k8 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=15 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 -S/k128 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=6 r=6 e=128 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 -S/k2 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=15 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 -S/k20 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=1 e=21 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 -S/k40 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=2 r=2 e=42 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 -S/k64 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=3 r=3 e=64 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 -S/k8 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=15 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 A/k128 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=6 r=6 e=128 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 A/k2 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=15 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 A/k20 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=1 e=21 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 A/k40 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=2 r=2 e=42 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 A/k64 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=3 r=3 e=64 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=196093 A/k8 fac=[(157, 1), (1249, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=15 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=216457 -S/k128 fac=[(233, 1), (929, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=2 r=12 e=130 |H|=215296 sample of H + 3000 others tested=63000 problems=0
+n=216457 -S/k2 fac=[(233, 1), (929, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=0 e=17 |H|=215296 sample of H + 3000 others tested=63000 problems=0
+n=216457 -S/k20 fac=[(233, 1), (929, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=1 e=25 |H|=215296 sample of H + 3000 others tested=63000 problems=0
+n=216457 -S/k40 fac=[(233, 1), (929, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=3 e=41 |H|=215296 sample of H + 3000 others tested=63000 problems=0
+n=216457 -S/k64 fac=[(233, 1), (929, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=6 e=65 |H|=215296 sample of H + 3000 others tested=63000 problems=0
+n=216457 -S/k8 fac=[(233, 1), (929, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=0 e=17 |H|=215296 sample of H + 3000 others tested=63000 problems=0
+n=216457 A/k128 fac=[(233, 1), (929, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=2 r=12 e=130 |H|=215296 sample of H + 3000 others tested=63000 problems=0
+n=216457 A/k2 fac=[(233, 1), (929, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=0 e=17 |H|=215296 sample of H + 3000 others tested=63000 problems=0
+n=216457 A/k20 fac=[(233, 1), (929, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=1 e=25 |H|=215296 sample of H + 3000 others tested=63000 problems=0
+n=216457 A/k40 fac=[(233, 1), (929, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=3 e=41 |H|=215296 sample of H + 3000 others tested=63000 problems=0
+n=216457 A/k64 fac=[(233, 1), (929, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=6 e=65 |H|=215296 sample of H + 3000 others tested=63000 problems=0
+n=216457 A/k8 fac=[(233, 1), (929, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=0 e=17 |H|=215296 sample of H + 3000 others tested=63000 problems=0
+n=304921 -J/k128 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=5 r=7 e=129 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-225.67 vs -129 problems=0
+n=304921 -J/k2 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=1 r=0 e=17 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-28.27 vs -17 problems=0
+n=304921 -J/k20 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=1 r=1 e=23 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-40.32 vs -23 problems=0
+n=304921 -J/k40 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=2 r=1 e=40 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-68.58 vs -40 problems=0
+n=304921 -J/k64 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=2 r=5 e=65 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-116.78 vs -65 problems=0
+n=304921 -J/k8 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=1 r=0 e=17 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-28.27 vs -17 problems=0
+n=304921 -S/k128 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=5 r=7 e=129 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-225.67 vs -129 problems=0
+n=304921 -S/k2 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=1 r=0 e=17 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-28.27 vs -17 problems=0
+n=304921 -S/k20 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=1 r=1 e=23 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-40.32 vs -23 problems=0
+n=304921 -S/k40 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=2 r=1 e=40 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-68.58 vs -40 problems=0
+n=304921 -S/k64 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=2 r=5 e=65 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-116.78 vs -65 problems=0
+n=304921 -S/k8 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=1 r=0 e=17 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-28.27 vs -17 problems=0
+n=304921 A/k128 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=5 r=7 e=129 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-225.67 vs -129 problems=0
+n=304921 A/k2 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=1 r=0 e=17 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-28.27 vs -17 problems=0
+n=304921 A/k20 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=1 r=1 e=23 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-40.32 vs -23 problems=0
+n=304921 A/k40 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=2 r=1 e=40 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-68.58 vs -40 problems=0
+n=304921 A/k64 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=2 r=5 e=65 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-116.78 vs -65 problems=0
+n=304921 A/k8 fac=[(73, 1), (4177, 1)] chain=0 sa=[(2, 3), (3, 2)] ta=[] D=72 R=1 r=0 e=17 |H|=20736 all of H + 3000 others tested=23736 acc=144 Pr_ring=3.095e-09 b1=3.100e-09 b2=1.389e-02 Pr_scalar=2.361e-04 log2Pr_total=-28.27 vs -17 problems=0
+n=320167 -S/k128 fac=[(127, 1), (2521, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=8 r=33 e=129 |H|=254016 sample of H + 3000 others tested=63000 problems=0
+n=320167 -S/k2 fac=[(127, 1), (2521, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=254016 sample of H + 3000 others tested=63000 problems=0
+n=320167 -S/k20 fac=[(127, 1), (2521, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=2 r=5 e=23 |H|=254016 sample of H + 3000 others tested=63000 problems=0
+n=320167 -S/k40 fac=[(127, 1), (2521, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=3 r=10 e=42 |H|=254016 sample of H + 3000 others tested=63000 problems=0
+n=320167 -S/k64 fac=[(127, 1), (2521, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=4 r=17 e=65 |H|=254016 sample of H + 3000 others tested=63000 problems=0
+n=320167 -S/k8 fac=[(127, 1), (2521, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=2 e=10 |H|=254016 sample of H + 3000 others tested=63000 problems=0
+n=320167 A/k2 fac=[(127, 1), (2521, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=254016 sample of H + 3000 others tested=63000 problems=0
+n=320167 A/k8 fac=[(127, 1), (2521, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=2 e=10 |H|=254016 sample of H + 3000 others tested=63000 problems=0
+n=458989 -S/k128 fac=[(277, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=7 r=1 e=129 |H|=304704 sample of H + 3000 others tested=63000 problems=0
+n=458989 -S/k2 fac=[(277, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=0 e=17 |H|=304704 sample of H + 3000 others tested=63000 problems=0
+n=458989 -S/k20 fac=[(277, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=1 e=24 |H|=304704 sample of H + 3000 others tested=63000 problems=0
+n=458989 -S/k40 fac=[(277, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=2 r=1 e=41 |H|=304704 sample of H + 3000 others tested=63000 problems=0
+n=458989 -S/k64 fac=[(277, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=3 r=2 e=65 |H|=304704 sample of H + 3000 others tested=63000 problems=0
+n=458989 -S/k8 fac=[(277, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=0 e=17 |H|=304704 sample of H + 3000 others tested=63000 problems=0
+n=458989 A/k2 fac=[(277, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=0 e=17 |H|=304704 sample of H + 3000 others tested=63000 problems=0
+n=458989 A/k20 fac=[(277, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=1 e=24 |H|=304704 sample of H + 3000 others tested=63000 problems=0
+n=458989 A/k40 fac=[(277, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=2 r=1 e=41 |H|=304704 sample of H + 3000 others tested=63000 problems=0
+n=458989 A/k64 fac=[(277, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=3 r=2 e=65 |H|=304704 sample of H + 3000 others tested=63000 problems=0
+n=458989 A/k8 fac=[(277, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=0 e=17 |H|=304704 sample of H + 3000 others tested=63000 problems=0
+n=489997 -S/k128 fac=[(157, 1), (3121, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=7 r=2 e=128 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=489997 -S/k2 fac=[(157, 1), (3121, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=16 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=489997 -S/k20 fac=[(157, 1), (3121, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=1 e=22 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=489997 -S/k40 fac=[(157, 1), (3121, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=2 r=2 e=44 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=489997 -S/k64 fac=[(157, 1), (3121, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=4 r=0 e=66 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=489997 -S/k8 fac=[(157, 1), (3121, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=16 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=489997 A/k2 fac=[(157, 1), (3121, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=16 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=489997 A/k20 fac=[(157, 1), (3121, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=1 e=22 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=489997 A/k40 fac=[(157, 1), (3121, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=2 r=2 e=44 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=489997 A/k8 fac=[(157, 1), (3121, 1)] chain=0 sa=[(2, 2), (13, 1)] ta=[] D=52 R=1 r=0 e=16 |H|=97344 sample of H + 3000 others tested=63000 problems=0
+n=497503 -S/k128 fac=[(499, 1), (997, 1)] chain=0 sa=[(2, 1), (83, 1)] ta=[] D=166 R=1 r=15 e=129 |H|=992016 sample of H + 3000 others tested=63000 problems=0
+n=497503 -S/k2 fac=[(499, 1), (997, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=992016 sample of H + 3000 others tested=63000 problems=0
+n=497503 -S/k20 fac=[(499, 1), (997, 1)] chain=0 sa=[(2, 1), (83, 1)] ta=[] D=166 R=1 r=1 e=25 |H|=992016 sample of H + 3000 others tested=63000 problems=0
+n=497503 -S/k40 fac=[(499, 1), (997, 1)] chain=0 sa=[(2, 1), (83, 1)] ta=[] D=166 R=1 r=3 e=40 |H|=992016 sample of H + 3000 others tested=63000 problems=0
+n=497503 -S/k64 fac=[(499, 1), (997, 1)] chain=0 sa=[(2, 1), (83, 1)] ta=[] D=166 R=2 r=4 e=66 |H|=992016 sample of H + 3000 others tested=63000 problems=0
+n=497503 -S/k8 fac=[(499, 1), (997, 1)] chain=0 sa=[(2, 1), (83, 1)] ta=[] D=166 R=1 r=0 e=18 |H|=992016 sample of H + 3000 others tested=63000 problems=0
+n=497503 A/k128 fac=[(499, 1), (997, 1)] chain=0 sa=[(2, 1), (83, 1)] ta=[] D=166 R=1 r=15 e=129 |H|=992016 sample of H + 3000 others tested=63000 problems=0
+n=497503 A/k2 fac=[(499, 1), (997, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=992016 sample of H + 3000 others tested=63000 problems=0
+n=497503 A/k20 fac=[(499, 1), (997, 1)] chain=0 sa=[(2, 1), (83, 1)] ta=[] D=166 R=1 r=1 e=25 |H|=992016 sample of H + 3000 others tested=63000 problems=0
+n=497503 A/k40 fac=[(499, 1), (997, 1)] chain=0 sa=[(2, 1), (83, 1)] ta=[] D=166 R=1 r=3 e=40 |H|=992016 sample of H + 3000 others tested=63000 problems=0
+n=497503 A/k64 fac=[(499, 1), (997, 1)] chain=0 sa=[(2, 1), (83, 1)] ta=[] D=166 R=2 r=4 e=66 |H|=992016 sample of H + 3000 others tested=63000 problems=0
+n=497503 A/k8 fac=[(499, 1), (997, 1)] chain=0 sa=[(2, 1), (83, 1)] ta=[] D=166 R=1 r=0 e=18 |H|=992016 sample of H + 3000 others tested=63000 problems=0
+n=665281 -J/k128 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=7 r=2 e=131 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 -J/k2 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=1 r=0 e=17 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 -J/k20 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=1 r=1 e=23 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 -J/k40 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=1 r=4 e=41 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 -J/k64 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=4 r=0 e=68 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 -J/k8 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=1 r=0 e=17 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 -S/k128 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=7 r=2 e=131 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 -S/k2 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=1 r=0 e=17 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 -S/k20 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=1 r=1 e=23 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 -S/k40 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=1 r=4 e=41 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 -S/k64 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=4 r=0 e=68 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 -S/k8 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=1 r=0 e=17 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 A/k128 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=7 r=2 e=131 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 A/k2 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=1 r=0 e=17 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 A/k20 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=1 r=1 e=23 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 A/k40 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=1 r=4 e=41 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 A/k64 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=4 r=0 e=68 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=665281 A/k8 fac=[(577, 1), (1153, 1)] chain=0 sa=[(2, 6)] ta=[] D=64 R=1 r=0 e=17 |H|=1327104 sample of H + 3000 others tested=63000 problems=0
+n=973241 -S/k128 fac=[(233, 1), (4177, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=14 e=128 |H|=17438976 sample of H + 3000 others tested=63000 problems=0
+n=973241 -S/k2 fac=[(233, 1), (4177, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=0 e=18 |H|=17438976 sample of H + 3000 others tested=63000 problems=0
+n=973241 -S/k20 fac=[(233, 1), (4177, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=1 e=26 |H|=17438976 sample of H + 3000 others tested=63000 problems=0
+n=973241 -S/k40 fac=[(233, 1), (4177, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=3 e=42 |H|=17438976 sample of H + 3000 others tested=63000 problems=0
+n=973241 -S/k64 fac=[(233, 1), (4177, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=6 e=66 |H|=17438976 sample of H + 3000 others tested=63000 problems=0
+n=973241 -S/k8 fac=[(233, 1), (4177, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=0 e=18 |H|=17438976 sample of H + 3000 others tested=63000 problems=0
+n=973241 A/k2 fac=[(233, 1), (4177, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=0 e=18 |H|=17438976 sample of H + 3000 others tested=63000 problems=0
+n=973241 A/k20 fac=[(233, 1), (4177, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=1 e=26 |H|=17438976 sample of H + 3000 others tested=63000 problems=0
+n=973241 A/k40 fac=[(233, 1), (4177, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=3 e=42 |H|=17438976 sample of H + 3000 others tested=63000 problems=0
+n=973241 A/k64 fac=[(233, 1), (4177, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=6 e=66 |H|=17438976 sample of H + 3000 others tested=63000 problems=0
+n=973241 A/k8 fac=[(233, 1), (4177, 1)] chain=0 sa=[(2, 3), (29, 1)] ta=[] D=232 R=1 r=0 e=18 |H|=17438976 sample of H + 3000 others tested=63000 problems=0
+n=1373653 -S/k128 fac=[(829, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=7 r=0 e=129 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=1373653 -S/k2 fac=[(829, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=0 e=18 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=1373653 -S/k20 fac=[(829, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=1 e=25 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=1373653 -S/k40 fac=[(829, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=2 r=1 e=43 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=1373653 -S/k64 fac=[(829, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=7 e=64 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=1373653 -S/k8 fac=[(829, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=0 e=18 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=1373653 A/k128 fac=[(829, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=7 r=0 e=129 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=1373653 A/k2 fac=[(829, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=0 e=18 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=1373653 A/k20 fac=[(829, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=1 e=25 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=1373653 A/k40 fac=[(829, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=2 r=1 e=43 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=1373653 A/k64 fac=[(829, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=7 e=64 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=1373653 A/k8 fac=[(829, 1), (1657, 1)] chain=0 sa=[(2, 2), (23, 1)] ta=[] D=92 R=1 r=0 e=18 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=1441091 -J/k128 fac=[(347, 1), (4153, 1)] chain=1 sa=[(2, 1), (173, 1)] ta=[(2, 2)] D=692 R=1 r=13 e=131 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 -J/k2 fac=[(347, 1), (4153, 1)] chain=1 sa=[(2, 1)] ta=[(2, 2)] D=4 R=1 r=0 e=7 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 -J/k20 fac=[(347, 1), (4153, 1)] chain=1 sa=[(2, 1), (173, 1)] ta=[(2, 2)] D=692 R=1 r=0 e=21 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 -J/k40 fac=[(347, 1), (4153, 1)] chain=1 sa=[(2, 1), (173, 1)] ta=[(2, 2)] D=692 R=1 r=3 e=46 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 -J/k64 fac=[(347, 1), (4153, 1)] chain=1 sa=[(2, 1), (173, 1)] ta=[(2, 2)] D=692 R=1 r=6 e=72 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 -J/k8 fac=[(347, 1), (4153, 1)] chain=1 sa=[(2, 1), (173, 1)] ta=[(2, 2)] D=692 R=1 r=0 e=21 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 -S/k128 fac=[(347, 1), (4153, 1)] chain=0 sa=[(2, 1), (173, 1)] ta=[] D=346 R=1 r=13 e=130 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 -S/k2 fac=[(347, 1), (4153, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 -S/k20 fac=[(347, 1), (4153, 1)] chain=0 sa=[(2, 1), (173, 1)] ta=[] D=346 R=1 r=0 e=20 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 -S/k40 fac=[(347, 1), (4153, 1)] chain=0 sa=[(2, 1), (173, 1)] ta=[] D=346 R=2 r=0 e=40 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 -S/k64 fac=[(347, 1), (4153, 1)] chain=0 sa=[(2, 1), (173, 1)] ta=[] D=346 R=2 r=3 e=66 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 -S/k8 fac=[(347, 1), (4153, 1)] chain=0 sa=[(2, 1), (173, 1)] ta=[] D=346 R=1 r=0 e=20 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 A/k128 fac=[(347, 1), (4153, 1)] chain=0 sa=[(2, 1), (173, 1)] ta=[] D=346 R=1 r=13 e=130 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 A/k2 fac=[(347, 1), (4153, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 A/k20 fac=[(347, 1), (4153, 1)] chain=0 sa=[(2, 1), (173, 1)] ta=[] D=346 R=1 r=0 e=20 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 A/k40 fac=[(347, 1), (4153, 1)] chain=0 sa=[(2, 1), (173, 1)] ta=[] D=346 R=2 r=0 e=40 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 A/k64 fac=[(347, 1), (4153, 1)] chain=0 sa=[(2, 1), (173, 1)] ta=[] D=346 R=2 r=3 e=66 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1441091 A/k8 fac=[(347, 1), (4153, 1)] chain=0 sa=[(2, 1), (173, 1)] ta=[] D=346 R=1 r=0 e=20 |H|=17239104 sample of H + 3000 others tested=63000 problems=0
+n=1509709 -S/k128 fac=[(389, 1), (3881, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=1 r=13 e=132 |H|=15054400 sample of H + 3000 others tested=63000 problems=0
+n=1509709 -S/k2 fac=[(389, 1), (3881, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=7 |H|=15054400 sample of H + 3000 others tested=63000 problems=0
+n=1509709 -S/k20 fac=[(389, 1), (3881, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=1 r=0 e=20 |H|=15054400 sample of H + 3000 others tested=63000 problems=0
+n=1509709 -S/k40 fac=[(389, 1), (3881, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=2 r=0 e=41 |H|=15054400 sample of H + 3000 others tested=63000 problems=0
+n=1509709 -S/k64 fac=[(389, 1), (3881, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=2 r=3 e=66 |H|=15054400 sample of H + 3000 others tested=63000 problems=0
+n=1509709 -S/k8 fac=[(389, 1), (3881, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=1 r=0 e=20 |H|=15054400 sample of H + 3000 others tested=63000 problems=0
+n=1509709 A/k2 fac=[(389, 1), (3881, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=7 |H|=15054400 sample of H + 3000 others tested=63000 problems=0
+n=1509709 A/k20 fac=[(389, 1), (3881, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=1 r=0 e=20 |H|=15054400 sample of H + 3000 others tested=63000 problems=0
+n=1509709 A/k40 fac=[(389, 1), (3881, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=2 r=0 e=41 |H|=15054400 sample of H + 3000 others tested=63000 problems=0
+n=1509709 A/k64 fac=[(389, 1), (3881, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=2 r=3 e=66 |H|=15054400 sample of H + 3000 others tested=63000 problems=0
+n=1509709 A/k8 fac=[(389, 1), (3881, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=1 r=0 e=20 |H|=15054400 sample of H + 3000 others tested=63000 problems=0
+n=1530787 -J/k128 fac=[(619, 1), (2473, 1)] chain=1 sa=[(2, 1), (3, 1), (103, 1)] ta=[(2, 2)] D=1236 R=1 r=12 e=133 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 -J/k2 fac=[(619, 1), (2473, 1)] chain=1 sa=[(2, 1), (3, 1)] ta=[(2, 2)] D=12 R=1 r=0 e=11 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 -J/k20 fac=[(619, 1), (2473, 1)] chain=1 sa=[(2, 1), (3, 1), (103, 1)] ta=[(2, 2)] D=1236 R=1 r=0 e=22 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 -J/k40 fac=[(619, 1), (2473, 1)] chain=1 sa=[(2, 1), (3, 1), (103, 1)] ta=[(2, 2)] D=1236 R=1 r=2 e=40 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 -J/k64 fac=[(619, 1), (2473, 1)] chain=1 sa=[(2, 1), (3, 1), (103, 1)] ta=[(2, 2)] D=1236 R=1 r=5 e=68 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 -J/k8 fac=[(619, 1), (2473, 1)] chain=1 sa=[(2, 1), (3, 1)] ta=[(2, 2)] D=12 R=1 r=0 e=11 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 -S/k128 fac=[(619, 1), (2473, 1)] chain=0 sa=[(2, 1), (3, 1), (103, 1)] ta=[] D=618 R=1 r=12 e=132 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 -S/k2 fac=[(619, 1), (2473, 1)] chain=0 sa=[(2, 1), (3, 1)] ta=[] D=6 R=1 r=0 e=8 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 -S/k20 fac=[(619, 1), (2473, 1)] chain=0 sa=[(2, 1), (3, 1), (103, 1)] ta=[] D=618 R=1 r=0 e=21 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 -S/k40 fac=[(619, 1), (2473, 1)] chain=0 sa=[(2, 1), (3, 1), (103, 1)] ta=[] D=618 R=2 r=0 e=42 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 -S/k64 fac=[(619, 1), (2473, 1)] chain=0 sa=[(2, 1), (3, 1), (103, 1)] ta=[] D=618 R=1 r=5 e=67 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 -S/k8 fac=[(619, 1), (2473, 1)] chain=0 sa=[(2, 1), (3, 1)] ta=[] D=6 R=1 r=0 e=8 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 A/k128 fac=[(619, 1), (2473, 1)] chain=0 sa=[(2, 1), (3, 1), (103, 1)] ta=[] D=618 R=1 r=12 e=132 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 A/k2 fac=[(619, 1), (2473, 1)] chain=0 sa=[(2, 1), (3, 1)] ta=[] D=6 R=1 r=0 e=8 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 A/k20 fac=[(619, 1), (2473, 1)] chain=0 sa=[(2, 1), (3, 1), (103, 1)] ta=[] D=618 R=1 r=0 e=21 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 A/k40 fac=[(619, 1), (2473, 1)] chain=0 sa=[(2, 1), (3, 1), (103, 1)] ta=[] D=618 R=2 r=0 e=42 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 A/k64 fac=[(619, 1), (2473, 1)] chain=0 sa=[(2, 1), (3, 1), (103, 1)] ta=[] D=618 R=1 r=5 e=67 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1530787 A/k8 fac=[(619, 1), (2473, 1)] chain=0 sa=[(2, 1), (3, 1)] ta=[] D=6 R=1 r=0 e=8 |H|=6110784 sample of H + 3000 others tested=63000 problems=0
+n=1590751 -S/k128 fac=[(631, 1), (2521, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 1)] ta=[] D=126 R=5 r=5 e=129 |H|=6350400 sample of H + 3000 others tested=63000 problems=0
+n=1590751 -S/k2 fac=[(631, 1), (2521, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 1)] ta=[] D=126 R=1 r=0 e=18 |H|=6350400 sample of H + 3000 others tested=63000 problems=0
+n=1590751 -S/k20 fac=[(631, 1), (2521, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 1)] ta=[] D=126 R=1 r=1 e=25 |H|=6350400 sample of H + 3000 others tested=63000 problems=0
+n=1590751 -S/k40 fac=[(631, 1), (2521, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 1)] ta=[] D=126 R=2 r=1 e=44 |H|=6350400 sample of H + 3000 others tested=63000 problems=0
+n=1590751 -S/k64 fac=[(631, 1), (2521, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 1)] ta=[] D=126 R=2 r=4 e=65 |H|=6350400 sample of H + 3000 others tested=63000 problems=0
+n=1590751 -S/k8 fac=[(631, 1), (2521, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 1)] ta=[] D=126 R=1 r=0 e=18 |H|=6350400 sample of H + 3000 others tested=63000 problems=0
+n=1590751 A/k128 fac=[(631, 1), (2521, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 1)] ta=[] D=126 R=5 r=5 e=129 |H|=6350400 sample of H + 3000 others tested=63000 problems=0
+n=1590751 A/k2 fac=[(631, 1), (2521, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 1)] ta=[] D=126 R=1 r=0 e=18 |H|=6350400 sample of H + 3000 others tested=63000 problems=0
+n=1590751 A/k20 fac=[(631, 1), (2521, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 1)] ta=[] D=126 R=1 r=1 e=25 |H|=6350400 sample of H + 3000 others tested=63000 problems=0
+n=1590751 A/k40 fac=[(631, 1), (2521, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 1)] ta=[] D=126 R=2 r=1 e=44 |H|=6350400 sample of H + 3000 others tested=63000 problems=0
+n=1590751 A/k64 fac=[(631, 1), (2521, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 1)] ta=[] D=126 R=2 r=4 e=65 |H|=6350400 sample of H + 3000 others tested=63000 problems=0
+n=1590751 A/k8 fac=[(631, 1), (2521, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 1)] ta=[] D=126 R=1 r=0 e=18 |H|=6350400 sample of H + 3000 others tested=63000 problems=0
+n=1809697 -S/k128 fac=[(673, 1), (2689, 1)] chain=0 sa=[(2, 5), (3, 1), (7, 1)] ta=[] D=672 R=1 r=12 e=134 |H|=1806336 sample of H + 3000 others tested=63000 problems=0
+n=1809697 -S/k2 fac=[(673, 1), (2689, 1)] chain=0 sa=[(2, 5), (3, 1), (7, 1)] ta=[] D=672 R=1 r=0 e=21 |H|=1806336 sample of H + 3000 others tested=63000 problems=0
+n=1809697 -S/k20 fac=[(673, 1), (2689, 1)] chain=0 sa=[(2, 5), (3, 1), (7, 1)] ta=[] D=672 R=1 r=0 e=21 |H|=1806336 sample of H + 3000 others tested=63000 problems=0
+n=1809697 -S/k40 fac=[(673, 1), (2689, 1)] chain=0 sa=[(2, 5), (3, 1), (7, 1)] ta=[] D=672 R=1 r=2 e=40 |H|=1806336 sample of H + 3000 others tested=63000 problems=0
+n=1809697 -S/k64 fac=[(673, 1), (2689, 1)] chain=0 sa=[(2, 5), (3, 1), (7, 1)] ta=[] D=672 R=1 r=5 e=68 |H|=1806336 sample of H + 3000 others tested=63000 problems=0
+n=1809697 -S/k8 fac=[(673, 1), (2689, 1)] chain=0 sa=[(2, 5), (3, 1), (7, 1)] ta=[] D=672 R=1 r=0 e=21 |H|=1806336 sample of H + 3000 others tested=63000 problems=0
+n=1809697 A/k2 fac=[(673, 1), (2689, 1)] chain=0 sa=[(2, 5), (3, 1), (7, 1)] ta=[] D=672 R=1 r=0 e=21 |H|=1806336 sample of H + 3000 others tested=63000 problems=0
+n=1809697 A/k20 fac=[(673, 1), (2689, 1)] chain=0 sa=[(2, 5), (3, 1), (7, 1)] ta=[] D=672 R=1 r=0 e=21 |H|=1806336 sample of H + 3000 others tested=63000 problems=0
+n=1809697 A/k40 fac=[(673, 1), (2689, 1)] chain=0 sa=[(2, 5), (3, 1), (7, 1)] ta=[] D=672 R=1 r=2 e=40 |H|=1806336 sample of H + 3000 others tested=63000 problems=0
+n=1809697 A/k8 fac=[(673, 1), (2689, 1)] chain=0 sa=[(2, 5), (3, 1), (7, 1)] ta=[] D=672 R=1 r=0 e=21 |H|=1806336 sample of H + 3000 others tested=63000 problems=0
+n=1811573 -S/k128 fac=[(389, 1), (4657, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=1 r=13 e=132 |H|=5419584 sample of H + 3000 others tested=63000 problems=0
+n=1811573 -S/k2 fac=[(389, 1), (4657, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=7 |H|=5419584 sample of H + 3000 others tested=63000 problems=0
+n=1811573 -S/k20 fac=[(389, 1), (4657, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=1 r=0 e=20 |H|=5419584 sample of H + 3000 others tested=63000 problems=0
+n=1811573 -S/k40 fac=[(389, 1), (4657, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=2 r=0 e=41 |H|=5419584 sample of H + 3000 others tested=63000 problems=0
+n=1811573 -S/k64 fac=[(389, 1), (4657, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=2 r=3 e=66 |H|=5419584 sample of H + 3000 others tested=63000 problems=0
+n=1811573 -S/k8 fac=[(389, 1), (4657, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=1 r=0 e=20 |H|=5419584 sample of H + 3000 others tested=63000 problems=0
+n=1811573 A/k128 fac=[(389, 1), (4657, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=1 r=13 e=132 |H|=5419584 sample of H + 3000 others tested=63000 problems=0
+n=1811573 A/k2 fac=[(389, 1), (4657, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=7 |H|=5419584 sample of H + 3000 others tested=63000 problems=0
+n=1811573 A/k20 fac=[(389, 1), (4657, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=1 r=0 e=20 |H|=5419584 sample of H + 3000 others tested=63000 problems=0
+n=1811573 A/k40 fac=[(389, 1), (4657, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=2 r=0 e=41 |H|=5419584 sample of H + 3000 others tested=63000 problems=0
+n=1811573 A/k64 fac=[(389, 1), (4657, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=2 r=3 e=66 |H|=5419584 sample of H + 3000 others tested=63000 problems=0
+n=1811573 A/k8 fac=[(389, 1), (4657, 1)] chain=0 sa=[(2, 2), (97, 1)] ta=[] D=388 R=1 r=0 e=20 |H|=5419584 sample of H + 3000 others tested=63000 problems=0
+n=1987021 -S/k128 fac=[(997, 1), (1993, 1)] chain=0 sa=[(2, 2), (83, 1)] ta=[] D=332 R=1 r=13 e=129 |H|=3968064 sample of H + 3000 others tested=63000 problems=0
+n=1987021 -S/k2 fac=[(997, 1), (1993, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=7 |H|=3968064 sample of H + 3000 others tested=63000 problems=0
+n=1987021 -S/k20 fac=[(997, 1), (1993, 1)] chain=0 sa=[(2, 2), (83, 1)] ta=[] D=332 R=1 r=0 e=20 |H|=3968064 sample of H + 3000 others tested=63000 problems=0
+n=1987021 -S/k40 fac=[(997, 1), (1993, 1)] chain=0 sa=[(2, 2), (83, 1)] ta=[] D=332 R=2 r=0 e=40 |H|=3968064 sample of H + 3000 others tested=63000 problems=0
+n=1987021 -S/k64 fac=[(997, 1), (1993, 1)] chain=0 sa=[(2, 2), (83, 1)] ta=[] D=332 R=2 r=3 e=65 |H|=3968064 sample of H + 3000 others tested=63000 problems=0
+n=1987021 -S/k8 fac=[(997, 1), (1993, 1)] chain=0 sa=[(2, 2), (83, 1)] ta=[] D=332 R=1 r=0 e=20 |H|=3968064 sample of H + 3000 others tested=63000 problems=0
+n=1987021 A/k128 fac=[(997, 1), (1993, 1)] chain=0 sa=[(2, 2), (83, 1)] ta=[] D=332 R=1 r=13 e=129 |H|=3968064 sample of H + 3000 others tested=63000 problems=0
+n=1987021 A/k2 fac=[(997, 1), (1993, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=7 |H|=3968064 sample of H + 3000 others tested=63000 problems=0
+n=1987021 A/k20 fac=[(997, 1), (1993, 1)] chain=0 sa=[(2, 2), (83, 1)] ta=[] D=332 R=1 r=0 e=20 |H|=3968064 sample of H + 3000 others tested=63000 problems=0
+n=1987021 A/k40 fac=[(997, 1), (1993, 1)] chain=0 sa=[(2, 2), (83, 1)] ta=[] D=332 R=2 r=0 e=40 |H|=3968064 sample of H + 3000 others tested=63000 problems=0
+n=1987021 A/k64 fac=[(997, 1), (1993, 1)] chain=0 sa=[(2, 2), (83, 1)] ta=[] D=332 R=2 r=3 e=65 |H|=3968064 sample of H + 3000 others tested=63000 problems=0
+n=1987021 A/k8 fac=[(997, 1), (1993, 1)] chain=0 sa=[(2, 2), (83, 1)] ta=[] D=332 R=1 r=0 e=20 |H|=3968064 sample of H + 3000 others tested=63000 problems=0
+n=2284453 -S/k128 fac=[(1069, 1), (2137, 1)] chain=0 sa=[(2, 2), (89, 1)] ta=[] D=356 R=4 r=5 e=128 |H|=4562496 sample of H + 3000 others tested=63000 problems=0
+n=2284453 -S/k2 fac=[(1069, 1), (2137, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=7 |H|=4562496 sample of H + 3000 others tested=63000 problems=0
+n=2284453 -S/k20 fac=[(1069, 1), (2137, 1)] chain=0 sa=[(2, 2), (89, 1)] ta=[] D=356 R=1 r=0 e=21 |H|=4562496 sample of H + 3000 others tested=63000 problems=0
+n=2284453 -S/k40 fac=[(1069, 1), (2137, 1)] chain=0 sa=[(2, 2), (89, 1)] ta=[] D=356 R=2 r=0 e=42 |H|=4562496 sample of H + 3000 others tested=63000 problems=0
+n=2284453 -S/k64 fac=[(1069, 1), (2137, 1)] chain=0 sa=[(2, 2), (89, 1)] ta=[] D=356 R=3 r=0 e=64 |H|=4562496 sample of H + 3000 others tested=63000 problems=0
+n=2284453 -S/k8 fac=[(1069, 1), (2137, 1)] chain=0 sa=[(2, 2), (89, 1)] ta=[] D=356 R=1 r=0 e=21 |H|=4562496 sample of H + 3000 others tested=63000 problems=0
+n=2284453 A/k128 fac=[(1069, 1), (2137, 1)] chain=0 sa=[(2, 2), (89, 1)] ta=[] D=356 R=4 r=5 e=128 |H|=4562496 sample of H + 3000 others tested=63000 problems=0
+n=2284453 A/k2 fac=[(1069, 1), (2137, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=7 |H|=4562496 sample of H + 3000 others tested=63000 problems=0
+n=2284453 A/k20 fac=[(1069, 1), (2137, 1)] chain=0 sa=[(2, 2), (89, 1)] ta=[] D=356 R=1 r=0 e=21 |H|=4562496 sample of H + 3000 others tested=63000 problems=0
+n=2284453 A/k40 fac=[(1069, 1), (2137, 1)] chain=0 sa=[(2, 2), (89, 1)] ta=[] D=356 R=2 r=0 e=42 |H|=4562496 sample of H + 3000 others tested=63000 problems=0
+n=2284453 A/k64 fac=[(1069, 1), (2137, 1)] chain=0 sa=[(2, 2), (89, 1)] ta=[] D=356 R=3 r=0 e=64 |H|=4562496 sample of H + 3000 others tested=63000 problems=0
+n=2284453 A/k8 fac=[(1069, 1), (2137, 1)] chain=0 sa=[(2, 2), (89, 1)] ta=[] D=356 R=1 r=0 e=21 |H|=4562496 sample of H + 3000 others tested=63000 problems=0
+n=2387797 -S/k128 fac=[(773, 1), (3089, 1)] chain=0 sa=[(2, 2), (193, 1)] ta=[] D=772 R=1 r=11 e=128 |H|=2383936 sample of H + 3000 others tested=63000 problems=0
+n=2387797 -S/k2 fac=[(773, 1), (3089, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=7 |H|=2383936 sample of H + 3000 others tested=63000 problems=0
+n=2387797 -S/k20 fac=[(773, 1), (3089, 1)] chain=0 sa=[(2, 2), (193, 1)] ta=[] D=772 R=1 r=0 e=22 |H|=2383936 sample of H + 3000 others tested=63000 problems=0
+n=2387797 -S/k40 fac=[(773, 1), (3089, 1)] chain=0 sa=[(2, 2), (193, 1)] ta=[] D=772 R=1 r=2 e=41 |H|=2383936 sample of H + 3000 others tested=63000 problems=0
+n=2387797 -S/k64 fac=[(773, 1), (3089, 1)] chain=0 sa=[(2, 2), (193, 1)] ta=[] D=772 R=2 r=2 e=64 |H|=2383936 sample of H + 3000 others tested=63000 problems=0
+n=2387797 -S/k8 fac=[(773, 1), (3089, 1)] chain=0 sa=[(2, 2), (193, 1)] ta=[] D=772 R=1 r=0 e=22 |H|=2383936 sample of H + 3000 others tested=63000 problems=0
+n=2387797 A/k128 fac=[(773, 1), (3089, 1)] chain=0 sa=[(2, 2), (193, 1)] ta=[] D=772 R=1 r=11 e=128 |H|=2383936 sample of H + 3000 others tested=63000 problems=0
+n=2387797 A/k2 fac=[(773, 1), (3089, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=7 |H|=2383936 sample of H + 3000 others tested=63000 problems=0
+n=2387797 A/k20 fac=[(773, 1), (3089, 1)] chain=0 sa=[(2, 2), (193, 1)] ta=[] D=772 R=1 r=0 e=22 |H|=2383936 sample of H + 3000 others tested=63000 problems=0
+n=2387797 A/k40 fac=[(773, 1), (3089, 1)] chain=0 sa=[(2, 2), (193, 1)] ta=[] D=772 R=1 r=2 e=41 |H|=2383936 sample of H + 3000 others tested=63000 problems=0
+n=2387797 A/k64 fac=[(773, 1), (3089, 1)] chain=0 sa=[(2, 2), (193, 1)] ta=[] D=772 R=2 r=2 e=64 |H|=2383936 sample of H + 3000 others tested=63000 problems=0
+n=2387797 A/k8 fac=[(773, 1), (3089, 1)] chain=0 sa=[(2, 2), (193, 1)] ta=[] D=772 R=1 r=0 e=22 |H|=2383936 sample of H + 3000 others tested=63000 problems=0
+n=2746477 -S/k128 fac=[(829, 1), (3313, 1)] chain=0 sa=[(2, 2), (3, 2), (23, 1)] ta=[] D=828 R=1 r=11 e=129 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=2746477 -S/k2 fac=[(829, 1), (3313, 1)] chain=0 sa=[(2, 2), (3, 2), (23, 1)] ta=[] D=828 R=1 r=0 e=22 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=2746477 -S/k20 fac=[(829, 1), (3313, 1)] chain=0 sa=[(2, 2), (3, 2), (23, 1)] ta=[] D=828 R=1 r=0 e=22 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=2746477 -S/k40 fac=[(829, 1), (3313, 1)] chain=0 sa=[(2, 2), (3, 2), (23, 1)] ta=[] D=828 R=1 r=2 e=42 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=2746477 -S/k64 fac=[(829, 1), (3313, 1)] chain=0 sa=[(2, 2), (3, 2), (23, 1)] ta=[] D=828 R=2 r=2 e=64 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=2746477 -S/k8 fac=[(829, 1), (3313, 1)] chain=0 sa=[(2, 2), (3, 2), (23, 1)] ta=[] D=828 R=1 r=0 e=22 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=2746477 A/k128 fac=[(829, 1), (3313, 1)] chain=0 sa=[(2, 2), (3, 2), (23, 1)] ta=[] D=828 R=1 r=11 e=129 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=2746477 A/k2 fac=[(829, 1), (3313, 1)] chain=0 sa=[(2, 2), (3, 2), (23, 1)] ta=[] D=828 R=1 r=0 e=22 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=2746477 A/k20 fac=[(829, 1), (3313, 1)] chain=0 sa=[(2, 2), (3, 2), (23, 1)] ta=[] D=828 R=1 r=0 e=22 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=2746477 A/k40 fac=[(829, 1), (3313, 1)] chain=0 sa=[(2, 2), (3, 2), (23, 1)] ta=[] D=828 R=1 r=2 e=42 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=2746477 A/k64 fac=[(829, 1), (3313, 1)] chain=0 sa=[(2, 2), (3, 2), (23, 1)] ta=[] D=828 R=2 r=2 e=64 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=2746477 A/k8 fac=[(829, 1), (3313, 1)] chain=0 sa=[(2, 2), (3, 2), (23, 1)] ta=[] D=828 R=1 r=0 e=22 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=2909197 -J/k128 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=3 r=8 e=129 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 -J/k2 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=7 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 -J/k20 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=1 r=0 e=21 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 -J/k40 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=2 r=0 e=42 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 -J/k64 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=2 r=3 e=66 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 -J/k8 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=1 r=0 e=21 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 -S/k128 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=3 r=8 e=129 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 -S/k2 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=7 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 -S/k20 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=1 r=0 e=21 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 -S/k40 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=2 r=0 e=42 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 -S/k64 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=2 r=3 e=66 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 -S/k8 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=1 r=0 e=21 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 A/k128 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=3 r=8 e=129 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 A/k2 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=7 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 A/k20 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=1 r=0 e=21 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 A/k40 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=2 r=0 e=42 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 A/k64 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=2 r=3 e=66 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=2909197 A/k8 fac=[(293, 1), (9929, 1)] chain=0 sa=[(2, 2), (73, 1)] ta=[] D=292 R=1 r=0 e=21 |H|=341056 sample of H + 3000 others tested=63000 problems=0
+n=3116107 -J/k128 fac=[(883, 1), (3529, 1)] chain=1 sa=[(2, 1), (3, 2), (7, 2)] ta=[(2, 2)] D=1764 R=1 r=11 e=131 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 -J/k2 fac=[(883, 1), (3529, 1)] chain=1 sa=[(2, 1), (3, 2), (7, 2)] ta=[(2, 2)] D=1764 R=1 r=0 e=23 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 -J/k20 fac=[(883, 1), (3529, 1)] chain=1 sa=[(2, 1), (3, 2), (7, 2)] ta=[(2, 2)] D=1764 R=1 r=0 e=23 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 -J/k40 fac=[(883, 1), (3529, 1)] chain=1 sa=[(2, 1), (3, 2), (7, 2)] ta=[(2, 2)] D=1764 R=1 r=2 e=43 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 -J/k64 fac=[(883, 1), (3529, 1)] chain=1 sa=[(2, 1), (3, 2), (7, 2)] ta=[(2, 2)] D=1764 R=1 r=5 e=72 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 -J/k8 fac=[(883, 1), (3529, 1)] chain=1 sa=[(2, 1), (3, 2), (7, 2)] ta=[(2, 2)] D=1764 R=1 r=0 e=23 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 -S/k128 fac=[(883, 1), (3529, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 2)] ta=[] D=882 R=1 r=11 e=130 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 -S/k2 fac=[(883, 1), (3529, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 2)] ta=[] D=882 R=1 r=0 e=22 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 -S/k20 fac=[(883, 1), (3529, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 2)] ta=[] D=882 R=1 r=0 e=22 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 -S/k40 fac=[(883, 1), (3529, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 2)] ta=[] D=882 R=1 r=2 e=42 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 -S/k64 fac=[(883, 1), (3529, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 2)] ta=[] D=882 R=2 r=2 e=65 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 -S/k8 fac=[(883, 1), (3529, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 2)] ta=[] D=882 R=1 r=0 e=22 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 A/k128 fac=[(883, 1), (3529, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 2)] ta=[] D=882 R=1 r=11 e=130 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 A/k2 fac=[(883, 1), (3529, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 2)] ta=[] D=882 R=1 r=0 e=22 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 A/k20 fac=[(883, 1), (3529, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 2)] ta=[] D=882 R=1 r=0 e=22 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 A/k40 fac=[(883, 1), (3529, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 2)] ta=[] D=882 R=1 r=2 e=42 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 A/k64 fac=[(883, 1), (3529, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 2)] ta=[] D=882 R=2 r=2 e=65 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3116107 A/k8 fac=[(883, 1), (3529, 1)] chain=0 sa=[(2, 1), (3, 2), (7, 2)] ta=[] D=882 R=1 r=0 e=22 |H|=12446784 sample of H + 3000 others tested=63000 problems=0
+n=3539101 -S/k128 fac=[(941, 1), (3761, 1)] chain=0 sa=[(2, 2), (47, 1)] ta=[] D=188 R=6 r=1 e=130 |H|=3534400 sample of H + 3000 others tested=63000 problems=0
+n=3539101 -S/k2 fac=[(941, 1), (3761, 1)] chain=0 sa=[(2, 2), (47, 1)] ta=[] D=188 R=1 r=0 e=20 |H|=3534400 sample of H + 3000 others tested=63000 problems=0
+n=3539101 -S/k20 fac=[(941, 1), (3761, 1)] chain=0 sa=[(2, 2), (47, 1)] ta=[] D=188 R=1 r=0 e=20 |H|=3534400 sample of H + 3000 others tested=63000 problems=0
+n=3539101 -S/k40 fac=[(941, 1), (3761, 1)] chain=0 sa=[(2, 2), (47, 1)] ta=[] D=188 R=2 r=0 e=41 |H|=3534400 sample of H + 3000 others tested=63000 problems=0
+n=3539101 -S/k64 fac=[(941, 1), (3761, 1)] chain=0 sa=[(2, 2), (47, 1)] ta=[] D=188 R=1 r=6 e=65 |H|=3534400 sample of H + 3000 others tested=63000 problems=0
+n=3539101 -S/k8 fac=[(941, 1), (3761, 1)] chain=0 sa=[(2, 2), (47, 1)] ta=[] D=188 R=1 r=0 e=20 |H|=3534400 sample of H + 3000 others tested=63000 problems=0
+n=3539101 A/k2 fac=[(941, 1), (3761, 1)] chain=0 sa=[(2, 2), (47, 1)] ta=[] D=188 R=1 r=0 e=20 |H|=3534400 sample of H + 3000 others tested=63000 problems=0
+n=3539101 A/k20 fac=[(941, 1), (3761, 1)] chain=0 sa=[(2, 2), (47, 1)] ta=[] D=188 R=1 r=0 e=20 |H|=3534400 sample of H + 3000 others tested=63000 problems=0
+n=3539101 A/k40 fac=[(941, 1), (3761, 1)] chain=0 sa=[(2, 2), (47, 1)] ta=[] D=188 R=2 r=0 e=41 |H|=3534400 sample of H + 3000 others tested=63000 problems=0
+n=3539101 A/k64 fac=[(941, 1), (3761, 1)] chain=0 sa=[(2, 2), (47, 1)] ta=[] D=188 R=1 r=6 e=65 |H|=3534400 sample of H + 3000 others tested=63000 problems=0
+n=3539101 A/k8 fac=[(941, 1), (3761, 1)] chain=0 sa=[(2, 2), (47, 1)] ta=[] D=188 R=1 r=0 e=20 |H|=3534400 sample of H + 3000 others tested=63000 problems=0
+n=4099439 -S/k128 fac=[(827, 1), (4957, 1)] chain=0 sa=[(2, 1), (59, 1)] ta=[] D=118 R=6 r=2 e=133 |H|=24561936 sample of H + 3000 others tested=63000 problems=0
+n=4099439 -S/k2 fac=[(827, 1), (4957, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=24561936 sample of H + 3000 others tested=63000 problems=0
+n=4099439 -S/k20 fac=[(827, 1), (4957, 1)] chain=0 sa=[(2, 1), (59, 1)] ta=[] D=118 R=1 r=1 e=26 |H|=24561936 sample of H + 3000 others tested=63000 problems=0
+n=4099439 -S/k40 fac=[(827, 1), (4957, 1)] chain=0 sa=[(2, 1), (59, 1)] ta=[] D=118 R=1 r=3 e=40 |H|=24561936 sample of H + 3000 others tested=63000 problems=0
+n=4099439 -S/k64 fac=[(827, 1), (4957, 1)] chain=0 sa=[(2, 1), (59, 1)] ta=[] D=118 R=3 r=1 e=66 |H|=24561936 sample of H + 3000 others tested=63000 problems=0
+n=4099439 -S/k8 fac=[(827, 1), (4957, 1)] chain=0 sa=[(2, 1), (59, 1)] ta=[] D=118 R=1 r=0 e=19 |H|=24561936 sample of H + 3000 others tested=63000 problems=0
+n=4099439 A/k2 fac=[(827, 1), (4957, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=24561936 sample of H + 3000 others tested=63000 problems=0
+n=4099439 A/k20 fac=[(827, 1), (4957, 1)] chain=0 sa=[(2, 1), (59, 1)] ta=[] D=118 R=1 r=1 e=26 |H|=24561936 sample of H + 3000 others tested=63000 problems=0
+n=4099439 A/k40 fac=[(827, 1), (4957, 1)] chain=0 sa=[(2, 1), (59, 1)] ta=[] D=118 R=1 r=3 e=40 |H|=24561936 sample of H + 3000 others tested=63000 problems=0
+n=4099439 A/k64 fac=[(827, 1), (4957, 1)] chain=0 sa=[(2, 1), (59, 1)] ta=[] D=118 R=3 r=1 e=66 |H|=24561936 sample of H + 3000 others tested=63000 problems=0
+n=4099439 A/k8 fac=[(827, 1), (4957, 1)] chain=0 sa=[(2, 1), (59, 1)] ta=[] D=118 R=1 r=0 e=19 |H|=24561936 sample of H + 3000 others tested=63000 problems=0
+n=4255903 -S/k128 fac=[(1459, 1), (2917, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=7 r=34 e=130 |H|=8503056 sample of H + 3000 others tested=63000 problems=0
+n=4255903 -S/k2 fac=[(1459, 1), (2917, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=8503056 sample of H + 3000 others tested=63000 problems=0
+n=4255903 -S/k20 fac=[(1459, 1), (2917, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=7 e=21 |H|=8503056 sample of H + 3000 others tested=63000 problems=0
+n=4255903 -S/k40 fac=[(1459, 1), (2917, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=3 r=10 e=42 |H|=8503056 sample of H + 3000 others tested=63000 problems=0
+n=4255903 -S/k64 fac=[(1459, 1), (2917, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=4 r=17 e=67 |H|=8503056 sample of H + 3000 others tested=63000 problems=0
+n=4255903 -S/k8 fac=[(1459, 1), (2917, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=2 e=10 |H|=8503056 sample of H + 3000 others tested=63000 problems=0
+n=4255903 A/k2 fac=[(1459, 1), (2917, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=8503056 sample of H + 3000 others tested=63000 problems=0
+n=4255903 A/k8 fac=[(1459, 1), (2917, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=2 e=10 |H|=8503056 sample of H + 3000 others tested=63000 problems=0
+n=4265257 -S/k128 fac=[(1033, 1), (4129, 1)] chain=0 sa=[(2, 3), (3, 1), (43, 1)] ta=[] D=1032 R=1 r=11 e=133 |H|=4260096 sample of H + 3000 others tested=63000 problems=0
+n=4265257 -S/k2 fac=[(1033, 1), (4129, 1)] chain=0 sa=[(2, 3), (3, 1), (43, 1)] ta=[] D=1032 R=1 r=0 e=23 |H|=4260096 sample of H + 3000 others tested=63000 problems=0
+n=4265257 -S/k20 fac=[(1033, 1), (4129, 1)] chain=0 sa=[(2, 3), (3, 1), (43, 1)] ta=[] D=1032 R=1 r=0 e=23 |H|=4260096 sample of H + 3000 others tested=63000 problems=0
+n=4265257 -S/k40 fac=[(1033, 1), (4129, 1)] chain=0 sa=[(2, 3), (3, 1), (43, 1)] ta=[] D=1032 R=1 r=2 e=43 |H|=4260096 sample of H + 3000 others tested=63000 problems=0
+n=4265257 -S/k64 fac=[(1033, 1), (4129, 1)] chain=0 sa=[(2, 3), (3, 1), (43, 1)] ta=[] D=1032 R=2 r=2 e=66 |H|=4260096 sample of H + 3000 others tested=63000 problems=0
+n=4265257 -S/k8 fac=[(1033, 1), (4129, 1)] chain=0 sa=[(2, 3), (3, 1), (43, 1)] ta=[] D=1032 R=1 r=0 e=23 |H|=4260096 sample of H + 3000 others tested=63000 problems=0
+n=4265257 A/k128 fac=[(1033, 1), (4129, 1)] chain=0 sa=[(2, 3), (3, 1), (43, 1)] ta=[] D=1032 R=1 r=11 e=133 |H|=4260096 sample of H + 3000 others tested=63000 problems=0
+n=4265257 A/k2 fac=[(1033, 1), (4129, 1)] chain=0 sa=[(2, 3), (3, 1), (43, 1)] ta=[] D=1032 R=1 r=0 e=23 |H|=4260096 sample of H + 3000 others tested=63000 problems=0
+n=4265257 A/k20 fac=[(1033, 1), (4129, 1)] chain=0 sa=[(2, 3), (3, 1), (43, 1)] ta=[] D=1032 R=1 r=0 e=23 |H|=4260096 sample of H + 3000 others tested=63000 problems=0
+n=4265257 A/k40 fac=[(1033, 1), (4129, 1)] chain=0 sa=[(2, 3), (3, 1), (43, 1)] ta=[] D=1032 R=1 r=2 e=43 |H|=4260096 sample of H + 3000 others tested=63000 problems=0
+n=4265257 A/k64 fac=[(1033, 1), (4129, 1)] chain=0 sa=[(2, 3), (3, 1), (43, 1)] ta=[] D=1032 R=2 r=2 e=66 |H|=4260096 sample of H + 3000 others tested=63000 problems=0
+n=4265257 A/k8 fac=[(1033, 1), (4129, 1)] chain=0 sa=[(2, 3), (3, 1), (43, 1)] ta=[] D=1032 R=1 r=0 e=23 |H|=4260096 sample of H + 3000 others tested=63000 problems=0
+n=4561481 -S/k128 fac=[(617, 1), (7393, 1)] chain=0 sa=[(2, 3), (7, 1), (11, 1)] ta=[] D=616 R=1 r=12 e=133 |H|=13660416 sample of H + 3000 others tested=63000 problems=0
+n=4561481 -S/k2 fac=[(617, 1), (7393, 1)] chain=0 sa=[(2, 3), (7, 1), (11, 1)] ta=[] D=616 R=1 r=0 e=22 |H|=13660416 sample of H + 3000 others tested=63000 problems=0
+n=4561481 -S/k20 fac=[(617, 1), (7393, 1)] chain=0 sa=[(2, 3), (7, 1), (11, 1)] ta=[] D=616 R=1 r=0 e=22 |H|=13660416 sample of H + 3000 others tested=63000 problems=0
+n=4561481 -S/k40 fac=[(617, 1), (7393, 1)] chain=0 sa=[(2, 3), (7, 1), (11, 1)] ta=[] D=616 R=1 r=2 e=40 |H|=13660416 sample of H + 3000 others tested=63000 problems=0
+n=4561481 -S/k64 fac=[(617, 1), (7393, 1)] chain=0 sa=[(2, 3), (7, 1), (11, 1)] ta=[] D=616 R=1 r=5 e=68 |H|=13660416 sample of H + 3000 others tested=63000 problems=0
+n=4561481 -S/k8 fac=[(617, 1), (7393, 1)] chain=0 sa=[(2, 3), (7, 1), (11, 1)] ta=[] D=616 R=1 r=0 e=22 |H|=13660416 sample of H + 3000 others tested=63000 problems=0
+n=4561481 A/k128 fac=[(617, 1), (7393, 1)] chain=0 sa=[(2, 3), (7, 1), (11, 1)] ta=[] D=616 R=1 r=12 e=133 |H|=13660416 sample of H + 3000 others tested=63000 problems=0
+n=4561481 A/k2 fac=[(617, 1), (7393, 1)] chain=0 sa=[(2, 3), (7, 1), (11, 1)] ta=[] D=616 R=1 r=0 e=22 |H|=13660416 sample of H + 3000 others tested=63000 problems=0
+n=4561481 A/k20 fac=[(617, 1), (7393, 1)] chain=0 sa=[(2, 3), (7, 1), (11, 1)] ta=[] D=616 R=1 r=0 e=22 |H|=13660416 sample of H + 3000 others tested=63000 problems=0
+n=4561481 A/k40 fac=[(617, 1), (7393, 1)] chain=0 sa=[(2, 3), (7, 1), (11, 1)] ta=[] D=616 R=1 r=2 e=40 |H|=13660416 sample of H + 3000 others tested=63000 problems=0
+n=4561481 A/k64 fac=[(617, 1), (7393, 1)] chain=0 sa=[(2, 3), (7, 1), (11, 1)] ta=[] D=616 R=1 r=5 e=68 |H|=13660416 sample of H + 3000 others tested=63000 problems=0
+n=4561481 A/k8 fac=[(617, 1), (7393, 1)] chain=0 sa=[(2, 3), (7, 1), (11, 1)] ta=[] D=616 R=1 r=0 e=22 |H|=13660416 sample of H + 3000 others tested=63000 problems=0
+n=4686391 -S/k128 fac=[(1531, 1), (3061, 1)] chain=0 sa=[(2, 1), (5, 1), (17, 1)] ta=[] D=170 R=6 r=1 e=129 |H|=9363600 sample of H + 3000 others tested=63000 problems=0
+n=4686391 -S/k2 fac=[(1531, 1), (3061, 1)] chain=0 sa=[(2, 1), (5, 1), (17, 1)] ta=[] D=170 R=1 r=0 e=20 |H|=9363600 sample of H + 3000 others tested=63000 problems=0
+n=4686391 -S/k20 fac=[(1531, 1), (3061, 1)] chain=0 sa=[(2, 1), (5, 1), (17, 1)] ta=[] D=170 R=1 r=0 e=20 |H|=9363600 sample of H + 3000 others tested=63000 problems=0
+n=4686391 -S/k40 fac=[(1531, 1), (3061, 1)] chain=0 sa=[(2, 1), (5, 1), (17, 1)] ta=[] D=170 R=2 r=0 e=40 |H|=9363600 sample of H + 3000 others tested=63000 problems=0
+n=4686391 -S/k64 fac=[(1531, 1), (3061, 1)] chain=0 sa=[(2, 1), (5, 1), (17, 1)] ta=[] D=170 R=1 r=6 e=64 |H|=9363600 sample of H + 3000 others tested=63000 problems=0
+n=4686391 -S/k8 fac=[(1531, 1), (3061, 1)] chain=0 sa=[(2, 1), (5, 1), (17, 1)] ta=[] D=170 R=1 r=0 e=20 |H|=9363600 sample of H + 3000 others tested=63000 problems=0
+n=4686391 A/k128 fac=[(1531, 1), (3061, 1)] chain=0 sa=[(2, 1), (5, 1), (17, 1)] ta=[] D=170 R=6 r=1 e=129 |H|=9363600 sample of H + 3000 others tested=63000 problems=0
+n=4686391 A/k2 fac=[(1531, 1), (3061, 1)] chain=0 sa=[(2, 1), (5, 1), (17, 1)] ta=[] D=170 R=1 r=0 e=20 |H|=9363600 sample of H + 3000 others tested=63000 problems=0
+n=4686391 A/k20 fac=[(1531, 1), (3061, 1)] chain=0 sa=[(2, 1), (5, 1), (17, 1)] ta=[] D=170 R=1 r=0 e=20 |H|=9363600 sample of H + 3000 others tested=63000 problems=0
+n=4686391 A/k40 fac=[(1531, 1), (3061, 1)] chain=0 sa=[(2, 1), (5, 1), (17, 1)] ta=[] D=170 R=2 r=0 e=40 |H|=9363600 sample of H + 3000 others tested=63000 problems=0
+n=4686391 A/k64 fac=[(1531, 1), (3061, 1)] chain=0 sa=[(2, 1), (5, 1), (17, 1)] ta=[] D=170 R=1 r=6 e=64 |H|=9363600 sample of H + 3000 others tested=63000 problems=0
+n=4686391 A/k8 fac=[(1531, 1), (3061, 1)] chain=0 sa=[(2, 1), (5, 1), (17, 1)] ta=[] D=170 R=1 r=0 e=20 |H|=9363600 sample of H + 3000 others tested=63000 problems=0
+n=4923521 -S/k128 fac=[(641, 1), (7681, 1)] chain=0 sa=[(2, 7), (5, 1)] ta=[] D=640 R=2 r=9 e=128 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=4923521 -S/k2 fac=[(641, 1), (7681, 1)] chain=0 sa=[(2, 7), (5, 1)] ta=[] D=640 R=1 r=0 e=22 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=4923521 -S/k20 fac=[(641, 1), (7681, 1)] chain=0 sa=[(2, 7), (5, 1)] ta=[] D=640 R=1 r=0 e=22 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=4923521 -S/k40 fac=[(641, 1), (7681, 1)] chain=0 sa=[(2, 7), (5, 1)] ta=[] D=640 R=1 r=2 e=40 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=4923521 -S/k64 fac=[(641, 1), (7681, 1)] chain=0 sa=[(2, 7), (5, 1)] ta=[] D=640 R=1 r=5 e=68 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=4923521 -S/k8 fac=[(641, 1), (7681, 1)] chain=0 sa=[(2, 7), (5, 1)] ta=[] D=640 R=1 r=0 e=22 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=4923521 A/k2 fac=[(641, 1), (7681, 1)] chain=0 sa=[(2, 7), (5, 1)] ta=[] D=640 R=1 r=0 e=22 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=4923521 A/k20 fac=[(641, 1), (7681, 1)] chain=0 sa=[(2, 7), (5, 1)] ta=[] D=640 R=1 r=0 e=22 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=4923521 A/k40 fac=[(641, 1), (7681, 1)] chain=0 sa=[(2, 7), (5, 1)] ta=[] D=640 R=1 r=2 e=40 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=4923521 A/k64 fac=[(641, 1), (7681, 1)] chain=0 sa=[(2, 7), (5, 1)] ta=[] D=640 R=1 r=5 e=68 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=4923521 A/k8 fac=[(641, 1), (7681, 1)] chain=0 sa=[(2, 7), (5, 1)] ta=[] D=640 R=1 r=0 e=22 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=5173601 -S/k128 fac=[(929, 1), (5569, 1)] chain=0 sa=[(2, 5), (29, 1)] ta=[] D=928 R=1 r=11 e=131 |H|=31002624 sample of H + 3000 others tested=63000 problems=0
+n=5173601 -S/k2 fac=[(929, 1), (5569, 1)] chain=0 sa=[(2, 5), (29, 1)] ta=[] D=928 R=1 r=0 e=22 |H|=31002624 sample of H + 3000 others tested=63000 problems=0
+n=5173601 -S/k20 fac=[(929, 1), (5569, 1)] chain=0 sa=[(2, 5), (29, 1)] ta=[] D=928 R=1 r=0 e=22 |H|=31002624 sample of H + 3000 others tested=63000 problems=0
+n=5173601 -S/k40 fac=[(929, 1), (5569, 1)] chain=0 sa=[(2, 5), (29, 1)] ta=[] D=928 R=1 r=2 e=42 |H|=31002624 sample of H + 3000 others tested=63000 problems=0
+n=5173601 -S/k64 fac=[(929, 1), (5569, 1)] chain=0 sa=[(2, 5), (29, 1)] ta=[] D=928 R=2 r=2 e=65 |H|=31002624 sample of H + 3000 others tested=63000 problems=0
+n=5173601 -S/k8 fac=[(929, 1), (5569, 1)] chain=0 sa=[(2, 5), (29, 1)] ta=[] D=928 R=1 r=0 e=22 |H|=31002624 sample of H + 3000 others tested=63000 problems=0
+n=5173601 A/k2 fac=[(929, 1), (5569, 1)] chain=0 sa=[(2, 5), (29, 1)] ta=[] D=928 R=1 r=0 e=22 |H|=31002624 sample of H + 3000 others tested=63000 problems=0
+n=5173601 A/k20 fac=[(929, 1), (5569, 1)] chain=0 sa=[(2, 5), (29, 1)] ta=[] D=928 R=1 r=0 e=22 |H|=31002624 sample of H + 3000 others tested=63000 problems=0
+n=5173601 A/k40 fac=[(929, 1), (5569, 1)] chain=0 sa=[(2, 5), (29, 1)] ta=[] D=928 R=1 r=2 e=42 |H|=31002624 sample of H + 3000 others tested=63000 problems=0
+n=5173601 A/k64 fac=[(929, 1), (5569, 1)] chain=0 sa=[(2, 5), (29, 1)] ta=[] D=928 R=2 r=2 e=65 |H|=31002624 sample of H + 3000 others tested=63000 problems=0
+n=5173601 A/k8 fac=[(929, 1), (5569, 1)] chain=0 sa=[(2, 5), (29, 1)] ta=[] D=928 R=1 r=0 e=22 |H|=31002624 sample of H + 3000 others tested=63000 problems=0
+n=5256091 -J/k128 fac=[(811, 1), (6481, 1)] chain=1 sa=[(2, 1), (5, 1)] ta=[(2, 2)] D=20 R=7 r=4 e=134 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 -J/k2 fac=[(811, 1), (6481, 1)] chain=1 sa=[(2, 1), (5, 1)] ta=[(2, 2)] D=20 R=1 r=0 e=13 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 -J/k20 fac=[(811, 1), (6481, 1)] chain=1 sa=[(2, 1), (5, 1)] ta=[(2, 2)] D=20 R=1 r=1 e=20 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 -J/k40 fac=[(811, 1), (6481, 1)] chain=1 sa=[(2, 1), (5, 1)] ta=[(2, 2)] D=20 R=2 r=2 e=41 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 -J/k64 fac=[(811, 1), (6481, 1)] chain=1 sa=[(2, 1), (5, 1)] ta=[(2, 2)] D=20 R=3 r=4 e=65 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 -J/k8 fac=[(811, 1), (6481, 1)] chain=1 sa=[(2, 1), (5, 1)] ta=[(2, 2)] D=20 R=1 r=0 e=13 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 -S/k128 fac=[(811, 1), (6481, 1)] chain=0 sa=[(2, 1), (5, 1)] ta=[] D=10 R=7 r=6 e=134 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 -S/k2 fac=[(811, 1), (6481, 1)] chain=0 sa=[(2, 1), (5, 1)] ta=[] D=10 R=1 r=0 e=10 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 -S/k20 fac=[(811, 1), (6481, 1)] chain=0 sa=[(2, 1), (5, 1)] ta=[] D=10 R=1 r=2 e=22 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 -S/k40 fac=[(811, 1), (6481, 1)] chain=0 sa=[(2, 1), (5, 1)] ta=[] D=10 R=2 r=3 e=42 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 -S/k64 fac=[(811, 1), (6481, 1)] chain=0 sa=[(2, 1), (5, 1)] ta=[] D=10 R=3 r=5 e=65 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 -S/k8 fac=[(811, 1), (6481, 1)] chain=0 sa=[(2, 1), (5, 1)] ta=[] D=10 R=1 r=0 e=10 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 A/k128 fac=[(811, 1), (6481, 1)] chain=0 sa=[(2, 1), (5, 1)] ta=[] D=10 R=7 r=6 e=134 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 A/k2 fac=[(811, 1), (6481, 1)] chain=0 sa=[(2, 1), (5, 1)] ta=[] D=10 R=1 r=0 e=10 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 A/k20 fac=[(811, 1), (6481, 1)] chain=0 sa=[(2, 1), (5, 1)] ta=[] D=10 R=1 r=2 e=22 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 A/k40 fac=[(811, 1), (6481, 1)] chain=0 sa=[(2, 1), (5, 1)] ta=[] D=10 R=2 r=3 e=42 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 A/k64 fac=[(811, 1), (6481, 1)] chain=0 sa=[(2, 1), (5, 1)] ta=[] D=10 R=3 r=5 e=65 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5256091 A/k8 fac=[(811, 1), (6481, 1)] chain=0 sa=[(2, 1), (5, 1)] ta=[] D=10 R=1 r=0 e=10 |H|=10497600 sample of H + 3000 others tested=63000 problems=0
+n=5489641 -S/k128 fac=[(1657, 1), (3313, 1)] chain=0 sa=[(2, 3), (23, 1)] ta=[] D=184 R=6 r=1 e=130 |H|=10969344 sample of H + 3000 others tested=63000 problems=0
+n=5489641 -S/k2 fac=[(1657, 1), (3313, 1)] chain=0 sa=[(2, 3), (23, 1)] ta=[] D=184 R=1 r=0 e=20 |H|=10969344 sample of H + 3000 others tested=63000 problems=0
+n=5489641 -S/k20 fac=[(1657, 1), (3313, 1)] chain=0 sa=[(2, 3), (23, 1)] ta=[] D=184 R=1 r=0 e=20 |H|=10969344 sample of H + 3000 others tested=63000 problems=0
+n=5489641 -S/k40 fac=[(1657, 1), (3313, 1)] chain=0 sa=[(2, 3), (23, 1)] ta=[] D=184 R=2 r=0 e=41 |H|=10969344 sample of H + 3000 others tested=63000 problems=0
+n=5489641 -S/k64 fac=[(1657, 1), (3313, 1)] chain=0 sa=[(2, 3), (23, 1)] ta=[] D=184 R=1 r=6 e=65 |H|=10969344 sample of H + 3000 others tested=63000 problems=0
+n=5489641 -S/k8 fac=[(1657, 1), (3313, 1)] chain=0 sa=[(2, 3), (23, 1)] ta=[] D=184 R=1 r=0 e=20 |H|=10969344 sample of H + 3000 others tested=63000 problems=0
+n=5489641 A/k128 fac=[(1657, 1), (3313, 1)] chain=0 sa=[(2, 3), (23, 1)] ta=[] D=184 R=6 r=1 e=130 |H|=10969344 sample of H + 3000 others tested=63000 problems=0
+n=5489641 A/k2 fac=[(1657, 1), (3313, 1)] chain=0 sa=[(2, 3), (23, 1)] ta=[] D=184 R=1 r=0 e=20 |H|=10969344 sample of H + 3000 others tested=63000 problems=0
+n=5489641 A/k20 fac=[(1657, 1), (3313, 1)] chain=0 sa=[(2, 3), (23, 1)] ta=[] D=184 R=1 r=0 e=20 |H|=10969344 sample of H + 3000 others tested=63000 problems=0
+n=5489641 A/k40 fac=[(1657, 1), (3313, 1)] chain=0 sa=[(2, 3), (23, 1)] ta=[] D=184 R=2 r=0 e=41 |H|=10969344 sample of H + 3000 others tested=63000 problems=0
+n=5489641 A/k64 fac=[(1657, 1), (3313, 1)] chain=0 sa=[(2, 3), (23, 1)] ta=[] D=184 R=1 r=6 e=65 |H|=10969344 sample of H + 3000 others tested=63000 problems=0
+n=5489641 A/k8 fac=[(1657, 1), (3313, 1)] chain=0 sa=[(2, 3), (23, 1)] ta=[] D=184 R=1 r=0 e=20 |H|=10969344 sample of H + 3000 others tested=63000 problems=0
+n=6569911 -S/k128 fac=[(811, 1), (8101, 1)] chain=0 sa=[(2, 1), (3, 4), (5, 1)] ta=[] D=810 R=1 r=11 e=128 |H|=2624400 sample of H + 3000 others tested=63000 problems=0
+n=6569911 -S/k2 fac=[(811, 1), (8101, 1)] chain=0 sa=[(2, 1), (3, 4), (5, 1)] ta=[] D=810 R=1 r=0 e=22 |H|=2624400 sample of H + 3000 others tested=63000 problems=0
+n=6569911 -S/k20 fac=[(811, 1), (8101, 1)] chain=0 sa=[(2, 1), (3, 4), (5, 1)] ta=[] D=810 R=1 r=0 e=22 |H|=2624400 sample of H + 3000 others tested=63000 problems=0
+n=6569911 -S/k40 fac=[(811, 1), (8101, 1)] chain=0 sa=[(2, 1), (3, 4), (5, 1)] ta=[] D=810 R=1 r=2 e=41 |H|=2624400 sample of H + 3000 others tested=63000 problems=0
+n=6569911 -S/k64 fac=[(811, 1), (8101, 1)] chain=0 sa=[(2, 1), (3, 4), (5, 1)] ta=[] D=810 R=2 r=2 e=64 |H|=2624400 sample of H + 3000 others tested=63000 problems=0
+n=6569911 -S/k8 fac=[(811, 1), (8101, 1)] chain=0 sa=[(2, 1), (3, 4), (5, 1)] ta=[] D=810 R=1 r=0 e=22 |H|=2624400 sample of H + 3000 others tested=63000 problems=0
+n=6569911 A/k128 fac=[(811, 1), (8101, 1)] chain=0 sa=[(2, 1), (3, 4), (5, 1)] ta=[] D=810 R=1 r=11 e=128 |H|=2624400 sample of H + 3000 others tested=63000 problems=0
+n=6569911 A/k2 fac=[(811, 1), (8101, 1)] chain=0 sa=[(2, 1), (3, 4), (5, 1)] ta=[] D=810 R=1 r=0 e=22 |H|=2624400 sample of H + 3000 others tested=63000 problems=0
+n=6569911 A/k20 fac=[(811, 1), (8101, 1)] chain=0 sa=[(2, 1), (3, 4), (5, 1)] ta=[] D=810 R=1 r=0 e=22 |H|=2624400 sample of H + 3000 others tested=63000 problems=0
+n=6569911 A/k40 fac=[(811, 1), (8101, 1)] chain=0 sa=[(2, 1), (3, 4), (5, 1)] ta=[] D=810 R=1 r=2 e=41 |H|=2624400 sample of H + 3000 others tested=63000 problems=0
+n=6569911 A/k64 fac=[(811, 1), (8101, 1)] chain=0 sa=[(2, 1), (3, 4), (5, 1)] ta=[] D=810 R=2 r=2 e=64 |H|=2624400 sample of H + 3000 others tested=63000 problems=0
+n=6569911 A/k8 fac=[(811, 1), (8101, 1)] chain=0 sa=[(2, 1), (3, 4), (5, 1)] ta=[] D=810 R=1 r=0 e=22 |H|=2624400 sample of H + 3000 others tested=63000 problems=0
+n=6710177 -S/k128 fac=[(353, 1), (19009, 1)] chain=0 sa=[(2, 5)] ta=[] D=32 R=7 r=2 e=136 |H|=4460544 sample of H + 3000 others tested=63000 problems=0
+n=6710177 -S/k2 fac=[(353, 1), (19009, 1)] chain=0 sa=[(2, 5)] ta=[] D=32 R=1 r=0 e=16 |H|=4460544 sample of H + 3000 others tested=63000 problems=0
+n=6710177 -S/k20 fac=[(353, 1), (19009, 1)] chain=0 sa=[(2, 5)] ta=[] D=32 R=1 r=1 e=23 |H|=4460544 sample of H + 3000 others tested=63000 problems=0
+n=6710177 -S/k40 fac=[(353, 1), (19009, 1)] chain=0 sa=[(2, 5)] ta=[] D=32 R=2 r=1 e=41 |H|=4460544 sample of H + 3000 others tested=63000 problems=0
+n=6710177 -S/k64 fac=[(353, 1), (19009, 1)] chain=0 sa=[(2, 5)] ta=[] D=32 R=3 r=3 e=69 |H|=4460544 sample of H + 3000 others tested=63000 problems=0
+n=6710177 -S/k8 fac=[(353, 1), (19009, 1)] chain=0 sa=[(2, 5)] ta=[] D=32 R=1 r=0 e=16 |H|=4460544 sample of H + 3000 others tested=63000 problems=0
+n=6710177 A/k128 fac=[(353, 1), (19009, 1)] chain=0 sa=[(2, 5)] ta=[] D=32 R=7 r=2 e=136 |H|=4460544 sample of H + 3000 others tested=63000 problems=0
+n=6710177 A/k2 fac=[(353, 1), (19009, 1)] chain=0 sa=[(2, 5)] ta=[] D=32 R=1 r=0 e=16 |H|=4460544 sample of H + 3000 others tested=63000 problems=0
+n=6710177 A/k20 fac=[(353, 1), (19009, 1)] chain=0 sa=[(2, 5)] ta=[] D=32 R=1 r=1 e=23 |H|=4460544 sample of H + 3000 others tested=63000 problems=0
+n=6710177 A/k40 fac=[(353, 1), (19009, 1)] chain=0 sa=[(2, 5)] ta=[] D=32 R=2 r=1 e=41 |H|=4460544 sample of H + 3000 others tested=63000 problems=0
+n=6710177 A/k64 fac=[(353, 1), (19009, 1)] chain=0 sa=[(2, 5)] ta=[] D=32 R=3 r=3 e=69 |H|=4460544 sample of H + 3000 others tested=63000 problems=0
+n=6710177 A/k8 fac=[(353, 1), (19009, 1)] chain=0 sa=[(2, 5)] ta=[] D=32 R=1 r=0 e=16 |H|=4460544 sample of H + 3000 others tested=63000 problems=0
+n=9056501 -S/k128 fac=[(1229, 1), (7369, 1)] chain=0 sa=[(2, 2), (307, 1)] ta=[] D=1228 R=2 r=8 e=130 |H|=54287424 sample of H + 3000 others tested=63000 problems=0
+n=9056501 -S/k2 fac=[(1229, 1), (7369, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=8 |H|=54287424 sample of H + 3000 others tested=63000 problems=0
+n=9056501 -S/k20 fac=[(1229, 1), (7369, 1)] chain=0 sa=[(2, 2), (307, 1)] ta=[] D=1228 R=1 r=0 e=24 |H|=54287424 sample of H + 3000 others tested=63000 problems=0
+n=9056501 -S/k40 fac=[(1229, 1), (7369, 1)] chain=0 sa=[(2, 2), (307, 1)] ta=[] D=1228 R=1 r=2 e=44 |H|=54287424 sample of H + 3000 others tested=63000 problems=0
+n=9056501 -S/k64 fac=[(1229, 1), (7369, 1)] chain=0 sa=[(2, 2), (307, 1)] ta=[] D=1228 R=1 r=4 e=65 |H|=54287424 sample of H + 3000 others tested=63000 problems=0
+n=9056501 -S/k8 fac=[(1229, 1), (7369, 1)] chain=0 sa=[(2, 2), (307, 1)] ta=[] D=1228 R=1 r=0 e=24 |H|=54287424 sample of H + 3000 others tested=63000 problems=0
+n=9056501 A/k2 fac=[(1229, 1), (7369, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=8 |H|=54287424 sample of H + 3000 others tested=63000 problems=0
+n=9056501 A/k20 fac=[(1229, 1), (7369, 1)] chain=0 sa=[(2, 2), (307, 1)] ta=[] D=1228 R=1 r=0 e=24 |H|=54287424 sample of H + 3000 others tested=63000 problems=0
+n=9056501 A/k40 fac=[(1229, 1), (7369, 1)] chain=0 sa=[(2, 2), (307, 1)] ta=[] D=1228 R=1 r=2 e=44 |H|=54287424 sample of H + 3000 others tested=63000 problems=0
+n=9056501 A/k64 fac=[(1229, 1), (7369, 1)] chain=0 sa=[(2, 2), (307, 1)] ta=[] D=1228 R=1 r=4 e=65 |H|=54287424 sample of H + 3000 others tested=63000 problems=0
+n=9056501 A/k8 fac=[(1229, 1), (7369, 1)] chain=0 sa=[(2, 2), (307, 1)] ta=[] D=1228 R=1 r=0 e=24 |H|=54287424 sample of H + 3000 others tested=63000 problems=0
+n=9371251 -J/k128 fac=[(1531, 1), (6121, 1)] chain=1 sa=[(2, 1), (3, 2), (17, 1)] ta=[(2, 2)] D=612 R=1 r=13 e=130 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 -J/k2 fac=[(1531, 1), (6121, 1)] chain=1 sa=[(2, 1), (3, 2), (17, 1)] ta=[(2, 2)] D=612 R=1 r=0 e=23 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 -J/k20 fac=[(1531, 1), (6121, 1)] chain=1 sa=[(2, 1), (3, 2), (17, 1)] ta=[(2, 2)] D=612 R=1 r=0 e=23 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 -J/k40 fac=[(1531, 1), (6121, 1)] chain=1 sa=[(2, 1), (3, 2), (17, 1)] ta=[(2, 2)] D=612 R=1 r=3 e=48 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 -J/k64 fac=[(1531, 1), (6121, 1)] chain=1 sa=[(2, 1), (3, 2), (17, 1)] ta=[(2, 2)] D=612 R=1 r=5 e=64 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 -J/k8 fac=[(1531, 1), (6121, 1)] chain=1 sa=[(2, 1), (3, 2), (17, 1)] ta=[(2, 2)] D=612 R=1 r=0 e=23 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 -S/k128 fac=[(1531, 1), (6121, 1)] chain=0 sa=[(2, 1), (3, 2), (17, 1)] ta=[] D=306 R=4 r=5 e=130 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 -S/k2 fac=[(1531, 1), (6121, 1)] chain=0 sa=[(2, 1), (3, 2), (17, 1)] ta=[] D=306 R=1 r=0 e=22 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 -S/k20 fac=[(1531, 1), (6121, 1)] chain=0 sa=[(2, 1), (3, 2), (17, 1)] ta=[] D=306 R=1 r=0 e=22 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 -S/k40 fac=[(1531, 1), (6121, 1)] chain=0 sa=[(2, 1), (3, 2), (17, 1)] ta=[] D=306 R=2 r=0 e=44 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 -S/k64 fac=[(1531, 1), (6121, 1)] chain=0 sa=[(2, 1), (3, 2), (17, 1)] ta=[] D=306 R=3 r=0 e=66 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 -S/k8 fac=[(1531, 1), (6121, 1)] chain=0 sa=[(2, 1), (3, 2), (17, 1)] ta=[] D=306 R=1 r=0 e=22 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 A/k128 fac=[(1531, 1), (6121, 1)] chain=2 sa=[(2, 1), (3, 2), (17, 1)] ta=[(2, 2)] D=612 R=1 r=13 e=130 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 A/k2 fac=[(1531, 1), (6121, 1)] chain=0 sa=[(2, 1), (3, 2), (17, 1)] ta=[] D=306 R=1 r=0 e=22 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 A/k20 fac=[(1531, 1), (6121, 1)] chain=0 sa=[(2, 1), (3, 2), (17, 1)] ta=[] D=306 R=1 r=0 e=22 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 A/k40 fac=[(1531, 1), (6121, 1)] chain=0 sa=[(2, 1), (3, 2), (17, 1)] ta=[] D=306 R=2 r=0 e=44 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 A/k64 fac=[(1531, 1), (6121, 1)] chain=0 sa=[(2, 1), (3, 2), (17, 1)] ta=[] D=306 R=3 r=0 e=66 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9371251 A/k8 fac=[(1531, 1), (6121, 1)] chain=0 sa=[(2, 1), (3, 2), (17, 1)] ta=[] D=306 R=1 r=0 e=22 |H|=37454400 sample of H + 3000 others tested=63000 problems=0
+n=9846401 -S/k128 fac=[(641, 1), (15361, 1)] chain=0 sa=[(2, 7)] ta=[] D=128 R=6 r=1 e=133 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=9846401 -S/k2 fac=[(641, 1), (15361, 1)] chain=0 sa=[(2, 7)] ta=[] D=128 R=1 r=0 e=21 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=9846401 -S/k20 fac=[(641, 1), (15361, 1)] chain=0 sa=[(2, 7)] ta=[] D=128 R=1 r=0 e=21 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=9846401 -S/k40 fac=[(641, 1), (15361, 1)] chain=0 sa=[(2, 7)] ta=[] D=128 R=2 r=0 e=42 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=9846401 -S/k64 fac=[(641, 1), (15361, 1)] chain=0 sa=[(2, 7)] ta=[] D=128 R=3 r=1 e=70 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=9846401 -S/k8 fac=[(641, 1), (15361, 1)] chain=0 sa=[(2, 7)] ta=[] D=128 R=1 r=0 e=21 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=9846401 A/k2 fac=[(641, 1), (15361, 1)] chain=0 sa=[(2, 7)] ta=[] D=128 R=1 r=0 e=21 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=9846401 A/k20 fac=[(641, 1), (15361, 1)] chain=0 sa=[(2, 7)] ta=[] D=128 R=1 r=0 e=21 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=9846401 A/k40 fac=[(641, 1), (15361, 1)] chain=0 sa=[(2, 7)] ta=[] D=128 R=2 r=0 e=42 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=9846401 A/k64 fac=[(641, 1), (15361, 1)] chain=0 sa=[(2, 7)] ta=[] D=128 R=3 r=1 e=70 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=9846401 A/k8 fac=[(641, 1), (15361, 1)] chain=0 sa=[(2, 7)] ta=[] D=128 R=1 r=0 e=21 |H|=14745600 sample of H + 3000 others tested=63000 problems=0
+n=9863461 -S/k128 fac=[(2221, 1), (4441, 1)] chain=0 sa=[(2, 2), (5, 1), (37, 1)] ta=[] D=740 R=1 r=11 e=128 |H|=19713600 sample of H + 3000 others tested=63000 problems=0
+n=9863461 -S/k2 fac=[(2221, 1), (4441, 1)] chain=0 sa=[(2, 2), (5, 1), (37, 1)] ta=[] D=740 R=1 r=0 e=23 |H|=19713600 sample of H + 3000 others tested=63000 problems=0
+n=9863461 -S/k20 fac=[(2221, 1), (4441, 1)] chain=0 sa=[(2, 2), (5, 1), (37, 1)] ta=[] D=740 R=1 r=0 e=23 |H|=19713600 sample of H + 3000 others tested=63000 problems=0
+n=9863461 -S/k40 fac=[(2221, 1), (4441, 1)] chain=0 sa=[(2, 2), (5, 1), (37, 1)] ta=[] D=740 R=1 r=2 e=42 |H|=19713600 sample of H + 3000 others tested=63000 problems=0
+n=9863461 -S/k64 fac=[(2221, 1), (4441, 1)] chain=0 sa=[(2, 2), (5, 1), (37, 1)] ta=[] D=740 R=2 r=2 e=66 |H|=19713600 sample of H + 3000 others tested=63000 problems=0
+n=9863461 -S/k8 fac=[(2221, 1), (4441, 1)] chain=0 sa=[(2, 2), (5, 1), (37, 1)] ta=[] D=740 R=1 r=0 e=23 |H|=19713600 sample of H + 3000 others tested=63000 problems=0
+n=9863461 A/k128 fac=[(2221, 1), (4441, 1)] chain=0 sa=[(2, 2), (5, 1), (37, 1)] ta=[] D=740 R=1 r=11 e=128 |H|=19713600 sample of H + 3000 others tested=63000 problems=0
+n=9863461 A/k2 fac=[(2221, 1), (4441, 1)] chain=0 sa=[(2, 2), (5, 1), (37, 1)] ta=[] D=740 R=1 r=0 e=23 |H|=19713600 sample of H + 3000 others tested=63000 problems=0
+n=9863461 A/k20 fac=[(2221, 1), (4441, 1)] chain=0 sa=[(2, 2), (5, 1), (37, 1)] ta=[] D=740 R=1 r=0 e=23 |H|=19713600 sample of H + 3000 others tested=63000 problems=0
+n=9863461 A/k40 fac=[(2221, 1), (4441, 1)] chain=0 sa=[(2, 2), (5, 1), (37, 1)] ta=[] D=740 R=1 r=2 e=42 |H|=19713600 sample of H + 3000 others tested=63000 problems=0
+n=9863461 A/k64 fac=[(2221, 1), (4441, 1)] chain=0 sa=[(2, 2), (5, 1), (37, 1)] ta=[] D=740 R=2 r=2 e=66 |H|=19713600 sample of H + 3000 others tested=63000 problems=0
+n=9863461 A/k8 fac=[(2221, 1), (4441, 1)] chain=0 sa=[(2, 2), (5, 1), (37, 1)] ta=[] D=740 R=1 r=0 e=23 |H|=19713600 sample of H + 3000 others tested=63000 problems=0
+n=10403641 -S/k128 fac=[(2281, 1), (4561, 1)] chain=0 sa=[(2, 3), (5, 1), (19, 1)] ta=[] D=760 R=1 r=11 e=128 |H|=20793600 sample of H + 3000 others tested=63000 problems=0
+n=10403641 -S/k2 fac=[(2281, 1), (4561, 1)] chain=0 sa=[(2, 3), (5, 1), (19, 1)] ta=[] D=760 R=1 r=0 e=23 |H|=20793600 sample of H + 3000 others tested=63000 problems=0
+n=10403641 -S/k20 fac=[(2281, 1), (4561, 1)] chain=0 sa=[(2, 3), (5, 1), (19, 1)] ta=[] D=760 R=1 r=0 e=23 |H|=20793600 sample of H + 3000 others tested=63000 problems=0
+n=10403641 -S/k40 fac=[(2281, 1), (4561, 1)] chain=0 sa=[(2, 3), (5, 1), (19, 1)] ta=[] D=760 R=1 r=2 e=42 |H|=20793600 sample of H + 3000 others tested=63000 problems=0
+n=10403641 -S/k64 fac=[(2281, 1), (4561, 1)] chain=0 sa=[(2, 3), (5, 1), (19, 1)] ta=[] D=760 R=2 r=2 e=66 |H|=20793600 sample of H + 3000 others tested=63000 problems=0
+n=10403641 -S/k8 fac=[(2281, 1), (4561, 1)] chain=0 sa=[(2, 3), (5, 1), (19, 1)] ta=[] D=760 R=1 r=0 e=23 |H|=20793600 sample of H + 3000 others tested=63000 problems=0
+n=10403641 A/k128 fac=[(2281, 1), (4561, 1)] chain=0 sa=[(2, 3), (5, 1), (19, 1)] ta=[] D=760 R=1 r=11 e=128 |H|=20793600 sample of H + 3000 others tested=63000 problems=0
+n=10403641 A/k2 fac=[(2281, 1), (4561, 1)] chain=0 sa=[(2, 3), (5, 1), (19, 1)] ta=[] D=760 R=1 r=0 e=23 |H|=20793600 sample of H + 3000 others tested=63000 problems=0
+n=10403641 A/k20 fac=[(2281, 1), (4561, 1)] chain=0 sa=[(2, 3), (5, 1), (19, 1)] ta=[] D=760 R=1 r=0 e=23 |H|=20793600 sample of H + 3000 others tested=63000 problems=0
+n=10403641 A/k40 fac=[(2281, 1), (4561, 1)] chain=0 sa=[(2, 3), (5, 1), (19, 1)] ta=[] D=760 R=1 r=2 e=42 |H|=20793600 sample of H + 3000 others tested=63000 problems=0
+n=10403641 A/k64 fac=[(2281, 1), (4561, 1)] chain=0 sa=[(2, 3), (5, 1), (19, 1)] ta=[] D=760 R=2 r=2 e=66 |H|=20793600 sample of H + 3000 others tested=63000 problems=0
+n=10403641 A/k8 fac=[(2281, 1), (4561, 1)] chain=0 sa=[(2, 3), (5, 1), (19, 1)] ta=[] D=760 R=1 r=0 e=23 |H|=20793600 sample of H + 3000 others tested=63000 problems=0
+n=11107121 -S/k128 fac=[(1361, 1), (8161, 1)] chain=0 sa=[(2, 4), (5, 1), (17, 1)] ta=[] D=1360 R=1 r=10 e=128 |H|=66585600 sample of H + 3000 others tested=63000 problems=0
+n=11107121 -S/k2 fac=[(1361, 1), (8161, 1)] chain=0 sa=[(2, 4), (5, 1), (17, 1)] ta=[] D=1360 R=1 r=0 e=24 |H|=66585600 sample of H + 3000 others tested=63000 problems=0
+n=11107121 -S/k20 fac=[(1361, 1), (8161, 1)] chain=0 sa=[(2, 4), (5, 1), (17, 1)] ta=[] D=1360 R=1 r=0 e=24 |H|=66585600 sample of H + 3000 others tested=63000 problems=0
+n=11107121 -S/k40 fac=[(1361, 1), (8161, 1)] chain=0 sa=[(2, 4), (5, 1), (17, 1)] ta=[] D=1360 R=1 r=2 e=45 |H|=66585600 sample of H + 3000 others tested=63000 problems=0
+n=11107121 -S/k64 fac=[(1361, 1), (8161, 1)] chain=0 sa=[(2, 4), (5, 1), (17, 1)] ta=[] D=1360 R=1 r=4 e=66 |H|=66585600 sample of H + 3000 others tested=63000 problems=0
+n=11107121 -S/k8 fac=[(1361, 1), (8161, 1)] chain=0 sa=[(2, 4), (5, 1), (17, 1)] ta=[] D=1360 R=1 r=0 e=24 |H|=66585600 sample of H + 3000 others tested=63000 problems=0
+n=11107121 A/k2 fac=[(1361, 1), (8161, 1)] chain=0 sa=[(2, 4), (5, 1), (17, 1)] ta=[] D=1360 R=1 r=0 e=24 |H|=66585600 sample of H + 3000 others tested=63000 problems=0
+n=11107121 A/k20 fac=[(1361, 1), (8161, 1)] chain=0 sa=[(2, 4), (5, 1), (17, 1)] ta=[] D=1360 R=1 r=0 e=24 |H|=66585600 sample of H + 3000 others tested=63000 problems=0
+n=11107121 A/k40 fac=[(1361, 1), (8161, 1)] chain=0 sa=[(2, 4), (5, 1), (17, 1)] ta=[] D=1360 R=1 r=2 e=45 |H|=66585600 sample of H + 3000 others tested=63000 problems=0
+n=11107121 A/k8 fac=[(1361, 1), (8161, 1)] chain=0 sa=[(2, 4), (5, 1), (17, 1)] ta=[] D=1360 R=1 r=0 e=24 |H|=66585600 sample of H + 3000 others tested=63000 problems=0
+n=11530801 -J/k128 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=3 r=7 e=128 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 -J/k2 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=1 r=0 e=22 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 -J/k20 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=1 r=0 e=22 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 -J/k40 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=2 r=0 e=45 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 -J/k64 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=1 r=5 e=65 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 -J/k8 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=1 r=0 e=22 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 -S/k128 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=3 r=7 e=128 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 -S/k2 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=1 r=0 e=22 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 -S/k20 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=1 r=0 e=22 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 -S/k40 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=2 r=0 e=45 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 -S/k64 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=1 r=5 e=65 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 -S/k8 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=1 r=0 e=22 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 A/k128 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=3 r=7 e=128 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 A/k2 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=1 r=0 e=22 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 A/k20 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=1 r=0 e=22 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 A/k40 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=2 r=0 e=45 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 A/k64 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=1 r=5 e=65 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11530801 A/k8 fac=[(1201, 1), (9601, 1)] chain=0 sa=[(2, 4), (5, 2)] ta=[] D=400 R=1 r=0 e=22 |H|=5760000 sample of H + 3000 others tested=63000 problems=0
+n=11812609 -S/k128 fac=[(769, 1), (15361, 1)] chain=0 sa=[(2, 8)] ta=[] D=256 R=6 r=0 e=132 |H|=58982400 sample of H + 3000 others tested=63000 problems=0
+n=11812609 -S/k2 fac=[(769, 1), (15361, 1)] chain=0 sa=[(2, 8)] ta=[] D=256 R=1 r=0 e=22 |H|=58982400 sample of H + 3000 others tested=63000 problems=0
+n=11812609 -S/k20 fac=[(769, 1), (15361, 1)] chain=0 sa=[(2, 8)] ta=[] D=256 R=1 r=0 e=22 |H|=58982400 sample of H + 3000 others tested=63000 problems=0
+n=11812609 -S/k40 fac=[(769, 1), (15361, 1)] chain=0 sa=[(2, 8)] ta=[] D=256 R=2 r=0 e=44 |H|=58982400 sample of H + 3000 others tested=63000 problems=0
+n=11812609 -S/k64 fac=[(769, 1), (15361, 1)] chain=0 sa=[(2, 8)] ta=[] D=256 R=3 r=0 e=66 |H|=58982400 sample of H + 3000 others tested=63000 problems=0
+n=11812609 -S/k8 fac=[(769, 1), (15361, 1)] chain=0 sa=[(2, 8)] ta=[] D=256 R=1 r=0 e=22 |H|=58982400 sample of H + 3000 others tested=63000 problems=0
+n=11812609 A/k2 fac=[(769, 1), (15361, 1)] chain=0 sa=[(2, 8)] ta=[] D=256 R=1 r=0 e=22 |H|=58982400 sample of H + 3000 others tested=63000 problems=0
+n=11812609 A/k20 fac=[(769, 1), (15361, 1)] chain=0 sa=[(2, 8)] ta=[] D=256 R=1 r=0 e=22 |H|=58982400 sample of H + 3000 others tested=63000 problems=0
+n=11812609 A/k40 fac=[(769, 1), (15361, 1)] chain=0 sa=[(2, 8)] ta=[] D=256 R=2 r=0 e=44 |H|=58982400 sample of H + 3000 others tested=63000 problems=0
+n=11812609 A/k64 fac=[(769, 1), (15361, 1)] chain=0 sa=[(2, 8)] ta=[] D=256 R=3 r=0 e=66 |H|=58982400 sample of H + 3000 others tested=63000 problems=0
+n=11812609 A/k8 fac=[(769, 1), (15361, 1)] chain=0 sa=[(2, 8)] ta=[] D=256 R=1 r=0 e=22 |H|=58982400 sample of H + 3000 others tested=63000 problems=0
+n=12890503 -S/k128 fac=[(2539, 1), (5077, 1)] chain=0 sa=[(2, 1), (47, 1)] ta=[] D=94 R=6 r=1 e=129 |H|=25765776 sample of H + 3000 others tested=63000 problems=0
+n=12890503 -S/k2 fac=[(2539, 1), (5077, 1)] chain=0 sa=[(2, 1), (47, 1)] ta=[] D=94 R=1 r=0 e=20 |H|=25765776 sample of H + 3000 others tested=63000 problems=0
+n=12890503 -S/k20 fac=[(2539, 1), (5077, 1)] chain=0 sa=[(2, 1), (47, 1)] ta=[] D=94 R=1 r=0 e=20 |H|=25765776 sample of H + 3000 others tested=63000 problems=0
+n=12890503 -S/k40 fac=[(2539, 1), (5077, 1)] chain=0 sa=[(2, 1), (47, 1)] ta=[] D=94 R=2 r=0 e=41 |H|=25765776 sample of H + 3000 others tested=63000 problems=0
+n=12890503 -S/k64 fac=[(2539, 1), (5077, 1)] chain=0 sa=[(2, 1), (47, 1)] ta=[] D=94 R=3 r=1 e=68 |H|=25765776 sample of H + 3000 others tested=63000 problems=0
+n=12890503 -S/k8 fac=[(2539, 1), (5077, 1)] chain=0 sa=[(2, 1), (47, 1)] ta=[] D=94 R=1 r=0 e=20 |H|=25765776 sample of H + 3000 others tested=63000 problems=0
+n=12890503 A/k2 fac=[(2539, 1), (5077, 1)] chain=0 sa=[(2, 1), (47, 1)] ta=[] D=94 R=1 r=0 e=20 |H|=25765776 sample of H + 3000 others tested=63000 problems=0
+n=12890503 A/k20 fac=[(2539, 1), (5077, 1)] chain=0 sa=[(2, 1), (47, 1)] ta=[] D=94 R=1 r=0 e=20 |H|=25765776 sample of H + 3000 others tested=63000 problems=0
+n=12890503 A/k40 fac=[(2539, 1), (5077, 1)] chain=0 sa=[(2, 1), (47, 1)] ta=[] D=94 R=2 r=0 e=41 |H|=25765776 sample of H + 3000 others tested=63000 problems=0
+n=12890503 A/k64 fac=[(2539, 1), (5077, 1)] chain=0 sa=[(2, 1), (47, 1)] ta=[] D=94 R=3 r=1 e=68 |H|=25765776 sample of H + 3000 others tested=63000 problems=0
+n=12890503 A/k8 fac=[(2539, 1), (5077, 1)] chain=0 sa=[(2, 1), (47, 1)] ta=[] D=94 R=1 r=0 e=20 |H|=25765776 sample of H + 3000 others tested=63000 problems=0
+n=13057787 -J/k128 fac=[(467, 1), (27961, 1)] chain=1 sa=[(2, 1), (233, 1)] ta=[(2, 2)] D=932 R=1 r=12 e=130 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 -J/k2 fac=[(467, 1), (27961, 1)] chain=1 sa=[(2, 1)] ta=[(2, 2)] D=4 R=1 r=0 e=8 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 -J/k20 fac=[(467, 1), (27961, 1)] chain=1 sa=[(2, 1), (233, 1)] ta=[(2, 2)] D=932 R=1 r=0 e=23 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 -J/k40 fac=[(467, 1), (27961, 1)] chain=1 sa=[(2, 1), (233, 1)] ta=[(2, 2)] D=932 R=1 r=2 e=41 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 -J/k64 fac=[(467, 1), (27961, 1)] chain=1 sa=[(2, 1), (233, 1)] ta=[(2, 2)] D=932 R=1 r=5 e=68 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 -J/k8 fac=[(467, 1), (27961, 1)] chain=1 sa=[(2, 1), (233, 1)] ta=[(2, 2)] D=932 R=1 r=0 e=23 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 -S/k128 fac=[(467, 1), (27961, 1)] chain=0 sa=[(2, 1), (233, 1)] ta=[] D=466 R=1 r=12 e=129 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 -S/k2 fac=[(467, 1), (27961, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 -S/k20 fac=[(467, 1), (27961, 1)] chain=0 sa=[(2, 1), (233, 1)] ta=[] D=466 R=1 r=0 e=22 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 -S/k40 fac=[(467, 1), (27961, 1)] chain=0 sa=[(2, 1), (233, 1)] ta=[] D=466 R=1 r=2 e=40 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 -S/k64 fac=[(467, 1), (27961, 1)] chain=0 sa=[(2, 1), (233, 1)] ta=[] D=466 R=1 r=5 e=67 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 -S/k8 fac=[(467, 1), (27961, 1)] chain=0 sa=[(2, 1), (233, 1)] ta=[] D=466 R=1 r=0 e=22 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 A/k128 fac=[(467, 1), (27961, 1)] chain=0 sa=[(2, 1), (233, 1)] ta=[] D=466 R=1 r=12 e=129 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 A/k2 fac=[(467, 1), (27961, 1)] chain=0 sa=[(2, 1)] ta=[] D=2 R=1 r=0 e=4 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 A/k20 fac=[(467, 1), (27961, 1)] chain=0 sa=[(2, 1), (233, 1)] ta=[] D=466 R=1 r=0 e=22 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 A/k40 fac=[(467, 1), (27961, 1)] chain=0 sa=[(2, 1), (233, 1)] ta=[] D=466 R=1 r=2 e=40 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 A/k64 fac=[(467, 1), (27961, 1)] chain=0 sa=[(2, 1), (233, 1)] ta=[] D=466 R=1 r=5 e=67 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13057787 A/k8 fac=[(467, 1), (27961, 1)] chain=0 sa=[(2, 1), (233, 1)] ta=[] D=466 R=1 r=0 e=22 |H|=31270464 sample of H + 3000 others tested=63000 problems=0
+n=13404751 -S/k128 fac=[(1831, 1), (7321, 1)] chain=0 sa=[(2, 1), (3, 1), (61, 1)] ta=[] D=366 R=5 r=2 e=129 |H|=53582400 sample of H + 3000 others tested=63000 problems=0
+n=13404751 -S/k2 fac=[(1831, 1), (7321, 1)] chain=0 sa=[(2, 1), (3, 1)] ta=[] D=6 R=1 r=0 e=9 |H|=53582400 sample of H + 3000 others tested=63000 problems=0
+n=13404751 -S/k20 fac=[(1831, 1), (7321, 1)] chain=0 sa=[(2, 1), (3, 1), (61, 1)] ta=[] D=366 R=1 r=0 e=22 |H|=53582400 sample of H + 3000 others tested=63000 problems=0
+n=13404751 -S/k40 fac=[(1831, 1), (7321, 1)] chain=0 sa=[(2, 1), (3, 1), (61, 1)] ta=[] D=366 R=2 r=0 e=45 |H|=53582400 sample of H + 3000 others tested=63000 problems=0
+n=13404751 -S/k64 fac=[(1831, 1), (7321, 1)] chain=0 sa=[(2, 1), (3, 1), (61, 1)] ta=[] D=366 R=1 r=5 e=65 |H|=53582400 sample of H + 3000 others tested=63000 problems=0
+n=13404751 -S/k8 fac=[(1831, 1), (7321, 1)] chain=0 sa=[(2, 1), (3, 1)] ta=[] D=6 R=1 r=0 e=9 |H|=53582400 sample of H + 3000 others tested=63000 problems=0
+n=13404751 A/k128 fac=[(1831, 1), (7321, 1)] chain=0 sa=[(2, 1), (3, 1), (61, 1)] ta=[] D=366 R=5 r=2 e=129 |H|=53582400 sample of H + 3000 others tested=63000 problems=0
+n=13404751 A/k2 fac=[(1831, 1), (7321, 1)] chain=0 sa=[(2, 1), (3, 1)] ta=[] D=6 R=1 r=0 e=9 |H|=53582400 sample of H + 3000 others tested=63000 problems=0
+n=13404751 A/k20 fac=[(1831, 1), (7321, 1)] chain=0 sa=[(2, 1), (3, 1), (61, 1)] ta=[] D=366 R=1 r=0 e=22 |H|=53582400 sample of H + 3000 others tested=63000 problems=0
+n=13404751 A/k40 fac=[(1831, 1), (7321, 1)] chain=0 sa=[(2, 1), (3, 1), (61, 1)] ta=[] D=366 R=2 r=0 e=45 |H|=53582400 sample of H + 3000 others tested=63000 problems=0
+n=13404751 A/k64 fac=[(1831, 1), (7321, 1)] chain=0 sa=[(2, 1), (3, 1), (61, 1)] ta=[] D=366 R=1 r=5 e=65 |H|=53582400 sample of H + 3000 others tested=63000 problems=0
+n=13404751 A/k8 fac=[(1831, 1), (7321, 1)] chain=0 sa=[(2, 1), (3, 1)] ta=[] D=6 R=1 r=0 e=9 |H|=53582400 sample of H + 3000 others tested=63000 problems=0
+n=13446253 -J/k128 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=12 e=130 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 -J/k2 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=8 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 -J/k20 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=0 e=22 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 -J/k40 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=2 e=40 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 -J/k64 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=5 e=67 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 -J/k8 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=0 e=22 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 -S/k128 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=12 e=130 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 -S/k2 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=8 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 -S/k20 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=0 e=22 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 -S/k40 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=2 e=40 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 -S/k64 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=5 e=67 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 -S/k8 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=0 e=22 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 A/k128 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=12 e=130 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 A/k2 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=8 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 A/k20 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=0 e=22 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 A/k40 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=2 e=40 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 A/k64 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=5 e=67 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=13446253 A/k8 fac=[(509, 1), (26417, 1)] chain=0 sa=[(2, 2), (127, 1)] ta=[] D=508 R=1 r=0 e=22 |H|=1032256 sample of H + 3000 others tested=63000 problems=0
+n=15101893 -J/k128 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=6 r=3 e=130 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 -J/k2 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=1 r=0 e=17 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 -J/k20 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=1 r=1 e=24 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 -J/k40 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=2 r=1 e=43 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 -J/k64 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=3 r=2 e=67 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 -J/k8 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=1 r=0 e=17 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 -S/k128 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=6 r=3 e=130 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 -S/k2 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=1 r=0 e=17 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 -S/k20 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=1 r=1 e=24 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 -S/k40 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=2 r=1 e=43 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 -S/k64 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=3 r=2 e=67 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 -S/k8 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=1 r=0 e=17 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 A/k128 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=6 r=3 e=130 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 A/k2 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=1 r=0 e=17 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 A/k20 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=1 r=1 e=24 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 A/k40 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=2 r=1 e=43 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 A/k64 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=3 r=2 e=67 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15101893 A/k8 fac=[(829, 1), (18217, 1)] chain=0 sa=[(2, 2), (3, 2)] ta=[] D=36 R=1 r=0 e=17 |H|=2742336 sample of H + 3000 others tested=63000 problems=0
+n=15188557 -S/k128 fac=[(1949, 1), (7793, 1)] chain=0 sa=[(2, 2), (487, 1)] ta=[] D=1948 R=1 r=10 e=134 |H|=15178816 sample of H + 3000 others tested=63000 problems=0
+n=15188557 -S/k2 fac=[(1949, 1), (7793, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=8 |H|=15178816 sample of H + 3000 others tested=63000 problems=0
+n=15188557 -S/k20 fac=[(1949, 1), (7793, 1)] chain=0 sa=[(2, 2), (487, 1)] ta=[] D=1948 R=1 r=0 e=24 |H|=15178816 sample of H + 3000 others tested=63000 problems=0
+n=15188557 -S/k40 fac=[(1949, 1), (7793, 1)] chain=0 sa=[(2, 2), (487, 1)] ta=[] D=1948 R=1 r=2 e=46 |H|=15178816 sample of H + 3000 others tested=63000 problems=0
+n=15188557 -S/k64 fac=[(1949, 1), (7793, 1)] chain=0 sa=[(2, 2), (487, 1)] ta=[] D=1948 R=1 r=4 e=68 |H|=15178816 sample of H + 3000 others tested=63000 problems=0
+n=15188557 -S/k8 fac=[(1949, 1), (7793, 1)] chain=0 sa=[(2, 2), (487, 1)] ta=[] D=1948 R=1 r=0 e=24 |H|=15178816 sample of H + 3000 others tested=63000 problems=0
+n=15188557 A/k128 fac=[(1949, 1), (7793, 1)] chain=0 sa=[(2, 2), (487, 1)] ta=[] D=1948 R=1 r=10 e=134 |H|=15178816 sample of H + 3000 others tested=63000 problems=0
+n=15188557 A/k2 fac=[(1949, 1), (7793, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=8 |H|=15178816 sample of H + 3000 others tested=63000 problems=0
+n=15188557 A/k20 fac=[(1949, 1), (7793, 1)] chain=0 sa=[(2, 2), (487, 1)] ta=[] D=1948 R=1 r=0 e=24 |H|=15178816 sample of H + 3000 others tested=63000 problems=0
+n=15188557 A/k40 fac=[(1949, 1), (7793, 1)] chain=0 sa=[(2, 2), (487, 1)] ta=[] D=1948 R=1 r=2 e=46 |H|=15178816 sample of H + 3000 others tested=63000 problems=0
+n=15188557 A/k64 fac=[(1949, 1), (7793, 1)] chain=0 sa=[(2, 2), (487, 1)] ta=[] D=1948 R=1 r=4 e=68 |H|=15178816 sample of H + 3000 others tested=63000 problems=0
+n=15188557 A/k8 fac=[(1949, 1), (7793, 1)] chain=0 sa=[(2, 2), (487, 1)] ta=[] D=1948 R=1 r=0 e=24 |H|=15178816 sample of H + 3000 others tested=63000 problems=0
+n=15978007 -S/k128 fac=[(1999, 1), (7993, 1)] chain=0 sa=[(2, 1), (3, 3), (37, 1)] ta=[] D=1998 R=1 r=10 e=134 |H|=63872064 sample of H + 3000 others tested=63000 problems=0
+n=15978007 -S/k2 fac=[(1999, 1), (7993, 1)] chain=0 sa=[(2, 1), (3, 3), (37, 1)] ta=[] D=1998 R=1 r=0 e=24 |H|=63872064 sample of H + 3000 others tested=63000 problems=0
+n=15978007 -S/k20 fac=[(1999, 1), (7993, 1)] chain=0 sa=[(2, 1), (3, 3), (37, 1)] ta=[] D=1998 R=1 r=0 e=24 |H|=63872064 sample of H + 3000 others tested=63000 problems=0
+n=15978007 -S/k40 fac=[(1999, 1), (7993, 1)] chain=0 sa=[(2, 1), (3, 3), (37, 1)] ta=[] D=1998 R=1 r=2 e=46 |H|=63872064 sample of H + 3000 others tested=63000 problems=0
+n=15978007 -S/k64 fac=[(1999, 1), (7993, 1)] chain=0 sa=[(2, 1), (3, 3), (37, 1)] ta=[] D=1998 R=1 r=4 e=68 |H|=63872064 sample of H + 3000 others tested=63000 problems=0
+n=15978007 -S/k8 fac=[(1999, 1), (7993, 1)] chain=0 sa=[(2, 1), (3, 3), (37, 1)] ta=[] D=1998 R=1 r=0 e=24 |H|=63872064 sample of H + 3000 others tested=63000 problems=0
+n=15978007 A/k128 fac=[(1999, 1), (7993, 1)] chain=0 sa=[(2, 1), (3, 3), (37, 1)] ta=[] D=1998 R=1 r=10 e=134 |H|=63872064 sample of H + 3000 others tested=63000 problems=0
+n=15978007 A/k2 fac=[(1999, 1), (7993, 1)] chain=0 sa=[(2, 1), (3, 3), (37, 1)] ta=[] D=1998 R=1 r=0 e=24 |H|=63872064 sample of H + 3000 others tested=63000 problems=0
+n=15978007 A/k20 fac=[(1999, 1), (7993, 1)] chain=0 sa=[(2, 1), (3, 3), (37, 1)] ta=[] D=1998 R=1 r=0 e=24 |H|=63872064 sample of H + 3000 others tested=63000 problems=0
+n=15978007 A/k40 fac=[(1999, 1), (7993, 1)] chain=0 sa=[(2, 1), (3, 3), (37, 1)] ta=[] D=1998 R=1 r=2 e=46 |H|=63872064 sample of H + 3000 others tested=63000 problems=0
+n=15978007 A/k64 fac=[(1999, 1), (7993, 1)] chain=0 sa=[(2, 1), (3, 3), (37, 1)] ta=[] D=1998 R=1 r=4 e=68 |H|=63872064 sample of H + 3000 others tested=63000 problems=0
+n=15978007 A/k8 fac=[(1999, 1), (7993, 1)] chain=0 sa=[(2, 1), (3, 3), (37, 1)] ta=[] D=1998 R=1 r=0 e=24 |H|=63872064 sample of H + 3000 others tested=63000 problems=0
+n=16070429 -S/k128 fac=[(1637, 1), (9817, 1)] chain=0 sa=[(2, 2), (409, 1)] ta=[] D=1636 R=1 r=10 e=131 |H|=96353856 sample of H + 3000 others tested=63000 problems=0
+n=16070429 -S/k2 fac=[(1637, 1), (9817, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=8 |H|=96353856 sample of H + 3000 others tested=63000 problems=0
+n=16070429 -S/k20 fac=[(1637, 1), (9817, 1)] chain=0 sa=[(2, 2), (409, 1)] ta=[] D=1636 R=1 r=0 e=24 |H|=96353856 sample of H + 3000 others tested=63000 problems=0
+n=16070429 -S/k40 fac=[(1637, 1), (9817, 1)] chain=0 sa=[(2, 2), (409, 1)] ta=[] D=1636 R=1 r=2 e=46 |H|=96353856 sample of H + 3000 others tested=63000 problems=0
+n=16070429 -S/k64 fac=[(1637, 1), (9817, 1)] chain=0 sa=[(2, 2), (409, 1)] ta=[] D=1636 R=1 r=4 e=67 |H|=96353856 sample of H + 3000 others tested=63000 problems=0
+n=16070429 -S/k8 fac=[(1637, 1), (9817, 1)] chain=0 sa=[(2, 2), (409, 1)] ta=[] D=1636 R=1 r=0 e=24 |H|=96353856 sample of H + 3000 others tested=63000 problems=0
+n=16070429 A/k2 fac=[(1637, 1), (9817, 1)] chain=0 sa=[(2, 2)] ta=[] D=4 R=1 r=0 e=8 |H|=96353856 sample of H + 3000 others tested=63000 problems=0
+n=16070429 A/k20 fac=[(1637, 1), (9817, 1)] chain=0 sa=[(2, 2), (409, 1)] ta=[] D=1636 R=1 r=0 e=24 |H|=96353856 sample of H + 3000 others tested=63000 problems=0
+n=16070429 A/k40 fac=[(1637, 1), (9817, 1)] chain=0 sa=[(2, 2), (409, 1)] ta=[] D=1636 R=1 r=2 e=46 |H|=96353856 sample of H + 3000 others tested=63000 problems=0
+n=16070429 A/k64 fac=[(1637, 1), (9817, 1)] chain=0 sa=[(2, 2), (409, 1)] ta=[] D=1636 R=1 r=4 e=67 |H|=96353856 sample of H + 3000 others tested=63000 problems=0
+n=16070429 A/k8 fac=[(1637, 1), (9817, 1)] chain=0 sa=[(2, 2), (409, 1)] ta=[] D=1636 R=1 r=0 e=24 |H|=96353856 sample of H + 3000 others tested=63000 problems=0
+n=16360381 -S/k128 fac=[(541, 1), (30241, 1)] chain=0 sa=[(2, 2), (5, 1)] ta=[] D=20 R=7 r=2 e=130 |H|=1166400 sample of H + 3000 others tested=63000 problems=0
+n=16360381 -S/k2 fac=[(541, 1), (30241, 1)] chain=0 sa=[(2, 2), (5, 1)] ta=[] D=20 R=1 r=0 e=14 |H|=1166400 sample of H + 3000 others tested=63000 problems=0

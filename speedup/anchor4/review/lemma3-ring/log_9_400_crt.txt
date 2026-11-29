@@ -1,0 +1,139 @@
+n=15 c=-1 fac=[(3, 1), (5, 1)] chi=[-1, 1] |H|=16 F=1.250e-01 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=15 c=7 fac=[(3, 1), (5, 1)] chi=[1, -1] |H|=4 F=4.167e-02 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=27 c=-1 fac=[(3, 3)] chi=[-1] |H|=8 F=1.235e-02 scal={2: (1, 1)} tor={2: (2, 2)} configs=3/3 nonzero=3 worst Pr/(F D^(1-om))=0.8020 viol=0
+n=35 c=-1 fac=[(5, 1), (7, 1)] chi=[1, -1] |H|=16 F=2.083e-02 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=35 c=2 fac=[(5, 1), (7, 1)] chi=[-1, 1] |H|=36 F=4.167e-02 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=39 c=-1 fac=[(3, 1), (13, 1)] chi=[-1, 1] |H|=16 F=1.389e-02 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=39 c=7 fac=[(3, 1), (13, 1)] chi=[1, -1] |H|=4 F=5.952e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=51 c=-1 fac=[(3, 1), (17, 1)] chi=[-1, 1] |H|=64 F=3.125e-02 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=4 worst Pr/(F D^(1-om))=0.6497 viol=0
+n=51 c=7 fac=[(3, 1), (17, 1)] chi=[1, -1] |H|=4 F=3.472e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=55 c=-1 fac=[(5, 1), (11, 1)] chi=[1, -1] |H|=16 F=8.333e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=55 c=3 fac=[(5, 1), (11, 1)] chi=[-1, 1] |H|=4 F=1.667e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=63 c=-1 fac=[(3, 2), (7, 1)] chi=[-1, -1] |H|=32 F=9.259e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=63 c=10 fac=[(3, 2), (7, 1)] chi=[1, -1] |H|=16 F=9.259e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=75 c=-1 fac=[(3, 1), (5, 2)] chi=[-1, 1] |H|=32 F=1.000e-02 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=75 c=2 fac=[(3, 1), (5, 2)] chi=[-1, -1] |H|=16 F=3.333e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=85 c=2 fac=[(5, 1), (17, 1)] chi=[-1, 1] |H|=64 F=1.042e-02 scal={2: (2, 4)} tor={2: (1, 1)} configs=3/3 nonzero=3 worst Pr/(F D^(1-om))=0.7399 viol=0
+n=85 c=6 fac=[(5, 1), (17, 1)] chi=[1, -1] |H|=16 F=3.472e-03 scal={2: (2, 4)} tor={2: (1, 1)} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=87 c=-1 fac=[(3, 1), (29, 1)] chi=[-1, 1] |H|=16 F=2.551e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=87 c=10 fac=[(3, 1), (29, 1)] chi=[1, -1] |H|=4 F=1.190e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=91 c=-1 fac=[(7, 1), (13, 1)] chi=[-1, 1] |H|=144 F=2.083e-02 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=91 c=2 fac=[(7, 1), (13, 1)] chi=[1, -1] |H|=36 F=5.952e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=95 c=-1 fac=[(5, 1), (19, 1)] chi=[1, -1] |H|=16 F=2.778e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=95 c=7 fac=[(5, 1), (19, 1)] chi=[-1, 1] |H|=36 F=4.630e-03 scal={2: (1, 1)} tor={3: (1, 4)} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=99 c=-1 fac=[(3, 2), (11, 1)] chi=[-1, -1] |H|=64 F=7.407e-03 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=4 worst Pr/(F D^(1-om))=0.7883 viol=0
+n=99 c=7 fac=[(3, 2), (11, 1)] chi=[1, -1] |H|=16 F=3.704e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=111 c=-1 fac=[(3, 1), (37, 1)] chi=[-1, 1] |H|=16 F=1.543e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=111 c=13 fac=[(3, 1), (37, 1)] chi=[1, -1] |H|=4 F=7.310e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=115 c=-1 fac=[(5, 1), (23, 1)] chi=[1, -1] |H|=16 F=1.894e-03 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=115 c=2 fac=[(5, 1), (23, 1)] chi=[-1, 1] |H|=4 F=3.444e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=119 c=-1 fac=[(7, 1), (17, 1)] chi=[-1, 1] |H|=256 F=2.083e-02 scal={2: (1, 1)} tor={2: (3, 16)} configs=8/8 nonzero=8 worst Pr/(F D^(1-om))=0.7665 viol=0
+n=119 c=11 fac=[(7, 1), (17, 1)] chi=[1, -1] |H|=36 F=3.472e-03 scal={2: (1, 1)} tor={3: (1, 4)} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=123 c=-1 fac=[(3, 1), (41, 1)] chi=[-1, 1] |H|=64 F=5.000e-03 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=4 worst Pr/(F D^(1-om))=0.7333 viol=0
+n=123 c=7 fac=[(3, 1), (41, 1)] chi=[1, -1] |H|=4 F=5.952e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=125 c=2 fac=[(5, 3)] chi=[-1] |H|=24 F=1.600e-03 scal={2: (2, 2)} tor={2: (1, 1)} configs=2/2 nonzero=2 worst Pr/(F D^(1-om))=0.9232 viol=0
+n=135 c=-1 fac=[(3, 3), (5, 1)] chi=[-1, 1] |H|=16 F=1.543e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=135 c=7 fac=[(3, 3), (5, 1)] chi=[1, -1] |H|=4 F=5.144e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=143 c=-1 fac=[(11, 1), (13, 1)] chi=[-1, 1] |H|=144 F=8.333e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=143 c=5 fac=[(11, 1), (13, 1)] chi=[1, -1] |H|=4 F=2.381e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=147 c=-1 fac=[(3, 1), (7, 2)] chi=[-1, -1] |H|=32 F=1.701e-03 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=147 c=2 fac=[(3, 1), (7, 2)] chi=[-1, 1] |H|=16 F=1.134e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=155 c=-1 fac=[(5, 1), (31, 1)] chi=[1, -1] |H|=16 F=1.042e-03 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=155 c=2 fac=[(5, 1), (31, 1)] chi=[-1, 1] |H|=36 F=1.667e-03 scal={2: (1, 1)} tor={3: (1, 4)} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=159 c=-1 fac=[(3, 1), (53, 1)] chi=[-1, 1] |H|=16 F=7.396e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=159 c=19 fac=[(3, 1), (53, 1)] chi=[1, -1] |H|=4 F=3.561e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=171 c=-1 fac=[(3, 2), (19, 1)] chi=[-1, -1] |H|=64 F=2.469e-03 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=4 worst Pr/(F D^(1-om))=0.7961 viol=0
+n=171 c=10 fac=[(3, 2), (19, 1)] chi=[1, -1] |H|=16 F=1.235e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=175 c=-1 fac=[(5, 2), (7, 1)] chi=[1, -1] |H|=96 F=5.000e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=175 c=3 fac=[(5, 2), (7, 1)] chi=[-1, -1] |H|=48 F=1.667e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=183 c=-1 fac=[(3, 1), (61, 1)] chi=[-1, 1] |H|=16 F=5.556e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=183 c=7 fac=[(3, 1), (61, 1)] chi=[1, -1] |H|=4 F=2.688e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=187 c=-1 fac=[(11, 1), (17, 1)] chi=[-1, 1] |H|=64 F=2.083e-03 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=4 worst Pr/(F D^(1-om))=0.7834 viol=0
+n=187 c=3 fac=[(11, 1), (17, 1)] chi=[1, -1] |H|=4 F=1.389e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=195 c=-1 fac=[(3, 1), (5, 1), (13, 1)] chi=[-1, 1, 1] |H|=128 F=6.944e-03 scal={2: (1, 1)} tor={2: (2, 8)} configs=6/6 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=195 c=2 fac=[(3, 1), (5, 1), (13, 1)] chi=[-1, -1, -1] |H|=224 F=6.944e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=195 c=19 fac=[(3, 1), (5, 1), (13, 1)] chi=[1, 1, -1] |H|=112 F=1.042e-02 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=195 c=22 fac=[(3, 1), (5, 1), (13, 1)] chi=[1, -1, 1] |H|=16 F=1.157e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=203 c=-1 fac=[(7, 1), (29, 1)] chi=[-1, 1] |H|=16 F=4.252e-04 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=203 c=2 fac=[(7, 1), (29, 1)] chi=[1, -1] |H|=36 F=1.190e-03 scal={2: (1, 1)} tor={3: (1, 4)} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=205 c=2 fac=[(5, 1), (41, 1)] chi=[-1, 1] |H|=64 F=1.667e-03 scal={2: (2, 4)} tor={2: (1, 1)} configs=3/3 nonzero=3 worst Pr/(F D^(1-om))=0.8412 viol=0
+n=205 c=6 fac=[(5, 1), (41, 1)] chi=[1, -1] |H|=16 F=5.952e-04 scal={2: (2, 4)} tor={2: (1, 1)} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=207 c=-1 fac=[(3, 2), (23, 1)] chi=[-1, -1] |H|=32 F=8.418e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=207 c=7 fac=[(3, 2), (23, 1)] chi=[1, -1] |H|=16 F=8.418e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=215 c=-1 fac=[(5, 1), (43, 1)] chi=[1, -1] |H|=16 F=5.411e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=215 c=13 fac=[(5, 1), (43, 1)] chi=[-1, 1] |H|=36 F=8.503e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=219 c=-1 fac=[(3, 1), (73, 1)] chi=[-1, 1] |H|=64 F=1.543e-03 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=4 worst Pr/(F D^(1-om))=0.7617 viol=0
+n=219 c=7 fac=[(3, 1), (73, 1)] chi=[1, -1] |H|=4 F=1.877e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=221 c=2 fac=[(13, 1), (17, 1)] chi=[-1, 1] |H|=64 F=1.488e-03 scal={2: (2, 4)} tor={2: (1, 1)} configs=3/3 nonzero=3 worst Pr/(F D^(1-om))=0.7867 viol=0
+n=221 c=3 fac=[(13, 1), (17, 1)] chi=[1, -1] |H|=144 F=3.472e-03 scal={2: (2, 4)} tor={2: (1, 1), 3: (1, 4)} configs=9/9 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=231 c=-1 fac=[(3, 1), (7, 1), (11, 1)] chi=[-1, -1, -1] |H|=1280 F=2.778e-02 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=231 c=23 fac=[(3, 1), (7, 1), (11, 1)] chi=[-1, 1, 1] |H|=80 F=2.778e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=231 c=31 fac=[(3, 1), (7, 1), (11, 1)] chi=[1, -1, 1] |H|=320 F=1.667e-02 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=231 c=43 fac=[(3, 1), (7, 1), (11, 1)] chi=[1, 1, -1] |H|=80 F=4.630e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=235 c=-1 fac=[(5, 1), (47, 1)] chi=[1, -1] |H|=16 F=4.529e-04 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=235 c=2 fac=[(5, 1), (47, 1)] chi=[-1, 1] |H|=4 F=7.876e-05 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=243 c=-1 fac=[(3, 5)] chi=[-1] |H|=8 F=1.524e-04 scal={2: (1, 1)} tor={2: (2, 2)} configs=3/3 nonzero=3 worst Pr/(F D^(1-om))=0.8000 viol=0
+n=247 c=-1 fac=[(13, 1), (19, 1)] chi=[1, -1] |H|=144 F=2.778e-03 scal={2: (1, 1), 3: (1, 4)} tor={} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=247 c=5 fac=[(13, 1), (19, 1)] chi=[-1, 1] |H|=36 F=6.614e-04 scal={2: (1, 1), 3: (1, 4)} tor={} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=255 c=-1 fac=[(3, 1), (5, 1), (17, 1)] chi=[-1, 1, 1] |H|=256 F=7.812e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=255 c=13 fac=[(3, 1), (5, 1), (17, 1)] chi=[1, -1, 1] |H|=64 F=2.604e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=255 c=23 fac=[(3, 1), (5, 1), (17, 1)] chi=[-1, -1, -1] |H|=16 F=2.894e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=255 c=31 fac=[(3, 1), (5, 1), (17, 1)] chi=[1, 1, -1] |H|=16 F=8.681e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=259 c=-1 fac=[(7, 1), (37, 1)] chi=[-1, 1] |H|=144 F=2.315e-03 scal={2: (1, 1), 3: (1, 4)} tor={2: (2, 4)} configs=12/12 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=259 c=2 fac=[(7, 1), (37, 1)] chi=[1, -1] |H|=36 F=7.310e-04 scal={2: (1, 1), 3: (1, 4)} tor={} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=267 c=-1 fac=[(3, 1), (89, 1)] chi=[-1, 1] |H|=64 F=1.033e-03 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=4 worst Pr/(F D^(1-om))=0.7684 viol=0
+n=267 c=7 fac=[(3, 1), (89, 1)] chi=[1, -1] |H|=4 F=1.263e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=275 c=-1 fac=[(5, 2), (11, 1)] chi=[1, -1] |H|=96 F=2.000e-03 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=275 c=2 fac=[(5, 2), (11, 1)] chi=[-1, -1] |H|=144 F=2.000e-03 scal={2: (1, 1)} tor={3: (1, 4)} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=279 c=-1 fac=[(3, 2), (31, 1)] chi=[-1, -1] |H|=32 F=4.630e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=279 c=13 fac=[(3, 2), (31, 1)] chi=[1, -1] |H|=16 F=4.630e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=287 c=-1 fac=[(7, 1), (41, 1)] chi=[-1, 1] |H|=64 F=8.333e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=287 c=11 fac=[(7, 1), (41, 1)] chi=[1, -1] |H|=36 F=5.952e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=291 c=-1 fac=[(3, 1), (97, 1)] chi=[-1, 1] |H|=64 F=8.681e-04 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=4 worst Pr/(F D^(1-om))=0.7710 viol=0
+n=291 c=7 fac=[(3, 1), (97, 1)] chi=[1, -1] |H|=4 F=1.063e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=295 c=-1 fac=[(5, 1), (59, 1)] chi=[1, -1] |H|=16 F=2.874e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=295 c=3 fac=[(5, 1), (59, 1)] chi=[-1, 1] |H|=4 F=4.954e-05 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=299 c=-1 fac=[(13, 1), (23, 1)] chi=[1, -1] |H|=144 F=1.894e-03 scal={2: (1, 1)} tor={2: (2, 4), 3: (1, 4)} configs=12/12 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=299 c=2 fac=[(13, 1), (23, 1)] chi=[-1, 1] |H|=4 F=4.919e-05 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=303 c=-1 fac=[(3, 1), (101, 1)] chi=[-1, 1] |H|=16 F=2.000e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=303 c=7 fac=[(3, 1), (101, 1)] chi=[1, -1] |H|=4 F=9.804e-05 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=315 c=-1 fac=[(3, 2), (5, 1), (7, 1)] chi=[-1, 1, -1] |H|=128 F=2.315e-03 scal={2: (1, 1)} tor={2: (2, 8)} configs=6/6 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=315 c=2 fac=[(3, 2), (5, 1), (7, 1)] chi=[-1, -1, 1] |H|=32 F=5.144e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=315 c=19 fac=[(3, 2), (5, 1), (7, 1)] chi=[1, 1, -1] |H|=32 F=1.157e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=315 c=22 fac=[(3, 2), (5, 1), (7, 1)] chi=[1, -1, 1] |H|=8 F=2.572e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=319 c=-1 fac=[(11, 1), (29, 1)] chi=[-1, 1] |H|=16 F=1.701e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=319 c=3 fac=[(11, 1), (29, 1)] chi=[1, -1] |H|=100 F=1.190e-03 scal={2: (1, 1)} tor={5: (1, 16)} configs=5/5 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=323 c=-1 fac=[(17, 1), (19, 1)] chi=[1, -1] |H|=64 F=6.944e-04 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=4 worst Pr/(F D^(1-om))=0.7911 viol=0
+n=323 c=5 fac=[(17, 1), (19, 1)] chi=[-1, 1] |H|=324 F=3.472e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=325 c=2 fac=[(5, 2), (13, 1)] chi=[-1, -1] |H|=192 F=1.905e-03 scal={2: (2, 4)} tor={2: (1, 1)} configs=3/3 nonzero=3 worst Pr/(F D^(1-om))=0.9126 viol=0
+n=325 c=6 fac=[(5, 2), (13, 1)] chi=[1, -1] |H|=96 F=1.429e-03 scal={2: (2, 4)} tor={2: (1, 1)} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=327 c=-1 fac=[(3, 1), (109, 1)] chi=[-1, 1] |H|=16 F=1.715e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=327 c=10 fac=[(3, 1), (109, 1)] chi=[1, -1] |H|=4 F=8.418e-05 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=335 c=-1 fac=[(5, 1), (67, 1)] chi=[1, -1] |H|=16 F=2.228e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=335 c=17 fac=[(5, 1), (67, 1)] chi=[-1, 1] |H|=36 F=3.444e-04 scal={2: (1, 1)} tor={3: (1, 4)} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=339 c=-1 fac=[(3, 1), (113, 1)] chi=[-1, 1] |H|=64 F=6.378e-04 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=4 worst Pr/(F D^(1-om))=0.7750 viol=0
+n=339 c=10 fac=[(3, 1), (113, 1)] chi=[1, -1] |H|=4 F=7.832e-05 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=343 c=-1 fac=[(7, 3)] chi=[-1] |H|=48 F=4.165e-04 scal={2: (1, 1)} tor={2: (3, 4)} configs=4/4 nonzero=4 worst Pr/(F D^(1-om))=0.9600 viol=0
+n=351 c=-1 fac=[(3, 3), (13, 1)] chi=[-1, 1] |H|=16 F=1.715e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=351 c=7 fac=[(3, 3), (13, 1)] chi=[1, -1] |H|=4 F=7.349e-05 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=355 c=-1 fac=[(5, 1), (71, 1)] chi=[1, -1] |H|=16 F=1.984e-04 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=355 c=2 fac=[(5, 1), (71, 1)] chi=[-1, 1] |H|=4 F=3.401e-05 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=363 c=-1 fac=[(3, 1), (11, 2)] chi=[-1, -1] |H|=64 F=5.510e-04 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=4 worst Pr/(F D^(1-om))=0.7882 viol=0
+n=363 c=5 fac=[(3, 1), (11, 2)] chi=[-1, 1] |H|=16 F=1.653e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=365 c=2 fac=[(5, 1), (73, 1)] chi=[-1, 1] |H|=576 F=4.630e-03 scal={2: (2, 4)} tor={2: (1, 1), 3: (1, 4)} configs=9/9 nonzero=9 worst Pr/(F D^(1-om))=0.8760 viol=0
+n=365 c=11 fac=[(5, 1), (73, 1)] chi=[1, -1] |H|=16 F=1.877e-04 scal={2: (2, 4)} tor={2: (1, 1)} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=371 c=-1 fac=[(7, 1), (53, 1)] chi=[-1, 1] |H|=16 F=1.233e-04 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=371 c=2 fac=[(7, 1), (53, 1)] chi=[1, -1] |H|=36 F=3.561e-04 scal={2: (1, 1)} tor={3: (1, 4)} configs=3/3 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=375 c=-1 fac=[(3, 1), (5, 3)] chi=[-1, 1] |H|=16 F=2.000e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=375 c=7 fac=[(3, 1), (5, 3)] chi=[1, -1] |H|=4 F=6.667e-05 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=387 c=-1 fac=[(3, 2), (43, 1)] chi=[-1, -1] |H|=64 F=4.810e-04 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=4 worst Pr/(F D^(1-om))=0.7992 viol=0
+n=387 c=7 fac=[(3, 2), (43, 1)] chi=[1, -1] |H|=16 F=2.405e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=391 c=-1 fac=[(17, 1), (23, 1)] chi=[1, -1] |H|=256 F=1.894e-03 scal={2: (1, 1)} tor={2: (3, 16)} configs=8/8 nonzero=8 worst Pr/(F D^(1-om))=0.7923 viol=0
+n=391 c=3 fac=[(17, 1), (23, 1)] chi=[-1, 1] |H|=4 F=2.870e-05 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=395 c=-1 fac=[(5, 1), (79, 1)] chi=[1, -1] |H|=16 F=1.603e-04 scal={2: (1, 1)} tor={2: (2, 4)} configs=4/4 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=395 c=2 fac=[(5, 1), (79, 1)] chi=[-1, 1] |H|=36 F=2.465e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=399 c=-1 fac=[(3, 1), (7, 1), (19, 1)] chi=[-1, -1, -1] |H|=640 F=4.630e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=399 c=11 fac=[(3, 1), (7, 1), (19, 1)] chi=[-1, 1, 1] |H|=16 F=1.715e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=399 c=22 fac=[(3, 1), (7, 1), (19, 1)] chi=[1, 1, -1] |H|=80 F=1.543e-03 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+n=399 c=55 fac=[(3, 1), (7, 1), (19, 1)] chi=[1, -1, 1] |H|=32 F=5.144e-04 scal={2: (1, 1)} tor={} configs=1/1 nonzero=0 worst Pr/(F D^(1-om))=0.0000 viol=0
+TOTAL {'pairs': 246, 'eligible': 138, 'configs': 320, 'viol': 0, 'attained': 97, 'zero': 223} by (omega,Omega): {(1, 3): 3, (1, 5): 1, (2, 2): 84, (2, 3): 24, (2, 4): 6, (3, 3): 16, (3, 4): 4} worst ratio 0.960015993602559 (343, -1) time 0.1s

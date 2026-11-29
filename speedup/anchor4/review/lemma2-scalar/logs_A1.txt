@@ -1,0 +1,10 @@
+A1 nmax=30000 k=128 mode=1 bound=0: primes=3244 reached-rounds=3122 (with q>48 anchor: 1891, with kap>1: 1909) not-reached={'miller-rabin (anchors too small)': 122} scalar rounds run=44477546 mismatches=0
+A1 nmax=30000 k=128 mode=0 bound=0: primes=3244 reached-rounds=3240 (with q>48 anchor: 1891, with kap>1: 1910) not-reached={'miller-rabin (anchors too small)': 4} scalar rounds run=45670904 mismatches=0
+A1 nmax=30000 k=128 mode=2 bound=0: primes=3244 reached-rounds=3240 (with q>48 anchor: 1888, with kap>1: 1912) not-reached={'miller-rabin (anchors too small)': 4} scalar rounds run=45670904 mismatches=0
+A1 nmax=12000 k=40 mode=1 bound=64: primes=1437 reached-rounds=1252 (with q>48 anchor: 78, with kap>1: 842) not-reached={'miller-rabin (anchors too small)': 185} scalar rounds run=7084094 mismatches=0
+A1 nmax=12000 k=40 mode=0 bound=64: primes=1437 reached-rounds=1424 (with q>48 anchor: 78, with kap>1: 843) not-reached={'miller-rabin (anchors too small)': 13} scalar rounds run=8027248 mismatches=0
+A1 nmax=12000 k=256 mode=2 bound=0: primes=1437 reached-rounds=1381 (with q>48 anchor: 821, with kap>1: 835) not-reached={'miller-rabin (anchors too small)': 56} scalar rounds run=7699950 mismatches=0
+A1 nmax=12000 k=16 mode=1 bound=0: primes=1437 reached-rounds=1361 (with q>48 anchor: 669, with kap>1: 842) not-reached={'miller-rabin (anchors too small)': 76} scalar rounds run=7487180 mismatches=0
+A1 nmax=12000 k=1024 mode=0 bound=0: primes=1437 reached-rounds=0 (with q>48 anchor: 0, with kap>1: 0) not-reached={'miller-rabin (anchors too small)': 1437} scalar rounds run=0 mismatches=0
+A1 nmax=12000 k=64 mode=1 bound=17: primes=1437 reached-rounds=1175 (with q>48 anchor: 0, with kap>1: 838) not-reached={'miller-rabin (anchors too small)': 262} scalar rounds run=6635742 mismatches=0
+A1 nmax=12000 k=4096 mode=1 bound=0: primes=1437 reached-rounds=0 (with q>48 anchor: 0, with kap>1: 0) not-reached={'miller-rabin (anchors too small)': 1437} scalar rounds run=0 mismatches=0

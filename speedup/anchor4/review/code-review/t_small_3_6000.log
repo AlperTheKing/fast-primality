@@ -1,0 +1,57 @@
+composite accepted 91 ('--no-trial', '-k', '1') probable-prime error<=2^-2 bits=7 a=2 c=-1 chain=scalar t=0 sa=- ta=- dm=90 dp=0 D=90 ring=0 scalar=1 fallback=1 mul=9 sqr=3 redc=12 dlp=0 time_ns=12000 why=miller-rabin (anchors too small)
+opts=--no-trial -k 1 n in [3,6000): primes rejected 0, composites accepted 1, fallbacks 93
+composite accepted 39 ('--no-trial', '-k', '1', '--no-sqft3') probable-prime error<=2^-2 bits=6 a=7 c=-1 chain=scalar t=0 sa=- ta=- dm=38 dp=0 D=38 ring=0 scalar=1 fallback=1 mul=9 sqr=2 redc=11 dlp=0 time_ns=8000 why=miller-rabin (anchors too small)
+composite accepted 141 ('--no-trial', '-k', '1', '--no-sqft3') probable-prime error<=2^-2 bits=8 a=2 c=2 chain=scalar t=0 sa=- ta=- dm=140 dp=0 D=140 ring=0 scalar=1 fallback=1 mul=9 sqr=6 redc=15 dlp=0 time_ns=8000 why=miller-rabin (anchors too small)
+composite accepted 949 ('--no-trial', '-k', '1', '--no-sqft3') probable-prime error<=2^-2 bits=10 a=2 c=2 chain=scalar t=0 sa=- ta=- dm=948 dp=0 D=948 ring=0 scalar=1 fallback=1 mul=9 sqr=6 redc=15 dlp=0 time_ns=7000 why=miller-rabin (anchors too small)
+composite accepted 1821 ('--no-trial', '-k', '1', '--no-sqft3') probable-prime error<=2^-2 bits=11 a=2 c=2 chain=scalar t=0 sa=- ta=- dm=1820 dp=0 D=1820 ring=0 scalar=1 fallback=1 mul=9 sqr=7 redc=16 dlp=0 time_ns=7000 why=miller-rabin (anchors too small)
+composite accepted 1885 ('--no-trial', '-k', '1', '--no-sqft3') probable-prime error<=2^-2 bits=11 a=2 c=2 chain=scalar t=0 sa=- ta=- dm=1884 dp=0 D=1884 ring=0 scalar=1 fallback=1 mul=10 sqr=8 redc=18 dlp=0 time_ns=8000 why=miller-rabin (anchors too small)
+composite accepted 2501 ('--no-trial', '-k', '1', '--no-sqft3') probable-prime error<=2^-2 bits=12 a=2 c=2 chain=scalar t=0 sa=- ta=- dm=2500 dp=0 D=2500 ring=0 scalar=1 fallback=1 mul=10 sqr=7 redc=17 dlp=0 time_ns=8000 why=miller-rabin (anchors too small)
+composite accepted 4849 ('--no-trial', '-k', '1', '--no-sqft3') probable-prime error<=2^-2 bits=13 a=7 c=7 chain=scalar t=0 sa=- ta=- dm=4848 dp=0 D=4848 ring=0 scalar=1 fallback=1 mul=9 sqr=7 redc=16 dlp=0 time_ns=6000 why=miller-rabin (anchors too small)
+opts=--no-trial -k 1 --no-sqft3 n in [3,6000): primes rejected 0, composites accepted 7, fallbacks 2961
+opts=--no-trial -k 20 n in [3,6000): primes rejected 0, composites accepted 0, fallbacks 2
+opts=--no-trial -k 20 --no-sqft3 n in [3,6000): primes rejected 0, composites accepted 0, fallbacks 3
+opts=--no-trial -k 128 n in [3,6000): primes rejected 0, composites accepted 0, fallbacks 4
+opts=--no-trial -k 128 --no-sqft3 n in [3,6000): primes rejected 0, composites accepted 0, fallbacks 4
+composite accepted 87 ('--no-trial', '-k', '1', '-S') probable-prime error<=2^-2 bits=7 a=5 c=-1 chain=scalar t=0 sa=- ta=- dm=86 dp=0 D=86 ring=0 scalar=1 fallback=1 mul=9 sqr=4 redc=13 dlp=0 time_ns=6000 why=miller-rabin (anchors too small)
+opts=--no-trial -k 1 -S n in [3,6000): primes rejected 0, composites accepted 1, fallbacks 93
+composite accepted 65 ('--no-trial', '-k', '1', '-S', '--no-sqft3') probable-prime error<=2^-2 bits=7 a=3 c=3 chain=scalar t=0 sa=- ta=- dm=64 dp=0 D=64 ring=0 scalar=1 fallback=1 mul=1 sqr=0 redc=1 dlp=0 time_ns=8000 why=miller-rabin (anchors too small)
+composite accepted 77 ('--no-trial', '-k', '1', '-S', '--no-sqft3') probable-prime error<=2^-2 bits=7 a=2 c=2 chain=scalar t=0 sa=- ta=- dm=76 dp=0 D=76 ring=0 scalar=1 fallback=1 mul=9 sqr=2 redc=11 dlp=0 time_ns=6000 why=miller-rabin (anchors too small)
+composite accepted 91 ('--no-trial', '-k', '1', '-S', '--no-sqft3') probable-prime error<=2^-2 bits=7 a=2 c=-1 chain=scalar t=0 sa=- ta=- dm=90 dp=0 D=90 ring=0 scalar=1 fallback=1 mul=9 sqr=3 redc=12 dlp=0 time_ns=10000 why=miller-rabin (anchors too small)
+composite accepted 217 ('--no-trial', '-k', '1', '-S', '--no-sqft3') probable-prime error<=2^-2 bits=8 a=5 c=5 chain=scalar t=0 sa=- ta=- dm=216 dp=0 D=216 ring=0 scalar=1 fallback=1 mul=9 sqr=2 redc=11 dlp=0 time_ns=6000 why=miller-rabin (anchors too small)
+composite accepted 611 ('--no-trial', '-k', '1', '-S', '--no-sqft3') probable-prime error<=2^-2 bits=10 a=2 c=-1 chain=scalar t=0 sa=- ta=- dm=610 dp=0 D=610 ring=0 scalar=1 fallback=1 mul=10 sqr=6 redc=16 dlp=0 time_ns=6000 why=miller-rabin (anchors too small)
+composite accepted 1431 ('--no-trial', '-k', '1', '-S', '--no-sqft3') probable-prime error<=2^-2 bits=11 a=11 c=-1 chain=scalar t=0 sa=- ta=- dm=1430 dp=0 D=1430 ring=0 scalar=1 fallback=1 mul=9 sqr=7 redc=16 dlp=0 time_ns=6000 why=miller-rabin (anchors too small)
+composite accepted 1661 ('--no-trial', '-k', '1', '-S', '--no-sqft3') probable-prime error<=2^-2 bits=11 a=2 c=2 chain=scalar t=0 sa=- ta=- dm=1660 dp=0 D=1660 ring=0 scalar=1 fallback=1 mul=10 sqr=8 redc=18 dlp=0 time_ns=8000 why=miller-rabin (anchors too small)
+composite accepted 1891 ('--no-trial', '-k', '1', '-S', '--no-sqft3') probable-prime error<=2^-2 bits=11 a=2 c=-1 chain=scalar t=0 sa=- ta=- dm=1890 dp=0 D=1890 ring=0 scalar=1 fallback=1 mul=10 sqr=8 redc=18 dlp=0 time_ns=7000 why=miller-rabin (anchors too small)
+composite accepted 2821 ('--no-trial', '-k', '1', '-S', '--no-sqft3') probable-prime error<=2^-2 bits=12 a=2 c=2 chain=scalar t=0 sa=- ta=- dm=2820 dp=0 D=2820 ring=0 scalar=1 fallback=1 mul=9 sqr=7 redc=16 dlp=0 time_ns=6000 why=miller-rabin (anchors too small)
+composite accepted 3537 ('--no-trial', '-k', '1', '-S', '--no-sqft3') probable-prime error<=2^-2 bits=12 a=5 c=5 chain=scalar t=0 sa=- ta=- dm=3536 dp=0 D=3536 ring=0 scalar=1 fallback=1 mul=9 sqr=5 redc=14 dlp=0 time_ns=7000 why=miller-rabin (anchors too small)
+composite accepted 3807 ('--no-trial', '-k', '1', '-S', '--no-sqft3') probable-prime error<=2^-2 bits=12 a=5 c=-1 chain=scalar t=0 sa=- ta=- dm=3806 dp=0 D=3806 ring=0 scalar=1 fallback=1 mul=10 sqr=9 redc=19 dlp=0 time_ns=11000 why=miller-rabin (anchors too small)
+composite accepted 4187 ('--no-trial', '-k', '1', '-S', '--no-sqft3') probable-prime error<=2^-2 bits=13 a=2 c=-1 chain=scalar t=0 sa=- ta=- dm=4186 dp=0 D=4186 ring=0 scalar=1 fallback=1 mul=10 sqr=12 redc=22 dlp=0 time_ns=11000 why=miller-rabin (anchors too small)
+composite accepted 4681 ('--no-trial', '-k', '1', '-S', '--no-sqft3') probable-prime error<=2^-2 bits=13 a=7 c=7 chain=scalar t=0 sa=- ta=- dm=4680 dp=0 D=4680 ring=0 scalar=1 fallback=1 mul=9 sqr=7 redc=16 dlp=0 time_ns=7000 why=miller-rabin (anchors too small)
+opts=--no-trial -k 1 -S --no-sqft3 n in [3,6000): primes rejected 0, composites accepted 13, fallbacks 2961
+opts=--no-trial -k 20 -S n in [3,6000): primes rejected 0, composites accepted 0, fallbacks 3
+opts=--no-trial -k 20 -S --no-sqft3 n in [3,6000): primes rejected 0, composites accepted 0, fallbacks 127
+opts=--no-trial -k 128 -S n in [3,6000): primes rejected 0, composites accepted 0, fallbacks 7
+opts=--no-trial -k 128 -S --no-sqft3 n in [3,6000): primes rejected 0, composites accepted 0, fallbacks 128
+composite accepted 85 ('--no-trial', '-k', '1', '-J') probable-prime error<=2^-2 bits=7 a=2 c=2 chain=scalar t=0 sa=- ta=- dm=84 dp=0 D=84 ring=0 scalar=1 fallback=1 mul=9 sqr=4 redc=13 dlp=0 time_ns=7000 why=miller-rabin (anchors too small)
+composite accepted 93 ('--no-trial', '-k', '1', '-J') probable-prime error<=2^-2 bits=7 a=2 c=2 chain=scalar t=0 sa=- ta=- dm=92 dp=0 D=92 ring=0 scalar=1 fallback=1 mul=9 sqr=2 redc=11 dlp=0 time_ns=21000 why=miller-rabin (anchors too small)
+opts=--no-trial -k 1 -J n in [3,6000): primes rejected 0, composites accepted 2, fallbacks 93
+composite accepted 39 ('--no-trial', '-k', '1', '-J', '--no-sqft3') probable-prime error<=2^-2 bits=6 a=7 c=-1 chain=scalar t=0 sa=- ta=- dm=38 dp=0 D=38 ring=0 scalar=1 fallback=1 mul=9 sqr=2 redc=11 dlp=0 time_ns=8000 why=miller-rabin (anchors too small)
+composite accepted 51 ('--no-trial', '-k', '1', '-J', '--no-sqft3') probable-prime error<=2^-2 bits=6 a=2 c=-1 chain=scalar t=0 sa=- ta=- dm=50 dp=0 D=50 ring=0 scalar=1 fallback=1 mul=9 sqr=4 redc=13 dlp=0 time_ns=8000 why=miller-rabin (anchors too small)
+composite accepted 105 ('--no-trial', '-k', '1', '-J', '--no-sqft3') probable-prime error<=2^-2 bits=7 a=11 c=11 chain=scalar t=0 sa=- ta=- dm=104 dp=0 D=104 ring=0 scalar=1 fallback=1 mul=8 sqr=1 redc=9 dlp=0 time_ns=7000 why=miller-rabin (anchors too small)
+composite accepted 129 ('--no-trial', '-k', '1', '-J', '--no-sqft3') probable-prime error<=2^-2 bits=8 a=7 c=7 chain=scalar t=0 sa=- ta=- dm=128 dp=0 D=128 ring=0 scalar=1 fallback=1 mul=1 sqr=0 redc=1 dlp=0 time_ns=7000 why=miller-rabin (anchors too small)
+composite accepted 679 ('--no-trial', '-k', '1', '-J', '--no-sqft3') probable-prime error<=2^-2 bits=10 a=3 c=-1 chain=scalar t=0 sa=- ta=- dm=678 dp=0 D=678 ring=0 scalar=1 fallback=1 mul=10 sqr=7 redc=17 dlp=0 time_ns=8000 why=miller-rabin (anchors too small)
+composite accepted 703 ('--no-trial', '-k', '1', '-J', '--no-sqft3') probable-prime error<=2^-2 bits=10 a=3 c=-1 chain=scalar t=0 sa=- ta=- dm=702 dp=0 D=702 ring=0 scalar=1 fallback=1 mul=10 sqr=7 redc=17 dlp=0 time_ns=8000 why=miller-rabin (anchors too small)
+composite accepted 793 ('--no-trial', '-k', '1', '-J', '--no-sqft3') probable-prime error<=2^-2 bits=10 a=5 c=5 chain=scalar t=0 sa=- ta=- dm=792 dp=0 D=792 ring=0 scalar=1 fallback=1 mul=9 sqr=6 redc=15 dlp=0 time_ns=12000 why=miller-rabin (anchors too small)
+composite accepted 1537 ('--no-trial', '-k', '1', '-J', '--no-sqft3') probable-prime error<=2^-2 bits=11 a=5 c=5 chain=scalar t=0 sa=- ta=- dm=1536 dp=0 D=1536 ring=0 scalar=1 fallback=1 mul=2 sqr=2 redc=4 dlp=0 time_ns=9000 why=miller-rabin (anchors too small)
+composite accepted 2071 ('--no-trial', '-k', '1', '-J', '--no-sqft3') probable-prime error<=2^-2 bits=12 a=3 c=-1 chain=scalar t=0 sa=- ta=- dm=2070 dp=0 D=2070 ring=0 scalar=1 fallback=1 mul=9 sqr=11 redc=20 dlp=0 time_ns=7000 why=miller-rabin (anchors too small)
+composite accepted 3351 ('--no-trial', '-k', '1', '-J', '--no-sqft3') probable-prime error<=2^-2 bits=12 a=19 c=-1 chain=scalar t=0 sa=- ta=- dm=3350 dp=0 D=3350 ring=0 scalar=1 fallback=1 mul=9 sqr=8 redc=17 dlp=0 time_ns=7000 why=miller-rabin (anchors too small)
+composite accepted 4901 ('--no-trial', '-k', '1', '-J', '--no-sqft3') probable-prime error<=2^-2 bits=13 a=2 c=2 chain=scalar t=0 sa=- ta=- dm=4900 dp=0 D=4900 ring=0 scalar=1 fallback=1 mul=10 sqr=8 redc=18 dlp=0 time_ns=8000 why=miller-rabin (anchors too small)
+composite accepted 5719 ('--no-trial', '-k', '1', '-J', '--no-sqft3') probable-prime error<=2^-2 bits=13 a=3 c=-1 chain=scalar t=0 sa=- ta=- dm=5718 dp=0 D=5718 ring=0 scalar=1 fallback=1 mul=10 sqr=9 redc=19 dlp=0 time_ns=8000 why=miller-rabin (anchors too small)
+composite accepted 5945 ('--no-trial', '-k', '1', '-J', '--no-sqft3') probable-prime error<=2^-2 bits=13 a=3 c=3 chain=scalar t=0 sa=- ta=- dm=5944 dp=0 D=5944 ring=0 scalar=1 fallback=1 mul=10 sqr=7 redc=17 dlp=0 time_ns=7000 why=miller-rabin (anchors too small)
+opts=--no-trial -k 1 -J --no-sqft3 n in [3,6000): primes rejected 0, composites accepted 13, fallbacks 2961
+opts=--no-trial -k 20 -J n in [3,6000): primes rejected 0, composites accepted 0, fallbacks 2
+opts=--no-trial -k 20 -J --no-sqft3 n in [3,6000): primes rejected 0, composites accepted 0, fallbacks 3
+opts=--no-trial -k 128 -J n in [3,6000): primes rejected 0, composites accepted 0, fallbacks 4
+opts=--no-trial -k 128 -J --no-sqft3 n in [3,6000): primes rejected 0, composites accepted 0, fallbacks 4
+TOTAL BAD 0
+python3 t_small.py 3 6000  2.37s user 0.22s system 98% cpu 2.628 total

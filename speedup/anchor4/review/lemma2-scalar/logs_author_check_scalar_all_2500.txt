@@ -1,0 +1,7 @@
+cases=474 violations=0
+  w=1 Omega=3: max acc/(n-1) * d^(Omega-1) = 0.7519 at n=1331 [(11, 3)] d=10 acc=10
+  w=2 Omega=2: max acc/(n-1) * d^(Omega-1) = 0.4762 at n=1891 [(31, 1), (61, 1)] d=10 acc=90
+  w=2 Omega=3: max acc/(n-1) * d^(Omega-1) = 0.5926 at n=325 [(5, 2), (13, 1)] d=4 acc=12
+  w=2 Omega=4: max acc/(n-1) * d^(Omega-1) = 0.1205 at n=2125 [(5, 3), (17, 1)] d=4 acc=4
+  w=3 Omega=3: max acc/(n-1) * d^(Omega-1) = 0.1019 at n=1885 [(5, 1), (13, 1), (29, 1)] d=4 acc=12
+python3 -B check_scalar_all.py 2500  1.33s user 0.01s system 99% cpu 1.340 total

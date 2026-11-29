@@ -1,0 +1,203 @@
+######## K=1
+mode default  done  (5.8s)
+mode S        done  (11.5s)
+mode J        done  (42.2s)
+
+== inputs: 700, K=1, modes=['default', 'S', 'J'], extra=[]
+  anchors-ok                                                             1155
+  anchors-total                                                          4477
+  binding:Omega>=5                                                       982
+  binding:row(2,2)                                                       45
+  binding:row(3,1)                                                       5
+  binding:row(3,3)                                                       1
+  binding:row(4,4)                                                       122
+  exponent-exact                                                         1155
+  lines                                                                  2100
+  params-ok                                                              2100
+  plans                                                                  1155
+  products-ok                                                            1155
+  t-checked                                                              1316
+  t-zero                                                                 784
+  verdict:composite                                                      945
+  verdict:probable-prime                                                 1155
+  why:fixed base fails Euler                                             16
+  why:fixed base fails Fermat                                            629
+  why:fixed ring element fails Frobenius                                 297
+  why:order of the fixed base differs among the prime factors            3
+== notes
+  some kept anchors (> 48) dropped by the planner                        745
+== findings: 0
+######## K=16
+mode default  done  (10.5s)
+mode S        done  (16.3s)
+mode J        done  (46.9s)
+
+== inputs: 700, K=16, modes=['default', 'S', 'J'], extra=[]
+  anchors-ok                                                             1155
+  anchors-total                                                          4804
+  binding:Omega>=5                                                       942
+  binding:row(2,2)                                                       45
+  binding:row(3,1)                                                       6
+  binding:row(3,3)                                                       1
+  binding:row(4,4)                                                       161
+  exponent-exact                                                         1155
+  lines                                                                  2100
+  params-ok                                                              2100
+  plans                                                                  1155
+  products-ok                                                            1155
+  t-checked                                                              1316
+  t-zero                                                                 784
+  verdict:composite                                                      945
+  verdict:probable-prime                                                 1155
+  why:fixed base fails Euler                                             16
+  why:fixed base fails Fermat                                            611
+  why:fixed ring element fails Frobenius                                 315
+  why:order of the fixed base differs among the prime factors            3
+== notes
+  some kept anchors (> 48) dropped by the planner                        653
+== findings: 0
+######## K=64
+mode default  done  (12.6s)
+mode S        done  (18.3s)
+mode J        done  (49.1s)
+
+== inputs: 700, K=64, modes=['default', 'S', 'J'], extra=[]
+  anchors-ok                                                             1107
+  anchors-total                                                          5366
+  binding:Omega>=5                                                       712
+  binding:row(2,2)                                                       167
+  binding:row(3,1)                                                       6
+  binding:row(4,4)                                                       222
+  exponent-exact                                                         1107
+  fallback                                                               59
+  lines                                                                  2100
+  params-ok                                                              2100
+  plans                                                                  1107
+  products-ok                                                            1107
+  t-checked                                                              1314
+  t-zero                                                                 786
+  verdict:composite                                                      945
+  verdict:probable-prime                                                 1155
+  why:fixed base fails Euler                                             16
+  why:fixed base fails Fermat                                            537
+  why:fixed ring element fails Frobenius                                 378
+  why:order of the fixed base differs among the prime factors            3
+== notes
+  some kept anchors (> 48) dropped by the planner                        404
+== findings: 0
+######## K=256
+mode default  done  (17.8s)
+mode S        done  (24.1s)
+mode J        done  (55.3s)
+
+== inputs: 700, K=256, modes=['default', 'S', 'J'], extra=[]
+  anchors-ok                                                             1096
+  anchors-total                                                          5974
+  binding:Omega>=5                                                       498
+  binding:row(2,2)                                                       233
+  binding:row(3,1)                                                       4
+  binding:row(4,4)                                                       361
+  exponent-exact                                                         1096
+  fallback                                                               77
+  lines                                                                  2100
+  params-ok                                                              2100
+  plans                                                                  1096
+  products-ok                                                            1096
+  t-checked                                                              1314
+  t-zero                                                                 786
+  verdict:composite                                                      945
+  verdict:probable-prime                                                 1155
+  why:fixed base fails Euler                                             16
+  why:fixed base fails Fermat                                            477
+  why:fixed ring element fails Frobenius                                 431
+  why:order of the fixed base differs among the prime factors            3
+== notes
+  some kept anchors (> 48) dropped by the planner                        243
+== findings: 0
+######## K=1024
+mode default  done  (21.9s)
+mode S        done  (31.8s)
+mode J        done  (66.3s)
+
+== inputs: 700, K=1024, modes=['default', 'S', 'J'], extra=[]
+  anchors-ok                                                             946
+  anchors-total                                                          7843
+  binding:Omega>=5                                                       333
+  binding:row(2,2)                                                       255
+  binding:row(3,1)                                                       10
+  binding:row(3,3)                                                       2
+  binding:row(4,4)                                                       346
+  exponent-exact                                                         946
+  fallback                                                               354
+  lines                                                                  2100
+  params-ok                                                              2100
+  plans                                                                  946
+  products-ok                                                            946
+  t-checked                                                              1178
+  t-zero                                                                 922
+  verdict:composite                                                      945
+  verdict:probable-prime                                                 1155
+  why:fixed base fails Euler                                             16
+  why:fixed base fails Fermat                                            374
+  why:fixed ring element fails Frobenius                                 407
+  why:order of the fixed base differs among the prime factors            3
+== notes
+  some kept anchors (> 48) dropped by the planner                        174
+== findings: 0
+######## K=2000
+mode default  done  (25.6s)
+mode S        done  (41.6s)
+mode J        done  (79.3s)
+
+== inputs: 700, K=2000, modes=['default', 'S', 'J'], extra=[]
+  anchors-ok                                                             655
+  anchors-total                                                          7484
+  binding:Omega>=5                                                       204
+  binding:row(2,2)                                                       200
+  binding:row(3,1)                                                       4
+  binding:row(4,4)                                                       247
+  exponent-exact                                                         655
+  fallback                                                               966
+  lines                                                                  2100
+  params-ok                                                              2100
+  plans                                                                  655
+  products-ok                                                            655
+  t-checked                                                              768
+  t-zero                                                                 1332
+  verdict:composite                                                      945
+  verdict:probable-prime                                                 1155
+  why:fixed base fails Euler                                             16
+  why:fixed base fails Fermat                                            225
+  why:fixed ring element fails Frobenius                                 235
+  why:order of the fixed base differs among the prime factors            3
+== notes
+  some kept anchors (> 48) dropped by the planner                        138
+== findings: 0
+######## K=4096
+mode default  done  (45.7s)
+mode S        done  (83.4s)
+mode J        done  (136.3s)
+
+== inputs: 700, K=4096, modes=['default', 'S', 'J'], extra=[]
+  anchors-ok                                                             350
+  anchors-total                                                          6505
+  binding:Omega>=5                                                       92
+  binding:row(2,2)                                                       131
+  binding:row(3,1)                                                       6
+  binding:row(4,4)                                                       121
+  exponent-exact                                                         350
+  fallback                                                               1569
+  lines                                                                  2100
+  params-ok                                                              2100
+  plans                                                                  350
+  products-ok                                                            350
+  t-checked                                                              366
+  t-zero                                                                 1734
+  verdict:composite                                                      945
+  verdict:probable-prime                                                 1155
+  why:fixed base fails Euler                                             6
+  why:fixed base fails Fermat                                            75
+  why:fixed ring element fails Frobenius                                 100
+== notes
+  some kept anchors (> 48) dropped by the planner                        113
+== findings: 0

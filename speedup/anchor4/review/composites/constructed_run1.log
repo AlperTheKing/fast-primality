@@ -1,0 +1,59 @@
+967 composites, 6..3079 bits, 36 families
+k= 20 (default)                  0.2s  fixed base fails Fermat: 529; trial: 159; fixed base fails Euler: 133; order of the fixed base differs among the prime factors: 78; square: 30; ring round: Frobenius: 20; fixed ring element fails Frobenius: 17; fixed torus element fails u^(n+1) = 1: 1
+k= 20 -S                         0.2s  fixed base fails Fermat: 537; trial: 159; fixed base fails Euler: 133; order of the fixed base differs among the prime factors: 78; square: 30; ring round: Frobenius: 21; sqft3 (anchors too small): 9
+k= 20 -J                         0.5s  fixed ring element fails Frobenius: 697; trial: 159; fixed base fails Fermat: 43; square: 30; fixed base fails Euler: 18; order of the fixed base differs among the prime factors: 16; ring round: Frobenius: 4
+k= 20 --no-sqft3                 0.2s  fixed base fails Fermat: 529; trial: 159; fixed base fails Euler: 133; order of the fixed base differs among the prime factors: 78; square: 30; ring round: Frobenius: 20; fixed ring element fails Frobenius: 17; fixed torus element fails u^(n+1) = 1: 1
+k= 20 --no-trial                 0.2s  fixed base fails Fermat: 645; fixed base fails Euler: 133; order of the fixed base differs among the prime factors: 78; fixed ring element fails Frobenius: 32; square: 32; factor from the fixed ring element: 26; ring round: Frobenius: 20; fixed torus element fails u^(n+1) = 1: 1
+k= 20 --no-trial -S              0.2s  fixed base fails Fermat: 688; fixed base fails Euler: 133; order of the fixed base differs among the prime factors: 78; square: 32; ring round: Frobenius: 21; sqft3 (anchors too small): 15
+k= 20 --no-trial -J              0.5s  fixed ring element fails Frobenius: 812; fixed base fails Fermat: 59; square: 32; factor from the fixed ring element: 26; fixed base fails Euler: 18; order of the fixed base differs among the prime factors: 16; ring round: Frobenius: 4
+k= 20 --no-trial --no-sqft3      0.2s  fixed base fails Fermat: 645; fixed base fails Euler: 133; order of the fixed base differs among the prime factors: 78; fixed ring element fails Frobenius: 32; square: 32; factor from the fixed ring element: 26; ring round: Frobenius: 20; fixed torus element fails u^(n+1) = 1: 1
+k=128 (default)                  0.3s  fixed base fails Fermat: 446; trial: 159; fixed base fails Euler: 128; fixed ring element fails Frobenius: 105; order of the fixed base differs among the prime factors: 78; square: 30; ring round: Frobenius: 18; fixed torus element fails u^(n+1) = 1: 3
+k=128 -S                         0.2s  fixed base fails Fermat: 537; trial: 159; fixed base fails Euler: 133; order of the fixed base differs among the prime factors: 78; square: 30; ring round: Frobenius: 20; sqft3 (anchors too small): 10
+k=128 -J                         0.5s  fixed ring element fails Frobenius: 697; trial: 159; fixed base fails Fermat: 43; square: 30; fixed base fails Euler: 18; order of the fixed base differs among the prime factors: 16; ring round: Frobenius: 4
+k=128 --no-sqft3                 0.3s  fixed base fails Fermat: 446; trial: 159; fixed base fails Euler: 128; fixed ring element fails Frobenius: 105; order of the fixed base differs among the prime factors: 78; square: 30; ring round: Frobenius: 18; fixed torus element fails u^(n+1) = 1: 3
+k=128 --no-trial                 0.3s  fixed base fails Fermat: 533; fixed ring element fails Frobenius: 149; fixed base fails Euler: 128; order of the fixed base differs among the prime factors: 78; square: 32; factor from the fixed ring element: 26; ring round: Frobenius: 18; fixed torus element fails u^(n+1) = 1: 3
+k=128 --no-trial -S              0.2s  fixed base fails Fermat: 686; fixed base fails Euler: 133; order of the fixed base differs among the prime factors: 78; square: 32; ring round: Frobenius: 20; sqft3 (anchors too small): 18
+k=128 --no-trial -J              0.5s  fixed ring element fails Frobenius: 812; fixed base fails Fermat: 59; square: 32; factor from the fixed ring element: 26; fixed base fails Euler: 18; order of the fixed base differs among the prime factors: 16; ring round: Frobenius: 4
+k=128 --no-trial --no-sqft3      0.3s  fixed base fails Fermat: 533; fixed ring element fails Frobenius: 149; fixed base fails Euler: 128; order of the fixed base differs among the prime factors: 78; square: 32; factor from the fixed ring element: 26; ring round: Frobenius: 18; fixed torus element fails u^(n+1) = 1: 3
+
+decisions: 15472, accepted composites: 0
+
+per family (all modes pooled):
+  both_sides_pq                fixed base fails Fermat: 348; fixed ring element fails Frobenius: 100
+  both_sides_pqr               fixed base fails Fermat: 168; fixed ring element fails Frobenius: 56
+  carmichael3_3mod4            order of the fixed base differs among the prime factors: 492; fixed base fails Euler: 476; fixed ring element fails Frobenius: 308; ring round: Frobenius: 22; fixed torus element fails u^(n+1) = 1: 12; sqft3 (anchors too small): 2
+  carmichael3_smooth           order of the fixed base differs among the prime factors: 388; fixed base fails Euler: 328; fixed ring element fails Frobenius: 168; ring round: Frobenius: 12
+  chernick_3                   fixed base fails Euler: 144; fixed ring element fails Frobenius: 48
+  chernick_4                   fixed base fails Euler: 140; fixed ring element fails Frobenius: 36
+  chernick_5                   fixed base fails Euler: 96; fixed ring element fails Frobenius: 32
+  chernick_6                   fixed base fails Euler: 68; fixed ring element fails Frobenius: 12
+  lucas_carmichael3            fixed ring element fails Frobenius: 368; fixed base fails Fermat: 360; sqft3 (anchors too small): 24
+  minus_one_mod_2^e_product    fixed base fails Fermat: 284; fixed ring element fails Frobenius: 166; trial: 48; sqft3 (anchors too small): 8; factor from the fixed ring element: 6
+  n+1=2^e*small                trial: 456; fixed base fails Fermat: 260; fixed ring element fails Frobenius: 240; factor from the fixed ring element: 54; sqft3 (anchors too small): 14
+  n-1=2^e*small                trial: 496; fixed base fails Fermat: 362; factor from the fixed ring element: 96; fixed ring element fails Frobenius: 70
+  p2q                          fixed base fails Fermat: 298; fixed ring element fails Frobenius: 166; trial: 48
+  p2q_q=1modp(p-1)             fixed base fails Fermat: 18; trial: 8; fixed ring element fails Frobenius: 6
+  p_times_k(p-1)+1_k12         fixed base fails Fermat: 216; fixed ring element fails Frobenius: 76; order of the fixed base differs among the prime factors: 28
+  p_times_k(p-1)+1_k16         fixed base fails Fermat: 236; fixed ring element fails Frobenius: 84
+  p_times_k(p-1)+1_k2          fixed base fails Fermat: 100; ring round: Frobenius: 92; fixed base fails Euler: 80; fixed ring element fails Frobenius: 68; order of the fixed base differs among the prime factors: 12
+  p_times_k(p-1)+1_k3          fixed base fails Fermat: 172; fixed base fails Euler: 96; fixed ring element fails Frobenius: 84
+  p_times_k(p-1)+1_k30         fixed base fails Fermat: 208; fixed ring element fails Frobenius: 100; ring round: Frobenius: 12
+  p_times_k(p-1)+1_k4          fixed base fails Fermat: 192; fixed ring element fails Frobenius: 88; fixed base fails Euler: 32; ring round: Frobenius: 24; order of the fixed base differs among the prime factors: 16
+  p_times_k(p-1)+1_k5          fixed base fails Fermat: 236; fixed ring element fails Frobenius: 64; fixed base fails Euler: 52
+  p_times_k(p-1)+1_k6          fixed base fails Fermat: 208; fixed ring element fails Frobenius: 100; fixed base fails Euler: 32; ring round: Frobenius: 12
+  p_times_k(p-1)+1_k8          fixed base fails Fermat: 212; fixed ring element fails Frobenius: 64; ring round: Frobenius: 24; order of the fixed base differs among the prime factors: 16; fixed torus element fails u^(n+1) = 1: 4
+  p_times_k(p-1)+1_smooth_k2   fixed base fails Fermat: 96; fixed base fails Euler: 80; fixed ring element fails Frobenius: 68; ring round: Frobenius: 52; order of the fixed base differs among the prime factors: 24
+  p_times_k(p-1)+1_smooth_k4   fixed base fails Fermat: 212; fixed ring element fails Frobenius: 60; fixed base fails Euler: 24; order of the fixed base differs among the prime factors: 24
+  prime_power_2                square: 496; trial: 16
+  prime_power_3                fixed base fails Fermat: 320; fixed ring element fails Frobenius: 144; trial: 48
+  prime_power_5                fixed base fails Fermat: 304; fixed ring element fails Frobenius: 128; trial: 80
+  proth_product                fixed base fails Fermat: 346; fixed ring element fails Frobenius: 118; trial: 48
+  proth_product_mixed          fixed base fails Fermat: 178; fixed ring element fails Frobenius: 54; trial: 24
+  smooth1mod_d_2               fixed base fails Fermat: 344; fixed ring element fails Frobenius: 104
+  smooth1mod_d_3               fixed base fails Fermat: 312; fixed ring element fails Frobenius: 72
+  smooth1mod_d_4               fixed base fails Fermat: 272; fixed ring element fails Frobenius: 80
+  smooth1mod_d_5               fixed base fails Fermat: 256; fixed ring element fails Frobenius: 64
+  smooth1mod_d_6               fixed base fails Fermat: 248; fixed ring element fails Frobenius: 72
+  twin_product                 fixed base fails Fermat: 192; fixed ring element fails Frobenius: 156; sqft3 (anchors too small): 4
+
+inputs that reached the random rounds or a fallback test in some mode: 37

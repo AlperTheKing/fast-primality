@@ -1,0 +1,290 @@
+=== results/random_512_k128.txt   rows=100 inputs=100
+    header: # bits a4_ms mr1_ms a4/mr1 mr64_ms sqft3x8_ms sqft3/a4 mr/a4 exponent ring scalar ns nt dm dp verdict
+    rows with a verdict other than probable-prime: 0
+    A4 in MR rounds [printed a4/mr1]: mean 8.78 (sd 4.80, se 0.48, boot95 7.90..9.78)  median 6.93  p10 5.82  p90 13.20  min 5.24  max 27.24
+    A4 in MR rounds [a4_ms/mr1_ms]: mean 8.78 (sd 4.81, se 0.48, boot95 7.90..9.78)  median 6.92  p10 5.82  p90 13.19  min 5.24  max 27.29
+    A4 in MR rounds [a4_ms/median(mr1_ms)]: mean 8.77 (sd 4.80, se 0.48, boot95 7.90..9.77)  median 6.91  p10 5.75  p90 13.17  min 5.16  max 27.41
+    summarizer index convention: median u[n//2]=6.94  p10 u[n//10]=5.82  p90 u[9n//10]=13.53
+    totals (ms): A4 28.071  MR x1 3.197  MR x64 204.640 (recomputed 204.608)  SQFT3 89.635
+    ratio of totals: MR64/A4 = 7.29   SQFT3/A4 = 3.19   A4/MR1 = 8.78   SQFT3/MR1 = 28.04
+    SQFT3 in MR rounds: mean 28.04  median 28.06  min 24.72 max 31.91
+    A4 slower than SQFT3: printed ratio < 1 on 3; from the times on 3; SQFT3 < 1.05 A4 on 5; < 1.08 A4 on 5
+    two-sided (nt > 0): 23   rows with ns = nt = 0 (handed to SQFT3): 5
+    plans (ring,scalar): 1,0:5 1,1:39 1,2:18 1,3:11 1,4:9 1,5:2 1,6:1 1,7:1 1,8:1 1,9:1 1,10:1 2,0:3 3,0:2 3,1:1 8,0:5
+    MR unit over the file (ms): min 0.0305 median 0.0320 max 0.0338  cv 1.95%   rows more than 5% from the median: 2
+    certified exponent: min 128 median 147 max 194
+    derived columns inconsistent with the printed times: 1
+    plan columns equal to the plans of the binary built from the current a4.c: 100/100
+    five slowest inputs (by a4_ms/mr1_ms):
+      line  89  n mod 8 = 3  n = 108126658925...14925899  a4 0.865 ms = 27.29 MR  sqft3/a4 1.00  e=142 ring=8 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=12262 sqr=573 redc=12856 dlp=0
+      line  97  n mod 8 = 3  n = 922421388472...36511819  a4 0.877 ms = 26.90 MR  sqft3/a4 0.92  e=142 ring=8 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=scalar+torus a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=12180 sqr=1122 redc=13319 dlp=0
+      line  33  n mod 8 = 3  n = 835408127338...42159763  a4 0.828 ms = 26.62 MR  sqft3/a4 1.01  e=142 ring=8 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=12033 sqr=565 redc=12615 dlp=0
+      line  22  n mod 8 = 3  n = 802303419059...22664067  a4 0.849 ms = 26.53 MR  sqft3/a4 0.97  e=142 ring=8 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=12114 sqr=573 redc=12708 dlp=0
+      line  44  n mod 8 = 3  n = 120247317613...97764619  a4 0.851 ms = 26.51 MR  sqft3/a4 0.94  e=142 ring=8 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=12149 sqr=599 redc=12770 dlp=0
+
+=== results/random_1024_k128.txt   rows=100 inputs=100
+    header: # bits a4_ms mr1_ms a4/mr1 mr64_ms sqft3x8_ms sqft3/a4 mr/a4 exponent ring scalar ns nt dm dp verdict
+    rows with a verdict other than probable-prime: 0
+    A4 in MR rounds [printed a4/mr1]: mean 7.64 (sd 3.81, se 0.38, boot95 6.94..8.45)  median 6.23  p10 5.01  p90 11.79  min 4.13  max 25.38
+    A4 in MR rounds [a4_ms/mr1_ms]: mean 7.64 (sd 3.81, se 0.38, boot95 6.94..8.45)  median 6.23  p10 5.01  p90 11.79  min 4.13  max 25.38
+    A4 in MR rounds [a4_ms/median(mr1_ms)]: mean 7.65 (sd 3.83, se 0.38, boot95 6.95..8.47)  median 6.24  p10 5.03  p90 11.67  min 4.18  max 25.77
+    summarizer index convention: median u[n//2]=6.27  p10 u[n//10]=5.01  p90 u[9n//10]=11.80
+    totals (ms): A4 124.455  MR x1 16.279  MR x64 1041.840 (recomputed 1041.843)  SQFT3 401.875
+    ratio of totals: MR64/A4 = 8.37   SQFT3/A4 = 3.23   A4/MR1 = 7.65   SQFT3/MR1 = 24.69
+    SQFT3 in MR rounds: mean 24.69  median 24.73  min 22.83 max 26.97
+    A4 slower than SQFT3: printed ratio < 1 on 2; from the times on 2; SQFT3 < 1.05 A4 on 2; < 1.08 A4 on 2
+    two-sided (nt > 0): 36   rows with ns = nt = 0 (handed to SQFT3): 2
+    plans (ring,scalar): 1,0:16 1,1:37 1,2:18 1,3:4 1,4:4 1,5:1 1,6:4 1,8:2 1,10:1 1,11:2 1,16:1 2,0:4 2,1:1 3,0:3 8,0:2
+    MR unit over the file (ms): min 0.1598 median 0.1626 max 0.1694  cv 0.91%   rows more than 5% from the median: 0
+    certified exponent: min 128 median 142 max 199
+    derived columns inconsistent with the printed times: 0
+    plan columns equal to the plans of the binary built from the current a4.c: 100/100
+    five slowest inputs (by a4_ms/mr1_ms):
+      line   9  n mod 8 = 3  n = 166980442344...33427107  a4 4.191 ms = 25.38 MR  sqft3/a4 0.93  e=142 ring=8 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=23391 sqr=1095 redc=24512 dlp=0
+      line  92  n mod 8 = 3  n = 128657038488...78963819  a4 4.047 ms = 25.03 MR  sqft3/a4 0.96  e=142 ring=8 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=23081 sqr=1093 redc=24186 dlp=0
+      line  65  n mod 8 = 5  n = 128481530552...99287597  a4 3.206 ms = 19.86 MR  sqft3/a4 1.25  e=136 ring=1 scalar=16 ns=1 nt=0 dm=4 dp=1
+                plan (own binary): chain=scalar a=2 c=2 t=2 sa=2^2 ta=- D=4 fallback=0 why=- mul=5478 sqr=17333 redc=22819 dlp=0
+      line  69  n mod 8 = 3  n = 157948561044...07735867  a4 2.652 ms = 16.30 MR  sqft3/a4 1.43  e=128 ring=1 scalar=11 ns=2 nt=1 dm=6 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=2^1.3^1 ta=2^2 D=12 fallback=0 why=- mul=6816 sqr=11238 redc=18061 dlp=0
+      line  43  n mod 8 = 3  n = 174229349554...68635723  a4 2.650 ms = 16.21 MR  sqft3/a4 1.49  e=128 ring=1 scalar=11 ns=2 nt=1 dm=6 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=2^1.3^1 ta=2^2 D=12 fallback=0 why=- mul=6817 sqr=11239 redc=18059 dlp=0
+
+=== results/random_2048_k128.txt   rows=100 inputs=100
+    header: # bits a4_ms mr1_ms a4/mr1 mr64_ms sqft3x8_ms sqft3/a4 mr/a4 exponent ring scalar ns nt dm dp verdict
+    rows with a verdict other than probable-prime: 0
+    A4 in MR rounds [printed a4/mr1]: mean 6.46 (sd 3.96, se 0.40, boot95 5.75..7.29)  median 5.50  p10 3.93  p90 8.57  min 3.72  max 23.44
+    A4 in MR rounds [a4_ms/mr1_ms]: mean 6.46 (sd 3.96, se 0.40, boot95 5.75..7.29)  median 5.49  p10 3.92  p90 8.57  min 3.72  max 23.44
+    A4 in MR rounds [a4_ms/median(mr1_ms)]: mean 6.47 (sd 3.98, se 0.40, boot95 5.76..7.31)  median 5.45  p10 3.92  p90 8.57  min 3.71  max 23.50
+    summarizer index convention: median u[n//2]=5.50  p10 u[n//10]=3.93  p90 u[9n//10]=9.03
+    totals (ms): A4 752.896  MR x1 116.510  MR x64 7456.640 (recomputed 7456.646)  SQFT3 2536.275
+    ratio of totals: MR64/A4 = 9.90   SQFT3/A4 = 3.37   A4/MR1 = 6.46   SQFT3/MR1 = 21.77
+    SQFT3 in MR rounds: mean 21.77  median 21.67  min 20.94 max 22.82
+    A4 slower than SQFT3: printed ratio < 1 on 4; from the times on 4; SQFT3 < 1.05 A4 on 4; < 1.08 A4 on 4
+    two-sided (nt > 0): 22   rows with ns = nt = 0 (handed to SQFT3): 4
+    plans (ring,scalar): 1,0:21 1,1:38 1,2:17 1,3:9 1,4:4 1,5:2 1,9:1 1,10:1 2,0:1 2,3:1 2,6:1 8,0:4
+    MR unit over the file (ms): min 1.1459 median 1.1628 max 1.1864  cv 0.79%   rows more than 5% from the median: 0
+    certified exponent: min 128 median 144 max 212
+    derived columns inconsistent with the printed times: 0
+    plan columns equal to the plans of the binary built from the current a4.c: 100/100
+    five slowest inputs (by a4_ms/mr1_ms):
+      line  54  n mod 8 = 3  n = 188795956203...25721939  a4 27.323 ms = 23.44 MR  sqft3/a4 0.90  e=142 ring=8 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=45318 sqr=2111 redc=47451 dlp=0
+      line  67  n mod 8 = 3  n = 174675449623...65375483  a4 27.294 ms = 23.29 MR  sqft3/a4 0.90  e=142 ring=8 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=45472 sqr=2097 redc=47584 dlp=0
+      line  23  n mod 8 = 3  n = 264274964162...21937483  a4 26.924 ms = 23.12 MR  sqft3/a4 0.92  e=142 ring=8 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=44856 sqr=2097 redc=46968 dlp=0
+      line  77  n mod 8 = 3  n = 171479945546...95918267  a4 26.872 ms = 23.10 MR  sqft3/a4 0.92  e=142 ring=8 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=44850 sqr=2103 redc=46971 dlp=0
+      line  99  n mod 8 = 7  n = 306208425615...82341511  a4 16.668 ms = 14.25 MR  sqft3/a4 1.49  e=128 ring=2 scalar=6 ns=2 nt=2 dm=6 dp=104
+                plan (own binary): chain=scalar+torus a=3 c=-1 t=4 sa=2^1.3^1 ta=2^3.13^1 D=312 fallback=0 why=- mul=16328 sqr=14352 redc=30685 dlp=0
+
+=== results/random_4096_k128.txt   rows=100 inputs=100
+    header: # bits a4_ms mr1_ms a4/mr1 mr64_ms sqft3x8_ms sqft3/a4 mr/a4 exponent ring scalar ns nt dm dp verdict
+    rows with a verdict other than probable-prime: 0
+    A4 in MR rounds [printed a4/mr1]: mean 5.63 (sd 2.50, se 0.25, boot95 5.18..6.17)  median 4.79  p10 3.58  p90 8.93  min 3.40  max 21.77
+    A4 in MR rounds [a4_ms/mr1_ms]: mean 5.63 (sd 2.50, se 0.25, boot95 5.18..6.17)  median 4.79  p10 3.58  p90 8.92  min 3.40  max 21.77
+    A4 in MR rounds [a4_ms/median(mr1_ms)]: mean 5.63 (sd 2.50, se 0.25, boot95 5.18..6.17)  median 4.81  p10 3.59  p90 8.96  min 3.42  max 21.79
+    summarizer index convention: median u[n//2]=4.79  p10 u[n//10]=3.58  p90 u[9n//10]=9.25
+    totals (ms): A4 5061.075  MR x1 899.056  MR x64 57539.600 (recomputed 57539.610)  SQFT3 17939.302
+    ratio of totals: MR64/A4 = 11.37   SQFT3/A4 = 3.54   A4/MR1 = 5.63   SQFT3/MR1 = 19.95
+    SQFT3 in MR rounds: mean 19.95  median 19.98  min 19.66 max 20.37
+    A4 slower than SQFT3: printed ratio < 1 on 1; from the times on 1; SQFT3 < 1.05 A4 on 1; < 1.08 A4 on 1
+    two-sided (nt > 0): 29   rows with ns = nt = 0 (handed to SQFT3): 1
+    plans (ring,scalar): 1,0:25 1,1:38 1,2:16 1,3:5 1,4:3 1,5:1 1,6:5 1,7:1 1,8:2 2,0:2 2,2:1 8,0:1
+    MR unit over the file (ms): min 8.8751 median 8.9842 max 9.1566  cv 0.51%   rows more than 5% from the median: 0
+    certified exponent: min 128 median 143 max 206
+    derived columns inconsistent with the printed times: 0
+    plan columns equal to the plans of the binary built from the current a4.c: 100/100
+    five slowest inputs (by a4_ms/mr1_ms):
+      line  78  n mod 8 = 3  n = 591267262684...00814539  a4 195.728 ms = 21.77 MR  sqft3/a4 0.91  e=142 ring=8 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=88460 sqr=4197 redc=92671 dlp=0
+      line  79  n mod 8 = 3  n = 627838290207...34876563  a4 112.688 ms = 12.59 MR  sqft3/a4 1.57  e=141 ring=1 scalar=8 ns=2 nt=1 dm=14 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=2^1.7^1 ta=2^2 D=28 fallback=0 why=- mul=23644 sqr=32746 redc=56397 dlp=0
+      line  42  n mod 8 = 3  n = 941469261716...89983147  a4 103.209 ms = 11.49 MR  sqft3/a4 1.73  e=137 ring=1 scalar=7 ns=2 nt=1 dm=18 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=2^1.3^2 ta=2^2 D=36 fallback=0 why=- mul=22952 sqr=28668 redc=51625 dlp=0
+      line  14  n mod 8 = 7  n = 976517205846...02378823  a4 101.502 ms = 11.30 MR  sqft3/a4 1.76  e=137 ring=1 scalar=8 ns=2 nt=0 dm=14 dp=1
+                plan (own binary): chain=scalar a=5 c=-1 t=2 sa=2^1.7^1 ta=- D=14 fallback=0 why=- mul=14688 sqr=36854 redc=51543 dlp=0
+      line  15  n mod 8 = 3  n = 959927790853...03193987  a4 93.621 ms = 10.42 MR  sqft3/a4 1.90  e=128 ring=1 scalar=6 ns=2 nt=1 dm=22 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=2^1.11^1 ta=2^2 D=44 fallback=0 why=- mul=22039 sqr=24569 redc=46612 dlp=0
+
+=== results/random_8192_k128.txt   rows=24 inputs=24
+    header: # bits a4_ms mr1_ms a4/mr1 mr64_ms sqft3x8_ms sqft3/a4 mr/a4 exponent ring scalar ns nt dm dp verdict
+    rows with a verdict other than probable-prime: 0
+    A4 in MR rounds [printed a4/mr1]: mean 4.99 (sd 2.67, se 0.54, boot95 4.14..6.19)  median 4.33  p10 3.36  p90 6.58  min 3.30  max 15.72
+    A4 in MR rounds [a4_ms/mr1_ms]: mean 4.99 (sd 2.67, se 0.54, boot95 4.14..6.19)  median 4.34  p10 3.36  p90 6.59  min 3.30  max 15.72
+    A4 in MR rounds [a4_ms/median(mr1_ms)]: mean 5.03 (sd 2.68, se 0.55, boot95 4.17..6.22)  median 4.32  p10 3.35  p90 6.77  min 3.31  max 15.76
+    summarizer index convention: median u[n//2]=4.34  p10 u[n//10]=3.35  p90 u[9n//10]=6.70
+    totals (ms): A4 8509.289  MR x1 1706.029  MR x64 109185.856 (recomputed 109185.869)  SQFT3 32968.280
+    ratio of totals: MR64/A4 = 12.83   SQFT3/A4 = 3.87   A4/MR1 = 4.99   SQFT3/MR1 = 19.32
+    SQFT3 in MR rounds: mean 19.33  median 19.35  min 17.87 max 20.05
+    A4 slower than SQFT3: printed ratio < 1 on 0; from the times on 0; SQFT3 < 1.05 A4 on 0; < 1.08 A4 on 0
+    two-sided (nt > 0): 6   rows with ns = nt = 0 (handed to SQFT3): 0
+    plans (ring,scalar): 1,0:11 1,1:9 1,3:1 1,6:1 1,11:1 2,0:1
+    MR unit over the file (ms): min 69.9354 median 70.5301 max 77.7531  cv 2.35%   rows more than 5% from the median: 1
+    certified exponent: min 128 median 139 max 230
+    derived columns inconsistent with the printed times: 0
+    plan columns equal to the plans of the binary built from the current a4.c: 24/24
+    five slowest inputs (by a4_ms/mr1_ms):
+      line   7  n mod 8 = 3  n = 790741729609...58247963  a4 1111.472 ms = 15.72 MR  sqft3/a4 1.22  e=128 ring=1 scalar=11 ns=2 nt=1 dm=6 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=2^1.3^1 ta=2^2 D=12 fallback=0 why=- mul=47749 sqr=90043 redc=137795 dlp=0
+      line  22  n mod 8 = 5  n = 582987654416...42022613  a4 662.747 ms = 9.44 MR  sqft3/a4 2.08  e=144 ring=1 scalar=6 ns=2 nt=0 dm=36 dp=1
+                plan (own binary): chain=scalar a=2 c=2 t=2 sa=2^2.3^2 ta=- D=36 fallback=0 why=- mul=25775 sqr=57338 redc=83116 dlp=0
+      line  11  n mod 8 = 5  n = 820173956266...69585781  a4 490.656 ms = 6.70 MR  sqft3/a4 2.88  e=136 ring=2 scalar=0 ns=1 nt=2 dm=4 dp=34801
+                plan (own binary): chain=ring a=2 c=2 t=2 sa=2^2 ta=13^1.2677^1 D=139204 fallback=0 why=- mul=56524 sqr=33 redc=56564 dlp=192
+      line   3  n mod 8 = 5  n = 842807974540...36929109  a4 446.840 ms = 6.31 MR  sqft3/a4 3.09  e=169 ring=1 scalar=3 ns=3 nt=0 dm=1524 dp=1
+                plan (own binary): chain=scalar a=2 c=2 t=2 sa=2^2.3^1.127^1 ta=- D=1524 fallback=0 why=- mul=22766 sqr=32846 redc=55613 dlp=13
+      line  10  n mod 8 = 1  n = 641634286495...65899217  a4 385.849 ms = 5.49 MR  sqft3/a4 3.56  e=158 ring=1 scalar=1 ns=2 nt=3 dm=272 dp=10865577
+                plan (own binary): chain=ring a=3 c=3 t=3 sa=2^4.17^1 ta=3^1.1609^1.2251^1 D=2955436944 fallback=0 why=- mul=38070 sqr=8250 redc=46323 dlp=204
+
+=== results/random_512_k256.txt   rows=100 inputs=100
+    header: # bits a4_ms mr1_ms a4/mr1 mr128_ms sqft3x15_ms sqft3/a4 mr/a4 exponent ring scalar ns nt dm dp verdict
+    rows with a verdict other than probable-prime: 0
+    A4 in MR rounds [printed a4/mr1]: mean 13.17 (sd 9.01, se 0.90, boot95 11.52..15.06)  median 9.93  p10 7.43  p90 22.26  min 6.49  max 47.50
+    A4 in MR rounds [a4_ms/mr1_ms]: mean 13.17 (sd 9.01, se 0.90, boot95 11.52..15.06)  median 9.93  p10 7.42  p90 22.23  min 6.49  max 47.50
+    A4 in MR rounds [a4_ms/median(mr1_ms)]: mean 13.23 (sd 8.99, se 0.90, boot95 11.58..15.12)  median 10.02  p10 7.43  p90 22.38  min 6.47  max 47.50
+    summarizer index convention: median u[n//2]=9.93  p10 u[n//10]=7.44  p90 u[9n//10]=22.76
+    totals (ms): A4 42.329  MR x1 3.222  MR x128 412.352 (recomputed 412.390)  SQFT3 165.921
+    ratio of totals: MR128/A4 = 9.74   SQFT3/A4 = 3.92   A4/MR1 = 13.14   SQFT3/MR1 = 51.50
+    SQFT3 in MR rounds: mean 51.50  median 51.25  min 45.66 max 58.73
+    A4 slower than SQFT3: printed ratio < 1 on 0; from the times on 1; SQFT3 < 1.05 A4 on 5; < 1.08 A4 on 5
+    two-sided (nt > 0): 23   rows with ns = nt = 0 (handed to SQFT3): 5
+    plans (ring,scalar): 1,1:1 1,2:14 1,3:28 1,4:6 1,5:10 1,6:7 1,7:3 1,8:5 1,9:4 1,10:1 1,11:1 1,14:2 1,16:1 1,18:1 1,24:1 2,3:1 3,0:4 3,3:1 4,0:1 6,0:2 6,2:1 15,0:5
+    MR unit over the file (ms): min 0.0311 median 0.0320 max 0.0384  cv 4.31%   rows more than 5% from the median: 5
+    certified exponent: min 256 median 275 max 322
+    derived columns inconsistent with the printed times: 8
+    plan columns equal to the plans of the binary built from the current a4.c: 100/100
+    five slowest inputs (by a4_ms/mr1_ms):
+      line  89  n mod 8 = 3  n = 108126658925...14925899  a4 1.520 ms = 47.50 MR  sqft3/a4 1.03  e=271 ring=15 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=21814 sqr=615 redc=22464 dlp=0
+      line  97  n mod 8 = 3  n = 922421388472...36511819  a4 1.510 ms = 47.34 MR  sqft3/a4 1.01  e=271 ring=15 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=scalar+torus a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=21763 sqr=1229 redc=23039 dlp=0
+      line  33  n mod 8 = 3  n = 835408127338...42159763  a4 1.483 ms = 47.08 MR  sqft3/a4 1.04  e=271 ring=15 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=21575 sqr=613 redc=22222 dlp=0
+      line  22  n mod 8 = 3  n = 802303419059...22664067  a4 1.500 ms = 46.44 MR  sqft3/a4 1.02  e=271 ring=15 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=21659 sqr=623 redc=22321 dlp=0
+      line  44  n mod 8 = 3  n = 120247317613...97764619  a4 1.486 ms = 45.72 MR  sqft3/a4 1.00  e=271 ring=15 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=21662 sqr=647 redc=22339 dlp=0
+
+=== results/random_1024_k256.txt   rows=100 inputs=100
+    header: # bits a4_ms mr1_ms a4/mr1 mr128_ms sqft3x15_ms sqft3/a4 mr/a4 exponent ring scalar ns nt dm dp verdict
+    rows with a verdict other than probable-prime: 0
+    A4 in MR rounds [printed a4/mr1]: mean 11.62 (sd 7.46, se 0.75, boot95 10.25..13.21)  median 9.16  p10 6.24  p90 19.62  min 5.29  max 44.82
+    A4 in MR rounds [a4_ms/mr1_ms]: mean 11.62 (sd 7.46, se 0.75, boot95 10.25..13.21)  median 9.16  p10 6.24  p90 19.62  min 5.29  max 44.81
+    A4 in MR rounds [a4_ms/median(mr1_ms)]: mean 11.66 (sd 7.47, se 0.75, boot95 10.28..13.24)  median 9.10  p10 6.29  p90 19.42  min 5.34  max 45.06
+    summarizer index convention: median u[n//2]=9.16  p10 u[n//10]=6.24  p90 u[9n//10]=19.82
+    totals (ms): A4 190.056  MR x1 16.359  MR x128 2093.968 (recomputed 2094.003)  SQFT3 743.957
+    ratio of totals: MR128/A4 = 11.02   SQFT3/A4 = 3.91   A4/MR1 = 11.62   SQFT3/MR1 = 45.48
+    SQFT3 in MR rounds: mean 45.47  median 45.41  min 42.24 max 61.51
+    A4 slower than SQFT3: printed ratio < 1 on 2; from the times on 2; SQFT3 < 1.05 A4 on 2; < 1.08 A4 on 2
+    two-sided (nt > 0): 35   rows with ns = nt = 0 (handed to SQFT3): 2
+    plans (ring,scalar): 1,1:11 1,2:22 1,3:13 1,4:9 1,5:7 1,6:1 1,7:2 1,8:4 1,9:3 1,11:1 1,12:1 1,13:2 1,16:1 1,17:1 1,21:1 1,24:2 1,32:1 2,0:1 2,1:2 2,3:3 2,6:1 3,1:1 3,8:1 4,0:3 4,2:1 5,0:1 5,3:1 6,0:1 15,0:2
+    MR unit over the file (ms): min 0.1607 median 0.1630 max 0.2285  cv 4.05%   rows more than 5% from the median: 1
+    certified exponent: min 256 median 270 max 366
+    derived columns inconsistent with the printed times: 0
+    plan columns equal to the plans of the binary built from the current a4.c: 100/100
+    five slowest inputs (by a4_ms/mr1_ms):
+      line   9  n mod 8 = 3  n = 166980442344...33427107  a4 7.345 ms = 44.81 MR  sqft3/a4 0.98  e=271 ring=15 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=41859 sqr=1141 redc=43042 dlp=0
+      line  92  n mod 8 = 3  n = 128657038488...78963819  a4 7.148 ms = 44.01 MR  sqft3/a4 0.98  e=271 ring=15 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=41354 sqr=1169 redc=42558 dlp=0
+      line  65  n mod 8 = 5  n = 128481530552...99287597  a4 5.837 ms = 35.92 MR  sqft3/a4 1.28  e=264 ring=1 scalar=32 ns=1 nt=0 dm=4 dp=1
+                plan (own binary): chain=scalar a=2 c=2 t=2 sa=2^2 ta=- D=4 fallback=0 why=- mul=8344 sqr=33609 redc=41955 dlp=0
+      line  43  n mod 8 = 3  n = 174229349554...68635723  a4 4.816 ms = 29.53 MR  sqft3/a4 1.47  e=262 ring=1 scalar=24 ns=2 nt=1 dm=6 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=2^1.3^1 ta=2^2 D=12 fallback=0 why=- mul=9174 sqr=24490 redc=33667 dlp=0
+      line  69  n mod 8 = 3  n = 157948561044...07735867  a4 4.790 ms = 29.35 MR  sqft3/a4 1.47  e=262 ring=1 scalar=24 ns=2 nt=1 dm=6 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=2^1.3^1 ta=2^2 D=12 fallback=0 why=- mul=9168 sqr=24485 redc=33657 dlp=0
+
+=== results/random_2048_k256.txt   rows=100 inputs=100
+    header: # bits a4_ms mr1_ms a4/mr1 mr128_ms sqft3x15_ms sqft3/a4 mr/a4 exponent ring scalar ns nt dm dp verdict
+    rows with a verdict other than probable-prime: 0
+    A4 in MR rounds [printed a4/mr1]: mean 9.58 (sd 7.34, se 0.73, boot95 8.27..11.12)  median 7.63  p10 5.08  p90 13.86  min 4.79  max 41.52
+    A4 in MR rounds [a4_ms/mr1_ms]: mean 9.58 (sd 7.34, se 0.73, boot95 8.27..11.12)  median 7.63  p10 5.09  p90 13.86  min 4.79  max 41.52
+    A4 in MR rounds [a4_ms/median(mr1_ms)]: mean 9.57 (sd 7.30, se 0.73, boot95 8.26..11.11)  median 7.67  p10 5.09  p90 13.78  min 4.79  max 41.14
+    summarizer index convention: median u[n//2]=7.64  p10 u[n//10]=5.09  p90 u[9n//10]=14.65
+    totals (ms): A4 1113.100  MR x1 116.310  MR x128 14887.744 (recomputed 14887.731)  SQFT3 4672.047
+    ratio of totals: MR128/A4 = 13.38   SQFT3/A4 = 4.20   A4/MR1 = 9.57   SQFT3/MR1 = 40.17
+    SQFT3 in MR rounds: mean 40.17  median 39.99  min 38.97 max 41.50
+    A4 slower than SQFT3: printed ratio < 1 on 4; from the times on 4; SQFT3 < 1.05 A4 on 4; < 1.08 A4 on 4
+    two-sided (nt > 0): 26   rows with ns = nt = 0 (handed to SQFT3): 4
+    plans (ring,scalar): 1,0:1 1,1:14 1,2:22 1,3:16 1,4:10 1,5:6 1,6:3 1,7:4 1,8:1 1,9:2 1,10:1 1,11:3 1,18:1 1,19:1 2,0:3 2,1:3 2,6:1 3,0:2 4,0:1 5,0:1 15,0:4
+    MR unit over the file (ms): min 1.1519 median 1.1637 max 1.1721  cv 0.40%   rows more than 5% from the median: 0
+    certified exponent: min 256 median 279 max 381
+    derived columns inconsistent with the printed times: 0
+    plan columns equal to the plans of the binary built from the current a4.c: 100/100
+    five slowest inputs (by a4_ms/mr1_ms):
+      line  67  n mod 8 = 3  n = 174675449623...65375483  a4 47.825 ms = 41.52 MR  sqft3/a4 0.96  e=271 ring=15 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=81150 sqr=2153 redc=83339 dlp=0
+      line  23  n mod 8 = 3  n = 264274964162...21937483  a4 47.876 ms = 41.16 MR  sqft3/a4 0.96  e=271 ring=15 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=80345 sqr=2161 redc=82546 dlp=0
+      line  54  n mod 8 = 3  n = 188795956203...25721939  a4 47.649 ms = 41.14 MR  sqft3/a4 0.95  e=271 ring=15 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=80881 sqr=2157 redc=83076 dlp=0
+      line  77  n mod 8 = 3  n = 171479945546...95918267  a4 47.410 ms = 41.01 MR  sqft3/a4 0.96  e=271 ring=15 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=80501 sqr=2175 redc=82723 dlp=0
+      line  70  n mod 8 = 1  n = 238913553579...49200153  a4 27.970 ms = 24.01 MR  sqft3/a4 1.72  e=257 ring=1 scalar=19 ns=1 nt=2 dm=8 dp=21
+                plan (own binary): chain=ring a=3 c=3 t=3 sa=2^3 ta=3^1.7^1 D=168 fallback=0 why=- mul=15383 sqr=38839 redc=54225 dlp=0
+
+=== results/random_4096_k256.txt   rows=100 inputs=100
+    header: # bits a4_ms mr1_ms a4/mr1 mr128_ms sqft3x15_ms sqft3/a4 mr/a4 exponent ring scalar ns nt dm dp verdict
+    rows with a verdict other than probable-prime: 0
+    A4 in MR rounds [printed a4/mr1]: mean 8.36 (sd 4.67, se 0.47, boot95 7.51..9.37)  median 7.02  p10 4.78  p90 14.18  min 3.74  max 38.24
+    A4 in MR rounds [a4_ms/mr1_ms]: mean 8.36 (sd 4.67, se 0.47, boot95 7.51..9.37)  median 7.01  p10 4.77  p90 14.18  min 3.74  max 38.24
+    A4 in MR rounds [a4_ms/median(mr1_ms)]: mean 8.38 (sd 4.67, se 0.47, boot95 7.53..9.38)  median 7.04  p10 4.77  p90 14.13  min 3.73  max 38.20
+    summarizer index convention: median u[n//2]=7.09  p10 u[n//10]=4.79  p90 u[9n//10]=14.46
+    totals (ms): A4 7548.932  MR x1 903.134  MR x128 115601.248 (recomputed 115601.178)  SQFT3 33142.372
+    ratio of totals: MR128/A4 = 15.31   SQFT3/A4 = 4.39   A4/MR1 = 8.36   SQFT3/MR1 = 36.70
+    SQFT3 in MR rounds: mean 36.70  median 36.76  min 35.01 max 37.98
+    A4 slower than SQFT3: printed ratio < 1 on 1; from the times on 1; SQFT3 < 1.05 A4 on 1; < 1.08 A4 on 1
+    two-sided (nt > 0): 30   rows with ns = nt = 0 (handed to SQFT3): 1
+    plans (ring,scalar): 1,0:2 1,1:12 1,2:22 1,3:20 1,4:9 1,5:8 1,6:1 1,7:3 1,8:2 1,9:1 1,10:1 1,12:4 1,14:1 1,15:1 1,16:2 2,0:4 2,1:1 3,0:1 3,2:2 4,0:1 5,0:1 15,0:1
+    MR unit over the file (ms): min 8.9294 median 9.0062 max 9.7050  cv 1.09%   rows more than 5% from the median: 1
+    certified exponent: min 256 median 276 max 348
+    derived columns inconsistent with the printed times: 0
+    plan columns equal to the plans of the binary built from the current a4.c: 100/100
+    five slowest inputs (by a4_ms/mr1_ms):
+      line  78  n mod 8 = 3  n = 591267262684...00814539  a4 344.072 ms = 38.24 MR  sqft3/a4 0.95  e=271 ring=15 scalar=0 ns=0 nt=0 dm=2 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=- ta=- D=4 fallback=1 why=sqft3 mul=158167 sqr=4282 redc=162480 dlp=0
+      line  79  n mod 8 = 3  n = 627838290207...34876563  a4 184.966 ms = 20.45 MR  sqft3/a4 1.76  e=262 ring=1 scalar=16 ns=2 nt=1 dm=14 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=2^1.7^1 ta=2^2 D=28 fallback=0 why=- mul=28312 sqr=65457 redc=93772 dlp=0
+      line  42  n mod 8 = 3  n = 941469261716...89983147  a4 176.409 ms = 19.55 MR  sqft3/a4 1.85  e=270 ring=1 scalar=15 ns=2 nt=1 dm=18 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=2^1.3^2 ta=2^2 D=36 fallback=0 why=- mul=27651 sqr=61389 redc=89043 dlp=0
+      line  14  n mod 8 = 7  n = 976517205846...02378823  a4 173.720 ms = 19.34 MR  sqft3/a4 1.88  e=258 ring=1 scalar=16 ns=2 nt=0 dm=14 dp=1
+                plan (own binary): chain=scalar a=5 c=-1 t=2 sa=2^1.7^1 ta=- D=14 fallback=0 why=- mul=19411 sqr=69605 redc=89017 dlp=0
+      line  15  n mod 8 = 3  n = 959927790853...03193987  a4 165.705 ms = 18.45 MR  sqft3/a4 1.97  e=271 ring=1 scalar=14 ns=2 nt=1 dm=22 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=2^1.11^1 ta=2^2 D=44 fallback=0 why=- mul=26735 sqr=57301 redc=84041 dlp=0
+
+=== results/random_8192_k256.txt   rows=24 inputs=24
+    header: # bits a4_ms mr1_ms a4/mr1 mr128_ms sqft3x15_ms sqft3/a4 mr/a4 exponent ring scalar ns nt dm dp verdict
+    rows with a verdict other than probable-prime: 0
+    A4 in MR rounds [printed a4/mr1]: mean 7.15 (sd 5.31, se 1.08, boot95 5.49..9.54)  median 5.43  p10 4.41  p90 9.37  min 3.52  max 29.08
+    A4 in MR rounds [a4_ms/mr1_ms]: mean 7.15 (sd 5.31, se 1.08, boot95 5.49..9.54)  median 5.43  p10 4.41  p90 9.38  min 3.52  max 29.08
+    A4 in MR rounds [a4_ms/median(mr1_ms)]: mean 7.14 (sd 5.30, se 1.08, boot95 5.49..9.53)  median 5.44  p10 4.38  p90 9.39  min 3.54  max 29.03
+    summarizer index convention: median u[n//2]=5.49  p10 u[n//10]=4.41  p90 u[9n//10]=9.46
+    totals (ms): A4 12005.416  MR x1 1680.627  MR x128 215120.288 (recomputed 215120.256)  SQFT3 59847.545
+    ratio of totals: MR128/A4 = 17.92   SQFT3/A4 = 4.99   A4/MR1 = 7.14   SQFT3/MR1 = 35.61
+    SQFT3 in MR rounds: mean 35.61  median 35.64  min 35.18 max 36.01
+    A4 slower than SQFT3: printed ratio < 1 on 0; from the times on 0; SQFT3 < 1.05 A4 on 0; < 1.08 A4 on 0
+    two-sided (nt > 0): 9   rows with ns = nt = 0 (handed to SQFT3): 0
+    plans (ring,scalar): 1,0:3 1,1:7 1,2:7 1,3:1 1,6:1 1,12:1 1,24:1 2,0:1 2,1:1 3,0:1
+    MR unit over the file (ms): min 69.3684 median 70.0255 max 70.7784  cv 0.57%   rows more than 5% from the median: 0
+    certified exponent: min 262 median 278 max 346
+    derived columns inconsistent with the printed times: 0
+    plan columns equal to the plans of the binary built from the current a4.c: 24/24
+    five slowest inputs (by a4_ms/mr1_ms):
+      line   7  n mod 8 = 3  n = 790741729609...58247963  a4 2032.892 ms = 29.08 MR  sqft3/a4 1.22  e=262 ring=1 scalar=24 ns=2 nt=1 dm=6 dp=4
+                plan (own binary): chain=ring a=2 c=-1 t=1 sa=2^1.3^1 ta=2^2 D=12 fallback=0 why=- mul=61284 sqr=196446 redc=257734 dlp=0
+      line  22  n mod 8 = 5  n = 582987654416...42022613  a4 1085.816 ms = 15.60 MR  sqft3/a4 2.28  e=268 ring=1 scalar=12 ns=2 nt=0 dm=36 dp=1
+                plan (own binary): chain=scalar a=2 c=2 t=2 sa=2^2.3^2 ta=- D=36 fallback=0 why=- mul=32061 sqr=106469 redc=138538 dlp=0
+      line   3  n mod 8 = 5  n = 842807974540...36929109  a4 662.299 ms = 9.46 MR  sqft3/a4 3.77  e=296 ring=1 scalar=6 ns=3 nt=0 dm=1524 dp=1
+                plan (own binary): chain=scalar a=2 c=2 t=2 sa=2^2.3^1.127^1 ta=- D=1524 fallback=0 why=- mul=25939 sqr=57446 redc=83386 dlp=16
+      line  11  n mod 8 = 5  n = 820173956266...69585781  a4 645.767 ms = 9.17 MR  sqft3/a4 3.88  e=310 ring=3 scalar=0 ns=1 nt=3 dm=4 dp=15277639
+                plan (own binary): chain=ring a=2 c=2 t=2 sa=2^2 ta=13^1.439^1.2677^1 D=61110556 fallback=0 why=- mul=76947 sqr=46 redc=77005 dlp=315
+      line  10  n mod 8 = 1  n = 641634286495...65899217  a4 556.875 ms = 7.88 MR  sqft3/a4 4.54  e=284 ring=2 scalar=1 ns=2 nt=3 dm=272 dp=10865577
+                plan (own binary): chain=ring a=3 c=3 t=3 sa=2^4.17^1 ta=3^1.1609^1.2251^1 D=2955436944 fallback=0 why=- mul=58099 sqr=8280 redc=66388 dlp=279
+

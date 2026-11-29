@@ -1,0 +1,10 @@
+extreme x=1000: 1422 bits, least prime non-residue 1009, mod 24 = 1, 0s
+extreme x=1000: 1422 bits, least prime non-residue 1009, mod 24 = 1, 0s
+extreme x=2000: 2841 bits, least prime non-residue 2011, mod 24 = 1, 2s
+extreme x=2000: 2841 bits, least prime non-residue 2003, mod 24 = 1, 4s
+extreme x=4091: 5841 bits, least prime non-residue 4093, mod 24 = 1, 15s
+extreme x=4091: 5841 bits, least prime non-residue 4093, mod 24 = 1, 23s
+extreme x=4093: 5853 bits, least prime non-residue 4099, mod 24 = 1, 32s
+extreme x=4093: 5853 bits, least prime non-residue 4127, mod 24 = 1, 37s
+extreme: 8 primes in 37 s
+nice -n 5 python3 gen_extreme.py  36.62s user 0.17s system 99% cpu 36.961 total

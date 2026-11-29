@@ -1,0 +1,12 @@
+# P-256 field p
+# P-256 order n
+# secp256k1 field p
+# secp256k1 order n
+# Curve25519 field p
+# Curve25519 subgroup order l
+# brainpoolP256r1 field p
+# brainpoolP256r1 order q
+# P-384 field p
+# P-384 order n
+# P-521 field p
+# P-521 order n

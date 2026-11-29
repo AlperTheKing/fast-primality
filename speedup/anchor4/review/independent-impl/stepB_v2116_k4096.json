@@ -1,0 +1,35 @@
+{
+ "K": 4096,
+ "modes": [
+  "default",
+  "S",
+  "J"
+ ],
+ "extra": [],
+ "inputs": 700,
+ "stats": {
+  "lines": 2100,
+  "verdict:probable-prime": 1155,
+  "t-zero": 1734,
+  "params-ok": 2100,
+  "fallback": 1569,
+  "verdict:composite": 945,
+  "why:fixed base fails Fermat": 75,
+  "t-checked": 366,
+  "plans": 350,
+  "anchors-ok": 350,
+  "anchors-total": 6505,
+  "products-ok": 350,
+  "exponent-exact": 350,
+  "binding:row(4,4)": 121,
+  "why:fixed ring element fails Frobenius": 100,
+  "binding:Omega>=5": 92,
+  "binding:row(2,2)": 131,
+  "binding:row(3,1)": 6,
+  "why:fixed base fails Euler": 6
+ },
+ "notes": {
+  "some kept anchors (> 48) dropped by the planner": 113
+ },
+ "findings": []
+}

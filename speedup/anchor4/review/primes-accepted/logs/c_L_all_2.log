@@ -1,0 +1,77 @@
+c_L(1601..2500 bits)   -k 20                              n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":48,"ring":5} anom=0 0.4s
+c_L(1601..2500 bits)   -k 20 -B 64                        n=55      prime=0      pp=55      comp=0   fb=3      chains={"scalar":45,"ring":7} anom=0 0.4s
+c_L(1601..2500 bits)   -k 20 -B 4096                      n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":48,"ring":5} anom=0 0.4s
+c_L(1601..2500 bits)   -k 20 -B 1000000                   n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":50,"ring":3} anom=0 0.4s
+c_L(1601..2500 bits)   -k 64                              n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":44,"ring":9} anom=0 0.5s
+c_L(1601..2500 bits)   -k 64 -B 64                        n=55      prime=0      pp=55      comp=0   fb=3      chains={"scalar":39,"ring":13} anom=0 0.5s
+c_L(1601..2500 bits)   -k 64 -B 4096                      n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":44,"ring":9} anom=0 0.5s
+c_L(1601..2500 bits)   -k 64 -B 1000000                   n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":45,"ring":8} anom=0 0.5s
+c_L(1601..2500 bits)   -k 128                             n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":44,"ring":9} anom=0 0.7s
+c_L(1601..2500 bits)   -k 128 -B 64                       n=55      prime=0      pp=55      comp=0   fb=3      chains={"scalar":39,"ring":13} anom=0 0.8s
+c_L(1601..2500 bits)   -k 128 -B 4096                     n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":43,"ring":10} anom=0 0.8s
+c_L(1601..2500 bits)   -k 128 -B 1000000                  n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":45,"ring":8} anom=0 0.7s
+c_L(1601..2500 bits)   -k 256                             n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":38,"ring":15} anom=0 1.0s
+c_L(1601..2500 bits)   -k 256 -B 64                       n=55      prime=0      pp=55      comp=0   fb=3      chains={"scalar":38,"ring":14} anom=0 1.1s
+c_L(1601..2500 bits)   -k 256 -B 4096                     n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":37,"ring":16} anom=0 1.1s
+c_L(1601..2500 bits)   -k 256 -B 1000000                  n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":40,"ring":13} anom=0 0.9s
+c_L(1601..2500 bits)   -S -k 20                           n=55      prime=0      pp=55      comp=0   fb=6      chains={"scalar":49} anom=0 0.4s
+c_L(1601..2500 bits)   -S -k 20 -B 64                     n=55      prime=0      pp=55      comp=0   fb=9      chains={"scalar":46} anom=0 0.4s
+c_L(1601..2500 bits)   -S -k 20 -B 4096                   n=55      prime=0      pp=55      comp=0   fb=6      chains={"scalar":49} anom=0 0.4s
+c_L(1601..2500 bits)   -S -k 20 -B 1000000                n=55      prime=0      pp=55      comp=0   fb=4      chains={"scalar":51} anom=0 0.4s
+c_L(1601..2500 bits)   -S -k 64                           n=55      prime=0      pp=55      comp=0   fb=6      chains={"scalar":49} anom=0 0.5s
+c_L(1601..2500 bits)   -S -k 64 -B 64                     n=55      prime=0      pp=55      comp=0   fb=9      chains={"scalar":46} anom=0 0.5s
+c_L(1601..2500 bits)   -S -k 64 -B 4096                   n=55      prime=0      pp=55      comp=0   fb=6      chains={"scalar":49} anom=0 0.5s
+c_L(1601..2500 bits)   -S -k 64 -B 1000000                n=55      prime=0      pp=55      comp=0   fb=4      chains={"scalar":51} anom=0 0.5s
+c_L(1601..2500 bits)   -S -k 128                          n=55      prime=0      pp=55      comp=0   fb=6      chains={"scalar":49} anom=0 0.7s
+c_L(1601..2500 bits)   -S -k 128 -B 64                    n=55      prime=0      pp=55      comp=0   fb=9      chains={"scalar":46} anom=0 0.8s
+c_L(1601..2500 bits)   -S -k 128 -B 4096                  n=55      prime=0      pp=55      comp=0   fb=6      chains={"scalar":49} anom=0 0.7s
+c_L(1601..2500 bits)   -S -k 128 -B 1000000               n=55      prime=0      pp=55      comp=0   fb=4      chains={"scalar":51} anom=0 0.7s
+c_L(1601..2500 bits)   -S -k 256                          n=55      prime=0      pp=55      comp=0   fb=6      chains={"scalar":49} anom=0 1.1s
+c_L(1601..2500 bits)   -S -k 256 -B 64                    n=55      prime=0      pp=55      comp=0   fb=9      chains={"scalar":46} anom=0 1.3s
+c_L(1601..2500 bits)   -S -k 256 -B 4096                  n=55      prime=0      pp=55      comp=0   fb=6      chains={"scalar":49} anom=0 1.1s
+c_L(1601..2500 bits)   -S -k 256 -B 1000000               n=55      prime=0      pp=55      comp=0   fb=4      chains={"scalar":51} anom=0 0.9s
+c_L(1601..2500 bits)   -J -k 20                           n=55      prime=0      pp=55      comp=0   fb=1      chains={"ring":48,"scalar":6} anom=0 0.7s
+c_L(1601..2500 bits)   -J -k 20 -B 64                     n=55      prime=0      pp=55      comp=0   fb=2      chains={"ring":42,"scalar":11} anom=0 0.5s
+c_L(1601..2500 bits)   -J -k 20 -B 4096                   n=55      prime=0      pp=55      comp=0   fb=1      chains={"ring":46,"scalar":8} anom=0 0.7s
+c_L(1601..2500 bits)   -J -k 20 -B 1000000                n=55      prime=0      pp=55      comp=0   fb=1      chains={"ring":49,"scalar":5} anom=0 0.7s
+c_L(1601..2500 bits)   -J -k 64                           n=55      prime=0      pp=55      comp=0   fb=1      chains={"ring":48,"scalar":6} anom=0 0.8s
+c_L(1601..2500 bits)   -J -k 64 -B 64                     n=55      prime=0      pp=55      comp=0   fb=2      chains={"ring":42,"scalar":11} anom=0 0.7s
+c_L(1601..2500 bits)   -J -k 64 -B 4096                   n=55      prime=0      pp=55      comp=0   fb=1      chains={"ring":46,"scalar":8} anom=0 0.8s
+c_L(1601..2500 bits)   -J -k 64 -B 1000000                n=55      prime=0      pp=55      comp=0   fb=1      chains={"ring":49,"scalar":5} anom=0 0.8s
+c_L(1601..2500 bits)   -J -k 128                          n=55      prime=0      pp=55      comp=0   fb=1      chains={"ring":48,"scalar":6} anom=0 0.9s
+c_L(1601..2500 bits)   -J -k 128 -B 64                    n=55      prime=0      pp=55      comp=0   fb=2      chains={"ring":42,"scalar":11} anom=0 0.8s
+c_L(1601..2500 bits)   -J -k 128 -B 4096                  n=55      prime=0      pp=55      comp=0   fb=1      chains={"ring":46,"scalar":8} anom=0 0.9s
+c_L(1601..2500 bits)   -J -k 128 -B 1000000               n=55      prime=0      pp=55      comp=0   fb=1      chains={"ring":49,"scalar":5} anom=0 0.9s
+c_L(1601..2500 bits)   -J -k 256                          n=55      prime=0      pp=55      comp=0   fb=1      chains={"ring":48,"scalar":6} anom=0 1.2s
+c_L(1601..2500 bits)   -J -k 256 -B 64                    n=55      prime=0      pp=55      comp=0   fb=2      chains={"ring":42,"scalar":11} anom=0 1.2s
+c_L(1601..2500 bits)   -J -k 256 -B 4096                  n=55      prime=0      pp=55      comp=0   fb=1      chains={"ring":46,"scalar":8} anom=0 1.2s
+c_L(1601..2500 bits)   -J -k 256 -B 1000000               n=55      prime=0      pp=55      comp=0   fb=1      chains={"ring":49,"scalar":5} anom=0 1.1s
+c_L(1601..2500 bits)   --no-sqft3 -k 20                   n=55      prime=0      pp=55      comp=0   fb=0      chains={"scalar":49,"ring":6} anom=0 0.4s
+c_L(1601..2500 bits)   --no-sqft3 -k 20 -B 64             n=55      prime=0      pp=55      comp=0   fb=0      chains={"scalar":46,"ring":9} anom=0 0.4s
+c_L(1601..2500 bits)   --no-sqft3 -k 20 -B 4096           n=55      prime=0      pp=55      comp=0   fb=0      chains={"scalar":49,"ring":6} anom=0 0.4s
+c_L(1601..2500 bits)   --no-sqft3 -k 20 -B 1000000        n=55      prime=0      pp=55      comp=0   fb=0      chains={"scalar":51,"ring":4} anom=0 0.5s
+c_L(1601..2500 bits)   --no-sqft3 -k 64                   n=55      prime=0      pp=55      comp=0   fb=0      chains={"scalar":45,"ring":10} anom=0 0.6s
+c_L(1601..2500 bits)   --no-sqft3 -k 64 -B 64             n=55      prime=0      pp=55      comp=0   fb=0      chains={"scalar":40,"ring":15} anom=0 0.6s
+c_L(1601..2500 bits)   --no-sqft3 -k 64 -B 4096           n=55      prime=0      pp=55      comp=0   fb=0      chains={"scalar":45,"ring":10} anom=0 0.6s
+c_L(1601..2500 bits)   --no-sqft3 -k 64 -B 1000000        n=55      prime=0      pp=55      comp=0   fb=0      chains={"scalar":46,"ring":9} anom=0 0.6s
+c_L(1601..2500 bits)   --no-sqft3 -k 128                  n=55      prime=0      pp=55      comp=0   fb=0      chains={"scalar":45,"ring":10} anom=0 0.8s
+c_L(1601..2500 bits)   --no-sqft3 -k 128 -B 64            n=55      prime=0      pp=55      comp=0   fb=0      chains={"scalar":40,"ring":15} anom=0 0.8s
+c_L(1601..2500 bits)   --no-sqft3 -k 128 -B 4096          n=55      prime=0      pp=55      comp=0   fb=0      chains={"scalar":44,"ring":11} anom=0 0.7s
+c_L(1601..2500 bits)   --no-sqft3 -k 128 -B 1000000       n=55      prime=0      pp=55      comp=0   fb=0      chains={"scalar":46,"ring":9} anom=0 0.7s
+c_L(1601..2500 bits)   --no-sqft3 -k 256                  n=55      prime=0      pp=55      comp=0   fb=1      chains={"scalar":38,"ring":15,"scalar+torus":1} anom=0 1.1s
+c_L(1601..2500 bits)   --no-sqft3 -k 256 -B 64            n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":38,"ring":14,"scalar+torus":1} anom=0 1.4s
+c_L(1601..2500 bits)   --no-sqft3 -k 256 -B 4096          n=55      prime=0      pp=55      comp=0   fb=1      chains={"scalar":37,"ring":16,"scalar+torus":1} anom=0 1.1s
+c_L(1601..2500 bits)   --no-sqft3 -k 256 -B 1000000       n=55      prime=0      pp=55      comp=0   fb=1      chains={"scalar":40,"ring":13,"scalar+torus":1} anom=0 1.0s
+c_L(1601..2500 bits)   -k 20                              n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":48,"ring":5} anom=0 0.4s
+c_L(1601..2500 bits)   -k 20 -B 64                        n=55      prime=0      pp=55      comp=0   fb=3      chains={"scalar":45,"ring":7} anom=0 0.4s
+c_L(1601..2500 bits)   -k 20 -B 4096                      n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":48,"ring":5} anom=0 0.4s
+c_L(1601..2500 bits)   -k 20 -B 1000000                   n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":50,"ring":3} anom=0 0.5s
+c_L(1601..2500 bits)   -k 64                              n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":44,"ring":9} anom=0 0.5s
+c_L(1601..2500 bits)   -k 64 -B 64                        n=55      prime=0      pp=55      comp=0   fb=3      chains={"scalar":39,"ring":13} anom=0 0.6s
+c_L(1601..2500 bits)   -k 64 -B 4096                      n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":44,"ring":9} anom=0 0.6s
+c_L(1601..2500 bits)   -k 64 -B 1000000                   n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":45,"ring":8} anom=0 0.6s
+c_L(1601..2500 bits)   -k 128                             n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":44,"ring":9} anom=0 0.7s
+c_L(1601..2500 bits)   -k 128 -B 64                       n=55      prime=0      pp=55      comp=0   fb=3      chains={"scalar":39,"ring":13} anom=0 0.8s
+c_L(1601..2500 bits)   -k 128 -B 4096                     n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":43,"ring":10} anom=0 0.7s
+c_L(1601..2500 bits)   -k 128 -B 1000000                  n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":45,"ring":8} anom=0 0.6s
+c_L(1601..2500 bits)   -k 256                             n=55      prime=0      pp=55      comp=0   fb=2      chains={"scalar":38,"ring":15} anom=0 0.9s

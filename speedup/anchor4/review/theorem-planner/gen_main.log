@@ -1,0 +1,28 @@
+random 64 done
+random 80 done
+random 96 done
+random 128 done
+random 160 done
+random 192 done
+random 256 done
+random 320 done
+random 384 done
+random 512 done
+random 768 done
+random 1024 done
+random 1536 done
+random 2048 done
+smooth 64 done
+smooth 96 done
+smooth 128 done
+smooth 192 done
+smooth 256 done
+smooth 384 done
+smooth 512 done
+smooth 768 done
+smooth 1024 done
+smooth 1536 done
+smooth 2048 done
+pow2 done
+363 inputs
+exit 0

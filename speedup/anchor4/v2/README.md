@@ -2,7 +2,7 @@
 
 `a4v2` is the anchored probable-prime test of [`../README.md`](../README.md) with the improvements that were found after version 1 was frozen, merged into one program. The guarantee is the same: a prime is never rejected, and a composite is reported "probable prime" with probability at most $2^{-e}$ for the exponent $e\ge k$ that the program prints.
 
-Against version 1, in one process on the same inputs (424 A4-positive inputs of 512 to 8192 bits, 72 products of two primes of equal size, targets $2^{-128}$ and $2^{-256}$):
+Against version 1, in one process on the same inputs (424 primes of 512 to 8192 bits, 72 products of two primes of equal size, targets $2^{-128}$ and $2^{-256}$):
 
 - a **composite without small factors** is rejected in 63 to 71 percent of the time of version 1. It costs 0.92 to 0.98 Miller–Rabin rounds; version 1 spent a power in $R$ on a quarter to a third of such inputs and averaged 1.3 to 1.5 rounds;
 - a **prime** is accepted in 94 percent (512 bits) to 101 percent (4096 bits) of the time of version 1 in the default order of work, and in 96 to 99 percent at every size with the option `-P`.
@@ -45,7 +45,7 @@ Apple M5 Max, portable C with GMP, the scalar Montgomery kernel of the reference
 
 ### One process, in Miller–Rabin rounds
 
-Method of version 1: per input, three repetitions of the whole decision, of 16 Miller–Rabin rounds with uniform bases (time divided by 16) and of SQFT3 at the same target, in rotated order; medians. The primes are the 424 A4-positive inputs of `../data/holdout_*.txt`. `a4v2`, `a4v2 -P` and version 1 ran at the same time on three cores.
+Method of version 1: per input, three repetitions of the whole decision, of 16 Miller–Rabin rounds with uniform bases (time divided by 16) and of SQFT3 at the same target, in rotated order; medians. The primes are the 424 of `../data/holdout_*.txt`, all proved prime by ECPP. `a4v2`, `a4v2 -P` and version 1 ran at the same time on three cores.
 
 Default order of work:
 
@@ -140,7 +140,7 @@ The bound is Theorem′ of [PROOF-v2.md](PROOF-v2.md): the Theorem of `../PROOF.
 | Check | Result |
 |---|---|
 | Exact acceptance counts of the program on small moduli (`ref/check_counts.py`): for 1 419 odd composites below 4000, every admissible base, 17 option sets and two targets, 1 484 distinct plans reach the random rounds; for 987 of them every scalar base and every element of $R$ was put through the acceptance code and the exact probability of "probable prime" compared with $2^{-e}$ | 0 violations; the bound of the ring round is attained |
-| 848 A4-positive inputs of 512 to 8192 bits, ten option sets, two targets (`ref/primes_check.py`) | 16 960 decisions, all accepted with $e\ge k$; with `-P` all 1 696 plans equal those of Codex's build of the same refinements |
+| the 848 primes of `../data` (proved by ECPP, `../data/ecpp_index.jsonl`), 512 to 8192 bits, ten option sets, two targets (`ref/primes_check.py`) | 16 960 decisions, all accepted with $e\ge k$; with `-P` all 1 696 plans equal those of Codex's build of the same refinements |
 | 127 certified vectors, 967 constructed composites, 72 inputs of the validation panel (`ref/composites_check.py`) | 82 610 decisions, no mismatch, no composite accepted |
 | Every odd $n<10^5$ without trial division in ten option sets; the ladder against the chain in $R$; the prime table (`a4v2 selftest`) | all primes accepted, no composite accepted; 3 192 powers equal |
 | Address and undefined-behaviour sanitizers on the self-test, counts, primes and composites | no report |

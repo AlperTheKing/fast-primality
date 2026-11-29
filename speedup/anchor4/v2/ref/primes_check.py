@@ -2,7 +2,8 @@
 """a4v2 on the archived positive panels.
 
 1. Every option set must answer "probable-prime" with a printed exponent >= k for every
-   prime of ../../data (the 848 candidates accepted by version 1: 512 to 8192 bits).
+   prime of ../../data (848 inputs of 512 to 8192 bits, all proved prime by ECPP; see
+   ../../data/ecpp_index.jsonl).
 2. With -P and seeded coins the plan must equal the plan of Codex's build of the same
    refinements on version 1 (odd-order/comparison/fable-a4/early-components/target/audit),
    field by field; operation counts must be equal whenever the fixed chains are the same

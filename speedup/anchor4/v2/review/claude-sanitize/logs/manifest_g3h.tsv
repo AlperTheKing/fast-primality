@@ -1,0 +1,27 @@
+0000	plain	-k 4096 -J --no-fallback|hits	0	0.492	 bin/a4v2-plain -v --seeded -k 4096 -J --no-fallback < in/hits.txt
+0001	shim-scr-asan	-k 4096 -J --no-fallback|hits	0	1.527	ASAN_OPTIONS=detect_stack_use_after_return=1:strict_string_checks=1:halt_on_error=1 UBSAN_OPTIONS=print_stacktrace=1:halt_on_error=0 bin/a4v2-shim-scr-asan -v --seeded -k 4096 -J --no-fallback < in/hits.txt
+0002	gmalloc-sep	-k 4096 -J --no-fallback|hits	0	0.679	 run_gmalloc.sh bin/a4v2-sep -v --seeded -k 4096 -J --no-fallback < in/hits.txt
+0003	plain	-k 4096 -J --no-fallback|smooth	0	0.296	 bin/a4v2-plain -v --seeded -k 4096 -J --no-fallback < in/smooth.txt
+0004	shim-scr-asan	-k 4096 -J --no-fallback|smooth	0	1.359	ASAN_OPTIONS=detect_stack_use_after_return=1:strict_string_checks=1:halt_on_error=1 UBSAN_OPTIONS=print_stacktrace=1:halt_on_error=0 bin/a4v2-shim-scr-asan -v --seeded -k 4096 -J --no-fallback < in/smooth.txt
+0005	gmalloc-sep	-k 4096 -J --no-fallback|smooth	0	0.471	 run_gmalloc.sh bin/a4v2-sep -v --seeded -k 4096 -J --no-fallback < in/smooth.txt
+0006	plain	-k 4096 -J --no-fallback|learn	0	0.876	 bin/a4v2-plain -v --seeded -k 4096 -J --no-fallback < in/learn.txt
+0007	shim-scr-asan	-k 4096 -J --no-fallback|learn	0	4.773	ASAN_OPTIONS=detect_stack_use_after_return=1:strict_string_checks=1:halt_on_error=1 UBSAN_OPTIONS=print_stacktrace=1:halt_on_error=0 bin/a4v2-shim-scr-asan -v --seeded -k 4096 -J --no-fallback < in/learn.txt
+0008	gmalloc-sep	-k 4096 -J --no-fallback|learn	0	0.929	 run_gmalloc.sh bin/a4v2-sep -v --seeded -k 4096 -J --no-fallback < in/learn.txt
+0009	plain	-k 4096 -P -J --no-fallback|hits	0	0.524	 bin/a4v2-plain -v --seeded -k 4096 -P -J --no-fallback < in/hits.txt
+0010	shim-scr-asan	-k 4096 -P -J --no-fallback|hits	0	1.635	ASAN_OPTIONS=detect_stack_use_after_return=1:strict_string_checks=1:halt_on_error=1 UBSAN_OPTIONS=print_stacktrace=1:halt_on_error=0 bin/a4v2-shim-scr-asan -v --seeded -k 4096 -P -J --no-fallback < in/hits.txt
+0011	gmalloc-sep	-k 4096 -P -J --no-fallback|hits	0	0.686	 run_gmalloc.sh bin/a4v2-sep -v --seeded -k 4096 -P -J --no-fallback < in/hits.txt
+0012	plain	-k 4096 -P -J --no-fallback|smooth	0	0.287	 bin/a4v2-plain -v --seeded -k 4096 -P -J --no-fallback < in/smooth.txt
+0013	shim-scr-asan	-k 4096 -P -J --no-fallback|smooth	0	1.302	ASAN_OPTIONS=detect_stack_use_after_return=1:strict_string_checks=1:halt_on_error=1 UBSAN_OPTIONS=print_stacktrace=1:halt_on_error=0 bin/a4v2-shim-scr-asan -v --seeded -k 4096 -P -J --no-fallback < in/smooth.txt
+0014	gmalloc-sep	-k 4096 -P -J --no-fallback|smooth	0	0.417	 run_gmalloc.sh bin/a4v2-sep -v --seeded -k 4096 -P -J --no-fallback < in/smooth.txt
+0015	plain	-k 4096 -P -J --no-fallback|learn	0	0.869	 bin/a4v2-plain -v --seeded -k 4096 -P -J --no-fallback < in/learn.txt
+0016	shim-scr-asan	-k 4096 -P -J --no-fallback|learn	0	5.021	ASAN_OPTIONS=detect_stack_use_after_return=1:strict_string_checks=1:halt_on_error=1 UBSAN_OPTIONS=print_stacktrace=1:halt_on_error=0 bin/a4v2-shim-scr-asan -v --seeded -k 4096 -P -J --no-fallback < in/learn.txt
+0017	gmalloc-sep	-k 4096 -P -J --no-fallback|learn	0	0.937	 run_gmalloc.sh bin/a4v2-sep -v --seeded -k 4096 -P -J --no-fallback < in/learn.txt
+0018	plain	-k 4096 -S --no-fallback|hits	0	0.312	 bin/a4v2-plain -v --seeded -k 4096 -S --no-fallback < in/hits.txt
+0019	shim-scr-asan	-k 4096 -S --no-fallback|hits	0	1.242	ASAN_OPTIONS=detect_stack_use_after_return=1:strict_string_checks=1:halt_on_error=1 UBSAN_OPTIONS=print_stacktrace=1:halt_on_error=0 bin/a4v2-shim-scr-asan -v --seeded -k 4096 -S --no-fallback < in/hits.txt
+0020	gmalloc-sep	-k 4096 -S --no-fallback|hits	0	0.428	 run_gmalloc.sh bin/a4v2-sep -v --seeded -k 4096 -S --no-fallback < in/hits.txt
+0021	plain	-k 4096 -S --no-fallback|smooth	0	0.239	 bin/a4v2-plain -v --seeded -k 4096 -S --no-fallback < in/smooth.txt
+0022	shim-scr-asan	-k 4096 -S --no-fallback|smooth	0	1.144	ASAN_OPTIONS=detect_stack_use_after_return=1:strict_string_checks=1:halt_on_error=1 UBSAN_OPTIONS=print_stacktrace=1:halt_on_error=0 bin/a4v2-shim-scr-asan -v --seeded -k 4096 -S --no-fallback < in/smooth.txt
+0023	gmalloc-sep	-k 4096 -S --no-fallback|smooth	0	0.349	 run_gmalloc.sh bin/a4v2-sep -v --seeded -k 4096 -S --no-fallback < in/smooth.txt
+0024	plain	-k 4096 -S --no-fallback|learn	0	1.010	 bin/a4v2-plain -v --seeded -k 4096 -S --no-fallback < in/learn.txt
+0025	shim-scr-asan	-k 4096 -S --no-fallback|learn	0	5.302	ASAN_OPTIONS=detect_stack_use_after_return=1:strict_string_checks=1:halt_on_error=1 UBSAN_OPTIONS=print_stacktrace=1:halt_on_error=0 bin/a4v2-shim-scr-asan -v --seeded -k 4096 -S --no-fallback < in/learn.txt
+0026	gmalloc-sep	-k 4096 -S --no-fallback|learn	0	1.066	 run_gmalloc.sh bin/a4v2-sep -v --seeded -k 4096 -S --no-fallback < in/learn.txt

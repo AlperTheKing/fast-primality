@@ -1,0 +1,77 @@
+MPN-SHIM CONTRACT in scalar_membership: Y lives in the scratch of scalar_membership
+    #0 0x000100fd507c in __sanitizer_print_stack_trace+0x2c (libclang_rt.asan_osx_dynamic.dylib:arm64e+0x9107c)
+    #1 0x00010069e368 in shim_contract mpn_shim.h:41
+    #2 0x00010069e368 in scalar_membership a4v2_mut1.c:678
+    #3 0x00010069dda4 in scalar_accept a4v2_mut1.c:1568
+    #4 0x00010066a454 in a4_decide a4v2_mut1.c:2484
+    #5 0x00010065cb0c in main a4v2_mut1.c:2767
+    #6 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+MPN-SHIM CONTRACT in s_components: base inside free scratch
+    #0 0x000100fd507c in __sanitizer_print_stack_trace+0x2c (libclang_rt.asan_osx_dynamic.dylib:arm64e+0x9107c)
+    #1 0x000100698348 in shim_contract mpn_shim.h:41
+    #2 0x000100698348 in s_components a4v2_mut1.c:611
+    #3 0x00010069e988 in scalar_membership a4v2_mut1.c:691
+    #4 0x00010069dda4 in scalar_accept a4v2_mut1.c:1568
+    #5 0x00010066a454 in a4_decide a4v2_mut1.c:2484
+    #6 0x00010065cb0c in main a4v2_mut1.c:2767
+    #7 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+MPN-SHIM CONTRACT in scalar_membership: Y lives in the scratch of scalar_membership
+    #0 0x000100fd507c in __sanitizer_print_stack_trace+0x2c (libclang_rt.asan_osx_dynamic.dylib:arm64e+0x9107c)
+    #1 0x00010069e368 in shim_contract mpn_shim.h:41
+    #2 0x00010069e368 in scalar_membership a4v2_mut1.c:678
+    #3 0x00010069dda4 in scalar_accept a4v2_mut1.c:1568
+    #4 0x00010066a454 in a4_decide a4v2_mut1.c:2484
+    #5 0x00010065cb0c in main a4v2_mut1.c:2767
+    #6 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+MPN-SHIM CONTRACT in s_components: base inside free scratch
+    #0 0x000100fd507c in __sanitizer_print_stack_trace+0x2c (libclang_rt.asan_osx_dynamic.dylib:arm64e+0x9107c)
+    #1 0x000100698348 in shim_contract mpn_shim.h:41
+    #2 0x000100698348 in s_components a4v2_mut1.c:611
+    #3 0x00010069e988 in scalar_membership a4v2_mut1.c:691
+    #4 0x00010069dda4 in scalar_accept a4v2_mut1.c:1568
+    #5 0x00010066a454 in a4_decide a4v2_mut1.c:2484
+    #6 0x00010065cb0c in main a4v2_mut1.c:2767
+    #7 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+MPN-SHIM CONTRACT in scalar_membership: Y lives in the scratch of scalar_membership
+    #0 0x000100fd507c in __sanitizer_print_stack_trace+0x2c (libclang_rt.asan_osx_dynamic.dylib:arm64e+0x9107c)
+    #1 0x00010069e368 in shim_contract mpn_shim.h:41
+    #2 0x00010069e368 in scalar_membership a4v2_mut1.c:678
+    #3 0x00010069dda4 in scalar_accept a4v2_mut1.c:1568
+    #4 0x00010066a454 in a4_decide a4v2_mut1.c:2484
+    #5 0x00010065cb0c in main a4v2_mut1.c:2767
+    #6 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+MPN-SHIM CONTRACT in s_components: base inside free scratch
+    #0 0x000100fd507c in __sanitizer_print_stack_trace+0x2c (libclang_rt.asan_osx_dynamic.dylib:arm64e+0x9107c)
+    #1 0x000100698348 in shim_contract mpn_shim.h:41
+    #2 0x000100698348 in s_components a4v2_mut1.c:611
+    #3 0x00010069e988 in scalar_membership a4v2_mut1.c:691
+    #4 0x00010069dda4 in scalar_accept a4v2_mut1.c:1568
+    #5 0x00010066a454 in a4_decide a4v2_mut1.c:2484
+    #6 0x00010065cb0c in main a4v2_mut1.c:2767
+    #7 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+MPN-SHIM CONTRACT in scalar_membership: Y lives in the scratch of scalar_membership
+    #0 0x000100fd507c in __sanitizer_print_stack_trace+0x2c (libclang_rt.asan_osx_dynamic.dylib:arm64e+0x9107c)
+    #1 0x00010069e368 in shim_contract mpn_shim.h:41
+    #2 0x00010069e368 in scalar_membership a4v2_mut1.c:678
+    #3 0x00010069dda4 in scalar_accept a4v2_mut1.c:1568
+    #4 0x00010066a454 in a4_decide a4v2_mut1.c:2484
+    #5 0x00010065cb0c in main a4v2_mut1.c:2767
+    #6 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+MPN-SHIM CONTRACT in s_components: base inside free scratch
+    #0 0x000100fd507c in __sanitizer_print_stack_trace+0x2c (libclang_rt.asan_osx_dynamic.dylib:arm64e+0x9107c)
+    #1 0x000100698348 in shim_contract mpn_shim.h:41
+    #2 0x000100698348 in s_components a4v2_mut1.c:611
+    #3 0x00010069e988 in scalar_membership a4v2_mut1.c:691
+    #4 0x00010069dda4 in scalar_accept a4v2_mut1.c:1568
+    #5 0x00010066a454 in a4_decide a4v2_mut1.c:2484
+    #6 0x00010065cb0c in main a4v2_mut1.c:2767
+    #7 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+MPN-SHIM summary: checked_calls=4427094 contract_failures=156

@@ -1,0 +1,1 @@
+data/run_bench.sh > results/run.log 2>&1  2990.37s user 11.46s system 297% cpu 16:47.78 total

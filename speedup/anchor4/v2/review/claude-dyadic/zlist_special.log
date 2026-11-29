@@ -1,0 +1,11 @@
+# n=1366633=[(73, 1), (97, 1), (193, 1)] s=3 bases [591] profiles {((3, 5, 1),): 2}
+n=1366633=73*97*193 a=591 opts=--force-dyadic k=12 s=3 w=3 Om=3 sa=2^3.3^1~4+J2 D=48 J2=1 em=1944 |H|=331776 loc=[144, 48, 48] chi=[-1, 1, 1] accepted: program 24, note 24, equal sets True, 2*acc*D^(w-1)/|H|=0.3333, acc*D^(Om-1)/|S|=5.744e-08 list=336776 (random outside H: 5000) viol=[] (2.9s)
+n=1366633=73*97*193 a=591 opts=--force-dyadic -B 64 k=12 s=3 w=3 Om=3 sa=2^3.3^1~4+J2 D=48 J2=1 em=1944 |H|=331776 loc=[144, 48, 48] chi=[-1, 1, 1] accepted: program 24, note 24, equal sets True, 2*acc*D^(w-1)/|H|=0.3333, acc*D^(Om-1)/|S|=5.744e-08 list=336776 (random outside H: 5000) viol=[] (1.2s)
+n=1366633=73*97*193 a=591 opts=-S --no-learn k=12 s=3 w=3 Om=3 sa=2^3.3^1~4 D=24 J2=0 em=1944 |H|=331776 loc=[144, 48, 48] chi=[-1, 1, 1] accepted: program 96, note 96, equal sets True, 2*acc*D^(w-1)/|H|=0.3333, acc*D^(Om-1)/|S|=5.744e-08 list=336776 (random outside H: 5000) viol=[] (1.2s)
+# n=3026689=[(257, 1), (11777, 1)] s=8 bases [347] profiles {(): 16}
+n=3026689=257*11777 a=347 opts=--force-dyadic k=12 s=8 w=2 Om=2 sa=2^8+J2 D=512 J2=1 em=256 |H|=262144 loc=[512, 512] chi=[-1, 1] accepted: program 256, note 256, equal sets True, 2*acc*D^(w-1)/|H|=1.0000, acc*D^(Om-1)/|S|=2.861e-08 list=267144 (random outside H: 5000) viol=[] (2.2s)
+n=3026689=257*11777 a=347 opts=--force-dyadic -B 64 k=12 s=8 w=2 Om=2 sa=2^8+J2 D=512 J2=1 em=256 |H|=262144 loc=[512, 512] chi=[-1, 1] accepted: program 256, note 256, equal sets True, 2*acc*D^(w-1)/|H|=1.0000, acc*D^(Om-1)/|S|=2.861e-08 list=267144 (random outside H: 5000) viol=[] (0.8s)
+n=3026689=257*11777 a=347 opts=-S --no-learn k=12 s=8 w=2 Om=2 sa=2^8 D=256 J2=0 em=256 |H|=262144 loc=[512, 512] chi=[-1, 1] accepted: program 512, note 512, equal sets True, 2*acc*D^(w-1)/|H|=1.0000, acc*D^(Om-1)/|S|=2.861e-08 list=267144 (random outside H: 5000) viol=[] (0.8s)
+==============================================================================
+runs: 6   with +J2: 4   with violations: 0   bound 2*acc*D^(w-1) = |H| attained: 3
+python3 zlist_check.py 1366633,3026689 1  9.11s user 0.09s system 99% cpu 9.234 total

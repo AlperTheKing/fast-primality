@@ -1,0 +1,45 @@
+binary: ../../../../../../speedup/anchor4/v2/review/claude-primefuzz/a4v2
+composites: 13980 inputs, option runs: 342, decisions: 2897550 ({'small': 2726568, 'large': 170982}), wall 8.1s
+
+family  composites  decisions  not-rejected
+C             220      45990          0
+K             349      72594          0
+M            1012     209142          0
+P2           1335     249390          0
+P3            538      90018          0
+Q2            955     200880          0
+Q3            201      40536          0
+Qsq           555     110700          0
+S             833     159768          0
+W             325      64620          0
+X            7657    1653912          0
+
+where the composites were rejected:
+  fixed chains: fixed base fails Euler                                          1699905
+  screen (trial division, square)                                                757624
+  fixed chains: fixed ring element fails Frobenius                               195501
+  fixed chains: factor from the fixed ring element                               187859
+  fallback test (sqft3)                                                           19224
+  fixed chains: order of the fixed base differs among the prime factors           17226
+  random rounds: ring round: Frobenius                                            13630
+  fixed chains: fixed torus element fails Euler                                    3149
+  fixed chains: fixed torus element fails u^(n+1) = 1                              2397
+  fallback test (miller-rabin)                                                     1023
+  random rounds: ring round: non-unit                                                12
+
+per family:
+  C: {'screen (trial division, square)': 14914, 'fixed chains': 31076}
+  K: {'screen (trial division, square)': 4134, 'fixed chains': 68083, 'random rounds': 366, 'fallback test (sqft3)': 11}
+  M: {'screen (trial division, square)': 56680, 'fixed chains': 152185, 'random rounds': 44, 'fallback test (sqft3)': 233}
+  P2: {'fixed chains': 242723, 'screen (trial division, square)': 6296, 'fallback test (sqft3)': 370, 'fallback test (miller-rabin)': 1}
+  P3: {'fixed chains': 86433, 'screen (trial division, square)': 3348, 'fallback test (sqft3)': 237}
+  Q2: {'screen (trial division, square)': 5772, 'fixed chains': 195107, 'fallback test (sqft3)': 1}
+  Q3: {'screen (trial division, square)': 2418, 'fixed chains': 38083, 'fallback test (sqft3)': 35}
+  Qsq: {'screen (trial division, square)': 2496, 'fixed chains': 108115, 'fallback test (sqft3)': 89}
+  S: {'screen (trial division, square)': 57198, 'fixed chains': 102465, 'fallback test (sqft3)': 103, 'fallback test (miller-rabin)': 2}
+  W: {'screen (trial division, square)': 1326, 'fixed chains': 50274, 'random rounds': 12992, 'fallback test (sqft3)': 28}
+  X: {'screen (trial division, square)': 603042, 'fixed chains': 1031493, 'random rounds': 240, 'fallback test (sqft3)': 18117, 'fallback test (miller-rabin)': 1020}
+
+process problems: 0
+
+answers other than composite: 0

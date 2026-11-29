@@ -1,0 +1,74 @@
+test_lifted small: 85 moduli (16 patterns without a small modulus skipped), 3.3 s
+  scalar side, 1-word moduli:  23 moduli (largest 22 bits), anchors   276, queries  1681267, of which the definition rejects  1664211
+  torus  side, 1-word moduli:  62 moduli (largest 22 bits), anchors   636, queries  2805645, of which the definition rejects  2767513
+    scalar all-residues                                            310121  (rejected 309290)
+    scalar sylow                                                  1371146  (rejected 1354921)
+    scalar sylow product, prim=0: l=0 in                             2195
+    scalar sylow product, prim=0: l=0 out                           59144
+    scalar sylow product, prim=0: l=1 in                             6126
+    scalar sylow product, prim=0: l=1 out                          272604
+    scalar sylow product, prim=0: l=2 out                          105408
+    scalar sylow product, prim=0: y^(q^v)!=1                       240096
+    torus  all-norm-one                                            209480  (rejected 209015)
+    torus  all-ring                                                 20449  (rejected 20446)
+    torus  sylow                                                  2575716  (rejected 2538052)
+    torus  sylow product, prim=0: l=0 in                             5172
+    torus  sylow product, prim=0: l=0 out                          137472
+    torus  sylow product, prim=0: l=1 in                            14160
+    torus  sylow product, prim=0: l=1 out                          474672
+    torus  sylow product, prim=0: l=2 out                          210680
+    torus  sylow product, prim=0: y^(q^v)!=1                       445702
+  totals: anchors 912, queries 4486912, accepted by the definition 55188, rejected 4431724, protected-area failures 0
+  patterns without a modulus below 4*10^6 from the 12 smallest primes of each kind (side, q, valuations, c, types):
+    torus q=5 [1, 1] c=5 si; torus q=5 [1, 1, 1] c=5 iss; torus q=5 [1, 1, 2] c=5 iss; torus q=5 [1, 1, 2] c=7 iii; torus q=5 [1, 2] c=5 si; torus q=5 [1, 2, 2] c=5 iss; torus q=5 [1, 2, 2] c=7 iii; torus q=5 [1, 3] c=5 si; torus q=5 [2, 2] c=5 si; torus q=5 [2, 3] c=5 si; torus q=7 [1, 1, 2] c=-1 iii; torus q=7 [1, 1, 2] c=3 sis; torus q=7 [1, 2, 2] c=-1 iii; torus q=7 [1, 2, 2] c=3 sis; torus q=7 [1, 2, 2] c=5 iss; torus q=7 [2, 3] c=5 si
+  disagreements: 0
+test_lifted large: 54 moduli (0 patterns without a small modulus skipped), 0.3 s
+  scalar side, 2-word moduli:  27 moduli (largest 122 bits), anchors   270, queries    58320, of which the definition rejects    50593
+  torus  side, 2-word moduli:  27 moduli (largest 122 bits), anchors   270, queries    37260, of which the definition rejects    32121
+    scalar full local order at one prime                                      rejected    1609 accepted     149
+    scalar full local order at one prime (above q^v)                          rejected     402 accepted       0
+    scalar height different at one prime                                      rejected    1070 accepted       0
+    scalar height equal at one prime                                          rejected      43 accepted    1047
+    scalar member of <g> at the other primes, random Sylow element at one     rejected    2024 accepted     136
+    scalar minus                                                              rejected    2160 accepted       0
+    scalar non-unit                                                           rejected    2160 accepted       0
+    scalar off the diagonal at one prime (low digit)                          rejected    2160 accepted       0
+    scalar off the diagonal at one prime (random exponent)                    rejected    2160 accepted       0
+    scalar off the diagonal at one prime (top digit)                          rejected    2160 accepted       0
+    scalar on the diagonal, height 0                                          rejected       0 accepted    1237
+    scalar on the diagonal, height 1                                          rejected       0 accepted     594
+    scalar on the diagonal, height 2                                          rejected      59 accepted     163
+    scalar on the diagonal, height 3                                          rejected      49 accepted      58
+    scalar one                                                                rejected       0 accepted     270
+    scalar one at a prime                                                     rejected    2160 accepted       0
+    scalar random                                                             rejected     270 accepted       0
+    scalar random element of the Sylow product                                rejected    2068 accepted      92
+    scalar random unit factor at one prime                                    rejected    2160 accepted       0
+    scalar sign at one prime                                                  rejected    2160 accepted       0
+    scalar the root                                                           rejected       0 accepted     270
+    scalar zero                                                               rejected     270 accepted       0
+    torus  full local order at one prime                                      rejected     984 accepted      95
+    torus  full local order at one prime (above q^v)                          rejected     271 accepted       0
+    torus  height different at one prime                                      rejected     656 accepted       0
+    torus  height equal at one prime                                          rejected      32 accepted     662
+    torus  member of <g> at the other primes, random Sylow element at one     rejected    1268 accepted      82
+    torus  minus                                                              rejected    1350 accepted       0
+    torus  non-unit                                                           rejected    1350 accepted       0
+    torus  off the diagonal at one prime (low digit)                          rejected    1350 accepted       0
+    torus  off the diagonal at one prime (random exponent)                    rejected    1350 accepted       0
+    torus  off the diagonal at one prime (top digit)                          rejected    1350 accepted       0
+    torus  on the diagonal, height 0                                          rejected       0 accepted     786
+    torus  on the diagonal, height 1                                          rejected       0 accepted     374
+    torus  on the diagonal, height 2                                          rejected      45 accepted      90
+    torus  on the diagonal, height 3                                          rejected      29 accepted      26
+    torus  one                                                                rejected       0 accepted     270
+    torus  one at a prime                                                     rejected    1350 accepted       0
+    torus  random                                                             rejected     270 accepted       0
+    torus  random element of the Sylow product                                rejected    1288 accepted      62
+    torus  random unit factor at one prime                                    rejected    1350 accepted       0
+    torus  sign at one prime                                                  rejected    1350 accepted       0
+    torus  the root                                                           rejected       0 accepted     270
+    torus  zero                                                               rejected     270 accepted       0
+  totals: anchors 540, queries 95580, accepted by the definition 12866, rejected 82714, protected-area failures 0
+  disagreements: 0
+python3 test_lifted.py san 4  9.96s user 1.53s system 315% cpu 3.646 total

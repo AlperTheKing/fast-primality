@@ -1,0 +1,85 @@
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:80:25: runtime error: unsigned integer overflow: 12776997901117087943 * 13787848793156543929 cannot be represented in type 'unsigned long long'
+    #0 0x00010452f618 in rng_next sqft3_fast.c:80
+    #1 0x000104515dc0 in run_selftest a4v2.c:2734
+    #2 0x000104515dc0 in main a4v2.c:2559
+    #3 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior ../../../../../../grhprime/notes/frobenius/sqft3_fast.c:80:25 
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:81:25: runtime error: unsigned integer overflow: 4422762911192555472 * 10723151780598845931 cannot be represented in type 'unsigned long long'
+    #0 0x00010452f630 in rng_next sqft3_fast.c:81
+    #1 0x000104515dc0 in run_selftest a4v2.c:2734
+    #2 0x000104515dc0 in main a4v2.c:2559
+    #3 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior ../../../../../../grhprime/notes/frobenius/sqft3_fast.c:81:25 
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:79:24: runtime error: unsigned integer overflow: 12776997910692425561 + 11400714819323198485 cannot be represented in type 'unsigned long long'
+    #0 0x00010452f5fc in rng_next sqft3_fast.c:79
+    #1 0x000104515e84 in run_selftest a4v2.c:2741
+    #2 0x000104515e84 in main a4v2.c:2559
+    #3 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior ../../../../../../grhprime/notes/frobenius/sqft3_fast.c:79:24 
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:239:18: runtime error: unsigned integer overflow: 2 - 34969 cannot be represented in type 'limb' (aka 'unsigned long')
+    #0 0x000104528a84 in ctx_init sqft3_fast.c:239
+    #1 0x000104515fac in selftest_ladder a4v2.c:2655
+    #2 0x000104515fac in run_selftest a4v2.c:2753
+    #3 0x000104515fac in main a4v2.c:2559
+    #4 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior ../../../../../../grhprime/notes/frobenius/sqft3_fast.c:239:18 
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:239:13: runtime error: unsigned integer overflow: 187 * 18446744073709516649 cannot be represented in type 'limb' (aka 'unsigned long')
+    #0 0x000104528aa8 in ctx_init sqft3_fast.c:239
+    #1 0x000104515fac in selftest_ladder a4v2.c:2655
+    #2 0x000104515fac in run_selftest a4v2.c:2753
+    #3 0x000104515fac in main a4v2.c:2559
+    #4 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior ../../../../../../grhprime/notes/frobenius/sqft3_fast.c:239:13 
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:239:23: runtime error: unsigned integer overflow: 187 * 18446744073703012787 cannot be represented in type 'limb' (aka 'unsigned long')
+    #0 0x000104528a68 in ctx_init sqft3_fast.c:239
+    #1 0x000104515fac in selftest_ladder a4v2.c:2655
+    #2 0x000104515fac in run_selftest a4v2.c:2753
+    #3 0x000104515fac in main a4v2.c:2559
+    #4 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior ../../../../../../grhprime/notes/frobenius/sqft3_fast.c:239:23 
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:240:15: runtime error: negation of 9963214713607832691 cannot be represented in type 'limb' (aka 'unsigned long')
+    #0 0x000104529438 in ctx_init sqft3_fast.c:240
+    #1 0x000104515fac in selftest_ladder a4v2.c:2655
+    #2 0x000104515fac in run_selftest a4v2.c:2753
+    #3 0x000104515fac in main a4v2.c:2559
+    #4 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior ../../../../../../grhprime/notes/frobenius/sqft3_fast.c:240:15 
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:335:18: runtime error: left shift of 444976 by 56 places cannot be represented in type 'limb' (aka 'unsigned long')
+    #0 0x00010452abbc in mod_mul_small sqft3_fast.c:335
+    #1 0x000104550d18 in lscale a4v2.c:362
+    #2 0x000104543f84 in ladder_oriented a4v2.c:396
+    #3 0x0001045162fc in selftest_ladder a4v2.c:2663
+    #4 0x0001045162fc in run_selftest a4v2.c:2753
+    #5 0x0001045162fc in main a4v2.c:2559
+    #6 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior ../../../../../../grhprime/notes/frobenius/sqft3_fast.c:335:18 
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:368:23: runtime error: unsigned integer overflow: 33124 * 8483529360101718925 cannot be represented in type 'limb' (aka 'unsigned long')
+    #0 0x00010452f89c in redc sqft3_fast.c:368
+    #1 0x000104544030 in ladder_oriented a4v2.c:402
+    #2 0x0001045162fc in selftest_ladder a4v2.c:2663
+    #3 0x0001045162fc in run_selftest a4v2.c:2753
+    #4 0x0001045162fc in main a4v2.c:2559
+    #5 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior ../../../../../../grhprime/notes/frobenius/sqft3_fast.c:368:23 
+src/a4v2.c:518:26: runtime error: unsigned integer overflow: 92 * 11400714819323198485 cannot be represented in type 'unsigned long long'
+    #0 0x000104549140 in hash_limb a4v2.c:518
+    #1 0x000104549140 in anchor_build a4v2.c:1176
+    #2 0x0001045205e4 in a4_decide a4v2.c:2238
+    #3 0x000104516ab4 in run_selftest a4v2.c:2801
+    #4 0x000104516ab4 in main a4v2.c:2559
+    #5 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior src/a4v2.c:518:26 
+real 6.56
+user 6.33
+sys 0.05
+exit=0

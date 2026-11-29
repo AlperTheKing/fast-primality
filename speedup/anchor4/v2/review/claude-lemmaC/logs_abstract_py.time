@@ -1,0 +1,1 @@
+python3 lemmaC_abstract.py 200000 > logs_abstract_py.txt  5.76s user 0.03s system 99% cpu 5.851 total

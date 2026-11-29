@@ -1,0 +1,61 @@
+composite
+composite
+probable-prime seeded-coins-no-certified-bound plan-exponent=4096
+probable-prime seeded-coins-no-certified-bound plan-exponent=4096
+probable-prime seeded-coins-no-certified-bound plan-exponent=4112
+probable-prime seeded-coins-no-certified-bound plan-exponent=4101
+probable-prime seeded-coins-no-certified-bound plan-exponent=4096
+probable-prime seeded-coins-no-certified-bound plan-exponent=4096
+probable-prime seeded-coins-no-certified-bound plan-exponent=4130
+probable-prime seeded-coins-no-certified-bound plan-exponent=4102
+probable-prime seeded-coins-no-certified-bound plan-exponent=4100
+probable-prime seeded-coins-no-certified-bound plan-exponent=4097
+probable-prime seeded-coins-no-certified-bound plan-exponent=4124
+probable-prime seeded-coins-no-certified-bound plan-exponent=4131
+probable-prime seeded-coins-no-certified-bound plan-exponent=4099
+probable-prime seeded-coins-no-certified-bound plan-exponent=4105
+probable-prime seeded-coins-no-certified-bound plan-exponent=4096
+probable-prime seeded-coins-no-certified-bound plan-exponent=4097
+probable-prime seeded-coins-no-certified-bound plan-exponent=4139
+probable-prime seeded-coins-no-certified-bound plan-exponent=4101
+probable-prime seeded-coins-no-certified-bound plan-exponent=4099
+probable-prime seeded-coins-no-certified-bound plan-exponent=4100
+probable-prime seeded-coins-no-certified-bound plan-exponent=4103
+probable-prime seeded-coins-no-certified-bound plan-exponent=4119
+probable-prime seeded-coins-no-certified-bound plan-exponent=4098
+probable-prime seeded-coins-no-certified-bound plan-exponent=4096
+probable-prime seeded-coins-no-certified-bound plan-exponent=4108
+probable-prime seeded-coins-no-certified-bound plan-exponent=4096
+probable-prime seeded-coins-no-certified-bound plan-exponent=4105
+probable-prime seeded-coins-no-certified-bound plan-exponent=4096
+composite
+composite
+composite
+composite
+Process 7809 is not debuggable. Due to security restrictions, leaks can only show or save contents of readonly memory of restricted processes.
+
+Process:         a4v2-plain [7809]
+Path:            /Users/USER/*/a4v2-plain
+Load Address:    0x1043d4000
+Identifier:      a4v2-plain
+Version:         0
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  leaks [7808]
+Target Type:     live task
+
+Date/Time:       2026-11-29 05:00:09.796 -0500
+Launch Time:     2026-11-29 05:00:09.361 -0500
+OS Version:      macOS 27.2.1 (26B8132)
+Report Version:  7
+Analysis Tool:   /usr/bin/leaks
+
+Physical footprint:         6560K
+Physical footprint (peak):  6560K
+Idle exit:                  untracked
+----
+
+leaks Report Version: 4.0, multi-line stacks
+Process 7809: 185 nodes malloced for 20 KB
+Process 7809: 0 leaks for 0 total leaked bytes.
+

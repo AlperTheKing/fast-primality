@@ -1,0 +1,32 @@
+# cases 15025
+# cases_partial 3864
+# cases_full 11161
+# cases_unequal_b 602
+# cases_nonsquarefree 701
+# cases_eq_lemmaC 13851
+# lvl_cases 11571
+# two_cases 15025
+# two_cases_anchor2_exists 709
+# pair_cases 2292
+# pair_cases_lifted_lifted 2244
+# composites 30244
+# composites_with_anchor 3752
+# triples_nqj 68979
+# triples_with_anchor 4142
+# bases_tested 2387620664
+# pair_cases_partial_involved 1116
+# cases_partial_unequal_b 602
+# cases_partial_fullexists 410
+# cases_partial_nofull 3454
+# cases_omega_ge3_partial 864
+# cases_bminus_j_0 14445
+# cases_bminus_j_1 548
+# cases_bminus_j_2 28
+# cases_bminus_j_3 4
+# cases_omega_1 1
+# cases_omega_2 12308
+# cases_omega_3 2652
+# cases_omega_4 64
+#! max v = 7, max j = 4 over the cases
+#! tightest count*q^(j(Omega-1))/(n-1) = 0.753138 at n=172081 q=3 j=1
+#! tightest with the anchor at 2 (level 1): count*(2q^j)^(Omega-1)/(n-1) = 0.497778 at n=226801 q=3 j=1

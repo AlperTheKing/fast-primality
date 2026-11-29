@@ -1,0 +1,10 @@
+# moduli n with at least one (n,c) processed: 1095;  (n,c) pairs: 1509;  sum of |H|: 71058860
+# torus (n,c,q,j,subgroup) cases: 5764 (partial j<v: 4138; unequal b_i': 1854; no full torus anchor possible: 3820); torus anchors found: 49264
+# torus cases by b-j: 0:5362 1:370 2:28 3:4
+# scalar-in-ring (n,c,q,j,subgroup) cases: 4426 (partial: 2812); scalar anchors found: 36284
+# scalar cases by b-j: 0:4054 1:332 2:36 3:4
+# count != |H|*A/|S|: 0;  count > |H| q^(j(1-w)): 0;  equality with |H| q^(j(1-w)): 6642
+# cases where H has elements of norm symbol -1: 1888; of these the count among them differs from (their number)*A/|S|: 0
+# pairs: 5168 (torus-torus 1132, torus-scalar 2972, scalar-scalar 1064), mismatches 0
+# (n,c) skipped because |H| > 2e7: 0
+# Lemma 1' local checks: 26456;  |H_i| formula mismatches: 0;  X lines: 0

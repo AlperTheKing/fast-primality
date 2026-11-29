@@ -1,0 +1,5 @@
+odd composite non-squares in [9, 400): 113; every admissible base, option sets 8 x targets 1,2,3,5,8 (with --no-fallback)
+result: {'composite': 346744, 'plans counted': 1936, 'with non-zero probability': 1053, 'with learning': 103}
+largest Pr * 2^e: 16/197 = 0.081218 at (51, '-k 1 --no-trial -B 64 --no-fallback --all-bases', 'a=50', 'e=3', 'Pr=2/197', '2^1', '-', 'D=2', 'R=1 r=0')
+wall 21.6s
+violations: 0

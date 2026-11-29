@@ -1,0 +1,62 @@
+block A done: 10000 cases, 8.3 s
+block B done, 10.0 s
+block C done, 11.0 s
+block D done: 138159 cases, 11.7 s
+words over c in {-1, 2, odd primes < 4096}, t in 1..4095: largest 67043340 = 2^25.999; d = 0 or h = 0 at [(-1, 1)]
+
+  151157  cases
+    2000  cases[A:odd]
+    2000  cases[A:power]
+    2000  cases[A:prime]
+    2000  cases[A:rough]
+    2000  cases[A:semiprime]
+     499  cases[B:odd]
+     500  cases[B:prime]
+     499  cases[B:rough]
+     500  cases[B:semiprime]
+     333  cases[C:odd]
+     334  cases[C:prime]
+     333  cases[C:rough]
+  138159  cases[D:tiny]
+   82082  chain in R compared
+   82082  comparable
+   60230  comparable outside the note hypotheses
+   21852  comparable under the note hypotheses
+   39875  comparable with (c/n) != -1
+   42632  comparable with (d/n) != -1
+    9972  comparable with c = -1 (4ct < 0)
+   15153  comparable with d < 0
+   15153  comparable with p < 0
+   66060  comparable with q' > 1
+   24880  comparable, n composite
+   57202  comparable, n prime
+    1000  comparable[A:odd]
+    1917  comparable[A:power]
+    1998  comparable[A:prime]
+    1993  comparable[A:rough]
+    1960  comparable[A:semiprime]
+     269  comparable[B:odd]
+     500  comparable[B:prime]
+     499  comparable[B:rough]
+     494  comparable[B:semiprime]
+     170  comparable[C:odd]
+     334  comparable[C:prime]
+     330  comparable[C:rough]
+   70618  comparable[D:tiny]
+    2206  degenerate d = 0 or h = 0
+   46697  exit although d is a unit (u^m exists, ladder cannot be run)
+   26202  exit by word: 4ct
+   19083  exit by word: p
+    4181  exit by word: p+4ct
+   11939  exit by word: q'
+    2990  exit by word: q'+4ct
+    2238  exit by word: q'+p
+     236  exit by word: q'+p+4ct
+    3315  exit for a prime n
+    8657  exit under the note hypotheses
+   66869  exit: a word is not a unit
+      83  largest prime n with a non-unit word
+   31071  note hypotheses hold ((c/n) = (d/n) = -1)
+mismatches: 0
+seed 77, 12.3 s
+python3 part1_ladder.py 77 2000  12.21s user 0.07s system 99% cpu 12.363 total

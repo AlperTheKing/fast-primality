@@ -1,0 +1,22 @@
+n=2701=37*73 a=97 s=2 w=2 Om=2 chi=[-1, 1] |R*|=7091712 |S|=3749544 |H|=5184 loc=[72, 72] v2=[3, 3] |P3|=648 |P3+|=324 (pred 324) Jac(P3+)={'-1': 324} Lam:64 vals x[81] nonunitFrob=144 U0=2700 outsideU0={'-1,0': 1296, '0,0': 36, '0,1': 72} outsidePass=0 fs=12 identBad=0 equivBad=0 anchors=[(3, 3, 1)]
+    D=8 qs=[] accepted=324 count_eq=True prob=8.641e-05 bound1=9.137e-05 bound2=1.250e-01 b2_eq=False
+    D=24 partial qs=[(3, 3, 1)] accepted=84 count_eq=False prob=2.240e-05 bound1=3.046e-05 bound2=4.167e-02 b2_eq=False
+    viol=[]  (11.1s)
+n=2701=37*73 a=19 s=2 w=2 Om=2 chi=[-1, 1] |R*|=7091712 |S|=3749544 |H|=5184 loc=[72, 72] v2=[3, 3] |P3|=648 |P3+|=324 (pred 324) Jac(P3+)={'-1': 324} Lam:64 vals x[81] nonunitFrob=144 U0=2700 outsideU0={'-1,0': 1296, '0,0': 36, '0,1': 72} outsidePass=0 fs=12 identBad=0 equivBad=0 anchors=[(3, 3, 2)]
+    D=8 qs=[] accepted=324 count_eq=True prob=8.641e-05 bound1=9.137e-05 bound2=1.250e-01 b2_eq=False
+    D=72 partial qs=[(3, 3, 2)] accepted=36 count_eq=True prob=9.601e-06 bound1=1.015e-05 bound2=1.389e-02 b2_eq=False
+    viol=[]  (11.2s)
+n=2701=37*73 a=6 s=2 w=2 Om=2 chi=[-1, 1] |R*|=7091712 |S|=3749544 |H|=5184 loc=[72, 72] v2=[3, 3] |P3|=648 |P3+|=324 (pred 324) Jac(P3+)={'-1': 324} Lam:64 vals x[81] nonunitFrob=144 U0=2700 outsideU0={'-1,0': 1296, '0,0': 36, '0,1': 72} outsidePass=0 fs=12 identBad=0 equivBad=0 anchors=[] CHAIN-REJECTS
+    D=8 qs=[] accepted=324 count_eq=True prob=8.641e-05 bound1=9.137e-05 bound2=1.250e-01 b2_eq=False
+    viol=[]  (11.2s)
+==============================================================================
+pairs (n,a): 3   distinct n: 1   pairs with violations: 0   wall 11.2s   cpu 33.5s
+elements z enumerated: 21886200   elements of H: 15552   P3: 1944   P3plus: 972
+pairs with P3plus empty: 0   pairs with all v2(|H_i|)=s+1: 3
+pairs where G in H: 3, G in P3plus: 3, Jacobi(N(G)) = -1: 3
+(z,f) evaluations of the program formula on H: 186624   identity failures: 0   equivalence failures: 0
+z outside H passing the joint test for some f (by 'f,jac,frob'): 0
+anchor selections (D values) tested: 5   count bound attained with equality: 4   with partial anchors: 2   second bound attained: 0
+largest prob/bound2 = (0.0006912840601417132, 2701, 97, 8)
+largest prob/bound1 = (0.9456765942738637, 2701, 97, 8)
+python3 sec6_brute.py big 2701 -b 3 -j 3 --stride 101 --log big_2701.jsonl  33.43s user 0.12s system 297% cpu 11.290 total

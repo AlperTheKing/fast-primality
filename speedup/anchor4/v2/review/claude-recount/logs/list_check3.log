@@ -1,0 +1,6 @@
+bases of the scalar chain: [23344, 84436, 453513, 514605]; search 0.0s, cases 4
+torus q=53             n=537949=317*1697 B=64 k=12 -J -a 23344 -t 49 | sa=2^2 ta=53^1 J2=0 q=0 | |H|=179776=424*424 listed=182896 racc=424 sacc=4 lacq=0 | OK  (1.3s)
+torus q=53             n=537949=317*1697 B=64 k=40 -J -a 23344 -t 87 | sa=2^2 ta=53^1 J2=0 q=0 | |H|=179776=424*424 listed=182896 racc=424 sacc=4 lacq=0 | OK  (1.3s)
+torus q=53             n=537949=317*1697 B=64 k=12 -J -a 84436 -t 49 | sa=2^2 ta=53^1 J2=0 q=0 | |H|=179776=424*424 listed=182896 racc=424 sacc=4 lacq=0 | OK  (1.4s)
+torus q=53             n=537949=317*1697 B=64 k=40 -J -a 84436 -t 87 | sa=2^2 ta=53^1 J2=0 q=0 | |H|=179776=424*424 listed=182896 racc=424 sacc=4 lacq=0 | OK  (1.3s)
+cases compared: 4, with a difference: 0   (5.4s)

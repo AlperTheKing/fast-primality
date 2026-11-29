@@ -1,0 +1,37 @@
+small: 512 (n, a) with (a/n) = -1 and a^((n-1)/2) = -1, n < 1500, a <= 400
+test_ring small composites: 27.2 s
+  decisions run through a4_decide: 1536; random rounds not reached: 1015; plans tested: 390
+    plans with 1-word modulus                       390
+    plans with J2 (condition 3+)                     42
+    plans with J2 with s =  2, 1-word modulus         7
+    plans with J2 with s =  3, 1-word modulus        26
+    plans with J2 with s =  4, 1-word modulus         7
+    plans with J2 with s =  5, 1-word modulus         2
+    plans with full odd scalar anchor               231
+    plans with learning                              61
+    plans with partial scalar anchor                 83
+    plans with scalar baby-step anchor                8
+    plans with torus anchors                         77
+    all of H                                   149
+    all of H: counts compared with target/a4v2 count   149
+    all of R                                   173
+    all of R: counts compared with target/a4v2 count   173
+    sample                                      14
+    sample of H                                 54
+  ring witnesses: 1135088, of which 514582 units with norm symbol -1 (definition accepts 450446, rejects 64136)
+    definition: (norm symbol +0) nonunit                 7074
+    definition: (norm symbol +1) frobenius              26261
+    definition: (norm symbol +1) scalar                587171
+    definition: frobenius                               26987
+    definition: joint                                     144
+    definition: ok                                     450446
+    definition: ok, scalar partial anchor at height 0    13299
+    definition: ok, scalar partial anchor at height >= 1    24100
+    definition: scalar                                  36698
+    definition: scalar round ok, partial anchor at height 0     1298
+    definition: scalar round ok, partial anchor at height >= 1      564
+    definition: torus                                     307
+  scalar bases: 187540 (definition accepts 13820, rejects 173720); scalar rounds with a learnt root: 14 plans
+  plans whose tables differ from the definitions: 0
+  disagreements: 0
+NMAX=1500 AMAX=400 COUNT_MAX=1500 python3 test_ring.py small full 4  99.78s user 1.55s system 371% cpu 27.299 total

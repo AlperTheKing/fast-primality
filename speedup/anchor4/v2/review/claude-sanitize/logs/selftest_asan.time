@@ -1,0 +1,1 @@
+bin/a4v2-asan selftest > logs/selftest_asan.out 2> logs/selftest_asan.err  5.61s user 0.05s system 98% cpu 5.759 total

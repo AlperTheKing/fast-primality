@@ -1,0 +1,4 @@
+corpus: 127 vectors {'carmichael': 14, 'composite_family': 12, 'composite_kfamily': 6, 'prime_power': 8, 'prime': 64, 'strong_pseudoprime': 13, 'semiprime_balanced': 10}, 30 option sets, 3810 decisions
+constructed composites: 967 inputs, 6..3079 bits, 80 option sets, 77360 decisions; rejected at: {'fixed chains': 67714, 'random rounds': 708, 'trial division': 8840, 'fallback test': 98}
+validation panel: 72 inputs {'prime': 36, 'composite': 36}, 1440 decisions
+mismatches: 0

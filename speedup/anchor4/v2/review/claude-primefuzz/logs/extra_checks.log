@@ -1,0 +1,4 @@
+K. target sweep: 418 primes below 200 bits x k=1..300 x 4 option sets, 57 primes of 200..600 bits and 42 small ones x 23 targets up to 4096 x 3 option sets: 506541 decisions, 0 failures (6.2s)
+A. forced parameters on 150 primes: {'A:-a': 4235, 'A:-a -t': 13548, 'A:-t': 1350} single-input runs, 19133 decisions, 0 failures (33.6s)
+Q. 80 primes with a prime 2053..1048573 (or its square) in n-1 or n+1 and 41 primes with an anchor of partial order at 53..1021: 120 option runs, 14520 decisions, 0 failures; {'partial anchor at a prime above 48 (sa)': 1953, 'partial anchor at a prime above 48 (ta)': 1206, 'anchor at a prime above 2048 (sa)': 5283, 'anchor at a prime above 2048 (ta)': 2022} (1.8s)
+failures in all parts: 0

@@ -1,0 +1,85 @@
+prime bits=21 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=4000 why=trial
+composite bits=41 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=134 bits=24 a=5 c=-1 chain=scalar+ladder t=2 sa=2^1.17^2 ta=2^16.3^1.23^1 dm=578 dp=4521984 D=1306853376 ring=2 scalar=5 fallback=0 mul=1367 sqr=219 redc=1591 dlp=0 time_ns=69000 why=-
+composite bits=41 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=128 bits=318 a=5 c=5 chain=scalar t=4 sa=2^16.3^1.97^1.239^1 ta=- dm=4557963264 dp=1 D=4557963264 ring=1 scalar=0 fallback=0 mul=943 sqr=606 redc=1551 dlp=3 time_ns=93000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=133 bits=37 a=3 c=3 chain=scalar t=3 sa=2^16.73^1 ta=- dm=4784128 dp=1 D=4784128 ring=1 scalar=4 fallback=0 mul=230 sqr=902 redc=1133 dlp=13 time_ns=25000 why=-
+composite bits=54 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=136 bits=38 a=7 c=-1 chain=scalar+ladder t=4 sa=2^1.5^1.239^1 ta=2^16.3^1.71^1 dm=2390 dp=13959168 D=16681205760 ring=2 scalar=2 fallback=0 mul=1714 sqr=200 redc=1924 dlp=16 time_ns=50000 why=-
+composite bits=54 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=128 bits=330 a=7 c=7 chain=scalar t=6 sa=2^16 ta=- dm=65536 dp=1 D=65536 ring=1 scalar=1 fallback=0 mul=970 sqr=1020 redc=1994 dlp=0 time_ns=121000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=130 bits=69 a=13 c=13 chain=scalar t=0 sa=2^16.5^1.7^1 ta=- dm=2293760 dp=1 D=2293760 ring=2 scalar=0 fallback=0 mul=421 sqr=649 redc=1073 dlp=0 time_ns=32000 why=-
+composite bits=84 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=138 bits=68 a=3 c=-1 chain=scalar t=9 sa=2^1.3^1.7^2.19^1.113^2 ta=- dm=71327634 dp=1 D=71327634 ring=2 scalar=0 fallback=0 mul=619 sqr=330 redc=958 dlp=11 time_ns=33000 why=-
+composite bits=87 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=176 bits=363 a=5 c=5 chain=scalar t=4 sa=2^16.3^1~1.23^1 ta=- dm=4521984 dp=1 D=4521984 ring=1 scalar=1 fallback=0 mul=1087 sqr=1222 redc=2310 dlp=0 time_ns=117000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=131 bits=70 a=7 c=7 chain=scalar t=6 sa=2^16.5^2 ta=- dm=1638400 dp=1 D=1638400 ring=2 scalar=0 fallback=0 mul=406 sqr=593 redc=1003 dlp=0 time_ns=30000 why=-
+composite bits=87 a=3 c=3 chain=scalar t=3 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=12 sqr=83 redc=95 dlp=0 time_ns=5000 why=fixed base fails Euler
+probable-prime seeded-coins-no-certified-bound plan-exponent=130 bits=70 a=3 c=-1 chain=scalar t=2 sa=2^1.3^1.191^1 ta=- dm=1146 dp=1 D=1146 ring=2 scalar=2 fallback=0 mul=569 sqr=273 redc=844 dlp=12 time_ns=27000 why=-
+composite bits=86 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=131 bits=363 a=3 c=3 chain=scalar t=3 sa=2^16.11^2.991^1 ta=- dm=7858487296 dp=1 D=7858487296 ring=1 scalar=0 fallback=0 mul=1072 sqr=782 redc=1855 dlp=15 time_ns=99000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=138 bits=72 a=3 c=3 chain=scalar t=3 sa=2^16.163^1 ta=- dm=10682368 dp=1 D=10682368 ring=2 scalar=0 fallback=0 mul=434 sqr=529 redc=966 dlp=9 time_ns=29000 why=-
+composite bits=87 a=5 c=5 chain=scalar t=5 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=9 sqr=82 redc=91 dlp=0 time_ns=5000 why=fixed base fails Euler
+probable-prime seeded-coins-no-certified-bound plan-exponent=129 bits=71 a=3 c=-1 chain=scalar t=6 sa=2^1.5^1.23^1.41^1 ta=- dm=9430 dp=1 D=9430 ring=2 scalar=1 fallback=0 mul=585 sqr=228 redc=815 dlp=0 time_ns=26000 why=-
+composite bits=88 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=161 bits=365 a=5 c=5 chain=scalar t=4 sa=2^16.19^1 ta=- dm=1245184 dp=1 D=1245184 ring=1 scalar=1 fallback=0 mul=1078 sqr=1291 redc=2370 dlp=0 time_ns=119000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=137 bits=72 a=7 c=7 chain=scalar t=6 sa=2^16.3^2.11^1 ta=- dm=6488064 dp=1 D=6488064 ring=2 scalar=0 fallback=0 mul=445 sqr=611 redc=1060 dlp=0 time_ns=30000 why=-
+composite bits=89 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=1000 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=143 bits=72 a=3 c=-1 chain=scalar t=2 sa=2^1.3^4.883^1 ta=- dm=143046 dp=1 D=143046 ring=2 scalar=1 fallback=0 mul=620 sqr=282 redc=904 dlp=28 time_ns=28000 why=-
+composite bits=88 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=136 bits=366 a=3 c=3 chain=scalar t=3 sa=2^16.5^1.29^2.73^1 ta=- dm=20117258240 dp=1 D=20117258240 ring=1 scalar=0 fallback=0 mul=1077 sqr=903 redc=1982 dlp=3 time_ns=103000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=135 bits=108 a=13 c=13 chain=scalar t=0 sa=2^16.5^1.11^1 ta=- dm=3604480 dp=1 D=3604480 ring=1 scalar=2 fallback=0 mul=383 sqr=1169 redc=1560 dlp=0 time_ns=35000 why=-
+composite bits=124 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=176 bits=107 a=3 c=-1 chain=scalar+ladder t=4 sa=2^1.3^1.5^2 ta=2^16.7^1 dm=150 dp=458752 D=34406400 ring=2 scalar=0 fallback=0 mul=2332 sqr=158 redc=2494 dlp=0 time_ns=58000 why=-
+composite bits=125 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=177 bits=398 a=13 c=13 chain=scalar t=0 sa=2^16.3^1.5^2 ta=- dm=4915200 dp=1 D=4915200 ring=1 scalar=1 fallback=0 mul=1155 sqr=1528 redc=2684 dlp=0 time_ns=157000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=134 bits=135 a=3 c=3 chain=scalar t=3 sa=2^16.149^1 ta=- dm=9764864 dp=1 D=9764864 ring=1 scalar=1 fallback=0 mul=392 sqr=827 redc=1222 dlp=9 time_ns=42000 why=-
+composite bits=151 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=141 bits=134 a=3 c=-1 chain=scalar t=2 sa=2^1.3^1.13^1.149^1 ta=- dm=11622 dp=1 D=11622 ring=1 scalar=3 fallback=0 mul=575 sqr=607 redc=1184 dlp=15 time_ns=37000 why=-
+composite bits=151 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=163 bits=426 a=5 c=5 chain=scalar t=5 sa=2^16.3^1.7^1 ta=- dm=1376256 dp=1 D=1376256 ring=1 scalar=1 fallback=0 mul=1261 sqr=1669 redc=2931 dlp=0 time_ns=174000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=136 bits=135 a=5 c=5 chain=scalar t=5 sa=2^16 ta=- dm=65536 dp=1 D=65536 ring=1 scalar=2 fallback=0 mul=385 sqr=1143 redc=1529 dlp=0 time_ns=62000 why=-
+composite bits=152 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=140 bits=135 a=3 c=-1 chain=scalar t=9 sa=2^1.3^3.7^1.491^1 ta=- dm=185598 dp=1 D=185598 ring=1 scalar=2 fallback=0 mul=628 sqr=506 redc=1136 dlp=11 time_ns=37000 why=-
+composite bits=150 a=3 c=-1 chain=scalar t=6 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=3 sqr=147 redc=150 dlp=0 time_ns=8000 why=fixed base fails Euler
+probable-prime seeded-coins-no-certified-bound plan-exponent=140 bits=428 a=5 c=5 chain=scalar t=4 sa=2^16.3^1 ta=- dm=196608 dp=1 D=196608 ring=1 scalar=1 fallback=0 mul=1200 sqr=1395 redc=2596 dlp=0 time_ns=154000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=128 bits=136 a=3 c=3 chain=scalar t=3 sa=2^16.13^1 ta=- dm=851968 dp=1 D=851968 ring=1 scalar=1 fallback=0 mul=390 sqr=950 redc=1342 dlp=0 time_ns=45000 why=-
+composite bits=154 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=132 bits=136 a=3 c=-1 chain=scalar+ladder t=5 sa=2^1.3^4 ta=2^16.5^1.23^1 dm=162 dp=7536640 D=610467840 ring=1 scalar=2 fallback=0 mul=2139 sqr=453 redc=2596 dlp=0 time_ns=74000 why=-
+composite bits=154 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=134 bits=429 a=5 c=5 chain=scalar t=5 sa=2^16.79^1.2371^1 ta=- dm=12275482624 dp=1 D=12275482624 ring=1 scalar=0 fallback=0 mul=1285 sqr=1191 redc=2477 dlp=58 time_ns=150000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=160 bits=207 a=3 c=3 chain=scalar t=3 sa=2^16.5^1.17^1 ta=- dm=5570560 dp=1 D=5570560 ring=1 scalar=1 fallback=0 mul=582 sqr=1319 redc=1902 dlp=0 time_ns=66000 why=-
+composite bits=224 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=139 bits=207 a=7 c=-1 chain=scalar t=5 sa=2^1.17^1.61^1+L5.1 ta=- dm=10370 dp=1 D=2074 ring=1 scalar=2 fallback=0 mul=745 sqr=689 redc=1435 dlp=3 time_ns=52000 why=-
+composite bits=223 a=7 c=-1 chain=scalar t=4 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=1 sqr=220 redc=221 dlp=0 time_ns=12000 why=fixed base fails Euler
+probable-prime seeded-coins-no-certified-bound plan-exponent=131 bits=500 a=7 c=7 chain=scalar t=6 sa=2^16.3^1.5^1.43^1.193^1 ta=- dm=8158248960 dp=1 D=8158248960 ring=1 scalar=0 fallback=0 mul=1442 sqr=2022 redc=3465 dlp=1 time_ns=227000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=153 bits=264 a=11 c=11 chain=scalar t=0 sa=2^16.3^1.5^1 ta=- dm=983040 dp=1 D=983040 ring=1 scalar=1 fallback=0 mul=694 sqr=1847 redc=2543 dlp=0 time_ns=105000 why=-
+composite bits=279 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=1000 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=134 bits=264 a=5 c=-1 chain=scalar+ladder t=2 sa=2^1.659^1 ta=2^16.3^2.37^1 dm=1318 dp=21823488 D=14381678592 ring=1 scalar=0 fallback=0 mul=3479 sqr=292 redc=3775 dlp=22 time_ns=161000 why=-
+composite bits=279 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=1000 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=157 bits=555 a=3 c=3 chain=scalar t=3 sa=2^16.13^1 ta=- dm=851968 dp=1 D=851968 ring=1 scalar=1 fallback=0 mul=1503 sqr=2171 redc=3676 dlp=0 time_ns=288000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=176 bits=264 a=5 c=5 chain=scalar t=5 sa=2^16.3^2.23^1 ta=- dm=13565952 dp=1 D=13565952 ring=1 scalar=1 fallback=0 mul=724 sqr=1615 redc=2341 dlp=0 time_ns=96000 why=-
+composite bits=278 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=148 bits=264 a=3 c=-1 chain=scalar+ladder t=2 sa=2^1.127^1 ta=2^16.11^1.13^1 dm=254 dp=9371648 D=1190199296 ring=1 scalar=1 fallback=0 mul=3420 sqr=553 redc=3976 dlp=7 time_ns=163000 why=-
+composite bits=280 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=159 bits=557 a=5 c=5 chain=scalar t=0 sa=2^16.13^1.823^1.1427^1 ta=- dm=1000569110528 dp=1 D=1000569110528 ring=1 scalar=0 fallback=0 mul=1599 sqr=2143 redc=3743 dlp=45 time_ns=283000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=140 bits=309 a=5 c=5 chain=scalar t=0 sa=2^16.3^1 ta=- dm=196608 dp=1 D=196608 ring=1 scalar=1 fallback=0 mul=759 sqr=1813 redc=2576 dlp=0 time_ns=105000 why=-
+composite bits=324 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=142 bits=309 a=5 c=-1 chain=scalar t=2 sa=2^1.13^1.29^1.293^1 ta=- dm=220922 dp=1 D=220922 ring=1 scalar=1 fallback=0 mul=1021 sqr=687 redc=1709 dlp=17 time_ns=72000 why=-
+composite bits=324 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=129 bits=601 a=13 c=13 chain=scalar t=0 sa=2^16.3^1.5^1.11^1.509^1 ta=- dm=5504040960 dp=1 D=5504040960 ring=1 scalar=0 fallback=0 mul=1651 sqr=2717 redc=4369 dlp=29 time_ns=353000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=128 bits=407 a=3 c=3 chain=scalar t=3 sa=2^16 ta=- dm=65536 dp=1 D=65536 ring=1 scalar=1 fallback=0 mul=961 sqr=1876 redc=2842 dlp=0 time_ns=164000 why=-
+composite bits=422 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=151 bits=410 a=5 c=-1 chain=scalar t=2 sa=2^1.11^1.293^1 ta=- dm=6446 dp=1 D=6446 ring=1 scalar=2 fallback=0 mul=1353 sqr=1297 redc=2651 dlp=32 time_ns=145000 why=-
+composite bits=425 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=128 bits=700 a=3 c=3 chain=scalar t=3 sa=2^16 ta=- dm=65536 dp=1 D=65536 ring=1 scalar=1 fallback=0 mul=1727 sqr=2049 redc=3777 dlp=0 time_ns=371000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=128 bits=520 a=3 c=3 chain=scalar t=3 sa=2^16 ta=- dm=65536 dp=1 D=65536 ring=1 scalar=1 fallback=0 mul=1235 sqr=2314 redc=3551 dlp=0 time_ns=262000 why=-
+composite bits=536 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=133 bits=520 a=5 c=-1 chain=scalar+ladder t=2 sa=2^1.19^1 ta=2^16.3^5 dm=38 dp=15925248 D=302579712 ring=1 scalar=1 fallback=0 mul=5231 sqr=1045 redc=6278 dlp=0 time_ns=484000 why=-
+composite bits=537 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=163 bits=813 a=5 c=5 chain=scalar t=4 sa=2^16.3^1.7^1 ta=- dm=1376256 dp=1 D=1376256 ring=1 scalar=1 fallback=0 mul=2045 sqr=3457 redc=5505 dlp=0 time_ns=653000 why=-
+probable-prime seeded-coins-no-certified-bound plan-exponent=184 bits=608 a=3 c=3 chain=scalar t=3 sa=2^16.7^1.19^1 ta=- dm=8716288 dp=1 D=8716288 ring=1 scalar=1 fallback=0 mul=1488 sqr=3322 redc=4811 dlp=0 time_ns=375000 why=-
+composite bits=622 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=183 bits=609 a=3 c=-1 chain=scalar t=2 sa=2^1.1231^1.3203^1 ta=- dm=7885786 dp=1 D=7885786 ring=1 scalar=1 fallback=0 mul=2003 sqr=1324 redc=3329 dlp=121 time_ns=279000 why=-
+composite bits=624 a=0 c=0 chain=scalar t=0 sa=- ta=- dm=- dp=- D=- ring=0 scalar=0 fallback=0 mul=0 sqr=0 redc=0 dlp=0 time_ns=0 why=trial
+probable-prime seeded-coins-no-certified-bound plan-exponent=146 bits=901 a=7 c=7 chain=scalar t=6 sa=2^16.5^1 ta=- dm=327680 dp=1 D=327680 ring=1 scalar=1 fallback=0 mul=2203 sqr=3886 redc=6090 dlp=0 time_ns=900000 why=-

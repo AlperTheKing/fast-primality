@@ -1,0 +1,1 @@
+JOBS=5 python3 ref/composites_check.py 2 > ref/logs/composites.log 2>&1  1957.26s user 4.70s system 360% cpu 9:03.72 total

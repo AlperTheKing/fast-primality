@@ -1,0 +1,77 @@
+probable-prime seeded-coins-no-certified-bound plan-exponent=144
+probable-prime seeded-coins-no-certified-bound plan-exponent=138
+probable-prime seeded-coins-no-certified-bound plan-exponent=130
+probable-prime seeded-coins-no-certified-bound plan-exponent=142
+probable-prime seeded-coins-no-certified-bound plan-exponent=139
+probable-prime seeded-coins-no-certified-bound plan-exponent=157
+probable-prime seeded-coins-no-certified-bound plan-exponent=132
+probable-prime seeded-coins-no-certified-bound plan-exponent=136
+probable-prime seeded-coins-no-certified-bound plan-exponent=131
+probable-prime seeded-coins-no-certified-bound plan-exponent=140
+probable-prime seeded-coins-no-certified-bound plan-exponent=133
+probable-prime seeded-coins-no-certified-bound plan-exponent=129
+probable-prime seeded-coins-no-certified-bound plan-exponent=128
+probable-prime seeded-coins-no-certified-bound plan-exponent=134
+probable-prime seeded-coins-no-certified-bound plan-exponent=130
+probable-prime seeded-coins-no-certified-bound plan-exponent=142
+probable-prime seeded-coins-no-certified-bound plan-exponent=150
+probable-prime seeded-coins-no-certified-bound plan-exponent=135
+probable-prime seeded-coins-no-certified-bound plan-exponent=134
+probable-prime seeded-coins-no-certified-bound plan-exponent=145
+probable-prime seeded-coins-no-certified-bound plan-exponent=129
+probable-prime seeded-coins-no-certified-bound plan-exponent=131
+probable-prime seeded-coins-no-certified-bound plan-exponent=129
+probable-prime seeded-coins-no-certified-bound plan-exponent=161
+probable-prime seeded-coins-no-certified-bound plan-exponent=136
+probable-prime seeded-coins-no-certified-bound plan-exponent=169
+probable-prime seeded-coins-no-certified-bound plan-exponent=153
+probable-prime seeded-coins-no-certified-bound plan-exponent=134
+probable-prime seeded-coins-no-certified-bound plan-exponent=134
+probable-prime seeded-coins-no-certified-bound plan-exponent=136
+probable-prime seeded-coins-no-certified-bound plan-exponent=128
+probable-prime seeded-coins-no-certified-bound plan-exponent=139
+probable-prime seeded-coins-no-certified-bound plan-exponent=130
+probable-prime seeded-coins-no-certified-bound plan-exponent=134
+probable-prime seeded-coins-no-certified-bound plan-exponent=150
+probable-prime seeded-coins-no-certified-bound plan-exponent=150
+probable-prime seeded-coins-no-certified-bound plan-exponent=199
+probable-prime seeded-coins-no-certified-bound plan-exponent=157
+probable-prime seeded-coins-no-certified-bound plan-exponent=141
+probable-prime seeded-coins-no-certified-bound plan-exponent=130
+probable-prime seeded-coins-no-certified-bound plan-exponent=182
+probable-prime seeded-coins-no-certified-bound plan-exponent=154
+probable-prime seeded-coins-no-certified-bound plan-exponent=142
+probable-prime seeded-coins-no-certified-bound plan-exponent=140
+probable-prime seeded-coins-no-certified-bound plan-exponent=138
+probable-prime seeded-coins-no-certified-bound plan-exponent=133
+probable-prime seeded-coins-no-certified-bound plan-exponent=146
+probable-prime seeded-coins-no-certified-bound plan-exponent=148
+probable-prime seeded-coins-no-certified-bound plan-exponent=134
+probable-prime seeded-coins-no-certified-bound plan-exponent=170
+Process 7791 is not debuggable. Due to security restrictions, leaks can only show or save contents of readonly memory of restricted processes.
+
+Process:         a4v2-plain [7791]
+Path:            /Users/USER/*/a4v2-plain
+Load Address:    0x100c3c000
+Identifier:      a4v2-plain
+Version:         0
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  leaks [7790]
+Target Type:     live task
+
+Date/Time:       2026-11-29 05:00:07.855 -0500
+Launch Time:     2026-11-29 05:00:07.837 -0500
+OS Version:      macOS 27.2.1 (26B8132)
+Report Version:  7
+Analysis Tool:   /usr/bin/leaks
+
+Physical footprint:         3952K
+Physical footprint (peak):  3952K
+Idle exit:                  untracked
+----
+
+leaks Report Version: 4.0, multi-line stacks
+Process 7791: 185 nodes malloced for 20 KB
+Process 7791: 0 leaks for 0 total leaked bytes.
+

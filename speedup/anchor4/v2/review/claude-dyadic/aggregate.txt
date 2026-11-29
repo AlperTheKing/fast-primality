@@ -1,0 +1,25 @@
+distinct (n,a) pairs fully enumerated: 165  distinct n: 33
+n list: [85, 125, 205, 221, 325, 365, 445, 485, 493, 533, 565, 629, 685, 697, 725, 845, 901, 925, 949, 965, 1241, 1261, 1649, 1885, 2197, 2509, 2701, 3125, 3277, 3281, 4141, 4369, 7081]
+pairs with n<450: 34  n<1000: 138
+elements z enumerated (distinct pairs): 371421624
+sum |H|: 116848  sum |P3|: 10256  sum |P3plus|: 5212
+P3plus empty: 0  all v2(|H_i|)=s+1: 165  |P3plus|==pred: 165  |P3|==pred: 165  subset: 165
+Jacobi classes over all P3plus: Counter({'-1': 5212})  over P3: Counter({'-1': 10256})
+G in H: 165 G in P3plus: 165 Jac(N(G))=-1: 165
+(z,f) formula evaluations on H: 671488  identity failures: 0  equivalence failures: 0
+s values: Counter({2: 139, 3: 20, 4: 6})  w: Counter({2: 157, 1: 6, 3: 2})  Om: Counter({2: 125, 3: 38, 5: 2})
+pairs where a is the program's default base: [(3277, 2), (3281, 3)]
+pairs with chain_rejects: 35
+D selections: 189  only 2^(s+1): 165  with full odd anchors: 20  with partial anchors: 4
+count equality accepted = |H| D^(1-w)/2: 188  strict: [(2701, 97, 24, 84, 5184)]
+second bound attained with equality: 0
+max prob/bound2: 0.09453 at n=125 a=57 D=8 (accepted 12, |S| 8124)
+max prob/bound1: 0.98824 at n=2197 a=239 D=8
+full-anchor selections: [(949, ((3, 1, 1),)), (1261, ((3, 2, 1),)), (2197, ((3, 2, 1),)), (2509, ((3, 1, 1),)), (2701, ((3, 3, 1),)), (2701, ((3, 3, 2),)), (3277, ((7, 1, 1),)), (4141, ((5, 1, 1),)), (7081, ((3, 1, 1),))]
+pairs with units outside H passing the joint test: 96  total (z,f): 21280
+outside passers by (jac, frob): {'jac=-1,frob=0': 21280}
+non-unit z with z^n = conj(z): total 7680  pairs with any: 159
+cross-checked chain vs direct power: 12710773  bad: 0
+violations: []
+smallest pairs with outside passers: [(221, 21, {'f=1,jac=-1,frob=0': 8, 'f=5,jac=-1,frob=0': 8, 'f=11,jac=-1,frob=0': 8, 'f=55,jac=-1,frob=0': 8}), (221, 47, {'f=1,jac=-1,frob=0': 8, 'f=5,jac=-1,frob=0': 8, 'f=11,jac=-1,frob=0': 8, 'f=55,jac=-1,frob=0': 8}), (221, 174, {'f=1,jac=-1,frob=0': 8, 'f=5,jac=-1,frob=0': 8, 'f=11,jac=-1,frob=0': 8, 'f=55,jac=-1,frob=0': 8})]
+primes: 37  nonres z: 912000  3+: 912000  res 3+: 0  (z,f) evals: 5956656  s values: [(2, 22), (3, 7), (4, 4), (5, 2), (6, 1), (8, 1)]  viol: 0

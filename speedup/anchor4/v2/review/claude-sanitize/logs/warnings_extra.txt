@@ -1,0 +1,148 @@
+In file included from src/a4v2.c:58:
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:195:19: warning: implicit conversion changes signedness: 'size_t' (aka 'unsigned long') to 'mp_size_t' (aka 'long') [-Wsign-conversion]
+  195 |     mp_size_t s = mpz_size(a);
+      |               ~   ^~~~~~~~~~~
+/opt/homebrew/opt/gmp/include/gmp.h:1048:18: note: expanded from macro 'mpz_size'
+ 1048 | #define mpz_size __gmpz_size
+      |                  ^
+In file included from src/a4v2.c:58:
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:218:19: warning: implicit conversion changes signedness: 'size_t' (aka 'unsigned long') to 'mp_size_t' (aka 'long') [-Wsign-conversion]
+  218 |     mp_size_t k = mpz_size(n);
+      |               ~   ^~~~~~~~~~~
+/opt/homebrew/opt/gmp/include/gmp.h:1048:18: note: expanded from macro 'mpz_size'
+ 1048 | #define mpz_size __gmpz_size
+      |                  ^
+In file included from src/a4v2.c:58:
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:222:69: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'unsigned long' [-Wsign-conversion]
+  222 |     limb *buf = xmalloc(sizeof(limb) * (4 * k + 2 * k + 2 + (k + 1) + 7 * k));
+      |                                      ~  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:415:43: warning: implicit conversion changes signedness: 'const mp_size_t' (aka 'const long') to 'unsigned long' [-Wsign-conversion]
+  415 |     z->e0 = xmalloc(sizeof(limb) * 2 * C->k);
+      |                                      ~ ~~~^
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:625:39: warning: implicit conversion changes signedness: 'int' to 'unsigned long' [-Wsign-conversion]
+  625 |     P->tab = xmalloc(sizeof(elt) * P->ntab);
+      |                                  ~ ~~~^~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:634:44: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'unsigned long' [-Wsign-conversion]
+  634 |     P->sc1 = xmalloc(sizeof(limb) * 2 * C->k);
+      |                                       ~ ~~~^
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1137:44: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'unsigned long' [-Wsign-conversion]
+ 1137 |     limb *alpha = xmalloc(sizeof(limb) * C.k);
+      |                                        ~ ~~^
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1279:48: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'unsigned long' [-Wsign-conversion]
+ 1279 |         limb *alpha = xmalloc(sizeof(limb) * C.k);
+      |                                            ~ ~~^
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1464:49: warning: implicit conversion changes signedness: 'int' to 'unsigned long' [-Wsign-conversion]
+ 1464 |         T->v = realloc(T->v, sizeof(cls_t) * T->cap);
+      |                                            ~ ~~~^~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1544:44: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'unsigned long' [-Wsign-conversion]
+ 1544 |     limb *alpha = xmalloc(sizeof(limb) * C.k);
+      |                                        ~ ~~^
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1603:19: warning: implicit conversion changes signedness: 'int' to 'unsigned long' [-Wsign-conversion]
+ 1603 |         acc3 += D.verdict_prime;
+      |              ~~ ~~^~~~~~~~~~~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1606:19: warning: implicit conversion changes signedness: 'int' to 'unsigned long' [-Wsign-conversion]
+ 1606 |         acc1 += D.verdict_prime;
+      |              ~~ ~~^~~~~~~~~~~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1663:42: warning: implicit conversion changes signedness: 'int' to 'unsigned long' [-Wsign-conversion]
+ 1663 |     mpz_t *st0 = xmalloc(sizeof(mpz_t) * capst), *st1 = xmalloc(sizeof(mpz_t) * capst);
+      |                                        ~ ^~~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1663:81: warning: implicit conversion changes signedness: 'int' to 'unsigned long' [-Wsign-conversion]
+ 1663 |     mpz_t *st0 = xmalloc(sizeof(mpz_t) * capst), *st1 = xmalloc(sizeof(mpz_t) * capst);
+      |                                                                               ~ ^~~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1664:40: warning: implicit conversion changes signedness: 'int' to 'unsigned long' [-Wsign-conversion]
+ 1664 |     int *stcls = xmalloc(sizeof(int) * capst);
+      |                                      ~ ^~~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1697:56: warning: implicit conversion changes signedness: 'int' to 'unsigned long' [-Wsign-conversion]
+ 1697 |                     st0 = realloc(st0, sizeof(mpz_t) * capst);
+      |                                                      ~ ^~~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1698:56: warning: implicit conversion changes signedness: 'int' to 'unsigned long' [-Wsign-conversion]
+ 1698 |                     st1 = realloc(st1, sizeof(mpz_t) * capst);
+      |                                                      ~ ^~~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1699:58: warning: implicit conversion changes signedness: 'int' to 'unsigned long' [-Wsign-conversion]
+ 1699 |                     stcls = realloc(stcls, sizeof(int) * capst);
+      |                                                        ~ ^~~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1753:34: warning: implicit conversion from 'long' to 'double' may lose precision [-Wimplicit-int-float-conversion]
+ 1753 |     return ts.tv_sec + 1e-9 * ts.tv_nsec;
+      |                             ~ ~~~^~~~~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1753:15: warning: implicit conversion from '__darwin_time_t' (aka 'long') to 'double' may lose precision [-Wimplicit-int-float-conversion]
+ 1753 |     return ts.tv_sec + 1e-9 * ts.tv_nsec;
+      |            ~~~^~~~~~ ~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1781:42: warning: implicit conversion changes signedness: 'int' to 'unsigned long' [-Wsign-conversion]
+ 1781 |         tm[j] = xmalloc(sizeof(double) * reps);
+      |                                        ~ ^~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1803:48: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'unsigned long' [-Wsign-conversion]
+ 1803 |         limb *alpha = xmalloc(sizeof(limb) * C.k);
+      |                                            ~ ~~^
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1846:26: warning: implicit conversion changes signedness: 'int' to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+ 1846 |             qsort(tm[q], reps, sizeof(double), cmp_double);
+      |             ~~~~~        ^~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1876:42: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'unsigned long' [-Wsign-conversion]
+ 1876 |     limb *a = xmalloc(sizeof(limb) * 6 * k), *b = a + k, *r = b + k, *tt = r + k;
+      |                                        ~ ^
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1916:22: warning: implicit conversion from 'long' to 'double' may lose precision [-Wimplicit-int-float-conversion]
+ 1916 |     double u = 1e9 / iters;
+      |                    ~ ^~~~~
+../../../../../../grhprime/notes/frobenius/sqft3_fast.c:1956:45: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'unsigned long' [-Wsign-conversion]
+ 1956 |         limb *la = xmalloc(sizeof(limb) * C.k * 4), *lb = la + C.k, *lr = lb + C.k, *lf = lr + C.k;
+      |                                         ~ ~~^
+src/a4v2.c:529:47: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+  529 |             if (mpn_cmp(A->baby + (size_t)j * k, e, k) == 0)
+      |                                             ~ ^
+src/a4v2.c:540:47: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+  540 |             if (mpn_cmp(A->baby + (size_t)j * k, y, k) == 0)
+      |                                             ~ ^
+src/a4v2.c:570:51: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+  570 |             m_pow_u64(C, e, A->hinv + (size_t)i * k, (uint64_t)c, S->s4);
+      |                                                 ~ ^
+src/a4v2.c:583:38: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+  583 |         mpn_copyi(out + (size_t)lo * k, base, k);
+      |                                    ~ ^
+src/a4v2.c:646:69: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+  646 |         if (!lifted_scalar(S, &S->sa[i], S->comp + (size_t)i * S->C.k, primitive2 && S->sa[i].q == 2))
+      |                                                              ~ ~~~~~^
+src/a4v2.c:659:51: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+  659 |             if (mpn_cmp(A->baby + 2 * (size_t)j * k, e->e0, 2 * k) == 0)
+      |                                                 ~ ^
+src/a4v2.c:670:51: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+  670 |             if (mpn_cmp(A->baby + 2 * (size_t)j * k, y.e0, 2 * k) == 0)
+      |                                                 ~ ^
+src/a4v2.c:1162:79: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+ 1162 |             m_pow_u64(C, A->hinv + (size_t)e * k, A->hinv + (size_t)(e - 1) * k, A->q, S->s4);
+      |                                                                             ~ ^
+src/a4v2.c:1162:48: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+ 1162 |             m_pow_u64(C, A->hinv + (size_t)e * k, A->hinv + (size_t)(e - 1) * k, A->q, S->s4);
+      |                                              ~ ^
+src/a4v2.c:1171:74: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+ 1171 |             mmul(C, A->baby + (size_t)i * k, A->baby + (size_t)(i - 1) * k, h1);
+      |                                                                        ~ ^
+src/a4v2.c:1171:43: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+ 1171 |             mmul(C, A->baby + (size_t)i * k, A->baby + (size_t)(i - 1) * k, h1);
+      |                                         ~ ^
+src/a4v2.c:1176:62: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+ 1176 |                 uint32_t pos = hash_limb(A->baby[(size_t)i * k], A->mask);
+      |                                                            ~ ^
+src/a4v2.c:1186:21: warning: cast from 'const unsigned long *' to 'unsigned long *' drops const qualifier [-Wcast-qual]
+ 1186 |     gg.e0 = (limb *)g;
+      |                     ^
+src/a4v2.c:1187:21: warning: cast from 'const unsigned long *' to 'unsigned long *' drops const qualifier [-Wcast-qual]
+ 1187 |     gg.e1 = (limb *)g + k;
+      |                     ^
+src/a4v2.c:1394:86: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+ 1394 |         t_components(S, e, S->tcomp, 0, S->nt, &S->U, S->tcomp + 2 * (size_t)S->nt * k);
+      |                                                                                    ~ ^
+src/a4v2.c:2009:51: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+ 2009 |             m_pow_window(C, &S->W, gq + (size_t)i*k, w, t);
+      |                                                  ~^
+src/a4v2.c:2026:34: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+ 2026 |         limb *g = gq + (size_t)i*k;
+      |                                 ~^
+src/a4v2.c:2115:84: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+ 2115 |             t_components(S, fullp, bq, 0, hp.n, &u0, S->tcomp + 2 * (size_t)hp.n * k);
+      |                                                                                  ~ ^
+src/a4v2.c:2238:45: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+ 2238 |         anchor_build(S, A, gq + (size_t)i * k, 0, R + r, &slot_used);
+      |                                           ~ ^
+src/a4v2.c:2257:49: warning: implicit conversion changes signedness: 'mp_size_t' (aka 'long') to 'size_t' (aka 'unsigned long') [-Wsign-conversion]
+ 2257 |         anchor_build(S, A, bq + 2 * (size_t)i * k, 1, R, &slot_used);
+      |                                               ~ ^
+46 warnings generated.

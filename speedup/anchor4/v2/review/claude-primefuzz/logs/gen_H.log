@@ -1,0 +1,25 @@
+[H    0.0s] one Y=13 done
+[H    0.0s] one Y=23 done
+[H    0.0s] one Y=47 done
+[H    0.0s] one Y=97 done
+[H    0.0s] one Y=199 done
+[H    0.0s] one Y=251 done
+[H    0.2s] one Y=499 done
+[H    0.4s] one Y=1021 done
+[H    0.4s] qr Y=47 done
+[H    0.4s] qr Y=97 done
+[H    0.4s] qr Y=199 done
+[H    0.4s] qr Y=251 done
+[H    0.5s] qr Y=499 done
+[H    0.8s] qr Y=1021 done
+[H    4.8s] qr Y=2039 done
+[H    4.8s] qr7 Y=47 done
+[H    4.8s] qr7 Y=97 done
+[H    4.8s] qr7 Y=199 done
+[H    5.0s] qr7 Y=499 done
+[H    6.0s] qr7 Y=1021 done
+[H    6.0s] m1 Y=23 done
+[H    6.0s] m1 Y=47 done
+[H    6.0s] m1 Y=97 done
+[H    6.0s] m1 Y=199 done
+[H    6.0s] wrote 53 primes to ../../../../../../speedup/anchor4/v2/review/claude-primefuzz/inputs/primes_H.txt

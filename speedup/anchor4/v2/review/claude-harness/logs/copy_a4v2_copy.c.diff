@@ -1,0 +1,8 @@
+--- a4v2.c
++++ a4v2_copy.c
+@@ -58 +58 @@
+-#include "../../../grhprime/notes/frobenius/sqft3_fast.c"
++#include "../../../../../grhprime/notes/frobenius/sqft3_fast.c"
+@@ -2487 +2487 @@
+-int main(int argc, char **argv)
++int a4v2_main_unused(int argc, char **argv)

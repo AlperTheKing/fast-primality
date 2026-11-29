@@ -1,0 +1,2 @@
+lines tried: 284; plan reproduced by the current binary: 284; complete line reproduced (n <= 250): 134 of 134
+python3 rerun_check.py 150 250  4.92s user 4.40s system 90% cpu 10.319 total

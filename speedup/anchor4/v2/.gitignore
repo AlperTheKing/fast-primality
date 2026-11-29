@@ -1,0 +1,29 @@
+# build products; the sources and logs of the reviews are kept
+target/
+*.dSYM/
+__pycache__/
+review/**/bin/
+review/**/build/
+review/claude-primefuzz/a4v2
+review/claude-primefuzz/a4v2-san
+review/claude-primefuzz/a4v2-snap
+review/claude-primefuzz/fermat2
+review/claude-torus/harness/a4v2_dump
+review/claude-torus/harness/ladder_harness
+review/claude-torus/harness/ladder_harness_san
+review/claude-dyadic/a4v2_zlist
+review/claude-dyadic/a4v2_zlist_san
+review/claude-lemmaC/lemmaC_abstract
+review/claude-lemmaC/zn_lifted
+review/claude-lemmaC/torus_lifted
+review/rerun-final/ladder_harness
+# per-run outputs of the sanitizer review (3904 files; logs/summary.txt and the archive runs_g5.tar.gz stay)
+review/claude-sanitize/logs/runs/
+# raw dumps above 1 MB of the recount review, and the archive of the sanitizer runs
+review/claude-recount/logs/probe_lines.txt
+review/claude-recount/logs/recount_probe.jsonl
+review/claude-sanitize/logs/runs_g5.tar.gz
+# session transcripts of the two referees and a build listing (the reports are kept)
+review/codex/log.txt
+review/neon/log.txt
+review/rerun-final/harness_build.log

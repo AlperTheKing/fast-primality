@@ -1,0 +1,27 @@
+candidates: 64 triples (n, a, t) on 3 moduli; 1.3 s
+probes done: 64 confirmed plans on the moduli [2483, 2627, 3005]; 2.4 s
+n=2483=13*191 a=2482 c=-1 t=786 sa=2^1 ta=2^2.3^1~2 D=12 ladder=1 |H|=144 racc=0 sacc=2 ok
+n=2483=13*191 a=2482 c=-1 t=929 sa=2^1 ta=2^2.3^1~2 D=12 ladder=1 |H|=144 racc=0 sacc=2 ok
+n=2483=13*191 a=2482 c=-1 t=977 sa=2^1 ta=2^2.3^1~2 D=12 ladder=1 |H|=144 racc=0 sacc=2 ok
+n=2483=13*191 a=2482 c=-1 t=1120 sa=2^1 ta=2^2.3^1~2 D=12 ladder=1 |H|=144 racc=0 sacc=2 ok
+n=2627=37*71 a=2626 c=-1 t=168 sa=2^1 ta=2^2.3^1~1 D=12 ladder=1 |H|=1296 racc=0 sacc=2 ok
+n=2627=37*71 a=2626 c=-1 t=239 sa=2^1 ta=2^2.3^1~1 D=12 ladder=1 |H|=1296 racc=0 sacc=2 ok
+
+      64    of these with the trace ladder
+      64    reach the rounds with a torus anchor of partial order
+     304    reach the rounds without one
+   35596    rejected: fixed torus element fails Euler
+   92136    rejected: fixed torus element fails u^(n+1) = 1
+   62846    rejected: order of the fixed base differs among the prime factors
+     424    rejected: order of the fixed torus element differs among the prime factors
+       6  counted plans
+       6  counted plans with omega = 2
+      46  moduli examined (odd composite non-square, q^2 | n+1 for an odd prime q <= 64)
+     157  pairs (n, a) whose scalar chain can pass
+      40  plans not counted (budget)
+      64  probes of predicted hits
+     301  probes of predicted torus rejections
+      64  probes with the predicted anchors (torus anchor of partial order in use)
+  191370  triples (n, a, t) evaluated
+mismatches: 0
+39.5 s

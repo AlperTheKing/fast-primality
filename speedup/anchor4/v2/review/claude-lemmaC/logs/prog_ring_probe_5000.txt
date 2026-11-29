@@ -1,0 +1,11 @@
+candidate moduli below 5000: 107;  fixed ring elements t = 1..40
+plans reaching the random rounds: 38;  distinct (n, sa, ta) with a torus anchor of partial order: 7;  with only scalar ones: 0
+torus-partial plan: n=125 sa=2^2 ta=3^1~1 (t=37 a=57)
+torus-partial plan: n=485 sa=2^2 ta=3^1~4 (t=8 a=22)
+torus-partial plan: n=611 sa=2^1 ta=2^2.3^1~1 (t=33 a=610)
+torus-partial plan: n=1469 sa=2^2 ta=7^1~1 (t=10 a=437)
+torus-partial plan: n=2231 sa=2^1 ta=2^3.3^1~1 (t=21 a=2230)
+torus-partial plan: n=3725 sa=2^2 ta=3^1~3 (t=21 a=193)
+torus-partial plan: n=3977 sa=2^3 ta=3^1~1 (t=14 a=2586)
+counted: 
+violations: 0

@@ -1,0 +1,61 @@
+block A done: 30000 cases, 23.2 s
+block B done, 28.3 s
+block C done, 31.1 s
+block D done: 138159 cases, 31.8 s
+words over c in {-1, 2, odd primes < 4096}, t in 1..4095: largest 67043340 = 2^25.999; d = 0 or h = 0 at [(-1, 1)]
+
+  177155  cases
+    6000  cases[A:odd]
+    6000  cases[A:power]
+    6000  cases[A:prime]
+    6000  cases[A:rough]
+    6000  cases[A:semiprime]
+    1499  cases[B:odd]
+    1500  cases[B:prime]
+    1499  cases[B:rough]
+    1498  cases[B:semiprime]
+    1000  cases[C:odd]
+    1000  cases[C:prime]
+    1000  cases[C:rough]
+  138159  cases[D:tiny]
+  105028  chain in R compared
+  105028  comparable
+   75267  comparable outside the note hypotheses
+   29761  comparable under the note hypotheses
+   50680  comparable with (c/n) != -1
+   53357  comparable with (d/n) != -1
+   12805  comparable with c = -1 (4ct < 0)
+   16855  comparable with d < 0
+   16855  comparable with p < 0
+   87225  comparable with q' > 1
+   40416  comparable, n composite
+   64612  comparable, n prime
+    2959  comparable[A:odd]
+    5766  comparable[A:power]
+    5994  comparable[A:prime]
+    5974  comparable[A:rough]
+    5885  comparable[A:semiprime]
+     881  comparable[B:odd]
+    1500  comparable[B:prime]
+    1496  comparable[B:rough]
+    1486  comparable[B:semiprime]
+     472  comparable[C:odd]
+    1000  comparable[C:prime]
+     997  comparable[C:rough]
+   70618  comparable[D:tiny]
+    2224  degenerate d = 0 or h = 0
+   48859  exit although d is a unit (u^m exists, ladder cannot be run)
+   27292  exit by word: 4ct
+   20067  exit by word: p
+    4347  exit by word: p+4ct
+   12513  exit by word: q'
+    3111  exit by word: q'+4ct
+    2332  exit by word: q'+p
+     241  exit by word: q'+p+4ct
+    3316  exit for a prime n
+    9407  exit under the note hypotheses
+   69903  exit: a word is not a unit
+   39737  note hypotheses hold ((c/n) = (d/n) = -1)
+mismatches: 0
+seed 20261129, 32.5 s
+python3 part1_ladder.py 20261129 6000  32.21s user 0.13s system 99% cpu 32.494 total

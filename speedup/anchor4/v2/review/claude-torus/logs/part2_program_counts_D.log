@@ -1,0 +1,41 @@
+candidates: 32 triples (n, a, t) on 1 moduli; 0.1 s
+probes done: 32 confirmed plans on the moduli [3725]; 1.2 s
+n=3725=5^2*149 a=193 c=2 t=21 sa=2^2 ta=3^1~3 D=12 ladder=1 |H|=576 racc=24 sacc=4 ok
+
+      32    of these with the trace ladder
+      32    reach the rounds with a torus anchor of partial order
+       7    reach the rounds without one
+    1590    rejected: fixed torus element fails Euler
+    7440    rejected: fixed torus element fails u^(n+1) = 1
+      24    rejected: order of the fixed torus element differs among the prime factors
+       1  counted plans
+       1  counted plans attaining 2 racc D^(w-1) = |H|
+       1  counted plans with a non-empty set of accepted ring elements
+       1  counted plans with omega = 2
+       2  moduli examined (odd composite non-square, q^2 | n+1 for an odd prime q <= 64)
+       5  pairs (n, a) whose scalar chain can pass
+      32  probes of predicted hits
+     302  probes of predicted torus rejections
+      32  probes with the predicted anchors (torus anchor of partial order in use)
+    9093  triples (n, a, t) evaluated
+mismatches: 0
+20.9 s
+candidates: 34 triples (n, a, t) on 1 moduli; 0.1 s
+probes done: 34 confirmed plans on the moduli [4913]; 1.3 s
+n=4913=17^3 a=158 c=158 t=602 sa=2^4 ta=3^2~1 D=144 ladder=1 |H|=288 racc=144 sacc=16 ok
+
+      34    of these with the trace ladder
+      34    reach the rounds with a torus anchor of partial order
+   10803    rejected: fixed torus element fails u^(n+1) = 1
+       1  counted plans
+       1  counted plans attaining 2 racc D^(w-1) = |H|
+       1  counted plans with a non-empty set of accepted ring elements
+       1  counted plans with omega = 1
+       1  moduli examined (odd composite non-square, q^2 | n+1 for an odd prime q <= 64)
+       5  pairs (n, a) whose scalar chain can pass
+      34  probes of predicted hits
+     301  probes of predicted torus rejections
+      34  probes with the predicted anchors (torus anchor of partial order in use)
+   10837  triples (n, a, t) evaluated
+mismatches: 0
+43.2 s

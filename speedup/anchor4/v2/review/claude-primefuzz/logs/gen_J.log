@@ -1,0 +1,4 @@
+[J    3.1s] partial anchors on n-1 done
+[J    7.0s] partial anchors on n+1 done
+[J    7.5s] learning targets done
+[J    7.5s] wrote 372 primes to ../../../../../../speedup/anchor4/v2/review/claude-primefuzz/inputs/primes_J.txt

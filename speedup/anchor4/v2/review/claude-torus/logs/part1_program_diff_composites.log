@@ -1,0 +1,24 @@
+      26    composite, why=factor from the fixed ring element
+     810    composite, why=fixed base fails Euler
+       2    composite, why=fixed torus element fails Euler
+       7    composite, why=fixed torus element fails u^(n+1) = 1
+      88    composite, why=order of the fixed base differs among the prime factors
+       2    composite, why=ring round: Frobenius
+      32    composite, why=square
+     958  chain with ladder: scalar
+       9  chain with ladder: scalar+ladder
+     958  chain without ladder: scalar
+       9  chain without ladder: scalar+torus
+       9  dumped pairs
+       9  exponent m equals (n+1)/F+
+       9  ladder used, compared with the chain in R
+     958  no torus chain run (nothing to dump)
+     967  pairs of runs
+     967  pairs of runs[constructed_all.txt, k=128]
+       9  u of the program equals the Python power
+     967  verdict composite
+operation counts, 7 inputs of 40..513 bits: the ladder run has on average 356.1 fewer general products, 349.1 more squares, 8.0 fewer reductions (per exponent bit: 1.768, 1.706)
+operation counts, 2 inputs of 767..1026 bits: the ladder run has on average 1745.0 fewer general products, 1738.0 more squares, 8.0 fewer reductions (per exponent bit: 1.942, 1.934)
+mismatches: 0
+9.8 s
+K=128 OPTS="--no-trial" python3 part1_program_diff.py logs/constructed_all.tx  3.38s user 4.74s system 82% cpu 9.824 total

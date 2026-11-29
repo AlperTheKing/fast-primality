@@ -1,0 +1,2 @@
+abstract: elements with l >= 1: 2159006, of these y^(q^l) of order below q^j: 0
+(Z/n)^*, n < 6000: (n,q,j,b) with l >= 1: 6912, of these y^(q^l) of order below q^j: 0

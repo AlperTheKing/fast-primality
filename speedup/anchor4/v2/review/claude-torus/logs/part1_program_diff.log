@@ -1,0 +1,23 @@
+     116    of these with a discrete-log count > 0 (equal in both runs)
+      12    of these with a torus anchor of partial order
+     143    of these with torus anchors in use
+      14  chain with ladder: scalar
+     146  chain with ladder: scalar+ladder
+      14  chain without ladder: scalar
+     146  chain without ladder: scalar+torus
+     146  dumped pairs
+     146  exponent m equals (n+1)/F+
+     146  ladder used, compared with the chain in R
+      14  no torus chain run (nothing to dump)
+     160  pairs of runs
+      40  pairs of runs[holdout_1024.txt, k=128]
+      40  pairs of runs[holdout_1024.txt, k=256]
+      40  pairs of runs[holdout_512.txt, k=128]
+      40  pairs of runs[holdout_512.txt, k=256]
+     146  u of the program equals the Python power
+     160  verdict probable-prime
+operation counts, 72 inputs of 512..512 bits: the ladder run has on average 998.3 fewer general products, 991.3 more squares, 8.0 fewer reductions (per exponent bit: 1.950, 1.936)
+operation counts, 74 inputs of 1024..1024 bits: the ladder run has on average 2017.3 fewer general products, 2010.3 more squares, 8.0 fewer reductions (per exponent bit: 1.970, 1.963)
+mismatches: 0
+4.3 s
+python3 part1_program_diff.py ../../../data/holdout_512.txt:40   2.54s user 1.51s system 93% cpu 4.347 total

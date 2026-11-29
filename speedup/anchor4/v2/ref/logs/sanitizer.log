@@ -1,0 +1,30 @@
+# a4v2-san: -O1 -g -fsanitize=address,undefined; source sha256 805b098077f7a8a2
+ladder: 3192 powers equal to the chain in R, 1408 not comparable
+default         primes by the anchored rounds 9589: lifted 720, 2-part doubled 1578, learning 293, torus 2431 (ladder 2440)
+-S              primes by the anchored rounds 9587: lifted 505, 2-part doubled 2298, learning 598, torus 0 (ladder 0)
+-J              primes by the anchored rounds 9589: lifted 1006, 2-part doubled 431, learning 46, torus 8412 (ladder 8747)
+-P              primes by the anchored rounds 9589: lifted 791, 2-part doubled 1344, learning 289, torus 3256 (ladder 187)
+-P -J           primes by the anchored rounds 9588: lifted 1000, 2-part doubled 315, learning 60, torus 8411 (ladder 0)
+--no-lift       primes by the anchored rounds 9589: lifted 0, 2-part doubled 1614, learning 285, torus 2506 (ladder 2539)
+--no-dyadic     primes by the anchored rounds 9589: lifted 720, 2-part doubled 0, learning 493, torus 2431 (ladder 2440)
+--no-learn      primes by the anchored rounds 9589: lifted 720, 2-part doubled 1578, learning 0, torus 2431 (ladder 2440)
+-J --no-ladder  primes by the anchored rounds 9589: lifted 1006, 2-part doubled 431, learning 46, torus 8412 (ladder 0)
+all off         primes by the anchored rounds 9589: lifted 0, 2-part doubled 0, learning 0, torus 2368 (ladder 0)
+selftest: ok
+# exact counts (one base each)
+n=91 bits=7 a=10 c=-1 t=3 chain=0 ladder=0 sa=2^1.3^1~1 ta=- D=6 dm=6 em=18 dp=1 ep=1 J2=0 ring=1 scalar=3 q=5
+n=697 bits=10 a=161 c=161 t=0 chain=0 ladder=0 sa=2^3+J2 ta=- D=16 dm=8 em=8 dp=1 ep=1 J2=1 ring=1 scalar=1 q=
+n=125 bits=7 a=57 c=2 t=37 chain=2 ladder=1 sa=2^2 ta=3^1~1 D=12 dm=4 em=4 dp=3 ep=9 J2=0 ring=1 scalar=3 q=0 
+n=485 bits=9 a=22 c=2 t=8 chain=2 ladder=1 sa=2^2 ta=3^1~4 D=12 dm=4 em=4 dp=3 ep=243 J2=0 ring=1 scalar=3 q=0
+n=1649 bits=11 a=12 c=12 t=1 chain=0 ladder=0 sa=2^4+J2 ta=- D=32 dm=16 em=16 dp=1 ep=1 J2=1 ring=2 scalar=1 q
+# primes, six option sets, verdict counts
+  15 probable-prime   15 probable-prime   15 probable-prime   15 probable-prime   15 probable-prime   15 probable-prime 
+  15 probable-prime   15 probable-prime   15 probable-prime   15 probable-prime   15 probable-prime   15 probable-prime 
+  15 probable-prime   15 probable-prime   15 probable-prime   15 probable-prime   15 probable-prime   15 probable-prime 
+# constructed composites, with and without trial division
+ 967 composite
+ 967 composite
+# factorial primes 166!-1, 340!+1, 154!+1
+probable-prime error<=2^-871
+probable-prime error<=2^-1057
+probable-prime error<=2^-799

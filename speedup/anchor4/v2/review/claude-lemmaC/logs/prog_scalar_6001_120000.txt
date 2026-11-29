@@ -1,0 +1,127 @@
+moduli selected in [6001, 120000): 524
+plans with an anchor of partial order: 220 distinct (modulus, sa); counted: 122
+ok  n=17767 fac=[(109, 1), (163, 1)] a=1572 sa=2^1.3^1~2 dm=6 sacc=366 predicted=366 max(b-j)=2
+ok  n=29539 fac=[(109, 1), (271, 1)] a=3552 sa=2^1.3^1~2 dm=6 sacc=366 predicted=366 max(b-j)=2
+ok  n=6031 fac=[(37, 1), (163, 1)] a=1898 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=6859 fac=[(19, 3)] a=2820 sa=2^1.3^1~2 dm=6 sacc=18 predicted=18 max(b-j)=1
+ok  n=7363 fac=[(37, 1), (199, 1)] a=1898 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=7543 fac=[(19, 1), (397, 1)] a=829 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=7957 fac=[(73, 1), (109, 1)] a=368 sa=2^2.3^1~1 dm=12 sacc=84 predicted=84 max(b-j)=1
+ok  n=8227 fac=[(19, 1), (433, 1)] a=1931 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=9271 fac=[(73, 1), (127, 1)] a=1671 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=10027 fac=[(37, 1), (271, 1)] a=1655 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=10279 fac=[(19, 1), (541, 1)] a=1494 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=10963 fac=[(19, 1), (577, 1)] a=791 sa=2^1.3^1~2 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=11359 fac=[(37, 1), (307, 1)] a=1211 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=11647 fac=[(19, 1), (613, 1)] a=2387 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=13213 fac=[(73, 1), (181, 1)] a=879 sa=2^2.3^1~1 dm=12 sacc=84 predicted=84 max(b-j)=1
+ok  n=14383 fac=[(19, 1), (757, 1)] a=730 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=14527 fac=[(73, 1), (199, 1)] a=3277 sa=2^1.3^1~2 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=15751 fac=[(19, 1), (829, 1)] a=126 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=16021 fac=[(37, 1), (433, 1)] a=1235 sa=2^2.3^1~1 dm=12 sacc=84 predicted=84 max(b-j)=1
+ok  n=17767 fac=[(109, 1), (163, 1)] a=845 sa=2^1.3^2~1 dm=18 sacc=126 predicted=126 max(b-j)=1
+ok  n=17803 fac=[(19, 1), (937, 1)] a=2197 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=18019 fac=[(37, 1), (487, 1)] a=233 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=19171 fac=[(19, 1), (1009, 1)] a=635 sa=2^1.3^1~2 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=19783 fac=[(73, 1), (271, 1)] a=1598 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=21349 fac=[(37, 1), (577, 1)] a=658 sa=2^2.3^1~1 dm=12 sacc=84 predicted=84 max(b-j)=1
+ok  n=21691 fac=[(109, 1), (199, 1)] a=1699 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=21907 fac=[(19, 1), (1153, 1)] a=2957 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=22411 fac=[(73, 1), (307, 1)] a=2474 sa=2^1.3^1~2 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=22987 fac=[(127, 1), (181, 1)] a=3029 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=23347 fac=[(37, 1), (631, 1)] a=1306 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=25351 fac=[(101, 1), (251, 1)] a=2239 sa=2^1.5^1~1 dm=10 sacc=210 predicted=210 max(b-j)=1
+ok  n=26011 fac=[(19, 1), (37, 2)] a=582 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=27343 fac=[(37, 1), (739, 1)] a=1158 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=28981 fac=[(73, 1), (397, 1)] a=1411 sa=2^2.3^1~1 dm=12 sacc=84 predicted=84 max(b-j)=1
+ok  n=29503 fac=[(163, 1), (181, 1)] a=2667 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=29539 fac=[(109, 1), (271, 1)] a=93 sa=2^1.3^2~1 dm=18 sacc=126 predicted=126 max(b-j)=1
+ok  n=30007 fac=[(37, 1), (811, 1)] a=2564 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=30799 fac=[(19, 1), (1621, 1)] a=1437 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=31609 fac=[(73, 1), (433, 1)] a=1307 sa=2^3.3^1~1 dm=24 sacc=168 predicted=168 max(b-j)=1
+ok  n=31609 fac=[(73, 1), (433, 1)] a=1307 sa=2^3.3^1~1+J2 dm=24 sacc=168 predicted=168 max(b-j)=1
+ok  n=32167 fac=[(19, 1), (1693, 1)] a=2953 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=32671 fac=[(37, 1), (883, 1)] a=2987 sa=2^1.3^1~2 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=34669 fac=[(37, 1), (937, 1)] a=1466 sa=2^2.3^1~3 dm=12 sacc=84 predicted=84 max(b-j)=1
+ok  n=35551 fac=[(73, 1), (487, 1)] a=3642 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=35587 fac=[(19, 1), (1873, 1)] a=1988 sa=2^1.3^1~2 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=36667 fac=[(37, 1), (991, 1)] a=878 sa=2^1.3^1~2 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=37333 fac=[(37, 1), (1009, 1)] a=1318 sa=2^2.3^1~1 dm=12 sacc=84 predicted=84 max(b-j)=1
+ok  n=39007 fac=[(19, 1), (2053, 1)] a=198 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=39331 fac=[(37, 1), (1063, 1)] a=344 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=39493 fac=[(73, 1), (541, 1)] a=216 sa=2^2.3^1~1 dm=12 sacc=84 predicted=84 max(b-j)=1
+ok  n=39691 fac=[(19, 1), (2089, 1)] a=3352 sa=2^1.3^1~3 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=40501 fac=[(101, 1), (401, 1)] a=565 sa=2^2.5^1~2 dm=20 sacc=420 predicted=420 max(b-j)=1
+ok  n=41311 fac=[(109, 1), (379, 1)] a=1401 sa=2^1.3^2~3 dm=18 sacc=126 predicted=126 max(b-j)=1
+ok  n=42121 fac=[(73, 1), (577, 1)] a=382 sa=2^3.3^1~3 dm=24 sacc=168 predicted=168 max(b-j)=1
+ok  n=43327 fac=[(37, 1), (1171, 1)] a=751 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=44749 fac=[(73, 1), (613, 1)] a=2923 sa=2^2.3^1~1 dm=12 sacc=84 predicted=84 max(b-j)=1
+ok  n=46063 fac=[(73, 1), (631, 1)] a=1306 sa=2^1.3^1~2 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=47197 fac=[(109, 1), (433, 1)] a=325 sa=2^2.3^2~1 dm=36 sacc=252 predicted=252 max(b-j)=1
+ok  n=47989 fac=[(37, 1), (1297, 1)] a=1503 sa=2^2.3^1~1 dm=12 sacc=84 predicted=84 max(b-j)=1
+ok  n=48583 fac=[(19, 1), (2557, 1)] a=1722 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=49051 fac=[(181, 1), (271, 1)] a=461 sa=2^1.3^1~1.5^1~1 dm=30 sacc=210 predicted=210 max(b-j)=1
+ok  n=49267 fac=[(19, 1), (2593, 1)] a=1456 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=6643 fac=[(7, 1), (13, 1), (73, 1)] a=82 sa=2^1.3^1~3 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=6859 fac=[(19, 3)] a=333 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=8911 fac=[(7, 1), (19, 1), (67, 1)] a=164 sa=2^1.3^1~3 dm=6 sacc=66 predicted=66 max(b-j)=0
+ok  n=9919 fac=[(7, 1), (13, 1), (109, 1)] a=173 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=10963 fac=[(19, 1), (577, 1)] a=193 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=13699 fac=[(7, 1), (19, 1), (103, 1)] a=768 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=14527 fac=[(73, 1), (199, 1)] a=422 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=15067 fac=[(13, 1), (19, 1), (61, 1)] a=563 sa=2^1.3^1~4 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=15251 fac=[(101, 1), (151, 1)] a=70 sa=2^1.5^2~1 dm=50 sacc=50 predicted=50 max(b-j)=0
+ok  n=18487 fac=[(7, 1), (19, 1), (139, 1)] a=236 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=19171 fac=[(19, 1), (1009, 1)] a=250 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=20683 fac=[(13, 1), (37, 1), (43, 1)] a=381 sa=2^1.3^1~2 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=21223 fac=[(19, 1), (1117, 1)] a=526 sa=2^1.3^2~2 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=22411 fac=[(73, 1), (307, 1)] a=568 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=23959 fac=[(13, 1), (19, 1), (97, 1)] a=1323 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=25327 fac=[(19, 1), (31, 1), (43, 1)] a=2630 sa=2^1.3^1~2 dm=6 sacc=42 predicted=42 max(b-j)=0
+ok  n=27559 fac=[(7, 1), (31, 1), (127, 1)] a=1886 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=29341 fac=[(13, 1), (37, 1), (61, 1)] a=162 sa=2^2.3^1~1 dm=12 sacc=60 predicted=60 max(b-j)=0
+ok  n=29431 fac=[(19, 1), (1549, 1)] a=223 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=31483 fac=[(19, 1), (1657, 1)] a=3176 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=32671 fac=[(37, 1), (883, 1)] a=1631 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=32851 fac=[(7, 1), (13, 1), (19, 2)] a=654 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=34669 fac=[(37, 1), (937, 1)] a=57 sa=2^2.3^2~2 dm=36 sacc=36 predicted=36 max(b-j)=0
+ok  n=35587 fac=[(19, 1), (1873, 1)] a=763 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=36019 fac=[(181, 1), (199, 1)] a=1549 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=36127 fac=[(7, 1), (13, 1), (397, 1)] a=829 sa=2^1.3^1~3 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=36667 fac=[(37, 1), (991, 1)] a=1061 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=37387 fac=[(7, 3), (109, 1)] a=1354 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=37639 fac=[(7, 1), (19, 1), (283, 1)] a=2026 sa=2^1.3^1~2 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=37999 fac=[(13, 1), (37, 1), (79, 1)] a=3579 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=38179 fac=[(73, 1), (523, 1)] a=1624 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=39403 fac=[(7, 1), (13, 1), (433, 1)] a=199 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=39691 fac=[(19, 1), (2089, 1)] a=2378 sa=2^1.3^2~2 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=40501 fac=[(101, 1), (401, 1)] a=18 sa=2^2.5^2~1 dm=100 sacc=100 predicted=100 max(b-j)=0
+ok  n=40663 fac=[(7, 1), (37, 1), (157, 1)] a=2971 sa=2^1.3^1~3 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=41311 fac=[(109, 1), (379, 1)] a=140 sa=2^1.3^3~2 dm=54 sacc=54 predicted=54 max(b-j)=0
+ok  n=42121 fac=[(73, 1), (577, 1)] a=253 sa=2^3.3^2~2 dm=72 sacc=72 predicted=72 max(b-j)=0
+ok  n=42121 fac=[(73, 1), (577, 1)] a=253 sa=2^3.3^2~2+J2 dm=72 sacc=72 predicted=72 max(b-j)=0
+ok  n=42661 fac=[(37, 1), (1153, 1)] a=368 sa=2^2.3^2~1 dm=36 sacc=36 predicted=36 max(b-j)=0
+ok  n=45551 fac=[(11, 1), (41, 1), (101, 1)] a=107 sa=2^1.5^1~1 dm=10 sacc=10 predicted=10 max(b-j)=0
+ok  n=45847 fac=[(19, 2), (127, 1)] a=694 sa=2^1.3^2~2 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=46063 fac=[(73, 1), (631, 1)] a=255 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=47899 fac=[(19, 1), (2521, 1)] a=1440 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=49051 fac=[(181, 1), (271, 1)] a=192 sa=2^1.3^2.5^1~1 dm=90 sacc=90 predicted=90 max(b-j)=0
+ok  n=50653 fac=[(37, 3)] a=2262 sa=2^2.3^2~1 dm=36 sacc=36 predicted=36 max(b-j)=0
+ok  n=52651 fac=[(37, 1), (1423, 1)] a=2393 sa=2^1.3^2~2 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=53947 fac=[(73, 1), (739, 1)] a=422 sa=2^1.3^2~4 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=54739 fac=[(19, 1), (43, 1), (67, 1)] a=3447 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=55567 fac=[(181, 1), (307, 1)] a=2288 sa=2^1.3^2~2 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=56107 fac=[(19, 1), (2953, 1)] a=770 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=56647 fac=[(37, 1), (1531, 1)] a=374 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=58159 fac=[(19, 1), (3061, 1)] a=3631 sa=2^1.3^2~2 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=58807 fac=[(7, 1), (31, 1), (271, 1)] a=243 sa=2^1.3^1~4 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=59527 fac=[(13, 1), (19, 1), (241, 1)] a=2877 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=60211 fac=[(19, 1), (3169, 1)] a=964 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=60931 fac=[(13, 1), (43, 1), (109, 1)] a=4079 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=61579 fac=[(7, 1), (19, 1), (463, 1)] a=1874 sa=2^1.3^1~1 dm=6 sacc=66 predicted=66 max(b-j)=0
+ok  n=62083 fac=[(7, 3), (181, 1)] a=2040 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=64639 fac=[(37, 1), (1747, 1)] a=1335 sa=2^1.3^2~3 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=66619 fac=[(7, 1), (31, 1), (307, 1)] a=3974 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+counted plans by max(b-j) over their partial anchors: 0:60 1:60 2:2
+plans with sacc * d^(w-1) == |L| (bound of Lemma 2' attained on L): 35
+violations: 0

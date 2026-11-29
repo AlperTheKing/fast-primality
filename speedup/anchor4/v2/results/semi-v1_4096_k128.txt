@@ -1,0 +1,29 @@
+# load before: { 4.83 4.45 3.46 }
+# prime table for 4096 bits built in 0.855 ms (once per process, not in the times below); coins: OS generator
+# bits a4_ms mr1_ms a4/mr1 mr64_ms sqft3x8_ms sqft3/a4 mr/a4 exponent ring scalar ns nt dm dp verdict
+ 4096   19.2850   0.5918  32.59    37.876     8.293   0.43   1.96  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096   19.6880   0.5858  33.61    37.492     8.263   0.42   1.90  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    8.9490   0.5933  15.08    37.968     8.600   0.96   4.24  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    8.9290   0.5921  15.08    37.896     8.260   0.93   4.24  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    8.8860   0.6089  14.59    38.972     8.262   0.93   4.39  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    9.1370   0.5959  15.33    38.136     8.242   0.90   4.17  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    8.7730   0.5921  14.82    37.896     8.226   0.94   4.32  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    8.6080   0.5907  14.57    37.808     8.240   0.96   4.39  142 8 0 0 0 2 1 composite MR:composite SQFT3:composite
+ 4096    9.0870   0.5849  15.54    37.432     8.207   0.90   4.12  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096   19.1470   0.5891  32.50    37.700     8.212   0.43   1.97  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096   19.9460   0.5898  33.82    37.748     8.332   0.42   1.89  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    8.6910   0.5869  14.81    37.560     8.076   0.93   4.32  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096   19.1720   0.5900  32.49    37.760     8.214   0.43   1.97  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    8.6590   0.5911  14.65    37.828     8.217   0.95   4.37  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    8.7430   0.5899  14.82    37.752     8.113   0.93   4.32  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    8.9150   0.5898  15.11    37.748     8.264   0.93   4.23  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    8.8520   0.5771  15.34    36.936     7.953   0.90   4.17  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096   19.3040   0.5920  32.61    37.888     8.179   0.42   1.96  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096   19.5450   0.5947  32.86    38.064     8.242   0.42   1.95  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    9.0290   0.5908  15.28    37.812     8.254   0.91   4.19  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    8.7220   0.5758  15.15    36.848     8.296   0.95   4.22  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    8.9120   0.5999  14.86    38.392     8.221   0.92   4.31  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096   19.0000   0.5946  31.95    38.056     8.213   0.43   2.00  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+ 4096    9.1580   0.5959  15.37    38.140     8.303   0.91   4.16  0 0 0 0 0 - - composite MR:composite SQFT3:composite
+# complete Miller-Rabin decision of 64 rounds on the first 5 inputs: measured / (64 x mr1) mean 0.2492 min 0.2428 max 0.2531
+# load after: { 4.83 4.45 3.46 }

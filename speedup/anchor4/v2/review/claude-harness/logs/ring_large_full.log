@@ -1,0 +1,62 @@
+test_ring large composites: 5.2 s
+  decisions run through a4_decide: 8970; random rounds not reached: 5781; plans tested: 265
+    plans with 1-word modulus                        31
+    plans with 2-word modulus                       216
+    plans with 3-word modulus                        18
+    plans with J2 (condition 3+)                     56
+    plans with J2 with s =  2, 2-word modulus         3
+    plans with J2 with s =  3, 1-word modulus         4
+    plans with J2 with s =  3, 2-word modulus        19
+    plans with J2 with s =  3, 3-word modulus         1
+    plans with J2 with s =  4, 2-word modulus         9
+    plans with J2 with s =  4, 3-word modulus         1
+    plans with J2 with s =  5, 2-word modulus         4
+    plans with J2 with s =  5, 3-word modulus         2
+    plans with J2 with s =  6, 2-word modulus         3
+    plans with J2 with s =  8, 3-word modulus         2
+    plans with J2 with s =  9, 2-word modulus         4
+    plans with J2 with s = 16, 2-word modulus         4
+    plans with anchor at a truncated level           27
+    plans with full odd scalar anchor               250
+    plans with learning                              33
+    plans with partial scalar anchor                142
+    plans with scalar baby-step anchor              113
+    p(10(p-1)+1), 85 bits                        9
+    p(2p-1), 121 bits                           10
+    p(2p-1), 126 bits                           18
+    p(2p-1), 60 bits                            11
+    p(2p-1), 63 bits                            12
+    p(2p-1), 65 bits                            11
+    p(2p-1), 67 bits                            15
+    p(2p-1), 69 bits                            16
+    p(2p-1), 73 bits                            18
+    p(2p-1), 80 bits                            20
+    p(2p-1), 89 bits                             9
+    p(2p-1), 90 bits                            10
+    p(2p-1), 91 bits                            44
+    p(4(p-1)+1), 77 bits                        15
+    p(6(p-1)+1), 82 bits                         6
+    r(2r-1)(4r-3), 122 bits                      6
+    r(2r-1)(4r-3), 133 bits                      3
+    r(2r-1)(4r-3), 134 bits                      6
+    r(2r-1)(4r-3), 137 bits                      3
+    r(2r-1)(4r-3), 138 bits                      6
+    r(2r-1)(4r-3), 61 bits                       8
+    r(2r-1)(4r-3), 87 bits                       3
+    r(2r-1)(4r-3), 92 bits                       6
+  ring witnesses: 100388, of which 91919 units with norm symbol -1 (definition accepts 23526, rejects 68393)
+    definition: (norm symbol +0) nonunit                  265
+    definition: (norm symbol +1) frobenius               1274
+    definition: (norm symbol +1) scalar                  6930
+    definition: frobenius                                1246
+    definition: joint                                    4247
+    definition: ok                                      23526
+    definition: ok, scalar partial anchor at height 0    14966
+    definition: ok, scalar partial anchor at height >= 1     1369
+    definition: scalar                                  62900
+    definition: scalar round ok, partial anchor at height 0    13086
+    definition: scalar round ok, partial anchor at height >= 1     1210
+  scalar bases: 73290 (definition accepts 17483, rejects 55807); scalar rounds with a learnt root: 10 plans
+  plans whose tables differ from the definitions: 0
+  disagreements: 0
+python3 test_ring.py large full 4  18.19s user 0.51s system 353% cpu 5.293 total

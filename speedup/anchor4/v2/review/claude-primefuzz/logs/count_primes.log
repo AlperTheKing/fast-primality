@@ -1,0 +1,5 @@
+primes 3..400 (77) in 13 option sets x 2 targets, and every admissible base for primes below 110 in 6 option sets
+result: {'plans counted': 6660, 'scalar bases enumerated': 735252, 'ring elements enumerated': 135074880}
+plans with: {'partial anchor': 426, '2-part doubled': 206, 'learning': 245, 'learnt roots': 245, 'torus anchors': 2949, 'ladder': 1155, 'ring chain first': 887}
+wall 35.9s
+violations: 0

@@ -1,0 +1,48 @@
+MPN-SHIM BOUNDS in mpn_copyi: written operand 0x603000000fa0 of 5 limbs reaches the poisoned byte 0x603000000fc0
+=================================================================
+==8829==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x603000000fc0 at pc 0x000100a8cc38 bp 0x00016f372670 sp 0x00016f372668
+READ of size 1 at 0x603000000fc0 thread T0
+    #0 0x000100a8cc34 in shim_region mpn_shim.h:59
+    #1 0x000100a8cc34 in shim_copyi mpn_shim.h:166
+    #2 0x000100a8cc34 in main demo_gmp_asan.c:19
+    #3 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+0x603000000fc0 is located 0 bytes after 32-byte region [0x603000000fa0,0x603000000fc0)
+allocated by thread T0 here:
+    #0 0x000101319274 in malloc+0x78 (libclang_rt.asan_osx_dynamic.dylib:arm64e+0x41274)
+    #1 0x000100a8ca58 in main demo_gmp_asan.c:18
+    #2 0x000186e94d78 in start+0x19f8 (dyld:arm64e+0x31d78)
+
+SUMMARY: AddressSanitizer: heap-buffer-overflow mpn_shim.h:59 in shim_region
+Shadow bytes around the buggy address:
+  0x603000000d00: 00 00 00 00 fa fa 00 00 00 00 fa fa 00 00 00 00
+  0x603000000d80: fa fa 00 00 00 00 fa fa 00 00 00 00 fa fa 00 00
+  0x603000000e00: 00 00 fa fa 00 00 00 00 fa fa 00 00 00 00 fa fa
+  0x603000000e80: 00 00 00 00 fa fa 00 00 00 00 fa fa 00 00 00 00
+  0x603000000f00: fa fa 00 00 00 00 fa fa 00 00 00 00 fa fa 00 00
+=>0x603000000f80: 00 00 fa fa 00 00 00 00[fa]fa fa fa fa fa fa fa
+  0x603000001000: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x603000001080: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x603000001100: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x603000001180: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x603000001200: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==8829==ABORTING

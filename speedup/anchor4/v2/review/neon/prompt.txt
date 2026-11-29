@@ -1,0 +1,18 @@
+You are an independent referee. Review a mathematical note and check that a C program implements the conditions the note states. Work only inside the current directory tree (speedup/anchor4/v2 and its parent); write your report to the file review/neon/REPORT.md and nothing else.
+
+Files:
+- PROOF-v2.md: the note under review (version 2 of a probabilistic primality test with a certified one-sided error bound)
+- ../PROOF.md: the note of version 1; its Lemmas 1-4 and its Theorem are taken as given
+- a4v2.c: the program
+
+Tasks.
+1. Referee PROOF-v2.md, Sections 3 to 8. For every claim decide: correct and proved / correct but the proof has a gap (state it and how to close it) / wrong (give a concrete numerical counterexample). Check in particular:
+   - Lemma C: the count A = q^j + phi(q^j) * sum_{l=1}^{b-j} q^(w l) and the inequality A/|S| <= q^(j(1-w)); try to break it by brute force on small abelian groups (products of cyclic q-groups of different orders, every cyclic subgroup Gamma of order q^j with injective projections).
+   - Lemma 2' and Lemma 3' (first part): surjectivity of the projection maps onto the Sylow subgroups S_i, S_i', independence across primes, and the divisibility needed for the second bound.
+   - Section 6: G has order 2^(s+1); the count for condition 3+; the identity N(W)^f N(z)^((f-1)/2) U = z^m and whether the program's test (first coordinate of U is zero, scalar in <g>) is equivalent to condition 3+ for z in H. Try to break the count by brute force on small n = 1 mod 4 (enumerate all z in (Z/n)[X]/(X^2-a)).
+   - Section 7: the Proposition with the adaptive branch; is min(e0, e1) a valid exponent?
+   - Section 4: the ladder identities and the formula for beta.
+2. Conformance: compare a4v2.c with the note (functions lifted_scalar, lifted_torus, setup_joint_root, joint_member, select_learning_axis, learned_order, ring_accept, scalar_accept, ring_credit, and the part of a4_decide from "scalar anchors" to the scalar rounds). Report every place where the program accepts something the note does not cover, credits more than the note proves, or could reject a prime.
+3. You may write and run small Python scripts for brute-force checks; keep them in review/neon/.
+
+Report format: a table (claim or code item -> status), then details only for gaps, errors and discrepancies. Be specific and brief.

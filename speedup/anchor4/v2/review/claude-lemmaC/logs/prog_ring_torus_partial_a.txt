@@ -1,0 +1,9 @@
+candidate moduli below 0: 0;  fixed ring elements t = 1..0
+plans reaching the random rounds: 0;  distinct (n, sa, ta) with a torus anchor of partial order: 0;  with only scalar ones: 0
+ok  n=125 fac=[(5, 3)] c=2 a=57 t=37 sa=2^2 ta=3^1~1 D=12 J2=0 |H|=24 racc=12 exact=12 b-j: scalar -1 torus 0
+ok  n=485 fac=[(5, 1), (97, 1)] c=2 a=22 t=8 sa=2^2 ta=3^1~4 D=12 J2=0 |H|=576 racc=24 exact=24 b-j: scalar -1 torus 0
+ok  n=611 fac=[(13, 1), (47, 1)] c=-1 a=610 t=33 sa=2^1 ta=2^2.3^1~1 D=12 J2=0 |H|=144 racc=0 exact=0 b-j: scalar -1 torus 0
+ok  n=1469 fac=[(13, 1), (113, 1)] c=2 a=437 t=10 sa=2^2 ta=7^1~1 D=28 J2=0 |H|=3136 racc=56 exact=56 b-j: scalar -1 torus 0
+ok  n=2231 fac=[(23, 1), (97, 1)] c=-1 a=2230 t=21 sa=2^1 ta=2^3.3^1~1 D=24 J2=0 |H|=2304 racc=48 exact=48 b-j: scalar -1 torus 0
+counted: torus~ racc=0: 1, torus~ racc>0: 4
+violations: 0

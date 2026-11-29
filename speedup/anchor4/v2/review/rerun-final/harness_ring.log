@@ -1,0 +1,152 @@
+small: 4398 (n, a) with (a/n) = -1 and a^((n-1)/2) = -1, n < 120000, a <= 400
+test_ring small composites: 15.3 s
+  decisions run through a4_decide: 13194; random rounds not reached: 8853; plans tested: 3025
+    plans with 1-word modulus                      3025
+    plans with J2 (condition 3+)                    391
+    plans with J2 with s =  2, 1-word modulus        11
+    plans with J2 with s =  3, 1-word modulus       182
+    plans with J2 with s =  4, 1-word modulus       129
+    plans with J2 with s =  5, 1-word modulus        55
+    plans with J2 with s =  6, 1-word modulus        14
+    plans with full odd scalar anchor              2017
+    plans with learning                             591
+    plans with partial scalar anchor                817
+    plans with scalar baby-step anchor               24
+    plans with torus anchors                         77
+    all of H                                   572
+    all of H: counts compared with target/a4v2 count    18
+    all of R                                   173
+    all of R: counts compared with target/a4v2 count   173
+    sample                                      80
+    sample of H                               2200
+  ring witnesses: 4999288, of which 1759331 units with norm symbol -1 (definition accepts 499675, rejects 1259656)
+    definition: (norm symbol +0) nonunit                12986
+    definition: (norm symbol +1) frobenius             191781
+    definition: (norm symbol +1) scalar               3035190
+    definition: frobenius                              194227
+    definition: joint                                    4559
+    definition: ok                                     499675
+    definition: ok, scalar partial anchor at height 0    21828
+    definition: ok, scalar partial anchor at height >= 1    24523
+    definition: scalar                                1060605
+    definition: scalar round ok, partial anchor at height 0    53326
+    definition: scalar round ok, partial anchor at height >= 1     1765
+    definition: torus                                     265
+  scalar bases: 2778476 (definition accepts 243806, rejects 2534670); scalar rounds with a learnt root: 18 plans
+  plans whose tables differ from the definitions: 0
+  disagreements: 0
+hunt: 27 (n, a) below 3000000 that can carry a torus anchor of partial order
+test_ring composites with a torus anchor of partial order (fixed element varied with -t): 1.7 s
+  decisions run through a4_decide: 2808; random rounds not reached: 2794; plans tested: 7
+    plans with 1-word modulus                         7
+    plans with partial torus anchor                   7
+    plans with torus anchors                          7
+    all of H                                     2
+    all of R                                     4
+    sample                                       1
+  ring witnesses: 64128, of which 30808 units with norm symbol -1 (definition accepts 96, rejects 30712)
+    definition: (norm symbol +0) nonunit                 2510
+    definition: (norm symbol +1) frobenius              30184
+    definition: (norm symbol +1) scalar                   626
+    definition: frobenius                               30184
+    definition: ok                                         96
+    definition: ok, torus partial anchor at height 0       96
+    definition: scalar                                    432
+    definition: torus                                      96
+  scalar bases: 1505 (definition accepts 80, rejects 1425); scalar rounds with a learnt root: 0 plans
+  plans whose tables differ from the definitions: 0
+  disagreements: 0
+test_ring primes: 1.4 s
+  decisions run through a4_decide: 360; random rounds not reached: 0; plans tested: 120
+    plans with 1-word modulus                        32
+    plans with 2-word modulus                        56
+    plans with 3-word modulus                        28
+    plans with 4-word modulus                         4
+    plans with J2 (condition 3+)                     29
+    plans with J2 with s =  2, 1-word modulus         1
+    plans with J2 with s =  3, 1-word modulus         4
+    plans with J2 with s =  4, 1-word modulus         4
+    plans with J2 with s =  5, 3-word modulus         4
+    plans with J2 with s =  6, 2-word modulus         4
+    plans with J2 with s = 10, 3-word modulus         4
+    plans with J2 with s = 12, 2-word modulus         4
+    plans with J2 with s = 16, 2-word modulus         4
+    plans with full odd scalar anchor               117
+    plans with learning                               6
+    plans with partial scalar anchor                 77
+    plans with partial torus anchor                  21
+    plans with scalar baby-step anchor               55
+    plans with torus anchors                         52
+    plans with torus baby-step anchor                 9
+  ring witnesses: 18480, of which 9253 units with norm symbol -1 (definition accepts 9253, rejects 0)
+    definition: (norm symbol +1) scalar                  9227
+    definition: ok                                       9253
+    definition: ok, scalar partial anchor at height 0     1708
+    definition: ok, scalar partial anchor at height >= 1     4370
+    definition: ok, torus partial anchor at height 0      376
+    definition: ok, torus partial anchor at height >= 1     1325
+    definition: scalar round ok, partial anchor at height 0     1094
+    definition: scalar round ok, partial anchor at height >= 1     3056
+  scalar bases: 6600 (definition accepts 6600, rejects 0); scalar rounds with a learnt root: 12 plans
+  plans whose tables differ from the definitions: 0
+  disagreements: 0
+test_ring large composites: 5.3 s
+  decisions run through a4_decide: 8970; random rounds not reached: 5781; plans tested: 265
+    plans with 1-word modulus                        31
+    plans with 2-word modulus                       216
+    plans with 3-word modulus                        18
+    plans with J2 (condition 3+)                     56
+    plans with J2 with s =  2, 2-word modulus         3
+    plans with J2 with s =  3, 1-word modulus         4
+    plans with J2 with s =  3, 2-word modulus        19
+    plans with J2 with s =  3, 3-word modulus         1
+    plans with J2 with s =  4, 2-word modulus         9
+    plans with J2 with s =  4, 3-word modulus         1
+    plans with J2 with s =  5, 2-word modulus         4
+    plans with J2 with s =  5, 3-word modulus         2
+    plans with J2 with s =  6, 2-word modulus         3
+    plans with J2 with s =  8, 3-word modulus         2
+    plans with J2 with s =  9, 2-word modulus         4
+    plans with J2 with s = 16, 2-word modulus         4
+    plans with full odd scalar anchor               250
+    plans with learning                              33
+    plans with partial scalar anchor                142
+    plans with scalar baby-step anchor              113
+    p(10(p-1)+1), 85 bits                        9
+    p(2p-1), 121 bits                           10
+    p(2p-1), 126 bits                           18
+    p(2p-1), 60 bits                            11
+    p(2p-1), 63 bits                            12
+    p(2p-1), 65 bits                            11
+    p(2p-1), 67 bits                            15
+    p(2p-1), 69 bits                            16
+    p(2p-1), 73 bits                            18
+    p(2p-1), 80 bits                            20
+    p(2p-1), 89 bits                             9
+    p(2p-1), 90 bits                            10
+    p(2p-1), 91 bits                            44
+    p(4(p-1)+1), 77 bits                        15
+    p(6(p-1)+1), 82 bits                         6
+    r(2r-1)(4r-3), 122 bits                      6
+    r(2r-1)(4r-3), 133 bits                      3
+    r(2r-1)(4r-3), 134 bits                      6
+    r(2r-1)(4r-3), 137 bits                      3
+    r(2r-1)(4r-3), 138 bits                      6
+    r(2r-1)(4r-3), 61 bits                       8
+    r(2r-1)(4r-3), 87 bits                       3
+    r(2r-1)(4r-3), 92 bits                       6
+  ring witnesses: 100388, of which 91919 units with norm symbol -1 (definition accepts 23526, rejects 68393)
+    definition: (norm symbol +0) nonunit                  265
+    definition: (norm symbol +1) frobenius               1274
+    definition: (norm symbol +1) scalar                  6930
+    definition: frobenius                                1246
+    definition: joint                                    4247
+    definition: ok                                      23526
+    definition: ok, scalar partial anchor at height 0    14966
+    definition: ok, scalar partial anchor at height >= 1     1369
+    definition: scalar                                  62900
+    definition: scalar round ok, partial anchor at height 0    13086
+    definition: scalar round ok, partial anchor at height >= 1     1210
+  scalar bases: 73290 (definition accepts 17483, rejects 55807); scalar rounds with a learnt root: 10 plans
+  plans whose tables differ from the definitions: 0
+  disagreements: 0

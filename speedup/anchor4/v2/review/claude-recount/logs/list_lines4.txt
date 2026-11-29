@@ -1,0 +1,2 @@
+n=2627 bits=12 a=2626 c=-1 t=168 chain=2 ladder=1 sa=2^1 ta=2^2.3^1~1 D=12 dm=2 em=2 dp=12 ep=36 J2=0 ring=1 scalar=3 q=0 fewer=3 exponent=12 units=4222 neg=1375 zero=194 frob=1296 racc=0 racc2=0 sacc=2 lacq=0 lnot=0 lrej=0 overflow=0 roots=- B=64 opts=-J set=LIST k=12
+n=2627 bits=12 a=2626 c=-1 t=172 chain=2 ladder=1 sa=2^1 ta=2^2.3^1~1 D=12 dm=2 em=2 dp=12 ep=36 J2=0 ring=1 scalar=3 q=0 fewer=3 exponent=12 units=4222 neg=1375 zero=194 frob=1296 racc=0 racc2=0 sacc=2 lacq=0 lnot=0 lrej=0 overflow=0 roots=- B=64 opts=-J set=LIST k=12

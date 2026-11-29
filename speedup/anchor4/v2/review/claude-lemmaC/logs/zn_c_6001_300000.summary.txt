@@ -1,0 +1,42 @@
+bases_tested                     9842731358
+cases                            62110
+cases_bminus_j_0                 59718
+cases_bminus_j_1                 2254
+cases_bminus_j_2                 126
+cases_bminus_j_3                 12
+cases_eq_lemmaC                  57458
+cases_full                       46756
+cases_nonsquarefree              3306
+cases_omega_1                    18
+cases_omega_2                    51736
+cases_omega_3                    10060
+cases_omega_4                    296
+cases_omega_ge3_partial          3176
+cases_partial                    15354
+cases_partial_fullexists         1706
+cases_partial_nofull             13648
+cases_partial_unequal_b          2282
+cases_unequal_b                  2282
+composites                       121551
+composites_with_anchor           15177
+lvl_cases                        48462
+pair_cases                       10643
+pair_cases_lifted_lifted         10403
+pair_cases_partial_involved      4731
+triples_nqj                      293488
+triples_with_anchor              16789
+two_cases                        62110
+two_cases_anchor2_exists         36380
+X lines: 0
+zn_c_6001_300000.part0.txt: max v = 7, max j = 4 over the cases
+zn_c_6001_300000.part0.txt: tightest count*q^(j(Omega-1))/(n-1) = 0.753138 at n=172081 q=3 j=1
+zn_c_6001_300000.part0.txt: tightest with the anchor at 2 (level 1): count*(2q^j)^(Omega-1)/(n-1) = 0.497778 at n=226801 q=3 j=1
+zn_c_6001_300000.part1.txt: max v = 8, max j = 4 over the cases
+zn_c_6001_300000.part1.txt: tightest count*q^(j(Omega-1))/(n-1) = 0.497959 at n=269011 q=3 j=1
+zn_c_6001_300000.part1.txt: tightest with the anchor at 2 (level 1): count*(2q^j)^(Omega-1)/(n-1) = 0.950014 at n=205379 q=29 j=1
+zn_c_6001_300000.part2.txt: max v = 10, max j = 4 over the cases
+zn_c_6001_300000.part2.txt: tightest count*q^(j(Omega-1))/(n-1) = 0.496732 at n=104653 q=3 j=1
+zn_c_6001_300000.part2.txt: tightest with the anchor at 2 (level 1): count*(2q^j)^(Omega-1)/(n-1) = 0.496732 at n=104653 q=3 j=1
+zn_c_6001_300000.part3.txt: max v = 8, max j = 4 over the cases
+zn_c_6001_300000.part3.txt: tightest count*q^(j(Omega-1))/(n-1) = 0.498024 at n=286903 q=3 j=3
+zn_c_6001_300000.part3.txt: tightest with the anchor at 2 (level 1): count*(2q^j)^(Omega-1)/(n-1) = 0.937528 at n=103823 q=23 j=1

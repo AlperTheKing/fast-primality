@@ -1,0 +1,1 @@
+python3 gen_giants.py > logs/gen_G.log 2>&1  27.20s user 0.09s system 99% cpu 27.384 total

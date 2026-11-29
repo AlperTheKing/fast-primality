@@ -1,0 +1,52 @@
+moduli selected in [9, 6000): 2179
+plans with an anchor of partial order: 47 distinct (modulus, sa); counted: 47
+ok  n=703 fac=[(19, 1), (37, 1)] a=27 sa=2^1.3^1~2 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=1387 fac=[(19, 1), (73, 1)] a=65 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=2071 fac=[(19, 1), (109, 1)] a=46 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=2701 fac=[(37, 1), (73, 1)] a=97 sa=2^2.3^1~2 dm=12 sacc=84 predicted=84 max(b-j)=1
+ok  n=3439 fac=[(19, 1), (181, 1)] a=411 sa=2^1.3^1~1 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=4699 fac=[(37, 1), (127, 1)] a=1417 sa=2^1.3^1~3 dm=6 sacc=42 predicted=42 max(b-j)=1
+ok  n=91 fac=[(7, 1), (13, 1)] a=10 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=343 fac=[(7, 3)] a=19 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=451 fac=[(11, 1), (41, 1)] a=72 sa=2^1.5^1~1 dm=10 sacc=10 predicted=10 max(b-j)=0
+ok  n=559 fac=[(13, 1), (43, 1)] a=166 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=703 fac=[(19, 1), (37, 1)] a=3 sa=2^1.3^2~1 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=1027 fac=[(13, 1), (79, 1)] a=56 sa=2^1.3^1~2 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=1099 fac=[(7, 1), (157, 1)] a=145 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=1261 fac=[(13, 1), (97, 1)] a=6 sa=2^2.3^1~1 dm=12 sacc=12 predicted=12 max(b-j)=0
+ok  n=1351 fac=[(7, 1), (193, 1)] a=278 sa=2^1.3^1~2 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=1603 fac=[(7, 1), (229, 1)] a=593 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=1891 fac=[(31, 1), (61, 1)] a=502 sa=2^1.3^1~2 dm=6 sacc=150 predicted=150 max(b-j)=0
+ok  n=1891 fac=[(31, 1), (61, 1)] a=65 sa=2^1.3^1~2.5^1 dm=30 sacc=30 predicted=30 max(b-j)=0
+ok  n=1963 fac=[(13, 1), (151, 1)] a=270 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=2059 fac=[(29, 1), (71, 1)] a=34 sa=2^1.7^1~2 dm=14 sacc=14 predicted=14 max(b-j)=0
+ok  n=2107 fac=[(7, 2), (43, 1)] a=80 sa=2^1.3^1~3 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=2197 fac=[(13, 3)] a=418 sa=2^2.3^1~1 dm=12 sacc=12 predicted=12 max(b-j)=0
+ok  n=2359 fac=[(7, 1), (337, 1)] a=129 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=2501 fac=[(41, 1), (61, 1)] a=8 sa=2^2.5^1~3 dm=20 sacc=20 predicted=20 max(b-j)=0
+ok  n=2611 fac=[(7, 1), (373, 1)] a=89 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=2651 fac=[(11, 1), (241, 1)] a=150 sa=2^1.5^1~1 dm=10 sacc=10 predicted=10 max(b-j)=0
+ok  n=2701 fac=[(37, 1), (73, 1)] a=19 sa=2^2.3^2~1 dm=36 sacc=36 predicted=36 max(b-j)=0
+ok  n=2863 fac=[(7, 1), (409, 1)] a=54 sa=2^1.3^1~2 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=2899 fac=[(13, 1), (223, 1)] a=407 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=3007 fac=[(31, 1), (97, 1)] a=812 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=3133 fac=[(13, 1), (241, 1)] a=245 sa=2^2.3^1~2 dm=12 sacc=12 predicted=12 max(b-j)=0
+ok  n=3367 fac=[(7, 1), (13, 1), (37, 1)] a=101 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=3751 fac=[(11, 2), (31, 1)] a=215 sa=2^1.5^1~3 dm=10 sacc=30 predicted=30 max(b-j)=0
+ok  n=3871 fac=[(7, 2), (79, 1)] a=656 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=4069 fac=[(13, 1), (313, 1)] a=54 sa=2^2.3^1~1 dm=12 sacc=12 predicted=12 max(b-j)=0
+ok  n=4087 fac=[(61, 1), (67, 1)] a=231 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=4123 fac=[(7, 1), (19, 1), (31, 1)] a=502 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=4303 fac=[(13, 1), (331, 1)] a=1356 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=4627 fac=[(7, 1), (661, 1)] a=297 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=4699 fac=[(37, 1), (127, 1)] a=28 sa=2^1.3^2~2 dm=18 sacc=18 predicted=18 max(b-j)=0
+ok  n=4771 fac=[(13, 1), (367, 1)] a=1018 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=5131 fac=[(7, 1), (733, 1)] a=1041 sa=2^1.3^1~2 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=5239 fac=[(13, 2), (31, 1)] a=192 sa=2^1.3^1~2 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=5383 fac=[(7, 1), (769, 1)] a=409 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=5707 fac=[(13, 1), (439, 1)] a=1050 sa=2^1.3^1~1 dm=6 sacc=6 predicted=6 max(b-j)=0
+ok  n=5941 fac=[(13, 1), (457, 1)] a=475 sa=2^2.3^1~2 dm=12 sacc=12 predicted=12 max(b-j)=0
+ok  n=5951 fac=[(11, 1), (541, 1)] a=854 sa=2^1.5^1~1 dm=10 sacc=10 predicted=10 max(b-j)=0
+counted plans by max(b-j) over their partial anchors: 0:41 1:6
+plans with sacc * d^(w-1) == |L| (bound of Lemma 2' attained on L): 39
+violations: 0

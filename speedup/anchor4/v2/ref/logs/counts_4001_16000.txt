@@ -1,0 +1,26 @@
+moduli: 4657 odd composite non-squares in [4001, 16000); option sets 17; targets [12]
+probe: 8514671 (modulus, base, options, target) cases, 555 distinct plans reach the random rounds
+counted: 4 plans (all below 0; above it at most 40 per refinement, two bases per plan; 0 special plans)
+  with a non-empty set of accepted ring elements: 3;  with a learnt root: 2
+  lifted       plans      0   ring acceptance non-empty      0
+  doubled      plans      0   ring acceptance non-empty      0
+  learning     plans      2   ring acceptance non-empty      2
+  learnable    plans      2   ring acceptance non-empty      2
+  torus        plans      2   ring acceptance non-empty      1
+  torus_lifted plans      0   ring acceptance non-empty      0
+  ladder       plans      2   ring acceptance non-empty      1
+  joint_chain  plans      0   ring acceptance non-empty      0
+  none         plans      0   ring acceptance non-empty      0
+largest scalar round: accepted * d^(Om-1) / (n-1)    12/49        = 0.244898  at (14701, [(61, 1), (241, 1)], '216', '2^2', '-', 'D=4', 'J2=0', 'q=3')
+largest ring round: accepted * D^(Om-1) / |S|        144/168197   = 0.000856  at (9809, [(17, 1), (577, 1)], '71', '2^4', '3^2', 'D=144', 'J2=0', 'q=0')
+largest ring round: 2 * accepted * D^(w-1) / |H|     1            = 1.000000  at (14701, [(61, 1), (241, 1)], '216', '2^2', '-', 'D=4', 'J2=0', 'q=3')
+largest whole test: Pr * 2^e                         16384/168197 = 0.097410  at (9809, [(17, 1), (577, 1)], '71', '2^4', '3^2', 'D=144', 'J2=0', 'q=0')
+exits before the random rounds (all bases, all option sets):
+    5606427  composite: fixed base fails Euler
+    1258940  composite: factor from the fixed ring element
+    1051300  skipped: the forced ring element is not admissible
+     589817  composite: fixed ring element fails Frobenius
+       3946  composite: order of the fixed base differs among the prime factors
+        919  composite: fixed torus element fails Euler
+        490  composite: fixed torus element fails u^(n+1) = 1
+violations: 0

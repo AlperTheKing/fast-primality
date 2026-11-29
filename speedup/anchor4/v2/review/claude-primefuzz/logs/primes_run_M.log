@@ -1,0 +1,475 @@
+binary: ../../../../../../speedup/anchor4/v2/review/claude-primefuzz/a4v2
+primes: 438 distinct inputs (438 lines), option runs: 304, decisions: 22688, wall 4.2s, 4 processes at a time
+decisions per size class: {'large': 20640, 'small': 2048}
+runs per class: {'large': 48, 'small': 256, 'giant_mr': 9, 'giant': 15}
+least (printed exponent - k) per (class, k): {"('large', 128)": 0, "('large', 256)": 0, "('small', 20)": 0, "('small', 64)": 0, "('small', 128)": 0, "('small', 256)": 0}
+
+shape  primes  decisions  failures
+a         160       9344         0
+b          31       1488         0
+c          31       1488         0
+d         128       6144         0
+f           8        384         0
+h           6        288         0
+i          14        672         0
+j          42       2016         0
+k          18        864         0
+
+features of the decisions (all shapes):
+  anchored                                          22528
+  chain=scalar                                      13315
+  torus anchors                                      8932
+  chain=scalar+ladder                                4296
+  chain=ring                                         2564
+  chain=scalar+torus                                 2353
+  lifted scalar                                      1462
+  2-part doubled                                      848
+  learning planned                                    629
+  lifted torus                                        576
+  learning acquired                                   482
+  fallback:sqft3                                      160
+
+features per shape letter:
+  a: anchored=9272, chain=scalar=5514, torus anchors=3715, chain=scalar+ladder=1731, chain=ring=1057, chain=scalar+torus=970, lifted scalar=671, 2-part doubled=474, lifted torus=251, learning planned=250, learning acquired=181, fallback:sqft3=72
+  b: anchored=1488, chain=scalar=1106, torus anchors=349, chain=scalar+ladder=145, lifted scalar=139, chain=ring=121, chain=scalar+torus=116, 2-part doubled=48, learning planned=26, learning acquired=17
+  c: anchored=1472, torus anchors=880, chain=scalar=590, chain=scalar+ladder=459, chain=ring=223, chain=scalar+torus=200, lifted scalar=52, lifted torus=38, learning planned=35, learning acquired=21, fallback:sqft3=16, 2-part doubled=2
+  d: anchored=6120, chain=scalar=3669, torus anchors=2317, chain=scalar+ladder=1134, chain=ring=688, chain=scalar+torus=629, lifted scalar=311, 2-part doubled=198, lifted torus=92, learning planned=87, learning acquired=69, fallback:sqft3=24
+  f: anchored=338, chain=scalar=193, torus anchors=140, chain=scalar+ladder=74, fallback:sqft3=46, learning planned=41, lifted torus=38, chain=ring=37, chain=scalar+torus=34, learning acquired=27, 2-part doubled=16
+  h: anchored=286, chain=scalar=211, torus anchors=62, lifted scalar=39, chain=scalar+ladder=33, chain=scalar+torus=22, chain=ring=20, 2-part doubled=6, fallback:sqft3=2
+  i: anchored=672, chain=scalar=340, torus anchors=319, chain=scalar+ladder=170, chain=ring=81, chain=scalar+torus=81, 2-part doubled=24
+  j: anchored=2016, chain=scalar=1169, torus anchors=832, chain=scalar+ladder=389, chain=ring=246, chain=scalar+torus=212, lifted scalar=207, lifted torus=119, 2-part doubled=48, learning planned=17, learning acquired=16
+  k: anchored=864, chain=scalar=523, torus anchors=318, learning planned=173, chain=scalar+ladder=161, learning acquired=151, chain=ring=91, chain=scalar+torus=89, lifted scalar=43, lifted torus=38, 2-part doubled=32
+
+per tag (primes decisions failures):
+  a:random size,bits=1006                                                    1       48    0
+  a:random size,bits=1009                                                    1       48    0
+  a:random size,bits=1014                                                    1       48    0
+  a:random size,bits=1016                                                    1       48    0
+  a:random size,bits=1019                                                    1       48    0
+  a:random size,bits=1021                                                    2       96    0
+  a:random size,bits=142                                                     1      256    0
+  a:random size,bits=144                                                     1      256    0
+  a:random size,bits=152                                                     1      256    0
+  a:random size,bits=154                                                     1      256    0
+  a:random size,bits=173                                                     1      256    0
+  a:random size,bits=184                                                     2      512    0
+  a:random size,bits=189                                                     1      256    0
+  a:random size,bits=202                                                     1       48    0
+  a:random size,bits=204                                                     2       96    0
+  a:random size,bits=210                                                     1       48    0
+  a:random size,bits=212                                                     1       48    0
+  a:random size,bits=221                                                     1       48    0
+  a:random size,bits=232                                                     1       48    0
+  a:random size,bits=234                                                     1       48    0
+  a:random size,bits=246                                                     1       48    0
+  a:random size,bits=248                                                     1       48    0
+  a:random size,bits=249                                                     1       48    0
+  a:random size,bits=262                                                     1       48    0
+  a:random size,bits=265                                                     1       48    0
+  a:random size,bits=266                                                     2       96    0
+  a:random size,bits=269                                                     1       48    0
+  a:random size,bits=274                                                     1       48    0
+  a:random size,bits=278                                                     1       48    0
+  a:random size,bits=286                                                     1       48    0
+  a:random size,bits=288                                                     1       48    0
+  a:random size,bits=299                                                     1       48    0
+  a:random size,bits=302                                                     1       48    0
+  a:random size,bits=321                                                     1       48    0
+  a:random size,bits=324                                                     1       48    0
+  a:random size,bits=327                                                     1       48    0
+  a:random size,bits=340                                                     1       48    0
+  a:random size,bits=358                                                     2       96    0
+  a:random size,bits=360                                                     1       48    0
+  a:random size,bits=366                                                     2       96    0
+  a:random size,bits=369                                                     1       48    0
+  a:random size,bits=373                                                     1       48    0
+  a:random size,bits=374                                                     1       48    0
+  a:random size,bits=375                                                     1       48    0
+  a:random size,bits=381                                                     1       48    0
+  a:random size,bits=384                                                     1       48    0
+  a:random size,bits=385                                                     1       48    0
+  a:random size,bits=389                                                     1       48    0
+  a:random size,bits=394                                                     1       48    0
+  a:random size,bits=397                                                     1       48    0
+  a:random size,bits=418                                                     1       48    0
+  a:random size,bits=423                                                     1       48    0
+  a:random size,bits=444                                                     1       48    0
+  a:random size,bits=447                                                     1       48    0
+  a:random size,bits=470                                                     1       48    0
+  a:random size,bits=480                                                     1       48    0
+  a:random size,bits=481                                                     2       96    0
+  a:random size,bits=483                                                     1       48    0
+  a:random size,bits=533                                                     1       48    0
+  a:random size,bits=544                                                     1       48    0
+  a:random size,bits=545                                                     1       48    0
+  a:random size,bits=554                                                     1       48    0
+  a:random size,bits=561                                                     1       48    0
+  a:random size,bits=562                                                     1       48    0
+  a:random size,bits=565                                                     1       48    0
+  a:random size,bits=566                                                     1       48    0
+  a:random size,bits=587                                                     1       48    0
+  a:random size,bits=598                                                     1       48    0
+  a:random size,bits=599                                                     1       48    0
+  a:random size,bits=600                                                     1       48    0
+  a:random size,bits=603                                                     1       48    0
+  a:random size,bits=606                                                     1       48    0
+  a:random size,bits=610                                                     1       48    0
+  a:random size,bits=612                                                     1       48    0
+  a:random size,bits=617                                                     1       48    0
+  a:random size,bits=630                                                     1       48    0
+  a:random size,bits=632                                                     1       48    0
+  a:random size,bits=642                                                     1       48    0
+  a:random size,bits=644                                                     1       48    0
+  a:random size,bits=645                                                     1       48    0
+  a:random size,bits=655                                                     1       48    0
+  a:random size,bits=657                                                     1       48    0
+  a:random size,bits=661                                                     1       48    0
+  a:random size,bits=670                                                     1       48    0
+  a:random size,bits=679                                                     2       96    0
+  a:random size,bits=682                                                     1       48    0
+  a:random size,bits=694                                                     2       96    0
+  a:random size,bits=695                                                     1       48    0
+  a:random size,bits=704                                                     2       96    0
+  a:random size,bits=709                                                     1       48    0
+  a:random size,bits=716                                                     1       48    0
+  a:random size,bits=718                                                     1       48    0
+  a:random size,bits=720                                                     1       48    0
+  a:random size,bits=721                                                     1       48    0
+  a:random size,bits=727                                                     1       48    0
+  a:random size,bits=730                                                     2       96    0
+  a:random size,bits=749                                                     1       48    0
+  a:random size,bits=750                                                     1       48    0
+  a:random size,bits=751                                                     1       48    0
+  a:random size,bits=755                                                     1       48    0
+  a:random size,bits=757                                                     1       48    0
+  a:random size,bits=758                                                     1       48    0
+  a:random size,bits=763                                                     1       48    0
+  a:random size,bits=765                                                     1       48    0
+  a:random size,bits=767                                                     2       96    0
+  a:random size,bits=769                                                     1       48    0
+  a:random size,bits=772                                                     1       48    0
+  a:random size,bits=774                                                     1       48    0
+  a:random size,bits=775                                                     1       48    0
+  a:random size,bits=780                                                     1       48    0
+  a:random size,bits=782                                                     1       48    0
+  a:random size,bits=784                                                     1       48    0
+  a:random size,bits=789                                                     1       48    0
+  a:random size,bits=798                                                     1       48    0
+  a:random size,bits=804                                                     1       48    0
+  a:random size,bits=809                                                     1       48    0
+  a:random size,bits=820                                                     1       48    0
+  a:random size,bits=822                                                     1       48    0
+  a:random size,bits=827                                                     1       48    0
+  a:random size,bits=828                                                     1       48    0
+  a:random size,bits=839                                                     2       96    0
+  a:random size,bits=843                                                     2       96    0
+  a:random size,bits=849                                                     2       96    0
+  a:random size,bits=850                                                     1       48    0
+  a:random size,bits=851                                                     1       48    0
+  a:random size,bits=852                                                     1       48    0
+  a:random size,bits=870                                                     1       48    0
+  a:random size,bits=874                                                     2       96    0
+  a:random size,bits=876                                                     1       48    0
+  a:random size,bits=880                                                     1       48    0
+  a:random size,bits=882                                                     2       96    0
+  a:random size,bits=889                                                     1       48    0
+  a:random size,bits=890                                                     1       48    0
+  a:random size,bits=891                                                     1       48    0
+  a:random size,bits=907                                                     1       48    0
+  a:random size,bits=917                                                     1       48    0
+  a:random size,bits=920                                                     2       96    0
+  a:random size,bits=923                                                     1       48    0
+  a:random size,bits=938                                                     1       48    0
+  a:random size,bits=958                                                     1       48    0
+  a:random size,bits=963                                                     1       48    0
+  a:random size,bits=973                                                     1       48    0
+  b:k=1,bits=1024                                                            1       48    0
+  b:k=1,bits=512                                                             1       48    0
+  b:k=100,bits=1024                                                          1       48    0
+  b:k=100,bits=512                                                           1       48    0
+  b:k=1000,bits=1024                                                         1       48    0
+  b:k=15,bits=1024                                                           1       48    0
+  b:k=15,bits=512                                                            1       48    0
+  b:k=16,bits=1024                                                           1       48    0
+  b:k=16,bits=512                                                            1       48    0
+  b:k=17,bits=1024                                                           1       48    0
+  b:k=17,bits=512                                                            1       48    0
+  b:k=2,bits=1024                                                            1       48    0
+  b:k=2,bits=512                                                             1       48    0
+  b:k=200,bits=1024                                                          1       48    0
+  b:k=200,bits=512                                                           1       48    0
+  b:k=3,bits=1024                                                            1       48    0
+  b:k=3,bits=512                                                             1       48    0
+  b:k=300,bits=1024                                                          1       48    0
+  b:k=300,bits=512                                                           1       48    0
+  b:k=32,bits=1024                                                           1       48    0
+  b:k=32,bits=512                                                            1       48    0
+  b:k=500,bits=1024                                                          1       48    0
+  b:k=500,bits=512                                                           1       48    0
+  b:k=63,bits=1024                                                           1       48    0
+  b:k=63,bits=512                                                            1       48    0
+  b:k=64,bits=1024                                                           1       48    0
+  b:k=64,bits=512                                                            1       48    0
+  b:k=65,bits=1024                                                           1       48    0
+  b:k=65,bits=512                                                            1       48    0
+  b:k=8,bits=1024                                                            1       48    0
+  b:k=8,bits=512                                                             1       48    0
+  c:k=1,bits=1024                                                            1       48    0
+  c:k=1,bits=512                                                             1       48    0
+  c:k=100,bits=1024                                                          1       48    0
+  c:k=100,bits=512                                                           1       48    0
+  c:k=1000,bits=1024                                                         1       48    0
+  c:k=15,bits=1024                                                           1       48    0
+  c:k=15,bits=512                                                            1       48    0
+  c:k=16,bits=1024                                                           1       48    0
+  c:k=16,bits=512                                                            1       48    0
+  c:k=17,bits=1024                                                           1       48    0
+  c:k=17,bits=512                                                            1       48    0
+  c:k=2,bits=1024                                                            1       48    0
+  c:k=2,bits=512                                                             1       48    0
+  c:k=200,bits=1024                                                          1       48    0
+  c:k=200,bits=512                                                           1       48    0
+  c:k=3,bits=1024                                                            1       48    0
+  c:k=3,bits=512                                                             1       48    0
+  c:k=300,bits=1024                                                          1       48    0
+  c:k=300,bits=512                                                           1       48    0
+  c:k=32,bits=1024                                                           1       48    0
+  c:k=32,bits=512                                                            1       48    0
+  c:k=500,bits=1024                                                          1       48    0
+  c:k=500,bits=512                                                           1       48    0
+  c:k=63,bits=1024                                                           1       48    0
+  c:k=63,bits=512                                                            1       48    0
+  c:k=64,bits=1024                                                           1       48    0
+  c:k=64,bits=512                                                            1       48    0
+  c:k=65,bits=1024                                                           1       48    0
+  c:k=65,bits=512                                                            1       48    0
+  c:k=8,bits=1024                                                            1       48    0
+  c:k=8,bits=512                                                             1       48    0
+  d:10007^1|n+1,bits=1023                                                    1       48    0
+  d:10007^1|n+1,bits=511                                                     1       48    0
+  d:10007^1|n-1,bits=1023                                                    1       48    0
+  d:10007^1|n-1,bits=511                                                     1       48    0
+  d:10007^2|n+1,bits=1024                                                    1       48    0
+  d:10007^2|n+1,bits=512                                                     1       48    0
+  d:10007^2|n-1,bits=1024                                                    1       48    0
+  d:10007^2|n-1,bits=512                                                     1       48    0
+  d:101^3|n+1,bits=1024                                                      1       48    0
+  d:101^3|n+1,bits=512                                                       1       48    0
+  d:101^3|n-1,bits=1024                                                      1       48    0
+  d:101^3|n-1,bits=512                                                       1       48    0
+  d:1021^2|n+1,bits=1024                                                     1       48    0
+  d:1021^2|n+1,bits=512                                                      1       48    0
+  d:1021^2|n-1,bits=1024                                                     1       48    0
+  d:1021^2|n-1,bits=512                                                      1       48    0
+  d:11^18|n+1,bits=1023                                                      1       48    0
+  d:11^18|n+1,bits=512                                                       1       48    0
+  d:11^18|n-1,bits=1023                                                      1       48    0
+  d:11^18|n-1,bits=511                                                       1       48    0
+  d:11^5|n+1,bits=1024                                                       1       48    0
+  d:11^5|n+1,bits=512                                                        1       48    0
+  d:11^5|n-1,bits=1023                                                       1       48    0
+  d:11^5|n-1,bits=511                                                        1       48    0
+  d:11^6|n+1,bits=1024                                                       1       48    0
+  d:11^6|n+1,bits=512                                                        1       48    0
+  d:11^6|n-1,bits=1024                                                       1       48    0
+  d:11^6|n-1,bits=512                                                        1       48    0
+  d:13^17|n+1,bits=1023                                                      1       48    0
+  d:13^17|n+1,bits=512                                                       1       48    0
+  d:13^17|n-1,bits=1024                                                      1       48    0
+  d:13^17|n-1,bits=512                                                       1       48    0
+  d:13^5|n+1,bits=1023                                                       1       48    0
+  d:13^5|n+1,bits=511                                                        1       48    0
+  d:13^5|n-1,bits=1023                                                       1       48    0
+  d:13^5|n-1,bits=512                                                        1       48    0
+  d:13^6|n+1,bits=1023                                                       1       48    0
+  d:13^6|n+1,bits=511                                                        1       48    0
+  d:13^6|n-1,bits=1023                                                       1       48    0
+  d:13^6|n-1,bits=511                                                        1       48    0
+  d:2039^2|n+1,bits=1024                                                     1       48    0
+  d:2039^2|n+1,bits=512                                                      1       48    0
+  d:2039^2|n-1,bits=1024                                                     1       48    0
+  d:2039^2|n-1,bits=512                                                      1       48    0
+  d:21841^1|n+1,bits=1024                                                    1       48    0
+  d:21841^1|n+1,bits=512                                                     1       48    0
+  d:21841^1|n-1,bits=1023                                                    1       48    0
+  d:21841^1|n-1,bits=511                                                     1       48    0
+  d:3^12|n+1,bits=1023                                                       1       48    0
+  d:3^12|n+1,bits=511                                                        1       48    0
+  d:3^12|n-1,bits=1023                                                       1       48    0
+  d:3^12|n-1,bits=511                                                        1       48    0
+  d:3^13|n+1,bits=1023                                                       1       48    0
+  d:3^13|n+1,bits=511                                                        1       48    0
+  d:3^13|n-1,bits=1024                                                       1       48    0
+  d:3^13|n-1,bits=512                                                        1       48    0
+  d:3^200|n+1,bits=1024                                                      1       48    0
+  d:3^200|n+1,bits=512                                                       1       48    0
+  d:3^200|n-1,bits=1024                                                      1       48    0
+  d:3^200|n-1,bits=512                                                       1       48    0
+  d:3^40|n+1,bits=1023                                                       1       48    0
+  d:3^40|n+1,bits=511                                                        1       48    0
+  d:3^40|n-1,bits=1023                                                       1       48    0
+  d:3^40|n-1,bits=511                                                        1       48    0
+  d:3^41|n+1,bits=1024                                                       1       48    0
+  d:3^41|n+1,bits=512                                                        1       48    0
+  d:3^41|n-1,bits=1024                                                       1       48    0
+  d:3^41|n-1,bits=512                                                        1       48    0
+  d:53^3|n+1,bits=1024                                                       1       48    0
+  d:53^3|n+1,bits=511                                                        1       48    0
+  d:53^3|n-1,bits=1023                                                       1       48    0
+  d:53^3|n-1,bits=511                                                        1       48    0
+  d:5449^1|n+1,bits=1024                                                     1       48    0
+  d:5449^1|n+1,bits=511                                                      1       48    0
+  d:5449^1|n-1,bits=1024                                                     1       48    0
+  d:5449^1|n-1,bits=511                                                      1       48    0
+  d:5^100|n+1,bits=1023                                                      1       48    0
+  d:5^100|n+1,bits=511                                                       1       48    0
+  d:5^100|n-1,bits=1023                                                      1       48    0
+  d:5^100|n-1,bits=511                                                       1       48    0
+  d:5^27|n+1,bits=1024                                                       1       48    0
+  d:5^27|n+1,bits=512                                                        1       48    0
+  d:5^27|n-1,bits=1024                                                       1       48    0
+  d:5^27|n-1,bits=512                                                        1       48    0
+  d:5^8|n+1,bits=1023                                                        1       48    0
+  d:5^8|n+1,bits=511                                                         1       48    0
+  d:5^8|n-1,bits=1023                                                        1       48    0
+  d:5^8|n-1,bits=512                                                         1       48    0
+  d:5^9|n+1,bits=1024                                                        1       48    0
+  d:5^9|n+1,bits=511                                                         1       48    0
+  d:5^9|n-1,bits=1024                                                        1       48    0
+  d:5^9|n-1,bits=511                                                         1       48    0
+  d:7^23|n+1,bits=1024                                                       1       48    0
+  d:7^23|n+1,bits=511                                                        1       48    0
+  d:7^23|n-1,bits=1024                                                       1       48    0
+  d:7^23|n-1,bits=511                                                        1       48    0
+  d:7^7|n+1,bits=1024                                                        1       48    0
+  d:7^7|n+1,bits=512                                                         1       48    0
+  d:7^7|n-1,bits=1024                                                        1       48    0
+  d:7^7|n-1,bits=511                                                         1       48    0
+  d:7^8|n+1,bits=1024                                                        1       48    0
+  d:7^8|n+1,bits=512                                                         1       48    0
+  d:7^8|n-1,bits=1023                                                        1       48    0
+  d:7^8|n-1,bits=511                                                         1       48    0
+  d:both 1021^2|n-1,2039^2|n+1,bits=1024                                     2       96    0
+  d:both 1021^2|n-1,2039^2|n+1,bits=512                                      2       96    0
+  d:both 13^17|n-1,11^18|n+1,bits=1024                                       2       96    0
+  d:both 13^17|n-1,11^18|n+1,bits=511                                        2       96    0
+  d:both 3^100|n-1,5^60|n+1,bits=1024                                        2       96    0
+  d:both 3^100|n-1,5^60|n+1,bits=512                                         2       96    0
+  d:both 3^12|n-1,5^8|n+1,bits=1024                                          2       96    0
+  d:both 3^12|n-1,5^8|n+1,bits=511                                           2       96    0
+  d:both 3^41|n-1,5^28|n+1,bits=1024                                         2       96    0
+  d:both 3^41|n-1,5^28|n+1,bits=512                                          2       96    0
+  d:both 7^23|n-1,3^40|n+1,bits=1024                                         2       96    0
+  d:both 7^23|n-1,3^40|n+1,bits=512                                          2       96    0
+  f:few small factors,bits=1024,n=1mod8                                      1       48    0
+  f:few small factors,bits=1024,n=3mod8                                      1       48    0
+  f:few small factors,bits=1024,n=5mod8                                      1       48    0
+  f:few small factors,bits=1024,n=7mod8                                      1       48    0
+  f:few small factors,bits=768,n=1mod8                                       1       48    0
+  f:few small factors,bits=768,n=3mod8                                       1       48    0
+  f:few small factors,bits=768,n=5mod8                                       1       48    0
+  f:few small factors,bits=768,n=7mod8                                       1       48    0
+  h:m1,all primes<=199 residues,a=227,n=7mod8,bits=1023                      1       48    0
+  h:one,all primes<=251 residues,a=257,n=1mod8,bits=1024                     1       48    0
+  h:qr,all primes<=251 residues,a=263,n=1mod8,bits=1024                      1       48    0
+  h:qr,all primes<=499 residues,a=503,n=1mod8,bits=1023                      1       48    0
+  h:qr7,all primes<=251 residues,a=257,n=7mod8,bits=1024                     1       48    0
+  h:qr7,all primes<=499 residues,a=547,n=7mod8,bits=1024                     1       48    0
+  i:only 2 on n-1,s=16,bits=1024                                             1       48    0
+  i:only 2 on n-1,s=16,bits=512                                              1       48    0
+  i:only 2 on n-1,s=17,bits=1024                                             1       48    0
+  i:only 2 on n-1,s=17,bits=512                                              1       48    0
+  i:only 2 on n-1,s=2,bits=1024                                              1       48    0
+  i:only 2 on n-1,s=2,bits=512                                               1       48    0
+  i:only 2 on n-1,s=3,bits=1024                                              1       48    0
+  i:only 2 on n-1,s=3,bits=512                                               1       48    0
+  i:only 2 on n-1,s=4,bits=1024                                              1       48    0
+  i:only 2 on n-1,s=4,bits=512                                               1       48    0
+  i:only 2 on n-1,s=64,bits=1024                                             1       48    0
+  i:only 2 on n-1,s=64,bits=512                                              1       48    0
+  i:only 2 on n-1,s=8,bits=1024                                              1       48    0
+  i:only 2 on n-1,s=8,bits=512                                               1       48    0
+  j:random order at 1021^2|n+1,bits=512                                      3      144    0
+  j:random order at 1021^2|n-1,bits=512                                      3      144    0
+  j:random order at 11^5|n+1,bits=511                                        3      144    0
+  j:random order at 11^5|n-1,bits=511                                        2       96    0
+  j:random order at 11^5|n-1,bits=512                                        1       48    0
+  j:random order at 13^5|n+1,bits=511                                        2       96    0
+  j:random order at 13^5|n+1,bits=512                                        1       48    0
+  j:random order at 13^5|n-1,bits=511                                        2       96    0
+  j:random order at 13^5|n-1,bits=512                                        1       48    0
+  j:random order at 3^12|n+1,bits=511                                        3      144    0
+  j:random order at 3^12|n-1,bits=511                                        3      144    0
+  j:random order at 53^3|n+1,bits=511                                        3      144    0
+  j:random order at 53^3|n-1,bits=511                                        2       96    0
+  j:random order at 53^3|n-1,bits=512                                        1       48    0
+  j:random order at 5^8|n+1,bits=511                                         1       48    0
+  j:random order at 5^8|n+1,bits=512                                         2       96    0
+  j:random order at 5^8|n-1,bits=511                                         2       96    0
+  j:random order at 5^8|n-1,bits=512                                         1       48    0
+  j:random order at 7^7|n+1,bits=511                                         1       48    0
+  j:random order at 7^7|n+1,bits=512                                         2       96    0
+  j:random order at 7^7|n-1,bits=511                                         1       48    0
+  j:random order at 7^7|n-1,bits=512                                         2       96    0
+  k:learn q=11,s=1,bits=506                                                  1       48    0
+  k:learn q=11,s=2,bits=506                                                  1       48    0
+  k:learn q=11,s=8,bits=513                                                  1       48    0
+  k:learn q=23,s=1,bits=506                                                  1       48    0
+  k:learn q=23,s=2,bits=507                                                  1       48    0
+  k:learn q=23,s=8,bits=514                                                  1       48    0
+  k:learn q=3,s=1,bits=503                                                   1       48    0
+  k:learn q=3,s=2,bits=504                                                   1       48    0
+  k:learn q=3,s=8,bits=511                                                   1       48    0
+  k:learn q=47,s=1,bits=508                                                  1       48    0
+  k:learn q=47,s=2,bits=508                                                  1       48    0
+  k:learn q=47,s=8,bits=515                                                  1       48    0
+  k:learn q=5,s=1,bits=505                                                   1       48    0
+  k:learn q=5,s=2,bits=505                                                   1       48    0
+  k:learn q=5,s=8,bits=511                                                   1       48    0
+  k:learn q=7,s=1,bits=504                                                   1       48    0
+  k:learn q=7,s=2,bits=505                                                   1       48    0
+  k:learn q=7,s=8,bits=512                                                   1       48    0
+
+failures: 0
+
+sample lines:
+  -k 128 | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-185 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1602 sqr=1182 redc=2786 dlp=18 time_ns=231000 why=-
+  -k 128 --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=185 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1610 sqr=1182 redc=2794 dlp=26 time_ns=208000 why=-
+  -k 256 | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-276 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1761 sqr=1726 redc=3488 dlp=42 time_ns=251000 why=-
+  -k 256 --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=276 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1760 sqr=1727 redc=3489 dlp=39 time_ns=251000 why=-
+  -k 128 -P | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-185 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1599 sqr=1179 redc=2779 dlp=17 time_ns=224000 why=-
+  -k 128 -P --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=185 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1610 sqr=1182 redc=2794 dlp=26 time_ns=215000 why=-
+  -k 256 -P | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-276 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1748 sqr=1726 redc=3475 dlp=28 time_ns=255000 why=-
+  -k 256 -P --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=276 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1760 sqr=1727 redc=3489 dlp=39 time_ns=257000 why=-
+  -k 128 -S | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-185 bits=512 a=2 c=-1 chain=scalar t=0 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1631 sqr=1181 redc=2814 dlp=48 time_ns=218000 why=-
+  -k 128 -S --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=185 bits=512 a=2 c=-1 chain=scalar t=0 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1610 sqr=1182 redc=2794 dlp=26 time_ns=216000 why=-
+  -k 256 -S | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-276 bits=512 a=2 c=-1 chain=scalar t=0 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1764 sqr=1724 redc=3489 dlp=47 time_ns=259000 why=-
+  -k 256 -S --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=276 bits=512 a=2 c=-1 chain=scalar t=0 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1760 sqr=1727 redc=3489 dlp=39 time_ns=254000 why=-
+  -k 128 -J | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-189 bits=512 a=2 c=-1 chain=scalar+ladder t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=2^2 dm=9877266 dp=4 D=19754532 ring=1 scalar=1 fallback=0 mul=1819 sqr=2188 redc=4010 dlp=31 time_ns=325000 why=-
+  -k 128 -J --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=189 bits=512 a=2 c=-1 chain=scalar+ladder t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=2^2 dm=9877266 dp=4 D=19754532 ring=1 scalar=1 fallback=0 mul=1813 sqr=2188 redc=4004 dlp=26 time_ns=325000 why=-
+  -k 256 -J | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-279 bits=512 a=2 c=-1 chain=scalar+ladder t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=2^2 dm=9877266 dp=4 D=19754532 ring=1 scalar=2 fallback=0 mul=1973 sqr=2732 redc=4708 dlp=51 time_ns=354000 why=-
+  -k 256 -J --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=279 bits=512 a=2 c=-1 chain=scalar+ladder t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=2^2 dm=9877266 dp=4 D=19754532 ring=1 scalar=2 fallback=0 mul=1963 sqr=2733 redc=4699 dlp=39 time_ns=486000 why=-
+  -k 128 -P -J | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-189 bits=512 a=2 c=-1 chain=ring t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=2^2 dm=9877266 dp=4 D=19754532 ring=1 scalar=1 fallback=0 mul=3025 sqr=698 redc=3726 dlp=23 time_ns=303000 why=-
+  -k 128 -P -J --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=189 bits=512 a=2 c=-1 chain=ring t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=2^2 dm=9877266 dp=4 D=19754532 ring=1 scalar=1 fallback=0 mul=3025 sqr=699 redc=3728 dlp=22 time_ns=311000 why=-
+  -k 256 -P -J | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-279 bits=512 a=2 c=-1 chain=ring t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=2^2 dm=9877266 dp=4 D=19754532 ring=1 scalar=2 fallback=0 mul=3165 sqr=1244 redc=4413 dlp=26 time_ns=377000 why=-
+  -k 256 -P -J --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=279 bits=512 a=2 c=-1 chain=ring t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=2^2 dm=9877266 dp=4 D=19754532 ring=1 scalar=2 fallback=0 mul=3172 sqr=1245 redc=4421 dlp=32 time_ns=336000 why=-
+  -k 128 --no-lift | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-185 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1629 sqr=1181 redc=2812 dlp=44 time_ns=240000 why=-
+  -k 128 --no-lift --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=185 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1610 sqr=1182 redc=2794 dlp=26 time_ns=228000 why=-
+  -k 256 --no-lift | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-276 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1742 sqr=1725 redc=3468 dlp=22 time_ns=255000 why=-
+  -k 256 --no-lift --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=276 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1760 sqr=1727 redc=3489 dlp=39 time_ns=249000 why=-
+  -k 128 --no-dyadic | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-185 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1613 sqr=1181 redc=2795 dlp=30 time_ns=222000 why=-
+  -k 128 --no-dyadic --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=185 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1610 sqr=1182 redc=2794 dlp=26 time_ns=232000 why=-
+  -k 256 --no-dyadic | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-276 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1747 sqr=1726 redc=3474 dlp=28 time_ns=253000 why=-
+  -k 256 --no-dyadic --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=276 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1760 sqr=1727 redc=3489 dlp=39 time_ns=252000 why=-
+  -k 128 --no-learn | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-185 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1626 sqr=1192 redc=2825 dlp=31 time_ns=225000 why=-
+  -k 128 --no-learn --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=185 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1610 sqr=1182 redc=2794 dlp=26 time_ns=208000 why=-
+  -k 256 --no-learn | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-276 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1754 sqr=1725 redc=3480 dlp=36 time_ns=267000 why=-
+  -k 256 --no-learn --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=276 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1760 sqr=1727 redc=3489 dlp=39 time_ns=258000 why=-
+  -k 128 --no-ladder | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-185 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1617 sqr=1180 redc=2798 dlp=34 time_ns=222000 why=-
+  -k 128 --no-ladder --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=185 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=1 fallback=0 mul=1610 sqr=1182 redc=2794 dlp=26 time_ns=221000 why=-
+  -k 256 --no-ladder | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-276 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1746 sqr=1725 redc=3472 dlp=28 time_ns=291000 why=-
+  -k 256 --no-ladder --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=276 bits=512 a=2 c=-1 chain=scalar t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=- dm=9877266 dp=1 D=9877266 ring=1 scalar=2 fallback=0 mul=1760 sqr=1727 redc=3489 dlp=39 time_ns=259000 why=-
+  -k 128 -J --no-ladder | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-189 bits=512 a=2 c=-1 chain=scalar+torus t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=2^2 dm=9877266 dp=4 D=19754532 ring=1 scalar=1 fallback=0 mul=2829 sqr=1186 redc=4019 dlp=33 time_ns=317000 why=-
+  -k 128 -J --no-ladder --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=189 bits=512 a=2 c=-1 chain=scalar+torus t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=2^2 dm=9877266 dp=4 D=19754532 ring=1 scalar=1 fallback=0 mul=2822 sqr=1186 redc=4012 dlp=26 time_ns=316000 why=-
+  -k 256 -J --no-ladder | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime error<=2^-279 bits=512 a=2 c=-1 chain=scalar+torus t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=2^2 dm=9877266 dp=4 D=19754532 ring=1 scalar=2 fallback=0 mul=2976 sqr=1729 redc=4708 dlp=44 time_ns=359000 why=-
+  -k 256 -J --no-ladder --seeded | 9719624626749510353368183052214666253819497423670613847261038524549532271999677864314416157702927307756064471092134081454140122819217932343201706594397163 | probable-prime seeded-coins-no-certified-bound plan-exponent=279 bits=512 a=2 c=-1 chain=scalar+torus t=2 sa=2^1.3^2.7^1.277^1.283^1 ta=2^2 dm=9877266 dp=4 D=19754532 ring=1 scalar=2 fallback=0 mul=2972 sqr=1731 redc=4707 dlp=39 time_ns=368000 why=-

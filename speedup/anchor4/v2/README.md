@@ -1,8 +1,6 @@
 # A4, version 2
 
-`a4v2` is the anchored probable-prime test of [`../README.md`](../README.md) with the improvements that were found after version 1 was frozen, merged into one program.
-
-The measurements and checks below were made with the program of commit `bf6d95c`. The program in this directory contains later additions by Codex: a cubic condition in the scalar rounds when 3 divides $n-1$ exactly, a branch with fixed eighth and cube roots for $n\equiv59\bmod120$, the verdict `prime` when the verified orders prove primality, and shared arithmetic in the fallback. Their proof notes are in [`PROOF-v2-addendum.md`](PROOF-v2-addendum.md); they are shorter than the proofs of `PROOF-v2.md` and have not yet had the same independent checks. The guarantee is the same: a prime is never rejected, and a composite is reported "probable prime" with probability at most $2^{-e}$ for the exponent $e\ge k$ that the program prints.
+`a4v2` is the anchored probable-prime test of [`../README.md`](../README.md) with the improvements that were found after version 1 was frozen, merged into one program. The guarantee is the same: a prime is never rejected, and a composite is reported "probable prime" with probability at most $2^{-e}$ for the exponent $e\ge k$ that the program prints.
 
 Against version 1, in one process on the same inputs (424 A4-positive inputs of 512 to 8192 bits, 72 products of two primes of equal size, targets $2^{-128}$ and $2^{-256}$):
 
@@ -149,6 +147,10 @@ The bound is Theorem′ of [PROOF-v2.md](PROOF-v2.md): the Theorem of `../PROOF.
 
 `make check` reruns the self-test and the exact counts (about ten minutes on eight cores); `make check-primes` the positive panels and the composites.
 
+## Later experiments (not in this tree)
+
+Commit `537f7fa` contains a longer version of `a4v2.c` with additions by Codex: a cubic condition in the scalar rounds when $3\,\|\,n-1$, fixed roots of order eight and three for $n\equiv59\bmod120$ with a fifth root learnt in the first round, the answer `prime` when the verified orders leave no room for a prime factor below $\sqrt n$, reuse of the scalar chain by the SQFT3 fallback, and shared arithmetic in the kernel. On random primes it was within a few percent of this program; in the class $n\equiv59\bmod120$ it needed about a quarter less arithmetic. Independent reviews of that version found its new branches sound as far as they were tested, but also one defect (when the learning step of `PROOF-v2.md`, Section 7, meets the cubic condition, the printed exponent can exceed the proved one by up to six bits, while the target $k$ is still met), and proofs that are missing or incomplete for some of its credits. It is therefore not part of this tree. Its source and proof notes: `git show 537f7fa:speedup/anchor4/v2/a4v2.c`, `git show 537f7fa:speedup/anchor4/v2/paper-evidence/proof.md`.
+
 ## Files
 
 | Path | Contents |
@@ -156,6 +158,5 @@ The bound is Theorem′ of [PROOF-v2.md](PROOF-v2.md): the Theorem of `../PROOF.
 | `a4v2.c` | the test, the Miller–Rabin and SQFT3 baselines, the timing driver, the exact counter |
 | `primes_gap.h`, `gen_primes.py` | the compiled table of primes below $2^{20}$ and its generator |
 | `PROOF-v2.md` | what changed, with proofs; refers to `../PROOF.md` |
-| `PROOF-v2-addendum.md` | proof notes of the additions made after the measurements |
 | `ref/` | `check_counts.py` (exact acceptance counts of the program on small moduli), `primes_check.py`, `composites_check.py` |
 | `data/`, `results/` | semiprimes of the timing panels (the primes are in `../data`), the constructed composites of the checks, timing lines, `table.py` |

@@ -458,8 +458,6 @@ static void add_c(ctx_t *C, limb *r, const limb *a0, const limb *a1)
 {
     if (C->c == -1) {
         mod_sub(C, r, a0, a1);
-    } else if (C->c == -3) {
-        mod_mul_small(C, C->x3, a1, 3); mod_sub(C, r, a0, C->x3);
     } else if (C->c == 2) {
         mod_dbl(C, C->x3, a1);
         mod_add(C, r, a0, C->x3);
@@ -483,8 +481,6 @@ static void r_sqr(ctx_t *C, elt *r, const elt *a)
     redc(C, C->q, C->T);
     if (C->c == -1) {
         mpn_copyi(r->e0, C->q, k);
-    } else if (C->c == -3) {
-        mod_dbl(C, C->x1, C->p); mod_add(C, r->e0, C->q, C->x1);
     } else if (C->c == 2) {
         mod_dbl(C, C->x1, C->p);
         mod_add(C, C->x1, C->x1, C->p);
@@ -514,8 +510,6 @@ static void r_mul(ctx_t *C, elt *r, const elt *a, const elt *b)
     redc(C, C->x2, C->T);
     if (C->c == -1) {
         mod_add(C, C->x1, C->x2, C->p);
-    } else if (C->c == -3) {
-        mod_mul_small(C, C->x1, C->p, 3); mod_add(C, C->x1, C->x2, C->x1);
     } else if (C->c == 2) {
         mod_dbl(C, C->x1, C->p);
         mod_sub(C, C->x1, C->x2, C->x1);
@@ -534,8 +528,6 @@ static void r_norm(ctx_t *C, limb *s, const elt *a)
     mmul(C, C->x2, a->e1, a->e1);
     if (C->c == -1) {
         mod_add(C, s, C->x1, C->x2);
-    } else if (C->c == -3) {
-        mod_mul_small(C, C->x3, C->x2, 3); mod_add(C, s, C->x1, C->x3);
     } else if (C->c == 2) {
         mod_dbl(C, C->x2, C->x2);
         mod_sub(C, s, C->x1, C->x2);
@@ -577,9 +569,8 @@ static const char *reason_name[] = {"pass", "conj", "eighth", "phi3", "eps3",
                                     "trial", "square", "cgcd", "mr2", "zgcd"};
 
 typedef struct {
-    int sigma, u, delta, smod8, w, ntab, learn_eighth;
+    int sigma, u, delta, smod8, w, ntab;
     mpz_t s, E;     /* m = n - sigma = 3^u s; E = floor(s/8) */
-    int fifth_mode, fifth_rem, fifth_allocated; mpz_t fifth_E; elt fifth_point, fifth_roots[4];
     elt S[4];       /* eps, -eps, eps^3, -eps^3 */
     elt *tab;       /* z^(2j+1) */
     elt z2, z4, z6, T0, T, T2, T4, T8, X, Y, Wc, Pv, one;
@@ -609,27 +600,10 @@ static void set_anchor(ctx_t *C, round_t *P, const elt *eps)
     r_neg(C, &P->S[3], &P->S[2]);
 }
 
-static void fifth_begin(ctx_t *C, round_t *P)
-{
-    mpz_init(P->fifth_E);
-    elt_alloc(C,&P->fifth_point);
-    P->fifth_allocated=1;
-}
-static void fifth_release(round_t *P)
-{
-    if (!P->fifth_allocated) return;
-    if (P->fifth_allocated==2)
-        for (int j=0;j<4;++j) elt_free(&P->fifth_roots[j]);
-    elt_free(&P->fifth_point);
-    mpz_clear(P->fifth_E);
-    P->fifth_allocated=0;
-}
-
 static void round_init(ctx_t *C, round_t *P, const elt *eps)
 {
     mpz_t m;
     mpz_init(m);
-    P->learn_eighth = 0; P->fifth_mode=0; P->fifth_allocated=0;
     mpz_init(P->s);
     mpz_init(P->E);
     P->sigma = (mpz_fdiv_ui(C->nz, 3) == 1) ? 1 : -1;
@@ -676,7 +650,6 @@ static void round_clear(round_t *P)
     for (int j = 0; j < 4; j++)
         elt_free(&P->S[j]);
     free(P->sc1);
-    fifth_release(P);
     mpz_clear(P->s);
     mpz_clear(P->E);
 }
@@ -749,24 +722,7 @@ static int round_eval(ctx_t *C, round_t *P, const elt *z, const elt *st, int thi
     r_sqr(C, &P->z4, &P->z2);
     r_sqr(C, &P->z6, &P->tab[1]);
     /* the long exponentiation T0 = z^floor(s/8), then u corrected cubings */
-    if (P->fifth_mode) {
-        /* N+1=15L, T=z^floor(L/8), j=L mod 8. Here P->s=5L. */
-        r_pow_window(C,P,&P->T0,P->fifth_E);
-        r_sqr(C,&P->T2,&P->T0);
-        r_sqr(C,&P->T4,&P->T2);
-        r_sqr(C,&P->T8,&P->T4);
-        int j=P->fifth_rem;
-        if (j) r_mul(C,&P->T8,&P->T8,zpow(P,j));
-        /* B=(T^8 z^j)^3=z^(3L). */
-        r_sqr(C,&P->fifth_point,&P->T8);
-        r_mul(C,&P->fifth_point,&P->fifth_point,&P->T8);
-        /* Original T0=z^floor(5L/8) = T^5 z^floor(5j/8). */
-        r_mul(C,&P->T0,&P->T4,&P->T0);
-        if (5*j/8) r_mul(C,&P->T0,&P->T0,zpow(P,5*j/8));
-    } else {
-        r_pow_window(C,P,&P->T0,P->E);
-    }
-
+    r_pow_window(C, P, &P->T0, P->E);
     r_copy(C, &P->T, &P->T0);
     int rho = P->smod8;
     for (int j = 0; j < u; j++) {
@@ -839,22 +795,6 @@ static int round_eval(ctx_t *C, round_t *P, const elt *z, const elt *st, int thi
     }
     /* step 3 */
     int match = 0;
-    if (P->learn_eighth) {
-        /* wout holds the literal z^((n^2-1)/8), after the Frobenius check. */
-        r_sqr(C, &P->Y, wout);
-        if (P->learn_eighth == 1) {
-            if (!mpn_zero_p(P->Y.e0,C->k) ||
-                (!limbs_eq(C,P->Y.e1,C->one) && !limbs_eq(C,P->Y.e1,C->mone)))
-                return C_EIGHTH;
-        } else {
-            r_sqr(C,&P->Y,&P->Y);
-            if (!limbs_eq(C,P->Y.e0,C->mone) || !mpn_zero_p(P->Y.e1,C->k))
-                return C_EIGHTH;
-        }
-        set_anchor(C,P,wout);
-        P->learn_eighth=0;
-        match=1;
-    }
     for (int j = 0; j < 4 && !match; j++) {
         if (have_d) {
             r_scal(C, &P->Y, P->sc2, &P->S[j]);
@@ -971,49 +911,6 @@ static int round_eval(ctx_t *C, round_t *P, const elt *z, const elt *st, int thi
         r_scal(C, out, P->sc1, &P->X);
         mpz_clear(a);
     }
-    return C_PASS;
-}
-
-/* B = z^((n+1)/5). Frobenius gives conj(B)/B = z^((n^2-1)/5).
-   Mode 1 learns this generator, mode 2 tests against its full global subgroup. */
-static int fifth_endpoint(ctx_t *C,round_t *P)
-{
-    elt *B=&P->fifth_point;
-    r_conj(C,&P->X,B);
-    if (r_eq(C,&P->X,B)) {
-        if (P->fifth_mode==1) { P->fifth_mode=0; fifth_release(P); }
-        return C_PASS;
-    }
-    if (P->fifth_mode==2) {
-        for (int j=0;j<4;++j) {
-            r_mul(C,&P->Y,B,&P->fifth_roots[j]);
-            if (r_eq(C,&P->X,&P->Y)) return C_PASS;
-        }
-        return C_EPS3;
-    }
-    mpz_t den;
-    mpz_init(den);
-    r_norm(C,P->sc1,B);
-    from_form(C,C->x1,P->sc1);
-    mpz_from_limbs(den,C->x1,C->k);
-    if (!mpz_invert(den,den,C->nz)) { mpz_clear(den);return C_ZGCD; }
-    limbs_from_mpz(C->x1,C->k,den);
-    to_form(C,P->sc1,C->x1);
-    r_sqr(C,&P->Y,&P->X);
-    for (int j=0;j<4;++j) elt_alloc(C,&P->fifth_roots[j]);
-    P->fifth_allocated=2;
-    r_scal(C,&P->fifth_roots[0],P->sc1,&P->Y);
-    mod_sub(C,P->sc2,P->fifth_roots[0].e0,C->one);
-    from_form(C,C->x1,P->sc2);
-    mpz_from_limbs(den,C->x1,C->k);
-    mpz_gcd(den,den,C->nz);
-    int ok=mpz_cmp_ui(den,1)==0;
-    mpz_clear(den);
-    if (!ok) return C_ZGCD;
-    r_sqr(C,&P->fifth_roots[1],&P->fifth_roots[0]);
-    r_mul(C,&P->fifth_roots[2],&P->fifth_roots[1],&P->fifth_roots[0]);
-    r_sqr(C,&P->fifth_roots[3],&P->fifth_roots[1]);
-    P->fifth_mode=2;
     return C_PASS;
 }
 

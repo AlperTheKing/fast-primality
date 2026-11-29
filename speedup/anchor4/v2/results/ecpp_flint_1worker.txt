@@ -1,0 +1,46 @@
+# One-worker ECPP proving time of FLINT's development version (ecpp_is_prime, no certificate written or checked)
+# on the first ten primes of ../../data/holdout_<bits>.txt, one input at a time, Apple M5 Max, 29 Nov 2026.
+# Driver: a C program calling flint_set_num_threads(1) and ecpp_is_prime(n), timed with CLOCK_MONOTONIC.
+# columns: bits line verdict nanoseconds
+512 0 prime 28805000
+512 1 prime 22819000
+512 2 prime 31451000
+512 3 prime 21561000
+512 4 prime 24556000
+512 5 prime 26533000
+512 6 prime 34886000
+512 7 prime 30269000
+512 8 prime 24101000
+512 9 prime 20452000
+1024 0 prime 237473000
+1024 1 prime 309779000
+1024 2 prime 220594000
+1024 3 prime 229042000
+1024 4 prime 251904000
+1024 5 prime 242359000
+1024 6 prime 197181000
+1024 7 prime 301679000
+1024 8 prime 306220000
+1024 9 prime 247789000
+2048 0 prime 3437023000
+2048 1 prime 3329022000
+2048 2 prime 2935790000
+2048 3 prime 3130538000
+2048 4 prime 2637633000
+2048 5 prime 3933537000
+2048 6 prime 3229993000
+2048 7 prime 3875552000
+2048 8 prime 3546145000
+2048 9 prime 4683177000
+4096 0 prime 44467989000
+4096 1 prime 43057474000
+4096 2 prime 44236575000
+4096 3 prime 53671908000
+4096 4 prime 76970693000
+4096 5 prime 48932779000
+4096 6 prime 59235484000
+4096 7 prime 53261530000
+4096 8 prime 95056964000
+4096 9 prime 46090250000
+# flint 3.7.0-dev; start 13:08:50; load 7.12 11.52 12.37
+# end 13:18:53; load 2.85 4.33 7.76

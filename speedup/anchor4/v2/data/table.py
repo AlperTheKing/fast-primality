@@ -44,13 +44,16 @@ def primes(tag):
 
 
 def reject(tag):
+    # On a composite the Miller-Rabin call of the driver stops at its first witness, so the
+    # column mr1 (that call divided by 16) is one sixteenth of a round: the unit here is 16 * mr1.
     out = ["| bits | target | composites | A4, MR rounds: mean | max | SQFT3, MR rounds: mean |", "|---:|---|---:|---:|---:|---:|"]
     for (k, bits), path in files(tag):
         rows = load(path, 'composite')
         if not rows:
             continue
-        u = [r['units'] for r in rows]
-        out.append(f"| {bits} | $2^{{-{k}}}$ | {len(u)} | {st.mean(u):.2f} | {max(u):.2f} | {st.mean(r['sq'] / r['mr1'] for r in rows):.2f} |")
+        u = [r['a4'] / (16 * r['mr1']) for r in rows]
+        sq = [r['sq'] / (16 * r['mr1']) for r in rows]
+        out.append(f"| {bits} | $2^{{-{k}}}$ | {len(u)} | {st.mean(u):.2f} | {max(u):.2f} | {st.mean(sq):.2f} |")
     return "\n".join(out)
 
 

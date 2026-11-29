@@ -37,7 +37,7 @@ target/a4v2 -P -k 128 N        # N is expected to be prime
 
 Output is `prime` (proved by trial division or a conclusive order certificate), `composite`, or `probable-prime error<=2^-E`. With `-v` the line also shows the plan. In the anchor lists, `3^2~1` is an anchor of partial order ($3^2$ tested, one power of 3 missing), `+J2` marks the doubled 2-part and `+L5.1` a learning step at 5 that found a root (`.0`: it did not); `chain=scalar+ladder` means that the torus chain was run after the scalar chain. Building needs a C11 compiler and GMP (`GMP_PREFIX`, default `/opt/homebrew/opt/gmp`). The certified bound assumes the operating system's random generator.
 
-Default order or `-P`? The default rejects a composite after one modular power, whatever its shape; use it when the input may be composite, for example in a search for primes. `-P` lets the program start with the ring chain when that is the cheaper way to accept a prime; a composite then costs up to 2.6 powers.
+Default order or `-P`? The default rejects a composite after one modular power unless the fixed base passes $a^{(n-1)/2}=-1$, which almost no composite does; use it when the input may be composite, for example in a search for primes. `-P` lets the program start with the ring chain when that is the cheaper way to accept a prime; a composite then costs up to 2.6 powers.
 
 ## Measured cost
 
@@ -106,7 +106,9 @@ Rejecting a composite without small factors (24 products of two primes of equal 
 SQFT3 starts its power before any scan of $n\mp1$; in `a4v2` the scan comes first and costs up to a tenth of the power. That is the difference between the two columns.
 <!-- BENCH-END -->
 
-Reproduce with `data/run_bench.sh` and `python3 data/table.py primes v2` (or `v2P`, `v1`; `reject semi-v2` prints the composites with the Miller–Rabin unit of the driver, which on a composite is one round divided by 16). Raw lines are in `results/`.
+For comparison, on the same 424 primes and machine: FLINT's Baillie–PSW test (`fmpz_is_probabprime_BPSW`, one thread, no proven bound) took 0.11, 0.46, 3.2, 21 and 127 ms at 512 to 8192 bits, that is 3.3, 2.8, 2.7, 2.2 and 1.7 Miller–Rabin rounds, so `a4v2` at $2^{-128}$ takes 2.0 to 3.2 times as long (`results/bpsw_flint_1worker.txt`, `data/bpsw_time.c`). FLINT's elliptic-curve prover (one thread, proof only) took 0.027, 0.25, 3.5 and 56 s on the first ten primes at 512 to 4096 bits, 130 to 1270 times the time of `a4v2` on the same primes (`results/ecpp_flint_1worker.txt`).
+
+Reproduce with `data/run_bench.sh` and `python3 data/table.py primes v2` (or `v2P`, `v1`; `reject semi-v2` prints the composites in Miller–Rabin rounds; on a composite the driver's Miller–Rabin call stops at its first witness, so one round is 16 times its column `mr1_ms`). Raw lines are in `results/`.
 
 ### Whole processes, against version 1 and the other builds
 
